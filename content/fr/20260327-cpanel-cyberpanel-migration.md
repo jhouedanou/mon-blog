@@ -16,7 +16,7 @@ Cet article, je ne pensais pas l'écrire un jour. Migrer toute une infrastructur
 
 Puis, en 2019, cPanel a abandonné son modèle de licence fixe pour un système par compte, et depuis les prix augmentent chaque année. Au tarif partenaire (celui que cPanel facture aux hébergeurs et aux revendeurs de licences), la licence Solo valait 16 $/mois en 2025 et 18 $ en 2026. La licence Pro (jusqu'à 30 comptes) a bondi de 27,25 $ à 32 $, soit une hausse de 17 % en un an ([grille partenaire 2025-2026 détaillée par VPSBG](https://www.vpsbg.eu/blog/cpanel-price-increase-2026){target="_blank" rel="noopener"}). Et au prix public, c'est pire, avec Solo à 29,99 $ et Pro à 53,99 $ ([tarifs officiels cPanel](https://cpanel.net/pricing/){target="_blank" rel="noopener"}), contre 26,99 $ et 46,99 $ en 2025. Quand tu gères plusieurs dizaines de sites, la facture devenait difficile à justifier.
 
-Mais honnêtement, les augmentations de cPanel seules ne m'auraient probablement pas fait bouger. On s'adapte, on ajuste les devis, on grogne un peu et on continue. Ce qui a tout changé, c'est ce qui s'est passé début 2026.
+Mais honnêtement, les augmentations de cPanel seules ne m'auraient probablement pas fait bouger. On s'adapte, on ajuste les devis, on grogne un peu et on continue. C'est ce qui s'est passé début 2026 qui m'a fait bouger.
 
 ## Les cartes UEMOA bloquées
 
@@ -84,7 +84,7 @@ Client → Cloudflare CDN → Nginx (Engintron) → Apache → PHP-FPM + OPcache
 
 ## Les difficultés
 
-Je serais malhonnête de vous dire que tout s'est passé en douceur. Voici ce qui m'a posé problème :
+Tout ne s'est pas passé en douceur. Voici ce qui m'a posé problème :
 
 ### 1. Les erreurs 503 au démarrage
 

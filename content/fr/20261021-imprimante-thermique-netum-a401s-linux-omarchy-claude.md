@@ -155,7 +155,7 @@ Le code (la commande, le widget et la description du protocole) est sous licence
 
 ## Ce que j'en retiens
 
-- **Un bip n'est pas une erreur de protocole.** Ici, il signalait la connexion, puis une batterie faible. Lire l'état de l'imprimante aurait fait gagner du temps, mais il fallait d'abord connaître la commande.
+- **Les bips signalaient la connexion, puis une batterie faible.** Lire l'état de l'imprimante aurait fait gagner du temps, mais il fallait d'abord connaître la commande.
 - **Le BLE était une fausse piste.** Le port série était le bon dès le premier essai, il lui manquait le bon langage.
 - **Le nom de l'appli vaut mieux que tous les essais au hasard.** Une fois l'APK décompilé, le protocole complet tenait en une centaine de lignes de Java.
 - **Ne pas toucher à ce qu'on ne comprend pas.** Le canal `ff80`, celui des commandes AT du module Bluetooth, aurait pu servir à renommer le module ou à le dérégler. On n'y a envoyé que des requêtes de lecture, et on l'a laissé tranquille dès qu'on a compris ce que c'était. Côté télés, certains n'ont pas eu cette prudence, et TechCrunch cite quelqu'un qui dit avoir bloqué sa télé Android pour de bon avec Claude.
@@ -173,8 +173,6 @@ Omarchy n'est pas parfait, vous avez lu mes déboires avec la Magic Mouse et les
 La puissance de Linux, pour moi, c'est un système qui ne vous répond jamais « ce n'est pas prévu », bien plus que le bureau en mosaïque, les thèmes ou la pluie de *Matrix* au démarrage, même si j'y tiens. Le Bluetooth y est un socket que Python ouvre avec son module standard, l'image est un fichier PBM et la compression est une bibliothèque libre que toutes les distributions proposent. Côté Linux, tout était déjà là, documenté et ouvert, et il suffisait de l'assembler.
 
 Claude a mené les recherches, et Linux a fourni les outils sans rien verrouiller. Ryan Doyle a rendu sa télé plus intelligente. Mon imprimante, elle, ne comprend toujours que le CPCL, mais maintenant Linux sait le lui envoyer, sur un MacBook que son fabricant a abandonné, avec une imprimante dont le fabricant n'a jamais pensé à Linux.
-
-Personne ne m'a donné l'autorisation, et personne n'avait à me la donner.
 
 ## Sources
 

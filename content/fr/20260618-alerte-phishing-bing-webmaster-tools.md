@@ -31,7 +31,7 @@ Je vous aurais volontiers mis une vidéo, mais j'ai perdu le référencement de 
 
 ## Pourquoi cette attaque est particulièrement dangereuse
 
-Ce phishing ne vise pas le grand public mais les professionnels du web : webmasters, consultants SEO, agences qui gèrent des sites pour des clients.
+Ce phishing vise les professionnels du web : webmasters, consultants SEO, agences qui gèrent des sites pour des clients.
 
 Dans ce métier, un compte Google ou Microsoft donne la main sur :
 

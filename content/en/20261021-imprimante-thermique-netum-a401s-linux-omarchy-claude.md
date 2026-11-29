@@ -155,7 +155,7 @@ The code (the command, the widget and the protocol description) is MIT-licensed.
 
 ## What I take away from it
 
-- **A beep isn't a protocol error.** Here, it signaled the connection, then a low battery. Reading the printer's status would have saved time, but first we had to know the command.
+- **The beeps signaled the connection, then a low battery.** Reading the printer's status would have saved time, but first we had to know the command.
 - **BLE was a false lead.** The serial port was the right one from the first attempt, it was missing the right language.
 - **The app's name beats any amount of random guessing.** Once the APK was decompiled, the whole protocol fit in about a hundred lines of Java.
 - **Don't touch what you don't understand.** The `ff80` channel, the one for the Bluetooth module's AT commands, could have been used to rename the module or mess it up. We only sent read requests there, and left it alone as soon as we understood what it was. On the TV side, not everyone was that careful, and TechCrunch quotes someone who says they bricked their Android TV with Claude.
@@ -173,8 +173,6 @@ Omarchy isn't perfect, you've read about my struggles with the Magic Mouse and e
 The power of Linux, for me, is a system that never tells you "that's not supported", far more than the tiling desktop, the themes or the *Matrix* rain at boot, much as I love it. Bluetooth is a socket there, which Python opens with its standard module, the image is a PBM file and compression is a free library every distribution ships. On the Linux side, everything was already there, documented and open, and all we had to do was put it together.
 
 Claude did the research, and Linux provided the tools without locking anything down. Ryan Doyle made his TV smarter. My printer still only understands CPCL, but now Linux can send it, on a MacBook its manufacturer abandoned, with a printer whose manufacturer never gave Linux a thought.
-
-Nobody gave me permission, and nobody had to.
 
 ## Sources
 

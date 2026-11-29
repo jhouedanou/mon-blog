@@ -15,7 +15,7 @@ summary: "A community manager in the book trade who posts as if he were at the g
 
 I'm Jean-Luc Houédanou, web developer and unapologetic defender of common sense.
 
-Thinking rigorously, respecting others, weighing your words: these are qualities you expect from a professional, especially a community manager in a field as symbolic as books and communication. I'm not here to lecture anyone, only to remind people that social media is not a *grin*, that informal group of friends where you argue about everything and nothing, often without substance or filter.
+Thinking rigorously, respecting others, weighing your words: these are qualities you expect from a professional, especially a community manager in a field as symbolic as books and communication. Without lecturing anyone, I'll remind people that social media is not a *grin*, that informal group of friends where you argue about everything and nothing, often without substance or filter.
 
 Yet sometimes you get the feeling that certain professionals have forgotten these basics.
 
@@ -27,7 +27,7 @@ His "solution" was to hand out a Bescherelle grammar guide, with a dash of sarca
 
 ![Sexist comment from the community manager about women and iPhones](/images/articles/bescherelle/01.webp)
 
-A reaction that, beyond the open contempt, shows an unfortunate mix of arrogance and shaky grammar.
+On top of the open contempt, this reaction mixes arrogance with shaky grammar.
 
 ## If you want to correct people, you'd better be flawless
 
@@ -51,7 +51,7 @@ So what was meant as a critique of other people's French backfires on its author
 
 ## The irony of the critic's stance
 
-What we're witnessing here is an unfortunate drift: the role of the community manager, who is supposed to promote an institution and carry cultural messages, turns into a space for settling personal scores, tinged with sexist clichés and reckless judgements.
+The community manager is supposed to promote an institution and carry cultural messages, and he uses the page to settle personal scores, with sexist clichés and reckless judgements.
 
 A few examples of his "gems":
 
@@ -68,7 +68,7 @@ Next logical step: ban women from libraries on Friday evenings, or only let them
 
 ## A call to do better
 
-This is not a trial, but a call for professionalism and respect.
+This post is a call for professionalism and respect.
 
 Note that it wasn't the bookshop as a whole that spoke out. In fact, the bookshop issued a firm clarification, which I applaud.
 

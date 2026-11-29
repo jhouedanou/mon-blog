@@ -73,7 +73,7 @@ C'est classique et souvent légitime, parce que le client ne veut pas ouvrir sa 
 
 Sauf que sans accès, chaque enregistrement devient un ticket. Entre la validation du sous-domaine, le certificat TLS, SPF, DKIM et DMARC, on en a facilement une dizaine, chacun avec un aller-retour et une attente. Ça peut prendre une semaine sur un projet qui en compte deux.
 
-La solution tient en une ligne dans leur zone : une délégation NS du seul sous-domaine. Ils gardent la maîtrise complète du domaine principal, ne donnent aucun accès, et peuvent révoquer la délégation quand ils veulent. Vous, vous gérez les enregistrements du sous-domaine sans demander la permission à chaque fois. C'est exactement leur exigence de contrôle, satisfaite autrement. Proposez-la avant d'accepter le mode ticket, dans la moitié des cas ça passe.
+La solution, c'est une délégation NS du seul sous-domaine, qui tient en une ligne dans leur zone. Ils gardent la maîtrise complète du domaine principal, ne donnent aucun accès, et peuvent révoquer la délégation quand ils veulent. Vous, vous gérez les enregistrements du sous-domaine sans demander la permission à chaque fois. C'est exactement leur exigence de contrôle, satisfaite autrement. Proposez-la avant d'accepter le mode ticket, dans la moitié des cas ça passe.
 
 ### 5. Le secret posé dans le Drive partagé
 
@@ -85,7 +85,7 @@ Un jeton d'API n'est pas une donnée de projet. Il ne se transmet pas dans un li
 
 Sur ce genre de dossier, j'ai longtemps répondu par de l'analyse, avec des mails argumentés, précis, avec des titres, des puces et des annexes, qui expliquaient pourquoi telle chose bloquait telle autre. Personne ne les lisait. En retour, j'avais droit au grand classique : « Je ne vois pas trop, on peut faire un call pour en parler ? ». J'ai déjà consacré [un article entier à cette réunion « pour en parler »](/fr/20260326-lareunionpourenparler), qui ressemble à « c'est intégré », puisque dans les deux cas on préfère l'oral parce qu'à l'écrit, on peut vérifier.
 
-Ce qui marche est plus court et moins fatigant : des dépendances et des dates.
+Ce qui marche, ce sont des dépendances et des dates, et c'est plus court et moins fatigant.
 
 - Ce qui est bloqué, et par quoi exactement.
 - Ce qui est reçu, et quand.

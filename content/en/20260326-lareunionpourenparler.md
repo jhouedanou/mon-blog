@@ -31,7 +31,7 @@ Which, translated, means:
 
 The problem runs deeper than a colleague's ego or a company's culture, it is structural.
 
-Our education system, in French-speaking Africa, in France, or anywhere else in the sphere inherited from the French model, does not train people for adversarial thinking and pragmatism, unlike the Anglo-Saxon world. It trains them to regurgitate.
+Our education system, in French-speaking Africa, in France, or anywhere else in the sphere inherited from the French model, trains people to regurgitate, whereas the Anglo-Saxon world trains them for adversarial thinking and pragmatism.
 
 You learn to recite, to validate, to tick boxes, and the person who gives the right answer gets rewarded rather than the one who asks the best question. Instead of developing debate as a skill, you learn to see it as a threat and to dodge it.
 

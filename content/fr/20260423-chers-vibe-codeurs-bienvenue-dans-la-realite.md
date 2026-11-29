@@ -55,9 +55,9 @@ Et le jour où ça ne marche plus, parce que ce jour arrive toujours, ils sont p
 
 ## Les vibe coders sont la plaie de cette profession
 
-Je le dis sans détour : **les vibe coders sont la plaie de cette profession.**
+**Les vibe coders sont la plaie de cette profession.**
 
-Tout le monde devrait utiliser l'IA, et ce n'est pas ce que je leur reproche. Je leur reproche de confondre *générer du code* et *savoir coder*. Ils n'ont jamais eu de [bugs qui les ont fait pleurer](/fr/20260707-je-suis-encore-vivant). Ils n'ont jamais passé un week-end entier à comprendre pourquoi un `float` cassait tout un layout. Ils n'ont jamais eu à expliquer à un client pourquoi [la migration de PrestaShop vers un nouveau domaine](/fr/20260331-migrer-prestashop-nouveau-nom-de-domaine) allait prendre un jour et pas trois heures.
+Tout le monde devrait utiliser l'IA. Ce que je leur reproche, c'est de confondre *générer du code* et *savoir coder*. Ils n'ont jamais eu de [bugs qui les ont fait pleurer](/fr/20260707-je-suis-encore-vivant). Ils n'ont jamais passé un week-end entier à comprendre pourquoi un `float` cassait tout un layout. Ils n'ont jamais eu à expliquer à un client pourquoi [la migration de PrestaShop vers un nouveau domaine](/fr/20260331-migrer-prestashop-nouveau-nom-de-domaine) allait prendre un jour et pas trois heures.
 
 Ils font tout avec des prompts, sans regarder le code, sans vérifier sa qualité et sans comprendre les implications de ce qui a été généré.
 

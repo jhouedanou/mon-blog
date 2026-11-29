@@ -73,7 +73,7 @@ It's classic and often legitimate, because the client doesn't want to open their
 
 Except that without access, every record becomes a ticket. Between subdomain validation, the TLS certificate, SPF, DKIM and DMARC, you easily get a dozen, each with a round trip and a wait. That can take a week of a two-week project.
 
-The solution fits in one line in their zone: an NS delegation for the subdomain only. They keep full control of the main domain, give no access, and can revoke the delegation whenever they want. You manage the subdomain's records without asking permission every time. It meets their need for control in a different way. Propose it before accepting ticket mode, half the time it goes through.
+The solution is an NS delegation for the subdomain only, and it fits in one line in their zone. They keep full control of the main domain, give no access, and can revoke the delegation whenever they want. You manage the subdomain's records without asking permission every time. It meets their need for control in a different way. Propose it before accepting ticket mode, half the time it goes through.
 
 ### 5. The secret dropped in the shared Drive
 
@@ -85,7 +85,7 @@ An API token is not project data. It isn't passed along in a deliverable, it isn
 
 On this kind of project, I spent a long time answering with analysis, in well-argued, precise emails, with headings, bullet points and appendices, explaining why this blocked that. Nobody read them. In return, I got the all-time classic: "I don't really see it, can we do a call to talk about it?". I've already devoted [an entire article to that meeting "to talk about it"](/en/20260326-lareunionpourenparler), which is a lot like "it's been integrated", since in both cases people prefer talking because in writing, you can check.
 
-What works is shorter and less tiring: dependencies and dates.
+What works is dependencies and dates, and it's shorter and less tiring.
 
 - What is blocked, and by what exactly.
 - What has been received, and when.

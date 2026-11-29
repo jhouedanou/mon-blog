@@ -81,7 +81,7 @@ Rôle de chaque champ :
 - `updatedAt` (optionnel) : à renseigner uniquement quand le fond du billet change (fait corrigé, procédure mise à jour). Alimente `dateModified` et le sitemap.
 - Liens internes : `[texte](/fr/slug)` ou `[text](/en/slug)`. Liens externes à ouvrir dans un nouvel onglet : `[texte](https://…){target="_blank" rel="noopener"}`.
 
-Les skills Claude Code `claude-blog` et `claude-seo` sont installés dans `.claude/skills` (voir `.claude/skills/VENDORED.md`) : `/blog analyze`, `/blog seo-check`, `/seo technical`, etc.
+Les skills Claude Code `claude-blog`, `claude-seo`, `humanizer`, `no-ai-slop` et `design-taste-frontend` (copie légère) sont installés dans `.claude/skills` (voir `.claude/skills/VENDORED.md`) : `/blog analyze`, `/blog seo-check`, `/seo technical`, etc.
 
 Les tags servent à relier les articles entre eux. Les pages thématiques disponibles sont `/themes/tutoriels`, `/themes/apple`, `/themes/developpement`, `/themes/afrique-numerique` et `/themes/opinions`.
 

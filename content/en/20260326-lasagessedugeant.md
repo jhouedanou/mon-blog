@@ -14,11 +14,11 @@ Apple's AI strategy, as I see it, is to avoid spending billions building what ot
 
 Apple has just launched what is, by its own standards, an entry-level computer. Instead of an M5 chip optimised for the most demanding workloads, you get an A18 Pro, technically a mobile chip, but a capable one as long as you stay inside the Apple universe.
 
-At under 700 euros (or 700,000 CFA francs here, taxes helping), the MacBook Neo is mostly there to lead the buyer to other Apple products, other Apple services, other Apple subscriptions. But careful: the only low-end thing about this "entry level" is the price, with a brushed aluminium chassis, careful finishing, and the legendary keyboard and trackpad. Outside of Framework laptops, it's hard to find a competitor offering that kind of value for money. The others cut corners on components, and it shows after a few months of use.
+At under 700 euros (or 700,000 CFA francs here, taxes helping), the MacBook Neo is mostly there to lead the buyer to other Apple products, other Apple services, other Apple subscriptions. But the only low-end thing about this "entry level" is the price, with a brushed aluminium chassis, careful finishing, and the legendary keyboard and trackpad. Outside of Framework laptops, it's hard to find a competitor offering that kind of value for money. The others cut corners on components, and it shows after a few months of use.
 Yes, Razer, I am talking about you, and you too, HP.
-On top of that, the MacBook Neo is Apple's most easily repairable computer (the screen, the battery, the ports, the keyboard), which is quite something for an Apple computer. It's a nice return to its roots for the company with the apple logo.
+On top of that, the MacBook Neo is Apple's most easily repairable computer (the screen, the battery, the ports, the keyboard), which is quite something for an Apple computer. It's a nice return to its roots for Apple.
 
-That said, this price comes with sacrifices: no native HDMI port, no MagSafe, and above all soldered RAM that can't be upgraded, which is unforgivable for a work machine. You buy exactly what you ordered, as always with Apple, and you're stuck with the Apple brand for the lifetime of the machine.
+That said, this price comes with sacrifices: no native HDMI port, no MagSafe, and above all soldered RAM that can't be upgraded, which is unforgivable for a work machine. You buy exactly what you ordered, as always with Apple, and you're stuck with Apple for the lifetime of the machine.
 
 The ecosystem starts right there, before [the first iCloud subscription](/en/20261006-icloud-plus-099-apple-tv-apple-arcade-murderbot-pluribus).
 
@@ -30,7 +30,7 @@ Let's start with the numbers, because they are huge.
 
 Anthropic, the company behind Claude, has raised nearly 64 billion dollars since it was founded in 2021. Its latest round, in February, was 30 billion in a Series G, valuing the company at 380 billion dollars ([Crunchbase](https://news.crunchbase.com/ai/anthropic-raises-30b-second-largest-deal-all-time/){target="_blank" rel="noopener"}). OpenAI, for its part, raised 40 billion in March 2025, then announced a 110 billion round in late February, the largest private funding round ever ([Crunchbase](https://news.crunchbase.com/venture/openai-raise-largest-ai-venture-deal-ever/){target="_blank" rel="noopener"}). Google has announced up to 185 billion dollars in capital expenditure this year, investing massively in Gemini.
 
-Up against all that, there is Apple Intelligence, and an Apple that won't even say how much it spends on it. Across all its capital expenditure, it spent about 12.7 billion dollars in fiscal 2025 ([CNBC](https://www.cnbc.com/2025/10/30/apple-isnt-playing-the-same-ai-capex-game-as-the-rest-of-the-megacaps.html){target="_blank" rel="noopener"}). It's genius, but not for the reasons you might think.
+Up against all that, there is Apple Intelligence, and an Apple that won't even say how much it spends on it. Across all its capital expenditure, it spent about 12.7 billion dollars in fiscal 2025 ([CNBC](https://www.cnbc.com/2025/10/30/apple-isnt-playing-the-same-ai-capex-game-as-the-rest-of-the-megacaps.html){target="_blank" rel="noopener"}). It's genius.
 
 Apple Intelligence is the worst AI on the market, with off-target answers, lagging image generation and chronic instability. And Apple clearly understood this before everyone else. You can read the integration of ChatGPT or Gemini into iOS as an admission of weakness, but I see it as the confirmation of a strategy, because there is no point spending billions building what others have already built better than you.
 

@@ -74,9 +74,7 @@ Il n'y a pas de solution miracle, mais une approche basée sur la prudence et la
 
 ## À vous de décider
 
-Un AirTag dans votre voiture, un iPhone dans votre poche, un MacBook dans votre sac… Tous gardent une trace de vos déplacements, et ces traces ont intérêt à coller à votre fiche de poste.
-
-La technologie se contente de documenter, et c'est à vous de décider si cette documentation jouera pour vous ou contre vous.
+Un AirTag dans votre voiture, un iPhone dans votre poche, un MacBook dans votre sac… Tous gardent une trace de vos déplacements, et c'est à vous de faire en sorte que ces traces collent à votre fiche de poste.
 
 *Correction du 8 octobre 2026 : ajout d'une précision sourcée sur les alertes de suivi indésirable qu'Apple et Android envoient à la personne qui se déplace avec un AirTag.*
 
