@@ -13,6 +13,7 @@
 
     <ClientOnly v-if="!immersive">
       <ScrollToTop />
+      <BlogvisionSheet />
     </ClientOnly>
   </NuxtLayout>
 </template>
@@ -21,6 +22,7 @@
 import { useI18n } from 'vue-i18n'
 import ScrollToTop from '~/components/ScrollToTop.vue'
 import SiteHeader from '~/components/SiteHeader.vue'
+import BlogvisionSheet from '~/components/BlogvisionSheet.vue'
 import { SITE_URL, SITE_NAME, AUTHOR_NAME, AUTHOR_JOB_TITLE, PERSON_ID, PERSON_URL, WEBSITE_ID, BLOG_ID, SAME_AS } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
