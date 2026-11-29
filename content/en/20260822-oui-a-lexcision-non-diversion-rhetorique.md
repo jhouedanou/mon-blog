@@ -83,7 +83,7 @@ Saying the opposite puts you alone against everyone, and therefore visible, and 
 
 All of this runs on outrage, because the algorithm doesn't tell approval from anger, it sees engagement and it pushes. Every "are you sick or what?" grows, for free, the audience of the person it insults. That's why these accounts never try to convince anyone, since convincing would end the conversation and the conversation is what pays them.
 
-The sovereigntist talk serves as justification. Defending FGM lets you present yourself as a defender of authentic Africa against the West, except that the first people fighting FGM in Africa are African, often survivors. Painting them as foreign mouthpieces means deciding for them a second time.
+The sovereigntist talk serves as justification. Defending FGM lets you present yourself as a defender of authentic Africa against the West, except that the first people fighting FGM in Africa are African, [often survivors](https://www.unfpa.org/news/explainer-%E2%80%93-survivors-lead-how-community-resistance-key-ending-female-genital-mutilation){target="_blank" rel="noopener"}. Painting them as foreign mouthpieces means deciding for them a second time.
 
 And above all, there's the feeling that it costs nothing. Behind a handle or a profile, everyone is convinced that posting has no consequences and that words weigh nothing there.
 

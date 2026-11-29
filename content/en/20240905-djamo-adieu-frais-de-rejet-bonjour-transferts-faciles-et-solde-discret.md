@@ -15,7 +15,7 @@ Here are the ones that caught my attention: no more rejection fees, simpler Oran
 
 ## **Goodbye rejection fees!**
 
-The first new feature is the **removal of rejection fees**. Until now, when a transaction was declined because of an insufficient balance, users had to pay an extra 200 FCFA. That may sound trivial, but some merchants try to charge several times after a failed payment attempt, which can take a serious bite out of your card balance when you top it up.
+The first new feature is the **removal of rejection fees**. Until now, when a transaction was declined because of an insufficient balance, users had to pay an extra 200 FCFA. That may sound trivial, but some merchants [try to charge several times](https://usa.visa.com/content/dam/VCOM/global/support-legal/documents/updates-to-rules-for-declined-transaction-resubmission-and-use-of-authorization-response-codes.pdf){target="_blank" rel="noopener"} after a failed payment attempt, which can take a serious bite out of your card balance when you top it up.
 
 With this update, those fees are gone. That's good news.
 

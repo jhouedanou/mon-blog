@@ -12,7 +12,7 @@ summary: "Pourquoi j'ai quitté WordPress (failles, plugins, lourdeur) pour un b
 Cela faisait longtemps que je cherchais une bonne excuse pour me débarrasser de WordPress, au moins en tant que moteur de blog. Cette fois, c'est la bonne : je quitte WordPress pour Nuxt. J'ai longtemps été un fervent défenseur de ce CMS, mais je dois reconnaître que je me sens de plus en plus mal à l'aise avec lui. Sa simplicité et la facilité à le modifier m'ont offert des possibilités infinies, mais certains points sont désespérants :
 
 - il y a beaucoup trop de vulnérabilités ;
-- l'avenir du CMS dépend de plus en plus du bon vouloir de ses créateurs, qui retirent des autorisations de mises à jour de plugins essentiels en fonction de leurs relations avec leur créateur ;
+- l'avenir du CMS dépend de plus en plus du bon vouloir de ses créateurs, qui [retirent des autorisations de mises à jour de plugins essentiels](https://wptavern.com/impact-of-wpengines-ban-on-acf-plugin){target="_blank" rel="noopener"} en fonction de leurs relations avec leur créateur ;
 - et j'y reviens encore : des failles de sécurité restent non patchées, près d'une année après leur découverte.
 
 ## La nouvelle configuration avec Nuxt Content

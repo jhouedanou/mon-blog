@@ -66,7 +66,7 @@ Next, I looked at which addresses were being requested. I expected typos in arti
 /google-credentials.json
 ```
 
-None of these files has ever existed on this site. These requests come from scanners testing, on every domain they come across, the list of files that hurried developers sometimes leave lying around: the configuration with the passwords, the Git repository, the cloud access keys. And, of course, [WordPress's login page](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), because WordPress powers nearly one site in two and it's always worth a try.
+None of these files has ever existed on this site. These requests come from scanners testing, on every domain they come across, the list of files that hurried developers sometimes leave lying around: the configuration with the passwords, the Git repository, the cloud access keys. And, of course, [WordPress's login page](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), because WordPress powers [nearly four sites in ten](https://w3techs.com/technologies/details/cm-wordpress){target="_blank" rel="noopener"} and it's always worth a try.
 
 The browsers these visitors claimed to be are worth a look:
 
