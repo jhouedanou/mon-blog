@@ -60,7 +60,7 @@ Mon Nuxt 3 en SSR y tourne sans problème.
 
 ### 3. **CDN très rapide**
 
-Cloudflare gère l'un des plus grands réseaux de data centers du monde. Votre site est servi depuis le serveur Cloudflare le plus proche de l'utilisateur.
+Cloudflare gère [l'un des plus grands réseaux](https://www.cloudflare.com/network/){target="_blank" rel="noopener"} de data centers du monde. Votre site est servi depuis le serveur Cloudflare le plus proche de l'utilisateur.
 
 **Moins de latence pour nos utilisateurs locaux**.
 

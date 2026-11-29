@@ -60,7 +60,7 @@ My Nuxt 3 SSR setup runs on it without a hitch.
 
 ### 3. **A very fast CDN**
 
-Cloudflare runs one of the largest networks of data centres in the world. Your site is served from the Cloudflare server closest to the user.
+Cloudflare runs [one of the largest networks](https://www.cloudflare.com/network/){target="_blank" rel="noopener"} of data centres in the world. Your site is served from the Cloudflare server closest to the user.
 
 **Less latency for our local users**.
 

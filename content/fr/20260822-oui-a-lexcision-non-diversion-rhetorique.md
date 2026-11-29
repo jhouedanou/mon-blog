@@ -83,7 +83,7 @@ Dire l'inverse vous place seul contre tous, donc visible, et cette visibilité r
 
 Tout cela fonctionne à l'indignation, parce que l'algorithme ne distingue pas l'approbation de la colère, il voit de l'engagement et il pousse. Chaque « mais tu es malade ? » augmente gratuitement l'audience de celui qu'il insulte. Voilà pourquoi ces comptes ne cherchent jamais à convaincre, puisque convaincre mettrait fin à la conversation et que c'est la conversation qui leur rapporte.
 
-Le discours souverainiste sert de justification. Défendre l'excision permet de se présenter en défenseur de l'Afrique authentique face à l'Occident, sauf que les premières personnes à combattre les MGF en Afrique sont africaines, souvent des survivantes. Les présenter comme des relais de l'étranger, c'est décider à leur place une deuxième fois.
+Le discours souverainiste sert de justification. Défendre l'excision permet de se présenter en défenseur de l'Afrique authentique face à l'Occident, sauf que les premières personnes à combattre les MGF en Afrique sont africaines, [souvent des survivantes](https://www.unfpa.org/fr/news/explications-%E2%80%93-quand-les-survivantes-prennent-les-r%C3%AAnes-le-r%C3%B4le-de-la-r%C3%A9sistance-communautaire){target="_blank" rel="noopener"}. Les présenter comme des relais de l'étranger, c'est décider à leur place une deuxième fois.
 
 Et surtout, il y a le sentiment que ça ne coûte rien. Derrière un pseudo ou un profil, chacun est persuadé que publier est sans conséquence et que les mots n'y pèsent rien.
 
