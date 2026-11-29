@@ -16,7 +16,7 @@ This analysis comes from respect for both parties.
 
 ## Josh Cahill Meets Air Côte d'Ivoire (And Drama Ensues)
 
-Josh Cahill, a well-known aviation vlogger, recently published a video recounting his latest adventures with Air Côte d'Ivoire. This video triggered a major online controversy, with passionate reactions from fans and critics alike. It must be said that Josh didn't mince words about his experience with the Ivorian airline.
+Josh Cahill, a well-known aviation vlogger, recently published [a video](https://onemileatatime.com/news/youtuber-accuses-air-cote-divoire-scam-called-out-government){target="_blank" rel="noopener"} recounting his latest adventures with Air Côte d'Ivoire. This video triggered a major online controversy, with passionate reactions from fans and critics alike. It must be said that Josh didn't mince words about his experience with the Ivorian airline.
 
 ## It's A SCAM.
 
@@ -24,9 +24,9 @@ That's what he declared after a series of inconveniences before and during his f
 
 ## Booking.com, the detail that changes the altitude of the debate
 
-His business class ticket cost €1,000.
+His business class ticket cost [€982](https://thebulkheadseat.com/drama-youtuber-josh-cahill-faces-backlash-after-misleading-air-cote-divoire-review/){target="_blank" rel="noopener"}.
 
-For a Paris-Abidjan business class flight, this is unusually low. Air Côte d'Ivoire's normal fare runs around €2,200-2,300.
+For a Paris-Abidjan business class flight, this is unusually low. Air Côte d'Ivoire's normal fare runs around [€2,200-2,300](https://forbesafrique.com/air-cote-divoire-celebre-son-premier-vol-long-courrier-a-paris/){target="_blank" rel="noopener"}.
 
 On top of that, a ground agent explicitly mentioned that this type of problem frequently occurs with reservations made via Booking.com. Yet in his video, JC never once mentions the intermediary. All the blame is directed solely at Air Côte d'Ivoire.
 
@@ -60,7 +60,7 @@ Moreover, blocking JC on Instagram (an influencer with nearly a million subscrib
 
 ### An escalation that raises questions
 
-In his video, JC uses particularly strong terms like "segregation" and "racist" to describe certain incidents that seem relatively minor (difficulties filming, a wait at boarding). For someone already banned from flying Qatar Airways, one wonders if there isn't a tendency to amplify situations.
+In his video, JC uses particularly strong terms like "segregation" and "racist" to describe certain incidents that seem relatively minor (difficulties filming, a wait at boarding). For someone [already banned from flying Qatar Airways](https://onemileatatime.com/news/qatar-airways-bans-youtuber-negative-review/){target="_blank" rel="noopener"}, one wonders if there isn't a tendency to amplify situations.
 
 Are accusations this serious justified for these particular incidents? The question remains in a holding pattern, but this kind of language fuels the controversy.
 

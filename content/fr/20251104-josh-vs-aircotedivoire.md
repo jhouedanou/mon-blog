@@ -16,7 +16,7 @@ Cette analyse part de ce respect pour les deux parties.
 
 ## Josh Cahill rencontre Air Côte d'Ivoire (et c'est le drame)
 
-Josh Cahill, vlogueur aviation reconnu, a récemment publié une vidéo racontant ses dernières aventures avec Air Côte d'Ivoire. Cette vidéo a déclenché une sacrée polémique en ligne, avec des réactions passionnées chez les fans comme chez les détracteurs. Il faut dire que Josh n'a pas mâché ses mots sur son expérience avec la compagnie ivoirienne.
+Josh Cahill, vlogueur aviation reconnu, a récemment publié [une vidéo](https://onemileatatime.com/news/youtuber-accuses-air-cote-divoire-scam-called-out-government){target="_blank" rel="noopener"} racontant ses dernières aventures avec Air Côte d'Ivoire. Cette vidéo a déclenché une sacrée polémique en ligne, avec des réactions passionnées chez les fans comme chez les détracteurs. Il faut dire que Josh n'a pas mâché ses mots sur son expérience avec la compagnie ivoirienne.
 
 ## C'est une ARNAQUE.
 
@@ -24,9 +24,9 @@ Voilà ce qu'il a déclaré après une série de désagréments avant et pendant
 
 ## Booking.com, le détail qui change l'altitude du débat
 
-Son billet en classe affaires était à 1 000 €.
+Son billet en classe affaires était à [982 €](https://thebulkheadseat.com/drama-youtuber-josh-cahill-faces-backlash-after-misleading-air-cote-divoire-review/){target="_blank" rel="noopener"}.
 
-Pour un Paris-Abidjan en classe affaires, c'est anormalement bas. Le tarif habituel d'Air Côte d'Ivoire tourne autour de 2 200-2 300 €.
+Pour un Paris-Abidjan en classe affaires, c'est anormalement bas. Le tarif habituel d'Air Côte d'Ivoire tourne autour de [2 200-2 300 €](https://forbesafrique.com/air-cote-divoire-celebre-son-premier-vol-long-courrier-a-paris/){target="_blank" rel="noopener"}.
 
 En plus, un agent au sol a explicitement indiqué que ce type de problème arrive fréquemment avec les réservations faites via Booking.com. Pourtant, dans sa vidéo, JC passe complètement l'intermédiaire sous silence. Tout le blâme vise Air Côte d'Ivoire, et elle seule.
 
@@ -60,7 +60,7 @@ En plus, bloquer JC sur Instagram (un influenceur avec près d'un million d'abon
 
 ### Une escalade qui interroge
 
-Dans sa vidéo, JC emploie des termes particulièrement forts comme « ségrégation » et « raciste » pour décrire certains incidents qui semblent plutôt mineurs (des difficultés pour filmer, une attente à l'embarquement). Pour quelqu'un déjà banni des vols de Qatar Airways, on peut se demander s'il n'y a pas une tendance à amplifier les situations.
+Dans sa vidéo, JC emploie des termes particulièrement forts comme « ségrégation » et « raciste » pour décrire certains incidents qui semblent plutôt mineurs (des difficultés pour filmer, une attente à l'embarquement). Pour quelqu'un [déjà banni des vols de Qatar Airways](https://onemileatatime.com/news/qatar-airways-bans-youtuber-negative-review/){target="_blank" rel="noopener"}, on peut se demander s'il n'y a pas une tendance à amplifier les situations.
 
 Des accusations aussi graves sont-elles justifiées pour ces incidents-là ? La question reste en circuit d'attente, mais ce vocabulaire attise la polémique.
 
