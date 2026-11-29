@@ -12,7 +12,7 @@ summary: "Why I left WordPress (security holes, plugins, bloat) for a blog built
 I had been looking for a good excuse to get rid of WordPress for a long time, at least as a blog engine. This time I'm doing it: I'm leaving WordPress for Nuxt. For years I was a fervent defender of this CMS, but I have to admit I feel more and more uncomfortable with it. Its simplicity and how easy it is to tweak gave me endless possibilities, but some things are just hopeless:
 
 - there are far too many vulnerabilities;
-- the future of the CMS depends more and more on the goodwill of its creators, who revoke update permissions for essential plugins depending on how well they get along with their author;
+- the future of the CMS depends more and more on the goodwill of its creators, who [revoke update permissions for essential plugins](https://wptavern.com/impact-of-wpengines-ban-on-acf-plugin){target="_blank" rel="noopener"} depending on how well they get along with their author;
 - and I'll say it again: security flaws remain unpatched, nearly a year after they were discovered.
 
 ## The new setup with Nuxt Content

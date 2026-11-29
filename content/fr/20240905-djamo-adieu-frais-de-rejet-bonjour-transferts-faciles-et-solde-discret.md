@@ -15,7 +15,7 @@ Voici celles qui ont retenu mon attention : la fin des frais de rejet, des trans
 
 ## **Adieu aux frais de rejet !**
 
-La première nouveauté est la **suppression des frais de rejet**. Jusqu'à présent, lorsqu'une transaction était refusée en raison d'un solde insuffisant, les utilisateurs devaient s'acquitter de 200 FCFA de frais supplémentaires. Cela peut sembler anodin, mais certains fournisseurs essaient de facturer plusieurs fois en cas de tentative infructueuse de paiement, ce qui peut sérieusement entamer le solde de votre carte quand vous la rechargez.
+La première nouveauté est la **suppression des frais de rejet**. Jusqu'à présent, lorsqu'une transaction était refusée en raison d'un solde insuffisant, les utilisateurs devaient s'acquitter de 200 FCFA de frais supplémentaires. Cela peut sembler anodin, mais certains fournisseurs [essaient de facturer plusieurs fois](https://usa.visa.com/content/dam/VCOM/global/support-legal/documents/updates-to-rules-for-declined-transaction-resubmission-and-use-of-authorization-response-codes.pdf){target="_blank" rel="noopener"} en cas de tentative infructueuse de paiement, ce qui peut sérieusement entamer le solde de votre carte quand vous la rechargez.
 
 Avec cette mise à jour, ces frais disparaissent. C'est une bonne nouvelle.
 

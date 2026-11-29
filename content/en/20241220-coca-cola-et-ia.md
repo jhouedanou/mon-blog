@@ -17,7 +17,7 @@ This year, the brand decided to add artificial intelligence to its Christmas mag
 ## Why Coca-Cola's AI Christmas ad worked despite the criticism
 
 For its "Holidays Are Coming" campaign, Coca-Cola treated the public to its first big AI-generated video ad(1).
-The public didn't buy it, finding the overall look of the video unsettling, even imperfect for a company of Coca-Cola's stature. Social media caught fire, debates heated up and a conversation started... all of it probably over cans and bottles of Coca-Cola.
+The public didn't buy it, finding the overall look of the video unsettling, even imperfect for a company of Coca-Cola's stature. [Social media caught fire](https://www.nbcnews.com/news/amp/rcna180665){target="_blank" rel="noopener"}, debates heated up and a conversation started... all of it probably over cans and bottles of Coca-Cola.
 
 So this (very well orchestrated) marketing strategy worked. Thanks to this video, Coca-Cola managed to [occupy the ground and settle into people's minds](/en/20260911-samsung-tacle-iphone-duo-visibilite), because you're talking about Coca-Cola, whether you like it or not.
 That is more than enough to strengthen its association with Christmas, pitting those who prefer the old spots (I'm one of them) against those who enjoy novelty and are passionate about technology.

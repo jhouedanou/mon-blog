@@ -7,7 +7,7 @@ searchIntent: "Why the Philippe Simo controversy about owning property at 30 is 
 tags: ["opinion", "society", "personal finance", "africa"]
 ---
 
-Since early August, the Franco-African web has been piling onto Philippe Simo, because he said that at 30, if you don't own your main residence, "poverty is lying in wait for you". Dozens of channels, including those that have made "Philippe Simo bashing" their bread and butter, [got their audience for the week out of it](/en/20260822-oui-a-lexcision-non-diversion-rhetorique).
+Since early August, the Franco-African web has been piling onto Philippe Simo, because he said that at 30, if you don't own your main residence, ["poverty is lying in wait for you"](https://www.lebledparle.com/philippe-simo-sur-lacces-a-la-propriete-a-30-ans-si-tu-nes-pas-proprietaire-la-pauvrete-te-guette/){target="_blank" rel="noopener"}. Dozens of channels, including those that have made "Philippe Simo bashing" their bread and butter, [got their audience for the week out of it](/en/20260822-oui-a-lexcision-non-diversion-rhetorique).
 
 I'm not going to take part in that (I've already said what I think of [the opinion givers the internet handed a microphone to](/en/20241022-restons-zen)), so no attacks on the man, no "feymân", no trial for fraud. I'm going to talk about what he says and what it's worth.
 
@@ -15,7 +15,7 @@ I'm not going to take part in that (I've already said what I think of [the opini
 
 Saying that at 30 you're either an owner or poor is false in our context, and it needs to be said.
 
-In Côte d'Ivoire as in Cameroon, mortgages are reserved for a minority. You need a permanent contract, a down payment, guarantees, and a bank willing to lend over fifteen years at a decent rate. Most young workers are in the informal sector or on short contracts. What holds them back is access to financing, far more than willpower.
+In Côte d'Ivoire as in Cameroon, mortgages are reserved for a minority. You need a permanent contract, a down payment, guarantees, and a bank willing to lend over fifteen years at a decent rate. Most young workers are [in the informal sector](https://www.ilo.org/sites/default/files/2026-05/Cote%20dIvoire%20Final%20May%202026.pdf){target="_blank" rel="noopener"} or on short contracts. What holds them back is access to financing, far more than willpower.
 
 His line also mixes two things up. Buying your main residence is not the same thing as building wealth. A plot of land, a business, training or seed capital can bring in more than a flat bought too early and too expensive.
 

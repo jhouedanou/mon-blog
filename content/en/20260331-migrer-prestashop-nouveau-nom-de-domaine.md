@@ -161,7 +161,7 @@ In French-speaking Africa, PrestaShop remains a massively deployed solution, out
 
 Yes, I hold a grudge against the SaaS model that has taken over the web these past few years. But I digress... PrestaShop is **your** server, **your** database, **your** files. Nobody can cut off access to your own store.
 
-In France and Europe, PrestaShop still powers tens of thousands of stores, SMEs, artisans and niche brands that have neither the budget nor the desire to migrate to a solution that charges them a percentage on every sale.
+In France and Europe, PrestaShop still powers [tens of thousands of stores](https://www.blogdumoderateur.com/woocommerce-shopify-prestashop-cms-e-commerce-francais/){target="_blank" rel="noopener"}, SMEs, artisans and niche brands that have neither the budget nor the desire to migrate to a solution that charges them a percentage on every sale.
 
 So yes, the back office interface dates from the 2010s, it's easy to get lost in the documentation, we'd rather some modules were free instead of €80 on the marketplace, and that templating system is anything but easy to get to grips with.
 

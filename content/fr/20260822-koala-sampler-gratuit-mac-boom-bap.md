@@ -18,7 +18,7 @@ D'abord parce qu'il est gratuit sur Mac, sans version d'essai ni crack, directem
 
 Ensuite parce qu'il fait exactement ce qu'il faut, dans l'esprit d'un sampleur mobile : jusqu'à 64 samples par projet, un séquenceur avec swing, la séparation de stems par IA, et même le support des plugins VST3 et AUv3 sur Mac. L'interface est volontairement minimaliste, sans pages de réglages ni micro-édition, et on reste concentré sur le beat.
 
-Enfin, parce que c'est une alternative pour ceux qui achètent des « licences » FL Studio ou Cubase à 5 000 francs dans les groupes Facebook. Vous payez pour un crack, souvent infecté par des logiciels espions, qui volera vos mots de passe et votre mobile money avant même votre premier beat. Un sampleur légal et propre coûte zéro franc, juste ici.
+Enfin, parce que c'est une alternative pour ceux qui achètent des « licences » FL Studio ou Cubase à 5 000 francs dans les groupes Facebook. Vous payez pour un crack, [souvent infecté par des logiciels espions](https://news.microsoft.com/apac/2017/06/21/nus-study-cybercriminals-exploit-pirated-software-fuel-malware-infections-asia-pacific/){target="_blank" rel="noopener"}, qui volera vos mots de passe et votre mobile money avant même votre premier beat. Un sampleur légal et propre coûte zéro franc, juste ici.
 
 ## Cinq morceaux boom bap
 

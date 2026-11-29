@@ -75,7 +75,7 @@ LL has a microphone tattooed on his arm, and Canibus writes in his verse: "L, is
 
 LL takes it as a challenge, he writes an answer in his own verse and he asks Canibus to change his line. Canibus changes it, but LL keeps his answer on the record.
 
-In 1998, Canibus releases "Second Round K.O.", with Mike Tyson, and many people say he won that round. LL answers with "The Ripper Strikes Back", then Canibus's first album disappoints, and people still talk about him mostly for this story, while LL Cool J was inducted into the Rock and Roll Hall of Fame in 2021.
+In 1998, Canibus releases "Second Round K.O.", with Mike Tyson, and [many people say he won that round](https://thesource.com/2026/03/24/today-in-hip-hop-history-canibus-dropped-his-ll-cool-j-diss-track-second-round-k-o-28-years-ago/){target="_blank" rel="noopener"}. LL answers with "The Ripper Strikes Back", then Canibus's first album disappoints, and people still talk about him mostly for this story, while LL Cool J was inducted into the Rock and Roll Hall of Fame in 2021.
 
 The junior IT person does the same thing as Canibus, since they are invited onto someone else's project and they want to put their own database, their own domain on it.
 
