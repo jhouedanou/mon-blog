@@ -20,11 +20,11 @@ Mais j'ai une réserve sur celui qui l'écrit.
 
 ## Le passif
 
-Pour les plus jeunes, Bill Gates est l'homme qui, dès 1976, écrivait sa fameuse « lettre ouverte aux hobbyistes » pour expliquer aux bidouilleurs que partager du code, c'était du vol.
+Pour les plus jeunes, Bill Gates est l'homme qui, dès 1976, écrivait sa fameuse [« lettre ouverte aux hobbyistes »](https://digibarn.com/collections/newsletters/homebrew/V2_01/gatesletter.html){target="_blank" rel="noopener"} pour expliquer aux bidouilleurs que partager du code, c'était du vol.
 
 C'est le patron de la Microsoft des années 90 et 2000, celle de la doctrine « embrace, extend, extinguish », qui consiste à adopter un standard ouvert, à l'étendre avec des morceaux propriétaires, puis à étouffer la concurrence. C'est aussi la Microsoft des « Halloween documents », ces notes internes qui traitaient Linux comme une menace à neutraliser, et celle qui a été condamnée pour abus de position dominante des deux côtés de l'Atlantique.
 
-C'est aussi l'homme qui, en 2005, qualifiait les défenseurs de la culture libre de « communistes des temps modernes », quatre ans après que Steve Ballmer, alors PDG de Microsoft, avait comparé Linux à un cancer.
+C'est aussi l'homme qui, en 2005, qualifiait les défenseurs de la culture libre de [« communistes des temps modernes »](https://www.theregister.com/2005/01/07/gates_on_ip_commies/){target="_blank" rel="noopener"}, quatre ans après que Steve Ballmer, alors PDG de Microsoft, avait [comparé Linux à un cancer](https://www.theregister.com/2001/06/02/ballmer_linux_is_a_cancer/){target="_blank" rel="noopener"}.
 
 Pendant trente ans, tout ce qui ressemblait à du partage, à de l'ouverture, à une technologie qu'on ne pouvait pas facturer à l'unité, a été combattu par cet homme et son entreprise avec une énergie remarquable. Et le voici aujourd'hui qui défend le bien commun, inquiet que la technologie aille trop vite, trop loin, sans garde-fous, entre les mains de quelques entreprises trop puissantes.
 
@@ -46,7 +46,7 @@ En janvier 2025, Mark Zuckerberg annonçait son grand retour à la [« liberté 
 
 Puis la justice est passée.
 
-En mars 2026, un jury du Nouveau-Mexique a condamné Meta à 375 millions de dollars pour 37 500 violations délibérées de la loi sur les pratiques commerciales déloyales. Le jury a estimé que l'entreprise avait sciemment porté atteinte à la santé mentale des enfants et dissimulé ce qu'elle savait de l'exploitation sexuelle de mineurs sur ses plateformes. En août, dans la seconde phase du procès, le même tribunal a condamné Meta à verser [567 millions de dollars de plus](https://www.noovo.info/nouvelles/justice/article/mineurs-sur-les-reseaux-sociaux-un-tribunal-condamne-meta-a-verser-567-m/), soit plus de 940 millions au total, avec des mesures correctives qui touchent au cœur du produit : limitation du temps d'écran, restrictions sur les notifications, protection contre certains contacts adultes, contrôle de l'âge.
+En mars 2026, un jury du Nouveau-Mexique a condamné Meta à [375 millions de dollars pour 37 500 violations](https://www.abqjournal.com/news/jury-finds-meta-culpable-of-harming-new-mexico-teens/3008568){target="_blank" rel="noopener"} délibérées de la loi sur les pratiques commerciales déloyales. Le jury a estimé que l'entreprise avait sciemment porté atteinte à la santé mentale des enfants et dissimulé ce qu'elle savait de l'exploitation sexuelle de mineurs sur ses plateformes. En août, dans la seconde phase du procès, le même tribunal a condamné Meta à verser [567 millions de dollars de plus](https://www.noovo.info/nouvelles/justice/article/mineurs-sur-les-reseaux-sociaux-un-tribunal-condamne-meta-a-verser-567-m/), soit plus de 940 millions au total, avec des mesures correctives qui touchent au cœur du produit : limitation du temps d'écran, restrictions sur les notifications, protection contre certains contacts adultes, contrôle de l'âge.
 
 Ce que des chercheurs, des parents et quelques employés disaient depuis dix ans a donc été jugé fondé. Meta savait et l'a dissimulé.
 

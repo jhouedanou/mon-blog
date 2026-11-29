@@ -66,7 +66,7 @@ Ensuite, j'ai regardé quelles adresses étaient demandées. Je m'attendais à d
 /google-credentials.json
 ```
 
-Aucun de ces fichiers n'a jamais existé sur ce site. Ces requêtes viennent de scanners qui testent, sur tous les domaines qu'ils croisent, la liste des fichiers que des développeurs pressés laissent parfois traîner : la configuration avec les mots de passe, le dépôt Git, les clés d'accès au cloud. Et, bien sûr, [la page de connexion de WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), parce que WordPress fait tourner près d'un site sur deux et que ça vaut toujours le coup d'essayer.
+Aucun de ces fichiers n'a jamais existé sur ce site. Ces requêtes viennent de scanners qui testent, sur tous les domaines qu'ils croisent, la liste des fichiers que des développeurs pressés laissent parfois traîner : la configuration avec les mots de passe, le dépôt Git, les clés d'accès au cloud. Et, bien sûr, [la page de connexion de WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), parce que WordPress fait tourner [près de quatre sites sur dix](https://w3techs.com/technologies/details/cm-wordpress){target="_blank" rel="noopener"} et que ça vaut toujours le coup d'essayer.
 
 Les navigateurs déclarés par ces visiteurs valent le détour :
 

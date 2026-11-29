@@ -132,7 +132,7 @@ find wp-content -name '*.php' -printf '%C+ %p\n' | sort -r | head -30
 find wp-content/uploads -name '*.php'
 ```
 
-The second command should return nothing, because the media folder has no reason to hold PHP. Careful: a `chmod`, a `chown` or a restore also update the `ctime`, so run this search before touching the files.
+The second command should return nothing, because the media folder has no reason to hold PHP. Careful, a `chmod`, a `chown` or a restore also update the `ctime`, so run this search before touching the files.
 
 In the logs, requests to a PHP file of the plugin show when it was used, and from where:
 

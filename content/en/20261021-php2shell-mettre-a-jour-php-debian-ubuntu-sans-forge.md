@@ -28,7 +28,7 @@ The fixed versions, according to [the PHP project's announcement](https://www.ph
 | PHP 8.2 | 8.2.35 |
 | PHP 8.1 and older | No official release: end of life |
 
-For PHP 8.1 and older, the PHP project published source patches to build yourself, and some distributions ship them. The fix is still moving to a supported version. And PHP 8.2 loses security support on December 31, 2026.
+For PHP 8.1 and older, the PHP project published source patches to build yourself, and some distributions ship them. The remedy is still to move to a supported version. And PHP 8.2 loses security support on December 31, 2026.
 
 ## Why your Forge server isn't up to date
 
@@ -207,7 +207,7 @@ sudo systemctl restart php8.4-fpm
 
 If `unattended-upgrades` is on, it may already have installed the fix. Check the version anyway, and check that PHP-FPM restarted. With Apache and mod_php, it's `sudo systemctl restart apache2`: a `reload` isn't enough.
 
-If you use the `packages.sury.org` repository (several PHP versions on Debian), the command from the start works as is: it only touches Launchpad sources and compares the candidate version against the list. There too, tonight, arm64 packages were lagging.
+If you use the `packages.sury.org` repository (several PHP versions on Debian), the command from the start works as is: it only touches Launchpad sources and compares the candidate version against the list. But there too, tonight, arm64 packages were lagging.
 
 One trap on **Ubuntu without Forge**, with Ubuntu's own PHP: the distribution backports the fix to its old version without changing the number. PHP 8.3 fixed on Ubuntu 24.04 is `8.3.6-0ubuntu0.24.04.13`, and `php -v` still says 8.3.6. The command from the start doesn't recognise that as a fixed version: it installs nothing and prints "NO PATCH AVAILABLE". On those servers, use the Debian method just above (replacing `8.4` with `8.3`), then check the package changelog to confirm the fix is there:
 

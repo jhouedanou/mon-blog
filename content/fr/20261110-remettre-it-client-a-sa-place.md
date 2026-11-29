@@ -75,7 +75,7 @@ LL a un micro tatoué sur le bras, et Canibus écrit dans son couplet : « L, is
 
 LL le prend pour un défi, il écrit une réponse dans son propre couplet et il demande à Canibus de changer sa phrase. Canibus la change, mais LL garde sa réponse sur le disque.
 
-En 1998, Canibus sort « Second Round K.O. », avec Mike Tyson, et beaucoup disent qu'il a gagné ce round. LL répond avec « The Ripper Strikes Back », puis le premier album de Canibus déçoit, et on parle encore de lui surtout pour cette histoire, alors que LL Cool J est entré au Rock and Roll Hall of Fame en 2021.
+En 1998, Canibus sort « Second Round K.O. », avec Mike Tyson, et [beaucoup disent qu'il a gagné ce round](https://thesource.com/2026/03/24/today-in-hip-hop-history-canibus-dropped-his-ll-cool-j-diss-track-second-round-k-o-28-years-ago/){target="_blank" rel="noopener"}. LL répond avec « The Ripper Strikes Back », puis le premier album de Canibus déçoit, et on parle encore de lui surtout pour cette histoire, alors que LL Cool J est entré au Rock and Roll Hall of Fame en 2021.
 
 L'IT junior fait la même chose que Canibus, puisqu'on l'invite sur le projet d'un autre et qu'il veut y mettre sa base à lui, son domaine à lui.
 

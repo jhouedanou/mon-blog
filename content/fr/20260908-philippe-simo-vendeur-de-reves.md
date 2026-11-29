@@ -7,7 +7,7 @@ searchIntent: "Pourquoi la polémique Philippe Simo sur la propriété à 30 ans
 tags: ["opinion", "société", "finances personnelles", "afrique"]
 ---
 
-Depuis début août, la webosphère franco-africaine tombe sur Philippe Simo, parce qu'il a dit qu'à 30 ans, si tu n'es pas propriétaire de ta résidence principale, « la pauvreté te guette ». Des dizaines de chaînes, y compris celles qui ont fait du « Philippe Simo bashing » leur fonds de commerce, ont [fait leur audience de la semaine avec ça](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique).
+Depuis début août, la webosphère franco-africaine tombe sur Philippe Simo, parce qu'il a dit qu'à 30 ans, si tu n'es pas propriétaire de ta résidence principale, [« la pauvreté te guette »](https://www.lebledparle.com/philippe-simo-sur-lacces-a-la-propriete-a-30-ans-si-tu-nes-pas-proprietaire-la-pauvrete-te-guette/){target="_blank" rel="noopener"}. Des dizaines de chaînes, y compris celles qui ont fait du « Philippe Simo bashing » leur fonds de commerce, ont [fait leur audience de la semaine avec ça](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique).
 
 Je ne vais pas y participer (j'ai déjà dit ce que je pense [des donneurs d'avis à qui Internet a tendu un micro](/fr/20241022-restons-zen)), donc pas d'attaque sur l'homme, pas de « feymân », pas de procès en escroquerie. Je vais parler de ce qu'il dit et de ce que ça vaut.
 
@@ -15,7 +15,7 @@ Je ne vais pas y participer (j'ai déjà dit ce que je pense [des donneurs d'avi
 
 Dire qu'à 30 ans on est propriétaire ou pauvre, dans notre contexte, c'est faux, et il faut le dire.
 
-En Côte d'Ivoire comme au Cameroun, le crédit immobilier est réservé à une minorité. Il faut un CDI, un apport, des garanties, et une banque qui accepte de prêter sur quinze ans à un taux correct. La majorité des jeunes actifs travaillent dans l'informel ou en contrat court. Ce qui les bloque, c'est l'accès au financement, bien plus que la volonté.
+En Côte d'Ivoire comme au Cameroun, le crédit immobilier est réservé à une minorité. Il faut un CDI, un apport, des garanties, et une banque qui accepte de prêter sur quinze ans à un taux correct. La majorité des jeunes actifs travaillent [dans l'informel](https://www.ilo.org/sites/default/files/2026-05/Cote%20dIvoire%20Final%20May%202026.pdf){target="_blank" rel="noopener"} ou en contrat court. Ce qui les bloque, c'est l'accès au financement, bien plus que la volonté.
 
 Il y a aussi une confusion dans sa phrase. Acheter sa résidence principale n'est pas la même chose que construire du patrimoine. Un terrain, un commerce, une formation ou un capital de départ peuvent rapporter plus qu'un appartement acheté trop tôt et trop cher.
 

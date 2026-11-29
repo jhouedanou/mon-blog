@@ -161,7 +161,7 @@ En Afrique francophone, PrestaShop reste une solution massivement déployée, pa
 
 Oui, j'en veux au modèle SaaS qui s'est imposé sur le web ces dernières années. Mais je digresse... PrestaShop, c'est **ton** serveur, **ta** base de données, **tes** fichiers. Personne ne peut te couper l'accès à ta propre boutique.
 
-En France et en Europe, PrestaShop motorise encore des dizaines de milliers de boutiques, des PME, des artisans et des marques de niche qui n'ont ni le budget ni l'envie de migrer vers une solution qui leur facture un pourcentage sur chaque vente.
+En France et en Europe, PrestaShop motorise encore [des dizaines de milliers de boutiques](https://www.blogdumoderateur.com/woocommerce-shopify-prestashop-cms-e-commerce-francais/){target="_blank" rel="noopener"}, des PME, des artisans et des marques de niche qui n'ont ni le budget ni l'envie de migrer vers une solution qui leur facture un pourcentage sur chaque vente.
 
 Alors oui, l'interface du back-office date des années 2010, on se perd parfois dans la documentation, on préférerait que certains modules soient gratuits plutôt qu'à 80 € sur la marketplace, et ce système de templating est tout sauf aisé à prendre en main.
 

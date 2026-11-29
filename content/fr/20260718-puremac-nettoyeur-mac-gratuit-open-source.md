@@ -65,9 +65,9 @@ Autre point honnête, l'appli n'essaie pas de « libérer l'espace purgeable »,
 
 | Critère | PureMac | CleanMyMac |
 | --- | --- | --- |
-| Prix | Gratuit | 40 $+/an |
+| Prix | Gratuit | [40 $+/an](https://apps.apple.com/us/app/cleanmymac/id1339170533?mt=12){target="_blank" rel="noopener"} |
 | Open-source | Oui (MIT) | Non |
-| Télémétrie | Aucune | Oui |
+| Télémétrie | Aucune | [Oui](https://macpaw.com/cleanmymac-privacy-policy){target="_blank" rel="noopener"} |
 | Abonnement | Non | Oui |
 | Signé et notarisé | Oui | Oui |
 | Désinstalleur d'applis | Oui | Oui |

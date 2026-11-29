@@ -73,7 +73,7 @@ Apple a fait un choix différent, probablement pour des raisons de compatibilit�
 
 ## La position de Visa et d'Apple
 
-Visa a répondu que ce type de fraude est **difficile à mettre à l'échelle dans le monde réel** : il faut être physiquement proche de la victime, avoir du matériel spécialisé, et coordonner l'attaque en temps réel. Visa rappelle également sa politique de **responsabilité zéro** : si vous êtes victime d'une fraude de ce type, vous êtes remboursé.
+Visa a répondu que ce type de fraude est **[difficile à mettre à l'échelle dans le monde réel](https://www.macrumors.com/2021/09/30/apple-pay-visa-express-transit-hack-iphone/){target="_blank" rel="noopener"}** : il faut être physiquement proche de la victime, avoir du matériel spécialisé, et coordonner l'attaque en temps réel. Visa rappelle également sa politique de **responsabilité zéro** : si vous êtes victime d'une fraude de ce type, vous êtes remboursé.
 
 Apple, de son côté, a rejeté la responsabilité sur Visa. Pour Apple, il s'agit d'un problème qui concerne « un système Visa » ([BBC News](https://www.bbc.co.uk/news/technology-58719891)).
 
