@@ -16,9 +16,9 @@ KD blocks him.
 Violently. 
 The commentators call it a *welcome to the league moment*, "Welcome to the NBA, kid", that moment when you realise the real level has nothing to do with what you imagined.
 
-Bronny is currently averaging 2.9 points, 0.5 rebounds and 1.2 assists per game in the regular season, over 42 games played. Those are end-of-bench numbers. The kid has room to grow, no question, he's young, athletic, he's got the DNA. But if he's on the Lakers roster, it's first and foremost because LeBron James put pressure on the franchise to play alongside his son. If Bronny were called Bronny Smith (instead of James), he'd be in the G-League at South Bay and nobody would be talking about him.
+Bronny is currently averaging [2.9 points, 0.5 rebounds and 1.2 assists per game](https://www.basketball-reference.com/players/j/jamesbr02.html){target="_blank" rel="noopener"} in the regular season, over 42 games played. Those are end-of-bench numbers. The kid has room to grow, no question, he's young, athletic, he's got the DNA. But if he's on the Lakers roster, it's first and foremost because LeBron James put pressure on the franchise to play alongside his son. If Bronny were called Bronny Smith (instead of James), he'd be in the G-League at South Bay and nobody would be talking about him.
 
-And if the talent doesn't follow, if his progress stalls, if his surname is still the only argument, Bronny will have a Smush Parker career. Smush was the starting point guard for the Lakers in 2005-2007, 9 points per game career average, 5 seasons, 6 teams, then off to China and into oblivion. The kind of player who, by Smush's own account, was told by Kobe that he "wasn't allowed to speak to him".
+And if the talent doesn't follow, if his progress stalls, if his surname is still the only argument, Bronny will have a Smush Parker career. Smush was the starting point guard for the Lakers in 2005-2007, [9 points per game career average, 5 seasons, 6 teams](https://www.basketball-reference.com/players/p/parkesm01.html){target="_blank" rel="noopener"}, then off to China and into oblivion. The kind of player who, [by Smush's own account](https://www.nbcsports.com/nba/news/smush-parker-kobe-bryant-refused-to-talk-to-me-during-lakers-practices){target="_blank" rel="noopener"}, was told by Kobe that he "wasn't allowed to speak to him".
 
 You can see where I'm going with this.
 
@@ -70,16 +70,16 @@ And as if all that weren't enough, Anthropic, the company that makes Claude Code
 **The source code leak.** 
 
 
-On 31 March, Anthropic accidentally published the entire source code of Claude Code through a source map file left behind in an npm package, that is 500,000 lines of TypeScript and 1,906 files. Within hours, the code was mirrored on GitHub and forked tens of thousands of times. 
+On 31 March, Anthropic accidentally published the entire source code of Claude Code through a source map file left behind in an npm package, that is [512,000 lines of TypeScript and 1,906 files](https://venturebeat.com/security/claude-code-512000-line-source-leak-attack-paths-audit-security-leaders){target="_blank" rel="noopener"}. Within hours, the code was mirrored on GitHub and forked tens of thousands of times. 
 
 **The nerfing, then the Opus 4.7 fiasco.** 
 
-Opus 4.6 was quietly degraded for weeks, with shorter answers, poor instruction following and refusals on legitimate requests. A senior director at AMD wrote that "Claude has regressed to the point where it can no longer be trusted with complex engineering". Opus 4.7, released on 16 April to set things right, made matters worse with a new tokenizer that inflates consumption by 35%, API bugs, and "adaptive reasoning" that reasons less. Pro subscribers were hitting their limit after 3 questions.
+Opus 4.6 was quietly degraded for weeks, with shorter answers, poor instruction following and refusals on legitimate requests. A senior director at AMD [wrote](https://github.com/anthropics/claude-code/issues/42796){target="_blank" rel="noopener"} that "Claude has regressed to the point where it can no longer be trusted with complex engineering". Opus 4.7, released on 16 April to set things right, made matters worse with a [new tokenizer](https://www.anthropic.com/news/claude-opus-4-7){target="_blank" rel="noopener"} that inflates consumption by up to 35%, API bugs, and "adaptive reasoning" that reasons less. Pro subscribers were hitting their limit after 3 questions.
 
 **Removing Claude Code from the Pro plan.**
 
 On 21 April, without any announcement, Anthropic removed Claude Code from the $20/month plan on its pricing page. A dash where there used to be a checkmark. 
-The documentation was quietly edited. When the community reacted, the Head of Growth talked about a "test on 2% of new sign-ups", except the public pages had been changed for everyone.
+The documentation was quietly edited. When the community reacted, the Head of Growth talked about a "[test on 2% of new sign-ups](https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/){target="_blank" rel="noopener"}", except the public pages had been changed for everyone.
 
 Needless to say, over at the competition, OpenAI, the jokes started flying.
 
