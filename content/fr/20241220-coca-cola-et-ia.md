@@ -17,7 +17,7 @@ Cette année, la marque a décidé d'ajouter de l'intelligence artificielle à s
 ## Pourquoi la pub IA de Coca-Cola a marché malgré les critiques
 
 Pour sa campagne « Holidays Are Coming », Coca-Cola a offert au public sa première grande expérience avec une publicité vidéo générée par intelligence artificielle(1).
-Le public n'a pas adhéré, trouvant l'esthétique globale de la vidéo déconcertante, voire imparfaite pour une société de l'envergure de Coca-Cola. Les réseaux sociaux se sont enflammés, les débats se sont animés et un dialogue s'est créé... le tout probablement autour de canettes et de bouteilles de Coca-Cola.
+Le public n'a pas adhéré, trouvant l'esthétique globale de la vidéo déconcertante, voire imparfaite pour une société de l'envergure de Coca-Cola. [Les réseaux sociaux se sont enflammés](https://www.nbcnews.com/news/amp/rcna180665){target="_blank" rel="noopener"}, les débats se sont animés et un dialogue s'est créé... le tout probablement autour de canettes et de bouteilles de Coca-Cola.
 
 Cette stratégie marketing (fort bien orchestrée) a donc fonctionné. Grâce à cette vidéo, Coca-Cola a réussi à [occuper le terrain et à imprégner les esprits](/fr/20260911-samsung-tacle-iphone-duo-visibilite), car vous parlez de Coca-Cola, que vous aimiez ou non.
 Cela suffit amplement à renforcer son association avec Noël, en opposant ceux qui préfèrent les anciens spots (j'en fais partie) et ceux qui apprécient la nouveauté et sont passionnés par la technologie.
