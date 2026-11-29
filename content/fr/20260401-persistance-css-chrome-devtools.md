@@ -26,7 +26,7 @@ Action : Ouvrez l'inspecteur (F12), allez dans l'onglet **Sources**, puis locali
 
 ### Étape 2 : activer les Overrides et valider la sécurité
 
-C'est l'étape qu'on oublie le plus souvent. Chrome a besoin de votre permission explicite pour écrire sur votre disque dur.
+Chrome a besoin de votre permission explicite pour écrire sur votre disque dur.
 
 Action : Cliquez sur le bouton **+ Select folder for overrides** (Sélectionner un dossier pour les overrides). Choisissez le dossier `devtools_overrides` créé à l'étape 1. Une barre jaune apparaît en haut de Chrome : cliquez sur **Autoriser (Allow)**.
 

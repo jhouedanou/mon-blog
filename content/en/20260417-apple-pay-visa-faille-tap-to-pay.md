@@ -73,9 +73,9 @@ Apple made a different choice, probably for compatibility with a wide variety of
 
 ## Visa's and Apple's position
 
-Visa replied that this type of fraud is **hard to scale in the real world**: you need to be physically close to the victim, have specialised hardware, and coordinate the attack in real time. The company also points to its **zero liability** policy: if you fall victim to this kind of fraud, you get reimbursed.
+Visa replied that this type of fraud is **hard to scale in the real world**: you need to be physically close to the victim, have specialised hardware, and coordinate the attack in real time. Visa also points to its **zero liability** policy: if you fall victim to this kind of fraud, you get reimbursed.
 
-Apple, for its part, put the responsibility on Visa. As far as the company is concerned, it's an issue with "a Visa system" ([BBC News](https://www.bbc.co.uk/news/technology-58719891)).
+Apple, for its part, put the responsibility on Visa. As far as Apple is concerned, it's an issue with "a Visa system" ([BBC News](https://www.bbc.co.uk/news/technology-58719891)).
 
 The researchers, though, maintain that the flaw is real and exploitable, even if it isn't easy to pull off at scale.
 
@@ -98,7 +98,7 @@ Either way, check a suspicious charge on your bank statement, never through a ph
 
 ## What this says about our relationship with security
 
-What strikes me in this story, more than the sophistication of the attack, is the constant tension between convenience and security that manufacturers and payment networks have to deal with.
+What strikes me in this story is the constant tension between convenience and security that manufacturers and payment networks have to deal with.
 
 Express Transit is convenient, and the fact that Visa is accepted everywhere is a strength, but those advantages are what make the flaw possible. It's the same with [the iPhone and AirTag that tell your boss where you've been](/en/20250705-cherscommerciaux), where what makes your life easier also keeps a record of your movements.
 

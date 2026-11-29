@@ -315,7 +315,7 @@ TTFB : ~120 ms\
 Pages rendues : instantanées\
 Facture : 0 FCFA
 
-Depuis ma migration de cPanel vers CyberPanel, j'ai compris une chose : **les outils gratuits et open source font le travail, même s'ils sont parfois pénibles à configurer.**
+Depuis ma migration de cPanel vers CyberPanel, j'ai compris que **les outils gratuits et open source font le travail, même s'ils sont parfois pénibles à configurer.**
 
 Cloudflare Pages, c'est un excellent service dont la mise en route est pénible, mais une fois que ça tourne, vous ne regrettez rien.
 

@@ -128,7 +128,7 @@ If you're on OpenLiteSpeed, add a rewrite rule in the vhost or through CyberPane
 
 ## Step 6: Update third-party services
 
-This is the step everyone forgets. Go through:
+Go through:
 
 - **Google Search Console**: add the new domain as a property and use the *Change of Address* tool once the 301 redirect is in place; you must own both the old and the new property ([Search Console Help](https://support.google.com/webmasters/answer/9370220?hl=en){target="_blank" rel="noopener"})
 - **Google Analytics / Matomo**: update the site URL

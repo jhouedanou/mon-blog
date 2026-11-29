@@ -16,7 +16,7 @@ I've been living with cPanel/WHM for more than ten years. Like many sysadmins in
 
 Then, in 2019, cPanel dropped its fixed licence model for a per-account system, and prices have gone up every year since. At partner rates (what cPanel charges hosting companies and licence resellers), the Solo licence was $16/month in 2025 and $18 in 2026. The Pro licence (up to 30 accounts) jumped from $27.25 to $32, a 17% increase in one year ([2025-2026 partner price list, detailed by VPSBG](https://www.vpsbg.eu/blog/cpanel-price-increase-2026){target="_blank" rel="noopener"}). And list prices are worse, with Solo at $29.99 and Pro at $53.99 ([official cPanel pricing](https://cpanel.net/pricing/){target="_blank" rel="noopener"}), up from $26.99 and $46.99 in 2025. When you manage several dozen sites, that bill gets hard to justify.
 
-But honestly, cPanel's price hikes alone probably wouldn't have made me move. You adapt, you adjust your quotes, you grumble a bit and you carry on. What changed everything is what happened in early 2026.
+But honestly, cPanel's price hikes alone probably wouldn't have made me move. You adapt, you adjust your quotes, you grumble a bit and you carry on. What made me move is what happened in early 2026.
 
 ## UEMOA bank cards blocked
 
@@ -84,7 +84,7 @@ Client → Cloudflare CDN → Nginx (Engintron) → Apache → PHP-FPM + OPcache
 
 ## The difficulties
 
-I'd be lying if I told you everything went smoothly. Here's what gave me trouble:
+Not everything went smoothly. Here's what gave me trouble:
 
 ### 1. The 503 errors at startup
 

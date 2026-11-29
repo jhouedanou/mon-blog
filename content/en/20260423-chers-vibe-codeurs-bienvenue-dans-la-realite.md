@@ -55,9 +55,9 @@ And the day it stops working, because that day always comes, they're lost.
 
 ## Vibe coders are the plague of this profession
 
-I'll say it plainly: **vibe coders are the plague of this profession.**
+**Vibe coders are the plague of this profession.**
 
-Everyone should use AI, and that's not what I hold against them. What I hold against them is that they confuse *generating code* with *knowing how to code*. They've never had [bugs that made them cry](/en/20260707-je-suis-encore-vivant). They've never spent an entire weekend figuring out why a `float` was breaking a whole layout. They've never had to explain to a client why [migrating PrestaShop to a new domain](/en/20260331-migrer-prestashop-nouveau-nom-de-domaine) would take a day and not three hours.
+Everyone should use AI. What I hold against them is that they confuse *generating code* with *knowing how to code*. They've never had [bugs that made them cry](/en/20260707-je-suis-encore-vivant). They've never spent an entire weekend figuring out why a `float` was breaking a whole layout. They've never had to explain to a client why [migrating PrestaShop to a new domain](/en/20260331-migrer-prestashop-nouveau-nom-de-domaine) would take a day and not three hours.
 
 They do everything with prompts, without looking at the code, without checking its quality and without understanding the implications of what was generated.
 

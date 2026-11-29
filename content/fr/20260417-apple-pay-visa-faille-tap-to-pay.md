@@ -75,7 +75,7 @@ Apple a fait un choix différent, probablement pour des raisons de compatibilit�
 
 Visa a répondu que ce type de fraude est **difficile à mettre à l'échelle dans le monde réel** : il faut être physiquement proche de la victime, avoir du matériel spécialisé, et coordonner l'attaque en temps réel. Visa rappelle également sa politique de **responsabilité zéro** : si vous êtes victime d'une fraude de ce type, vous êtes remboursé.
 
-Apple, de son côté, a rejeté la responsabilité sur Visa. Pour la marque, il s'agit d'un problème qui concerne « un système Visa » ([BBC News](https://www.bbc.co.uk/news/technology-58719891)).
+Apple, de son côté, a rejeté la responsabilité sur Visa. Pour Apple, il s'agit d'un problème qui concerne « un système Visa » ([BBC News](https://www.bbc.co.uk/news/technology-58719891)).
 
 Les chercheurs, eux, maintiennent que la faille est réelle et exploitable, même si elle n'est pas triviale à industrialiser.
 
@@ -98,7 +98,7 @@ Dans tous les cas, un débit suspect se vérifie sur le relevé de votre banque,
 
 ## Ce que ça dit de notre rapport à la sécurité
 
-Ce qui me frappe dans cette histoire, plus que la sophistication de l'attaque, c'est la tension permanente entre commodité et sécurité, avec laquelle constructeurs et réseaux de paiement doivent composer.
+Ce qui me frappe dans cette histoire, c'est la tension permanente entre commodité et sécurité, avec laquelle constructeurs et réseaux de paiement doivent composer.
 
 Express Transit est pratique, et le fait que Visa soit accepté partout est une qualité, mais ce sont ces avantages qui ouvrent la faille. C'est pareil pour [l'iPhone et l'AirTag qui racontent vos trajets à votre patron](/fr/20250705-cherscommerciaux), où ce qui vous simplifie la vie garde aussi la trace de vos déplacements.
 

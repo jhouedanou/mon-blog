@@ -21,8 +21,6 @@ Un exemple récent en illustre parfaitement les excès : l'affaire Anne. Une fem
 
 Des extraits du reportage, souvent sortis de leur contexte, ont circulé. Les passages les plus frappants ont été transformés en mèmes et ont nourri une surenchère de blagues et de détournements. Le hashtag « Brad Pitt » est devenu viral, alimenté par des commentaires moqueurs et des parodies parfois cruelles. [Ce phénomène s'auto-alimente](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique), chacun cherchant à surpasser les autres dans sa « contribution ».
 
-Mais derrière ces rires se cache une histoire plus complexe.
-
 ## Comment Anne est tombée dans l'arnaque au faux Brad Pitt
 
 Avant même cette affaire, Anne vivait déjà des épreuves difficiles. Elle luttait contre un cancer du cerveau, était atteinte du VIH et venait de traverser un divorce éprouvant. En 2023, elle découvre les réseaux sociaux, un monde où elle est encore novice, ignorante des nombreux pièges qui s'y cachent : manipulations d'images, usurpation d'identité, [deep fakes](/fr/20250604-liaetmoi), etc.
@@ -33,7 +31,7 @@ Le piège se referme lorsque le faux Brad Pitt annonce souffrir d'un cancer du r
 
 ## Après l'arnaque, le lynchage numérique
 
-Cette affaire a laissé Anne sans ressources. Aujourd'hui, elle vit dans un box de 6 m², entourée de quelques cartons. Elle a tenté de se suicider à plusieurs reprises et suit désormais un traitement psychiatrique. Ce qui est encore plus marquant, c'est l'impact du lynchage numérique qu'elle subit. Les réseaux sociaux, au lieu de condamner l'arnaque, se concentrent sur elle, multipliant les moqueries et les détournements.
+Cette affaire a laissé Anne sans ressources. Aujourd'hui, elle vit dans un box de 6 m², entourée de quelques cartons. Elle a tenté de se suicider à plusieurs reprises et suit désormais un traitement psychiatrique. Et en plus de tout ça, elle subit un lynchage numérique. Les réseaux sociaux, au lieu de condamner l'arnaque, se concentrent sur elle et multiplient les moqueries et les détournements.
 
 Anne est devenue la nouvelle « punchline » ou le « punching-ball » de X. Cette situation a été amplifiée par le fait que la plupart des gens ne connaissent pas Anne. Ils ne savent pas ce qu'elle a vécu, ni ce qu'elle a fait pour survivre, ou encore qu'elle est atteinte du VIH et en est à sa troisième tentative de suicide.
 
