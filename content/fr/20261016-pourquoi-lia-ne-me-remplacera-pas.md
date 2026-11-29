@@ -19,8 +19,6 @@ Ils ne font que ça, mais comme ils ont presque tout lu, ils répondent souvent 
 
 Mais un modèle de langage ne sait pas ce que vous voulez, il donne ce qui ressemble le plus à votre demande. Il ne connaît pas votre client, votre serveur ou votre projet, sauf si vous lui expliquez, et quand il se trompe, il a l'air aussi sûr de lui que quand il a raison.
 
-Gardez ça en tête, parce que la suite va le montrer.
-
 ## J'étais réfractaire
 
 Pendant longtemps, je ne voulais pas de l'IA, et à GitHub Copilot, Cursor ou Windsurf, je disais non merci.

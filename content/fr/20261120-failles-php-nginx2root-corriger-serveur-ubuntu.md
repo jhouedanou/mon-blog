@@ -41,7 +41,7 @@ Les chercheurs de [Xint](https://xint.io/blog/nginx2root-remote-code-execution){
 
 Là encore, pas d'attaque connue. Selon [StepSecurity](https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce){target="_blank" rel="noopener"}, l'attaque demande d'envoyer environ 119 Gio de données en moins d'une heure à un serveur peu chargé. Ce n'est pas à la portée du premier robot venu.
 
-Et comme pour PHP, « une faille » est un résumé : nginx 1.31.9 en corrige dix.
+Et comme pour PHP, « une faille » est un résumé, puisque nginx 1.31.9 en corrige dix.
 
 | Logiciel | Faille principale | Versions corrigées | Date |
 |---|---|---|---|
@@ -90,7 +90,7 @@ Ce bloc est fait pour les serveurs dont nginx vient du dépôt d'Ondřej Surý (
 
 J'ai cherché si DigitalOcean imposait une marche à suivre à part, et je n'ai rien trouvé de documenté. Ce qui compte, c'est qui a installé nginx, quel que soit l'hébergeur. Il y a trois cas :
 
-- **Serveur créé par Laravel Forge avant fin avril 2026**, chez DigitalOcean comme ailleurs : nginx vient du dépôt d'Ondřej Surý. Il faut retirer cette source, parce que le dépôt a été supprimé et ne livrera jamais la version corrigée. Attention : on retire la source, pas nginx. Inutile de désinstaller le paquet, [la procédure de Forge](https://laravel.com/forge/docs/knowledge-base/nginx-to-root){target="_blank" rel="noopener"} ne le demande pas. Et la commande habituelle, `add-apt-repository --remove`, échoue puisque le dépôt n'existe plus, donc le bloc 1 supprime le fichier à la main. Les serveurs Forge plus récents sont déjà sur nginx.org.
+- **Serveur créé par Laravel Forge avant fin avril 2026**, chez DigitalOcean comme ailleurs : nginx vient du dépôt d'Ondřej Surý. Il faut retirer cette source, parce que le dépôt a été supprimé et ne livrera jamais la version corrigée. Attention, on retire seulement la source, et il est inutile de désinstaller le paquet nginx, [la procédure de Forge](https://laravel.com/forge/docs/knowledge-base/nginx-to-root){target="_blank" rel="noopener"} ne le demande pas. Et la commande habituelle, `add-apt-repository --remove`, échoue puisque le dépôt n'existe plus, donc le bloc 1 supprime le fichier à la main. Les serveurs Forge plus récents sont déjà sur nginx.org.
 - **Droplet DigitalOcean installé sans Forge** : nginx vient des paquets d'Ubuntu, que DigitalOcean sert depuis [son propre miroir](https://docs.digitalocean.com/products/droplets/details/mirrors/){target="_blank" rel="noopener"}. Ne soyez pas surpris de lire `mirrors.digitalocean.com` à la place de `archive.ubuntu.com` pendant `apt-get update`. Sautez le bloc 1.
 - **Ailleurs, sans Forge** : nginx vient en général des paquets d'Ubuntu. Sautez le bloc 1.
 

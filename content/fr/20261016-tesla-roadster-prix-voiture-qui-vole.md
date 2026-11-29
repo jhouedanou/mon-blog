@@ -110,7 +110,7 @@ Je ne suis pas le public cible, et avec 29 millions de FCFA rien que pour réser
 
 Mais je l'avoue, j'ai adoré regarder une voiture rouler la tête en bas, sauter par-dessus cinq autres et se poser en douceur. Il y a neuf ans de retard, pas de prix et des promesses revues à la baisse, et pourtant j'ai souri du début à la fin.
 
-Parce que cette voiture vole, et ça, personne ne pourra le lui enlever.
+Parce que cette voiture vole.
 
 Rendez-vous en 2028, peut-être.
 
