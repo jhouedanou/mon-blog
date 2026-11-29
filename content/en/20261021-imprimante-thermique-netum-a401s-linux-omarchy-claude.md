@@ -27,7 +27,7 @@ An Android TV can be driven with the debugging tool Google built in, but my prin
 
 ## Claude investigates
 
-I opened Claude Code in the terminal, where I take my problems since I moved to Omarchy, and handed it this one.
+I opened Claude Code in the terminal, which I've been handing my problems to since I moved to Omarchy, and handed it this one.
 
 ### It beeps, but prints nothing
 
@@ -117,7 +117,7 @@ With the right format, the test band finally comes out, and the printer confirms
 
 A full A4 page follows, generated with ImageMagick in PBM format. This black-and-white format, one bit per dot (most significant bit on the left, 1 for black), is exactly what `CG` expects, with no conversion needed.
 
-One problem, it takes **4 minutes** to send an uncompressed page, about 1 MB. The app compresses its bands with MiniLZO, and the Java class is in fact called `NativeMiniLZO`. And MiniLZO is the LZO1X-1 algorithm, which the `liblzo2` library provides in every major Linux distribution ([LZO](https://www.oberhumer.com/opensource/lzo/){target="_blank" rel="noopener"}). A few lines of `ctypes` are enough:
+One problem, it takes **4 minutes** to send an uncompressed page, which is 1 MB. The app compresses its bands with MiniLZO, and the Java class is in fact called `NativeMiniLZO`. And MiniLZO is the LZO1X-1 algorithm, which the `liblzo2` library provides in every major Linux distribution ([LZO](https://www.oberhumer.com/opensource/lzo/){target="_blank" rel="noopener"}). A few lines of `ctypes` are enough:
 
 ```python
 lib = ctypes.CDLL(ctypes.util.find_library("lzo2"))
@@ -170,7 +170,7 @@ Omarchy isn't perfect, you've read about my struggles with the Magic Mouse and e
 
 ## The power of Linux
 
-The power of Linux, for me, is a system that never tells you "that's not supported", far more than the tiling desktop, the themes or the *Matrix* rain at boot, much as I love it. Bluetooth is a socket there, which Python opens with its standard module, the image is a PBM file and compression is a free library every distribution ships. On the Linux side, everything was already there, documented and open, and all we had to do was put it together.
+The power of Linux, for me, is a system that never tells you "that's not supported", far more than the tiling desktop, the themes or the *Matrix* rain at boot, much as I care about them. Bluetooth is a socket there, which Python opens with its standard module, the image is a PBM file and compression is a free library every distribution ships. On the Linux side, everything was already there, documented and open, and all we had to do was put it together.
 
 Claude did the research, and Linux provided the tools without locking anything down. Ryan Doyle made his TV smarter. My printer still only understands CPCL, but now Linux can send it, on a MacBook its manufacturer abandoned, with a printer whose manufacturer never gave Linux a thought.
 
