@@ -108,7 +108,7 @@ I'm not the target audience, and with 29 million CFA francs just to reserve one,
 
 But I admit it, I loved watching a car drive upside down, jump over five others and land gently. There are nine years of delays, no price and promises scaled back, and yet I smiled from start to finish.
 
-Because this car flies, and nobody can take that away from it.
+Because this car flies.
 
 See you in 2028, maybe.
 
