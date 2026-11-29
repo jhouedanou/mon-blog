@@ -8,7 +8,7 @@ searchIntent: "Should you buy a portable dual monitor for working on the go, and
 tags: ["tech", "productivity", "hardware", "review"]
 ---
 
-I can't remember the last time I worked on a single screen, at home or on the road. And for the road, I got myself a portable dual monitor, the Blackview DCM6. My verdict is that it's neither a revolution nor a gadget, but a niche tool.
+I can't remember the last time I worked on a single screen, at home or on the road. And for the road, I got myself a portable dual monitor, the Blackview DCM6. My verdict is that it's a niche tool.
 
 ## Why a dual screen?
 

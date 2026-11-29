@@ -8,7 +8,7 @@ searchIntent: "Faut-il acheter un double moniteur portable pour travailler en d�
 tags: ["tech", "productivité", "matériel", "avis"]
 ---
 
-Je ne me souviens plus de la dernière fois où j'ai travaillé sur un seul écran, ni chez moi, ni en déplacement. Pour les déplacements, justement, je me suis équipé d'un double moniteur portable, le Blackview DCM6. Mon verdict, c'est que ce n'est ni une révolution ni un gadget, mais un outil de niche.
+Je ne me souviens plus de la dernière fois où j'ai travaillé sur un seul écran, ni chez moi, ni en déplacement. Pour les déplacements, justement, je me suis équipé d'un double moniteur portable, le Blackview DCM6. Mon verdict, c'est que c'est un outil de niche.
 
 ## Pourquoi un double écran ?
 
