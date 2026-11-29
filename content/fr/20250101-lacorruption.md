@@ -9,7 +9,7 @@ tags: ["société", "afrique", "opinion"]
 summary: "Dans une agence bancaire, un agent de sécurité me propose de passer devant tout le monde contre de l'argent. Je refuse. Ceux qui ont payé sont servis en dernier : la corruption met tout le monde en retard."
 ---
 
-Voici une situation qui pourrait sembler banale, mais elle reflète une réalité bien ancrée en Afrique, souvent ignorée ou simplement acceptée : la petite corruption. 
+La petite corruption pourrait sembler banale, mais elle est bien ancrée en Afrique, souvent ignorée ou simplement acceptée. 
 
 Il y a des endroits où je déteste aller. 
 
@@ -17,7 +17,7 @@ Deux, en particulier :
 - 🏥 **Les hôpitaux**  
 - 🏦 **Les banques**  
 
-Pourquoi ? C'est simple : les files d'attente interminables et ces petites manigances où certains, grâce à des passe-droits, tentent de griller tout le monde. Un jeu auquel je n'ai jamais voulu participer.  
+À cause des files d'attente interminables et de ces petites manigances où certains, grâce à des passe-droits, tentent de griller tout le monde. Un jeu auquel je n'ai jamais voulu participer.  
 
 Mais parfois, on n'a pas le choix.  
 

@@ -9,7 +9,7 @@ tags: ["society", "africa", "opinion"]
 summary: "In a bank branch, a security guard offers to let me skip the queue for a fee. I say no. Those who paid end up served last: corruption makes everyone late."
 ---
 
-Here's a situation that might seem trivial, but it reflects a deeply rooted reality in Africa, one that is often ignored or simply accepted: petty corruption. 
+Petty corruption might seem trivial, but it is deeply rooted in Africa, often ignored or simply accepted. 
 
 There are places I hate going to. 
 
@@ -17,7 +17,7 @@ Two in particular:
 - 🏥 **Hospitals**  
 - 🏦 **Banks**  
 
-Why? Simple: the endless queues and those little schemes where some people, thanks to connections, try to jump ahead of everyone. A game I never wanted to play.  
+Because of the endless queues and those little schemes where some people, thanks to connections, try to jump ahead of everyone. A game I never wanted to play.  
 
 But sometimes you have no choice.  
 
