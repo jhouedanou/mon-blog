@@ -128,7 +128,7 @@ Si vous êtes sur OpenLiteSpeed, ajoutez une règle de réécriture dans le vhos
 
 ## Étape 6 : Mettre à jour les services tiers
 
-C'est l'étape qu'on oublie systématiquement. Faites le tour de :
+Faites le tour de :
 
 - **Google Search Console** : ajoutez le nouveau domaine comme propriété et utilisez l'outil *Changement d'adresse*, une fois la redirection 301 en place ; il faut être propriétaire de l'ancienne et de la nouvelle propriété ([aide Search Console](https://support.google.com/webmasters/answer/9370220?hl=fr){target="_blank" rel="noopener"})
 - **Google Analytics / Matomo** : mettez à jour l'URL du site

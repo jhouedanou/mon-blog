@@ -31,7 +31,7 @@ Ce qui, traduit, donne :
 
 Le problème est plus profond que l'ego d'un collègue ou la culture d'une boîte, il est structurel.
 
-Notre système éducatif, en Afrique francophone, en France ou ailleurs dans la sphère héritée du modèle francophone, ne forme pas, contrairement au monde anglo-saxon, à la réflexion contradictoire et au pragmatisme. Il forme à la restitution.
+Notre système éducatif, en Afrique francophone, en France ou ailleurs dans la sphère héritée du modèle francophone, forme à la restitution, alors que le monde anglo-saxon forme à la réflexion contradictoire et au pragmatisme.
 
 On apprend à réciter, à valider, à cocher des cases, et on récompense celui qui donne la bonne réponse plutôt que celui qui pose la meilleure question. Au lieu de développer le débat comme une compétence, on apprend à y voir une menace et à l'esquiver.
 

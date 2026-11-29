@@ -315,7 +315,7 @@ TTFB: ~120 ms\
 Rendered pages: instant\
 Bill: 0 FCFA
 
-Since moving from cPanel to CyberPanel, I've learned one thing: **free and open-source tools do the job, even if they're sometimes a pain to configure.**
+Since moving from cPanel to CyberPanel, I've learned that **free and open-source tools do the job, even if they're sometimes a pain to configure.**
 
 Cloudflare Pages is an excellent service that's a pain to get running, but once it runs, you won't regret it.
 

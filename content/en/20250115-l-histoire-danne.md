@@ -21,8 +21,6 @@ A recent example perfectly illustrates its excesses: the Anne affair. A woman, v
 
 Clips from the report, often taken out of context, went around. The most striking passages were turned into memes and fed an escalation of jokes and parodies. The "Brad Pitt" hashtag went viral, fuelled by mocking comments and sometimes cruel parodies. [The phenomenon feeds on itself](/en/20260822-oui-a-lexcision-non-diversion-rhetorique), each person trying to outdo the others with their "contribution".
 
-But behind the laughter lies a more complex story.
-
 ## How Anne fell for the fake Brad Pitt scam
 
 Even before this affair, Anne was already going through hard times. She was fighting brain cancer, was living with HIV and had just been through a gruelling divorce. In 2023, she discovers social media, a world where she is still a novice, unaware of the many traps hidden there: manipulated images, identity theft, [deep fakes](/en/20250604-liaetmoi), and so on.
@@ -33,7 +31,7 @@ The trap closes when the fake Brad Pitt announces he is suffering from kidney ca
 
 ## After the scam, the online lynching
 
-The affair left Anne with nothing. Today, she lives in a 6 m² storage unit, surrounded by a few boxes. She has attempted suicide several times and is now under psychiatric treatment. What is even more striking is the impact of the online lynching she is going through. Social media, instead of condemning the scam, focuses on her, piling on the mockery and the parodies.
+The affair left Anne with nothing. Today, she lives in a 6 m² storage unit, surrounded by a few boxes. She has attempted suicide several times and is now under psychiatric treatment. And on top of all that, she is going through an online lynching. Social media, instead of condemning the scam, focuses on her and piles on the mockery and the parodies.
 
 Anne has become X's new "punchline" or "punching bag". The situation has been amplified by the fact that most people don't know Anne. They don't know what she went through, or what she did to survive, or that she is living with HIV and has already attempted suicide three times.
 

@@ -15,7 +15,7 @@ summary: "Un community manager du secteur du livre qui publie comme s'il était 
 
 Je suis Jean-Luc Houédanou, développeur web et défenseur assumé du bon sens.
 
-Penser avec rigueur, respecter autrui, peser ses mots : autant de qualités qu'on attend d'un professionnel, surtout d'un community manager, dans un secteur aussi symbolique que le livre et la communication. Je ne suis pas ici pour faire la morale, mais pour rappeler que les réseaux sociaux ne sont pas un *grin*, ce groupe informel de discussion entre amis où l'on débat de tout et de rien, souvent sans fond ni filtre.
+Penser avec rigueur, respecter autrui, peser ses mots : autant de qualités qu'on attend d'un professionnel, surtout d'un community manager, dans un secteur aussi symbolique que le livre et la communication. Sans faire la morale à personne, je rappelle que les réseaux sociaux ne sont pas un *grin*, ce groupe informel de discussion entre amis où l'on débat de tout et de rien, souvent sans fond ni filtre.
 
 Mais parfois, on a l'impression que certains professionnels ont oublié ces notions de base.
 
@@ -27,7 +27,7 @@ Sa « solution » était d'offrir un Bescherelle, non sans une pointe de sarcasm
 
 ![Commentaire sexiste du community manager sur les femmes et les iPhone](/images/articles/bescherelle/01.webp)
 
-Une réaction qui, au-delà du mépris affiché, illustre un mélange regrettable d'arrogance et de méconnaissance grammaticale.
+En plus du mépris affiché, cette réaction mélange arrogance et méconnaissance de la grammaire.
 
 ## Quand on veut corriger, mieux vaut être irréprochable
 
@@ -51,7 +51,7 @@ Ce qui devait être une critique sur la maîtrise du français se retourne donc 
 
 ## L'ironie de la posture critique
 
-On assiste ici à un glissement regrettable : le rôle du community manager, censé valoriser une institution et porter des messages culturels, devient un espace de règlement de comptes personnel, teinté de clichés sexistes et de jugements hasardeux.
+Le community manager est censé valoriser une institution et porter des messages culturels, et il se sert de la page pour régler des comptes personnels, avec des clichés sexistes et des jugements hasardeux.
 
 Quelques exemples de ses « perles » :
 
@@ -68,7 +68,7 @@ Prochaine étape logique : interdire aux femmes l'accès aux bibliothèques le v
 
 ## Un appel à mieux faire
 
-Ce n'est pas un procès, mais un appel au professionnalisme et au respect.
+Ce billet est un appel au professionnalisme et au respect.
 
 Je précise que ce n'est pas la librairie dans son ensemble qui s'est exprimée. D'ailleurs, cette dernière a fait une mise au point ferme, que je salue.
 
