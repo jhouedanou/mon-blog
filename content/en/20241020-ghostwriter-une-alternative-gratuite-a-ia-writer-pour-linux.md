@@ -65,7 +65,7 @@ sudo apt-get install hunspell-fr
 
 ## Conclusion
 
-iA Writer is still a benchmark for Markdown editors, but on Linux, Ghostwriter is an excellent alternative. You get the same distraction-free writing as in iA Writer, and it's free and open source. If you write on Linux and want a clean editor, give it a try. And no, [you don't need to be a bearded dev to love Linux](/en/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux).
+iA Writer is still a benchmark for Markdown editors, but on Linux, Ghostwriter is an excellent alternative. If you write on Linux and want a clean editor, give it a try. And no, [you don't need to be a bearded dev to love Linux](/en/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux).
 
 *Updated October 8, 2026: iA Writer is available on macOS, Windows, iPhone and iPad, but still not on Linux. Added the commands to install Ghostwriter (Ubuntu repositories and Flathub).*
 
