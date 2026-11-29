@@ -63,7 +63,7 @@ En résumé, ne posez plus de questions. Devenez un manager qui ne voit rien, n'
 
 ## Ceux qui paient vraiment
 
-J'ai dit que la période avait été pénible pour moi, mais dans cette histoire ce n'est pas le manager qu'il faut plaindre le plus. Ce sont ceux qui font bien leur travail.
+J'ai dit que la période avait été pénible pour moi, mais dans cette histoire, ceux qu'il faut plaindre le plus sont ceux qui font bien leur travail.
 
 Quand le client claque la porte, il la claque pour tout le monde, y compris pour celui qui avait rendu sa partie à l'heure. Quand le prochain recruteur lira « community manager » sur un CV, il pensera aux six doigts avant de penser au candidat. Et celui qui se donne du mal finit par se demander pourquoi il se fatigue, puisque personne ne demande rien à son voisin.
 

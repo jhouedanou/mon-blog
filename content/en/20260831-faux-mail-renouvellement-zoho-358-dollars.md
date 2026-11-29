@@ -65,7 +65,7 @@ Zoho enters the rotation because the suite is widely used by SMEs, including her
 - Check your bank statement directly, from your bank's app or website. If there's no charge, the story ends there.
 - If you have a real Zoho account, type `zoho.com` yourself into the address bar and look at your invoices from your account. Never go through the email.
 - Report the message to `abuse@zohocorp.com`, [the address Zoho gives](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users) for phishing, then delete it.
-- Warn your team. That's probably the most important point: these emails also land with your accountant, your assistant, the colleague who holds the company's bank card, and they don't necessarily have the reflex.
+- Warn your team, because these emails also land with your accountant, your assistant, the colleague who holds the company's bank card, and they don't necessarily have the reflex.
 
 ## If someone has already called
 
@@ -79,7 +79,7 @@ It happens, and it's not the end of the world provided you react quickly.
 
 ## The rule to remember
 
-We secure servers, we enforce MFA everywhere, we run audits, we dig through the logs to [find out how the attacker got into a WordPress site](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre). And the attack most likely to get through is still an ugly email with no link and a phone number in it. There's no technique in there, just a well-chosen amount and the bet that panic will do the rest.
+We secure servers, we enforce MFA everywhere, we run audits, we dig through the logs to [find out how the attacker got into a WordPress site](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre). And the attack most likely to get through is still an ugly email with no link and a phone number in it. It all comes down to a well-chosen amount and the bet that panic will do the rest.
 
 For you and for your colleagues, an email never proves a charge, only your bank does.
 

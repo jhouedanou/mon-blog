@@ -63,7 +63,7 @@ In short, stop asking questions. Become a manager who sees nothing, hears nothin
 
 ## The ones who really pay
 
-I said the period was hard for me, but in this story the manager isn't the one to feel sorriest for. The ones who do their work well are.
+I said the period was hard for me, but in this story, the ones to feel sorriest for are the ones who do their work well.
 
 When the client slams the door, he slams it for everyone, including the one who handed in their part on time. When the next recruiter reads « community manager » on a CV, he'll think of the six fingers before he thinks of the candidate. And the one who makes the effort ends up wondering why he bothers, since nobody asks anything of his neighbour.
 
