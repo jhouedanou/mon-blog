@@ -21,7 +21,7 @@ Today I want to talk about something that concerns a lot of professionals in Abi
 
 ## What people forget about company equipment
 
-In Abidjan, many professionals are equipped with cutting-edge devices, but a lot of them seem to forget what these tools record. Your iPhone, MacBook or company car **observe, record and archive almost everything you do**.
+In Abidjan, many professionals are equipped with high-end devices, but a lot of them seem to forget what these tools record. Your iPhone, MacBook or company car **observe, record and archive almost everything you do**.
 
 The classic case is an employee using his work iPhone for nights out in Yopougon, his MacBook for personal projects, or his company car for a weekend in Assinie, all while thinking nobody knows. That's a mistake that can cost you dearly.
 
@@ -74,9 +74,7 @@ There is no miracle solution, but an approach based on caution and transparency 
 
 ## It's up to you
 
-An AirTag in your car, an iPhone in your pocket, a MacBook in your bag... They all keep a record of where you go, and those records had better match your job description.
-
-Technology only documents, and it's up to you to decide whether that documentation will work for you or against you.
+An AirTag in your car, an iPhone in your pocket, a MacBook in your bag... They all keep a record of where you go, and it's up to you to make sure those records match your job description.
 
 *Correction, October 8, 2026: added a sourced clarification about the unwanted-tracking alerts Apple and Android send to the person travelling with an AirTag.*
 

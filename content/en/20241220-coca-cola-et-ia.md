@@ -11,7 +11,7 @@ summary: "Coca-Cola caused a stir with its first AI-generated Christmas ad. The 
 ---
 
 Just like KFC on the 24th of December in Japan or pistachio sauce on New Year's Day along the shores of the Ébrié Lagoon, Coca-Cola's magical ads during the holiday season are an unmissable tradition.
-This year, the brand decided to add a technological touch to its Christmas magic: artificial intelligence.
+This year, the brand decided to add artificial intelligence to its Christmas magic.
 :youtube{video="8m0Y-GisSeM" title="Coca-Cola Holidays Are Coming"}
 
 ## Why Coca-Cola's AI Christmas ad worked despite the criticism

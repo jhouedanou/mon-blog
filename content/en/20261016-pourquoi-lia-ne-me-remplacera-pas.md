@@ -19,8 +19,6 @@ That's all they do, but since they have read almost everything, they are often r
 
 But a language model doesn't know what you want, it gives you what looks most like your request. It doesn't know your client, your server or your project, unless you explain them, and when it's wrong, it sounds just as sure as when it's right.
 
-Keep that in mind, because the rest of this post will show it.
-
 ## I was a holdout
 
 For a long time, I didn't want AI, and to GitHub Copilot, Cursor or Windsurf, I said no thanks.

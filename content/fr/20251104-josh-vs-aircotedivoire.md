@@ -8,11 +8,11 @@ searchIntent: "Qui est responsable dans la controverse entre Josh Cahill et Air 
 tags: ["afrique", "opinion"]
 summary: "Josh Cahill accuse Air Côte d'Ivoire d'arnaque après un déclassement. Il oublie un détail : son billet à moitié prix acheté sur Booking.com. Les torts sont partagés."
 ---
-Un mot de l'auteur : avant d'entrer dans le vif de la polémique entre Josh Cahill et Air Côte d'Ivoire, mettons les choses au clair.  
+Un mot de l'auteur avant de parler de la polémique entre Josh Cahill et Air Côte d'Ivoire.  
 Je n'ai aucune allégeance particulière envers Air Côte d'Ivoire.  
 Je suis aussi un grand fan de ton travail, Josh. Je suis ta chaîne depuis des années et j'apprécie sincèrement la transparence et le souci du détail que tu apportes à tes critiques de vols. 
 
-Cette analyse part de ce respect pour les deux parties. C'est justement pour ça que cette histoire mérite qu'on regarde de plus près tous les éléments.
+Cette analyse part de ce respect pour les deux parties.
 
 ## Josh Cahill rencontre Air Côte d'Ivoire (et c'est le drame)
 
@@ -28,7 +28,7 @@ Son billet en classe affaires était à 1 000 €.
 
 Pour un Paris-Abidjan en classe affaires, c'est anormalement bas. Le tarif habituel d'Air Côte d'Ivoire tourne autour de 2 200-2 300 €.
 
-Plus révélateur encore, un agent au sol a explicitement indiqué que ce type de problème arrive fréquemment avec les réservations faites via Booking.com. Pourtant, dans sa vidéo, JC passe complètement l'intermédiaire sous silence. Tout le blâme vise Air Côte d'Ivoire, et elle seule.
+En plus, un agent au sol a explicitement indiqué que ce type de problème arrive fréquemment avec les réservations faites via Booking.com. Pourtant, dans sa vidéo, JC passe complètement l'intermédiaire sous silence. Tout le blâme vise Air Côte d'Ivoire, et elle seule.
 
 C'est peut-être un oubli, mais il est de taille. 
 
@@ -70,7 +70,7 @@ Cette affaire montre comment une succession de malentendus des deux côtés peut
 
 Ce genre d'incident peut arriver à n'importe quelle compagnie, surtout lors d'un vol inaugural, quand les équipes cherchent encore leur rythme. Ce qui compte, c'est la capacité à tirer les leçons de ces turbulences. Air Côte d'Ivoire a déjà montré qu'elle savait réagir en vol, avec son surclassement spontané et un équipement de qualité.
 
-Pour les influenceurs, la transparence est l'instrument de vol de la crédibilité. Omettre une information importante, même sans le vouloir, transforme une critique légitime en récit incomplet. Une grande audience implique de grandes responsabilités, et près d'un million d'abonnés, ça veut dire que vos mots pèsent lourd. Un tableau plus complet, Booking.com compris, aurait mieux servi votre audience et la vérité.
+Pour un influenceur, omettre une information importante, même sans le vouloir, transforme une critique légitime en récit incomplet. Une grande audience implique de grandes responsabilités, et près d'un million d'abonnés, ça veut dire que vos mots pèsent lourd. Un tableau plus complet, Booking.com compris, aurait mieux servi votre audience et la vérité.
 
 Je suis convaincu qu'avec un peu plus d'expérience et un service après-vente mieux structuré, Air Côte d'Ivoire naviguera plus sereinement dans le ciel concurrentiel du long-courrier. Les compagnies africaines ont toute leur place sur la scène internationale, et cet incident n'est qu'une leçon de vol parmi d'autres.
 

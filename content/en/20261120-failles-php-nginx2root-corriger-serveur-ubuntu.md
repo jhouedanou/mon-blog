@@ -41,7 +41,7 @@ The researchers at [Xint](https://xint.io/blog/nginx2root-remote-code-execution)
 
 Here again, no known attack. According to [StepSecurity](https://www.stepsecurity.io/blog/cve-2026-123007-nginx-http2-rce){target="_blank" rel="noopener"}, the attack means sending about 119 GiB of data in under an hour to a server with little load. The first bot that comes along can't do that.
 
-And as with PHP, "one flaw" is a summary: nginx 1.31.9 fixes ten.
+And as with PHP, "one flaw" is a summary, since nginx 1.31.9 fixes ten.
 
 | Software | Main flaw | Fixed versions | Date |
 |---|---|---|---|
@@ -90,7 +90,7 @@ This block is for servers whose nginx comes from Ondřej Surý's repository (`on
 
 I looked for a separate procedure for DigitalOcean, and I found nothing documented. What matters is who installed nginx, whatever the host. There are three cases:
 
-- **Server created by Laravel Forge before the end of April 2026**, on DigitalOcean or anywhere else: nginx comes from Ondřej Surý's repository. You have to remove that source, because the repository was deleted and will never ship the fixed version. Careful: you remove the source, not nginx. There's no need to uninstall the package, [Forge's procedure](https://laravel.com/forge/docs/knowledge-base/nginx-to-root){target="_blank" rel="noopener"} doesn't ask for it. And the usual command, `add-apt-repository --remove`, fails because the repository no longer exists, so block 1 deletes the file by hand. Newer Forge servers are already on nginx.org.
+- **Server created by Laravel Forge before the end of April 2026**, on DigitalOcean or anywhere else: nginx comes from Ondřej Surý's repository. You have to remove that source, because the repository was deleted and will never ship the fixed version. Careful, you only remove the source, and there's no need to uninstall the nginx package, [Forge's procedure](https://laravel.com/forge/docs/knowledge-base/nginx-to-root){target="_blank" rel="noopener"} doesn't ask for it. And the usual command, `add-apt-repository --remove`, fails because the repository no longer exists, so block 1 deletes the file by hand. Newer Forge servers are already on nginx.org.
 - **DigitalOcean droplet set up without Forge**: nginx comes from Ubuntu's packages, which DigitalOcean serves from [its own mirror](https://docs.digitalocean.com/products/droplets/details/mirrors/){target="_blank" rel="noopener"}. Don't be surprised to read `mirrors.digitalocean.com` instead of `archive.ubuntu.com` during `apt-get update`. Skip block 1.
 - **Elsewhere, without Forge**: nginx usually comes from Ubuntu's packages. Skip block 1.
 

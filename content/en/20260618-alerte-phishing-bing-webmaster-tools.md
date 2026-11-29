@@ -31,7 +31,7 @@ I'd gladly have put up a video, but I lost my old blog's search ranking after pu
 
 ## Why this attack is particularly dangerous
 
-This phishing doesn't target the general public but web professionals: webmasters, SEO consultants, agencies managing sites for clients.
+This phishing targets web professionals: webmasters, SEO consultants, agencies managing sites for clients.
 
 In this line of work, a Google or Microsoft account controls:
 

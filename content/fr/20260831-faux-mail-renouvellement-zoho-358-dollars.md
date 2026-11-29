@@ -65,7 +65,7 @@ Zoho entre dans la rotation parce que la suite est très utilisée par les PME, 
 - Vérifier son relevé bancaire directement, depuis l'application ou le site de sa banque. S'il n'y a aucun débit, l'histoire s'arrête là.
 - Si vous avez un vrai compte Zoho, tapez vous-même `zoho.com` dans la barre d'adresse et consultez vos factures depuis votre espace. Ne passez jamais par le mail.
 - Signaler le message à `abuse@zohocorp.com`, [l'adresse indiquée par Zoho](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users) pour le phishing, puis le supprimer.
-- Prévenir son équipe. C'est sans doute le point le plus important : ces mails arrivent aussi chez votre comptable, chez votre assistant, chez le collègue qui détient la carte bancaire de la boîte, et eux n'ont pas forcément le réflexe.
+- Prévenir son équipe, parce que ces mails arrivent aussi chez votre comptable, chez votre assistant, chez le collègue qui détient la carte bancaire de la boîte, et eux n'ont pas forcément le réflexe.
 
 ## Si quelqu'un a déjà appelé
 
@@ -79,7 +79,7 @@ Zoho entre dans la rotation parce que la suite est très utilisée par les PME, 
 
 ## La règle à retenir
 
-On sécurise des serveurs, on impose le MFA partout, on fait des audits, on cherche [par où le pirate est entré dans un site WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre). Et l'attaque qui a le plus de chances de passer reste un mail moche, sans lien, avec un numéro de téléphone dedans. Il n'y a aucune technique là-dedans, juste un montant bien choisi et le pari que la panique fera le reste.
+On sécurise des serveurs, on impose le MFA partout, on fait des audits, on cherche [par où le pirate est entré dans un site WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre). Et l'attaque qui a le plus de chances de passer reste un mail moche, sans lien, avec un numéro de téléphone dedans. Tout tient à un montant bien choisi et au pari que la panique fera le reste.
 
 Pour vous comme pour vos collègues, un mail ne prouve jamais un débit, seule votre banque le prouve.
 

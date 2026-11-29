@@ -84,7 +84,7 @@ If your iMac is stuck on macOS 10.13.6 (High Sierra), install **Sharp-Receiver-H
 
 Open the disk image. Drag **Sharp** into the **Applications** folder, then open it from there. Do this on both Macs.
 
-This matters, because Sharp must be in Applications to stay available after a restart.
+Sharp must be in Applications to stay available after a restart.
 
 ### 3. Allow it to open
 
