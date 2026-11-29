@@ -84,7 +84,7 @@ Si votre iMac est resté sous macOS 10.13.6 (High Sierra), installez-y plutôt *
 
 Ouvrez l'image disque. Glissez **Sharp** dans le dossier **Applications**, puis lancez-le depuis ce dossier. Faites-le sur les deux Mac.
 
-C'est important, parce que Sharp doit être dans Applications pour rester disponible après un redémarrage.
+Sharp doit être dans Applications pour rester disponible après un redémarrage.
 
 ### 3. Autoriser l'ouverture
 
