@@ -34,6 +34,7 @@
           <ul>
             <li><strong>Google Analytics 4</strong> mesure l’audience et les parcours de consultation.</li>
             <li><strong>Infolinks</strong> peut afficher des formats publicitaires et utiliser des technologies de suivi liées à la publicité.</li>
+            <li><strong>ShareThis</strong> fournit les boutons de partage social présents sur certains articles.</li>
             <li><strong>Disqus</strong> est chargé uniquement lorsque vous choisissez d’afficher les commentaires.</li>
             <li><strong>YouTube</strong>, Google Fonts et Material Icons peuvent transmettre des requêtes à Google lorsque leurs ressources sont utilisées.</li>
           </ul>
@@ -129,9 +130,9 @@ useSeo({
 .privacy-page__eyebrow {
   display: block;
   margin-bottom: 1rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -140,8 +141,8 @@ useSeo({
 .privacy-page h1 {
   margin: 0 0 1rem;
   font-family: var(--font-display);
-  font-size: var(--fs-4);
-  font-weight: 700;
+  font-size: clamp(2.6rem, 7vw, 4.8rem);
+  font-weight: 600;
   line-height: 1;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -150,14 +151,14 @@ useSeo({
 .privacy-page__header p {
   max-width: 62ch;
   margin: 0 0 1rem;
-  font-size: var(--fs-2);
+  font-size: 1.1rem;
   line-height: 1.65;
   color: var(--text-secondary);
 }
 
 .privacy-page__header time {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-muted);
@@ -170,14 +171,14 @@ useSeo({
 .privacy-page h2 {
   margin: 0 0 0.85rem;
   font-family: var(--font-display);
-  font-size: var(--fs-3);
-  font-weight: 700;
+  font-size: 1.65rem;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
 .privacy-page p,
 .privacy-page li {
-  font-size: var(--fs-2);
+  font-size: 1.04rem;
   line-height: 1.75;
   color: var(--text-secondary);
 }
@@ -209,8 +210,8 @@ useSeo({
 }
 
 .privacy-page__back {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent);

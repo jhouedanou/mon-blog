@@ -13,8 +13,10 @@
         <p class="article-header__meta">
           <!-- Signature visible : confirme en HTML l'auteur déclaré en JSON-LD. -->
           <NuxtLink to="/a-propos" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
+          <span aria-hidden="true">·</span>
           <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
           <template v-if="readingTime">
+            <span aria-hidden="true">·</span>
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
@@ -51,7 +53,10 @@
         <!-- Hors de .article-content : la typographie du billet (liens soulignés,
              paragraphes, titres) ne doit pas déteindre sur ces blocs. -->
         <div class="article-after">
-          <ShareLinks class="social-share" :url="currentUrl" :title="article.title" />
+          <div class="social-share">
+            <p class="social-share__label">{{ $t('share') }}</p>
+            <div class="sharethis-inline-share-buttons"></div>
+          </div>
 
           <ArticleNavigation :prev="prevArticle" :next="nextArticle" />
 
@@ -86,13 +91,12 @@
 import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
-import { computed } from "vue";
+import { onMounted, watch, computed, nextTick } from "vue";
 import { dateLocale, translatedArticlePath, LOCALE_CODES } from "~/utils/i18n.js";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
 import TableOfContents from "~/components/TableOfContents.vue";
-import ShareLinks from "~/components/ShareLinks.vue";
 import { getArticleTags, slugifyTag } from "~/utils/tags.js";
 import { getReadingStats } from "~/utils/reading.js";
 import { canonicalUrl, absoluteUrl } from "~/utils/site.js";
@@ -270,6 +274,27 @@ useSeo(() => ({
   }),
 }));
 
+function loadShareThis() {
+  if (window.__sharethis__) {
+    window.__sharethis__.initialize();
+    return;
+  }
+  const s1 = document.createElement('script');
+  s1.src = 'https://platform-api.sharethis.com/js/sharethis.js#property=671678124be62400139baad2&product=inline-share-buttons';
+  s1.async = true;
+  document.head.appendChild(s1);
+}
+
+onMounted(() => {
+  loadShareThis();
+});
+
+watch(() => route.path, () => {
+  nextTick(() => {
+    loadShareThis();
+  });
+});
+
 function formatDate(createdAt) {
   if (createdAt) {
     const date = new Date(createdAt);
@@ -357,6 +382,17 @@ function formatDate(createdAt) {
   min-width: 0;
   isolation: isolate;
 
+  /* Cadre cuivre décalé, comme derrière le portrait du portfolio. */
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 7% -4% -5% 6%;
+    border: 1px solid var(--accent-line);
+    border-radius: 12px 44px 12px 44px;
+    background: var(--accent-soft);
+    transform: rotate(-3deg);
+  }
 
   img {
     display: block;
@@ -365,6 +401,7 @@ function formatDate(createdAt) {
     object-fit: cover;
     border: 1px solid var(--border-color);
     border-radius: 12px 44px 12px 44px;
+    box-shadow: var(--card-shadow);
   }
 }
 
@@ -380,11 +417,11 @@ function formatDate(createdAt) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 1.1rem;
+  gap: 0.35rem 0.55rem;
   margin: 0 0 1.25rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -401,8 +438,8 @@ function formatDate(createdAt) {
 
 .article-header__title {
   font-family: var(--font-display);
-  font-size: var(--fs-4);
-  font-weight: 700;
+  font-size: clamp(2.2rem, 4.2vw, 3.75rem);
+  font-weight: 600;
   line-height: 1.02;
   color: var(--text-primary);
   margin: 0 0 1.75rem 0;
@@ -424,7 +461,7 @@ function formatDate(createdAt) {
 
 .article-header__themes {
   color: var(--text-muted);
-  font-size: var(--fs-1);
+  font-size: 0.9rem;
 }
 
 /* ==========================================
@@ -441,7 +478,7 @@ function formatDate(createdAt) {
 .article-summary {
   margin-bottom: 3rem;
   padding: 1.5rem 1.75rem;
-  border: 0;
+  border: 1px solid var(--accent-line);
   border-radius: var(--radius);
   background: var(--accent-soft);
 }
@@ -449,9 +486,9 @@ function formatDate(createdAt) {
 .article-summary__label {
   display: block;
   margin-bottom: 0.5rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
@@ -459,7 +496,7 @@ function formatDate(createdAt) {
 
 .article-summary p {
   font-family: var(--font-body);
-  font-size: var(--fs-2);
+  font-size: 1.06rem;
   line-height: 1.6;
   color: var(--text-primary);
   margin: 0;
@@ -472,8 +509,10 @@ function formatDate(createdAt) {
   width: 100%;
   min-width: 0;
 
-  /* Les quatre tailles du site : texte, intertitres (--fs-3), h3 en gras
-     à la taille du texte. */
+  /* Échelle modulaire (tierce majeure, ratio 1.25) ancrée sur le corps. */
+  --t-body: 1.1875rem;
+  --t-h3: 1.45rem;
+  --t-h2: 1.85rem;
   --leading-body: 1.78;
 
   font-kerning: normal;
@@ -482,8 +521,8 @@ function formatDate(createdAt) {
 
   :deep(h2) {
     font-family: var(--font-display);
-    font-size: var(--fs-3);
-    font-weight: 700;
+    font-size: var(--t-h2);
+    font-weight: 600;
     color: var(--text-primary);
     /* Plus d'espace au-dessus qu'en dessous : le titre se rattache au
        texte qu'il annonce. */
@@ -497,8 +536,8 @@ function formatDate(createdAt) {
 
   :deep(h3) {
     font-family: var(--font-display);
-    font-size: var(--fs-2);
-    font-weight: 700;
+    font-size: var(--t-h3);
+    font-weight: 600;
     color: var(--text-primary);
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
@@ -519,7 +558,7 @@ function formatDate(createdAt) {
 
   :deep(p) {
     font-family: var(--font-body);
-    font-size: var(--fs-2);
+    font-size: var(--t-body);
     line-height: var(--leading-body);
     color: var(--text-secondary);
     margin-bottom: 1.3em;
@@ -532,6 +571,7 @@ function formatDate(createdAt) {
     text-decoration-color: var(--accent);
     text-decoration-thickness: 1px;
     text-underline-offset: 0.22em;
+    transition: color 0.2s ease, text-decoration-thickness 0.2s ease;
 
     &:hover {
       color: var(--accent);
@@ -554,14 +594,14 @@ function formatDate(createdAt) {
   :deep(blockquote) {
     margin: 2.5rem 0;
     padding: 1.5rem 1.75rem;
-    border: 0;
+    border: 1px solid var(--accent-2-line);
     border-radius: var(--radius);
     background: var(--accent-2-soft);
 
     p {
       margin-bottom: 0.75rem;
-      font-size: var(--fs-2);
-      font-weight: 400;
+      font-size: 1.12rem;
+      font-weight: 500;
       line-height: 1.6;
       color: var(--text-primary);
 
@@ -578,25 +618,33 @@ function formatDate(createdAt) {
 
     li {
       font-family: var(--font-body);
-      font-size: var(--fs-2);
+      font-size: var(--t-body);
       line-height: var(--leading-body);
       color: var(--text-secondary);
       margin-bottom: 0.6rem;
       padding-left: 1.6rem;
       position: relative;
 
-      /* Puce : un tiret demi-cadratin gris, pas de pastille. */
+      /* Puce carrée en cuivre, les angles du système. */
       &::before {
-        content: '–';
+        content: '';
         position: absolute;
         left: 0.2rem;
-        color: var(--text-muted);
+        top: 0.78em;
+        width: 6px;
+        height: 6px;
+        border-radius: 1px;
+        background: var(--accent);
       }
 
       ul {
         margin-top: 0.5rem;
         margin-bottom: 0.5rem;
 
+        li::before {
+          background: transparent;
+          border: 1px solid var(--accent);
+        }
       }
     }
   }
@@ -609,7 +657,7 @@ function formatDate(createdAt) {
 
     li {
       font-family: var(--font-body);
-      font-size: var(--fs-2);
+      font-size: var(--t-body);
       line-height: var(--leading-body);
       color: var(--text-secondary);
       margin-bottom: 0.7rem;
@@ -622,9 +670,9 @@ function formatDate(createdAt) {
         position: absolute;
         left: 0;
         top: 0.3em;
-        font-family: var(--font-body);
-        font-size: var(--fs-1);
-        font-weight: 700;
+        font-family: var(--font-mono);
+        font-size: 0.82rem;
+        font-weight: 600;
         color: var(--accent-2-text);
         font-variant-numeric: tabular-nums;
       }
@@ -641,7 +689,7 @@ function formatDate(createdAt) {
     background: var(--bg-card);
     border: 1px solid var(--border-color);
     font-family: var(--font-body);
-    font-size: var(--fs-1);
+    font-size: 0.95rem;
     font-variant-numeric: tabular-nums;
 
     thead {
@@ -649,9 +697,9 @@ function formatDate(createdAt) {
 
       th {
         padding: 0.9rem 1.1rem;
-        font-family: var(--font-body);
-        font-size: var(--fs-1);
-        font-weight: 700;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 600;
         text-align: left;
         text-transform: uppercase;
         letter-spacing: 0.08em;
@@ -663,6 +711,7 @@ function formatDate(createdAt) {
 
     tbody {
       tr {
+        transition: background-color 0.15s ease;
 
         &:hover {
           background: var(--accent-2-soft);
@@ -701,31 +750,33 @@ function formatDate(createdAt) {
     }
   }
 
-  /* Le code garde son monospace (exception aux règles : les commandes
-     doivent rester lisibles et copiables). */
   :deep(pre) {
     border-radius: var(--radius);
     margin: 2rem 0;
     background: var(--code-bg);
+    border: 1px solid var(--border-color);
     padding: 1.15rem 1.35rem;
-    font-family: var(--font-code);
-    font-size: var(--fs-1);
+    font-family: var(--font-mono);
+    font-size: 0.88rem;
     line-height: 1.65;
     overflow-x: auto;
   }
 
   :deep(code) {
-    background: var(--code-bg);
+    background: var(--accent-2-soft);
     padding: 0.12rem 0.4rem;
-    border-radius: var(--radius);
-    font-family: var(--font-code);
-    font-size: var(--fs-1);
-    color: var(--text-primary);
+    border-radius: 3px;
+    font-family: var(--font-mono);
+    font-size: 0.86em;
+    color: var(--accent-2-text);
+    border: 1px solid var(--accent-2-line);
   }
 
   :deep(pre code) {
     background: none;
     padding: 0;
+    border: none;
+    color: var(--text-primary);
   }
 
   :deep(strong) {
@@ -738,11 +789,12 @@ function formatDate(createdAt) {
     font-style: italic;
   }
 
-  /* Pas de séparateur visible : le <hr> laisse seulement de l'espace. */
   :deep(hr) {
-    height: 0;
-    margin: 2.5rem 0;
-    border: 0;
+    border: none;
+    margin: 3.5rem auto;
+    height: 1px;
+    background: var(--border-color);
+    max-width: 60%;
   }
 }
 
@@ -762,12 +814,13 @@ function formatDate(createdAt) {
     align-items: center;
     gap: 0.35rem;
     min-height: 44px;
-    font-family: var(--font-body);
+    font-family: var(--font-mono);
     color: var(--accent);
     text-decoration: none;
-    font-weight: 700;
-    font-size: var(--fs-1);
+    font-weight: 600;
+    font-size: 0.8rem;
     letter-spacing: 0.04em;
+    transition: color 0.2s ease;
 
     .material-icons {
       font-size: 1rem;
@@ -787,9 +840,11 @@ function formatDate(createdAt) {
 
 .back-to-articles .material-icons {
   font-size: 1.1rem;
+  transition: transform 0.25s var(--ease-out);
 }
 
 .back-to-articles:hover .material-icons {
+  transform: translateX(-3px);
 }
 
 /* ==========================================
@@ -797,6 +852,57 @@ function formatDate(createdAt) {
    ========================================== */
 .social-share {
   margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+
+  :deep(.sharethis-inline-share-buttons) {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  :deep(.st-btn) {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    top: auto !important;
+    border-radius: var(--radius) !important;
+
+    img {
+      position: static !important;
+      top: auto !important;
+      left: auto !important;
+      width: 18px !important;
+      height: 18px !important;
+      margin: 0 !important;
+      border: 0 !important;
+    }
+  }
+
+  :deep(.st-label) {
+    display: none !important;
+  }
+
+  :deep(.st-total) {
+    display: none !important;
+  }
+
+  :deep(.st-count) {
+    display: none !important;
+  }
+}
+
+.social-share__label {
+  margin: 0 0 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-2-text);
 }
 
 /* ==========================================
@@ -834,11 +940,14 @@ function formatDate(createdAt) {
   }
 
   .article-header__title {
-    font-size: var(--fs-4);
+    font-size: clamp(2rem, 9vw, 2.6rem);
     overflow-wrap: anywhere;
   }
 
   .article-content {
+    --t-body: 1.0625rem;
+    --t-h3: 1.3rem;
+    --t-h2: 1.6rem;
     --leading-body: 1.72;
 
     :deep(h2),

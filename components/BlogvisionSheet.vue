@@ -86,8 +86,9 @@ onBeforeUnmount(() => {
   max-width: 26rem;
   padding: 0.85rem 2.6rem 0.85rem 1rem;
   background: var(--bg-elevated);
-  border: 0;
+  border: 1px solid var(--accent-2-line);
   border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
   font-family: var(--font-body);
 }
 
@@ -97,9 +98,9 @@ onBeforeUnmount(() => {
 
 .bv-sheet__label {
   margin: 0 0 0.2rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -107,7 +108,7 @@ onBeforeUnmount(() => {
 
 .bv-sheet__text {
   margin: 0;
-  font-size: var(--fs-1);
+  font-size: 0.88rem;
   line-height: 1.45;
   color: var(--text-secondary);
 }
@@ -116,8 +117,8 @@ onBeforeUnmount(() => {
   flex-shrink: 0;
   border-color: var(--accent-2-line);
   color: var(--accent-2-text);
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   white-space: nowrap;
 }
@@ -173,6 +174,7 @@ onBeforeUnmount(() => {
 
 .bv-sheet-enter-active,
 .bv-sheet-leave-active {
+  transition: transform 0.35s ease, opacity 0.35s ease;
 }
 
 .bv-sheet-enter-from,
@@ -184,6 +186,7 @@ onBeforeUnmount(() => {
 @media (prefers-reduced-motion: reduce) {
   .bv-sheet-enter-active,
   .bv-sheet-leave-active {
+    transition: none;
   }
 }
 </style>

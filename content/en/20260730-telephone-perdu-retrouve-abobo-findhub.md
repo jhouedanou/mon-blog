@@ -42,14 +42,14 @@ And on the way home, the car throws up a big STOP related to an ABS cable failur
 
 By morning, I had filed the matter under "lost". I had moved on to grief, the acceptance stage. And that's exactly when the other phone rings, and it's Mr Houédanou Senior, my father.
 
-> – Hello
-> – Hello
-> – How are you?
-> – Meh.
-> – Did you lose your phone?
-> – Er... yes.
-> – A lady called me this morning to tell me she found it in a Yango.
-> – Ok, Dad. Give me her number, I'll call her.
+> — Hello
+> — Hello
+> — How are you?
+> — Meh.
+> — Did you lose your phone?
+> — Er... yes.
+> — A lady called me this morning to tell me she found it in a Yango.
+> — Ok, Dad. Give me her number, I'll call her.
 
 I should say that on all my phones, the lock screen message reads: "Please contact me at..." (the number of Casa Houédanou). So my father gets told, and he calls me.
 

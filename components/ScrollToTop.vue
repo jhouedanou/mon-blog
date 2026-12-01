@@ -21,7 +21,7 @@ function onScroll() {
 }
 
 function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'auto' })
+    window.scrollTo({ top: 0, behavior: 'smooth' })
 }
 
 onMounted(() => {
@@ -41,14 +41,17 @@ onUnmounted(() => {
     width: 48px;
     height: 48px;
     border-radius: 4px;
-    border: 0;
+    border: 1px solid var(--accent);
     background: var(--bg-card);
     color: var(--accent);
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
+    box-shadow: var(--card-shadow);
+    transition: all 0.25s ease;
     z-index: 90;
+    backdrop-filter: blur(8px);
 
     .material-icons {
         font-size: 1.3rem;
@@ -57,11 +60,14 @@ onUnmounted(() => {
     &:hover {
         background: var(--accent-fill);
         color: var(--accent-contrast);
+        transform: translateY(-3px);
+        box-shadow: var(--card-shadow-hover);
     }
 }
 
 .fade-enter-active,
 .fade-leave-active {
+    transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .fade-enter-from,

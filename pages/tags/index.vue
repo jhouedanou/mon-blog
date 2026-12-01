@@ -15,7 +15,8 @@
           <NuxtLink
             :to="localePath(`/tags/${entry.slug}`)"
             class="tag-cloud__pill"
-            :aria-label="`${entry.tag}, ${entry.count} ${entry.count > 1 ? $t('articles') : $t('article')}`"
+            :style="{ '--tag-color': getTagColor(entry.tag) }"
+            :aria-label="`${entry.tag} — ${entry.count} ${entry.count > 1 ? $t('articles') : $t('article')}`"
           >
             <span class="tag-cloud__name">{{ entry.tag }}</span>
             <span class="tag-cloud__count" aria-hidden="true">{{ entry.count }}</span>
@@ -39,7 +40,7 @@ import { computed } from 'vue'
 import { useAsyncData } from '#app'
 import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
-import { getArticleTags, slugifyTag } from '~/utils/tags.js'
+import { getArticleTags, slugifyTag, getTagColor } from '~/utils/tags.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { ARTICLE_LIST_FIELDS } from '~/utils/content-fields.js'
 import { collectionPageLd } from '~/utils/schema.js'
@@ -110,9 +111,9 @@ useSeo(() => ({
 
 .tags-index__eyebrow {
   display: block;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   color: var(--accent-2-text);
@@ -121,8 +122,8 @@ useSeo(() => ({
 
 .tags-index__title {
   font-family: var(--font-display);
-  font-size: var(--fs-4);
-  font-weight: 700;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 600;
   letter-spacing: -0.04em;
   line-height: 1;
   color: var(--text-primary);
@@ -130,8 +131,8 @@ useSeo(() => ({
 }
 
 .tags-index__lede {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
   letter-spacing: 0.08em;
   color: var(--text-muted);
   text-transform: uppercase;
@@ -141,44 +142,56 @@ useSeo(() => ({
 .tags-index__intro {
   max-width: 62ch;
   margin: 0 0 1.25rem;
-  font-size: var(--fs-2);
+  font-size: 1.08rem;
   line-height: 1.65;
   color: var(--text-secondary);
 }
 
-/* Liste d'étiquettes en texte : ni pavé ni pastille. */
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 1.75rem;
+  gap: 0.65rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
+
 .tag-cloud__pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.65rem;
   min-height: 44px;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.25em;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.9rem;
+  text-decoration: none;
   color: var(--text-primary);
   font-family: var(--font-sans);
-  font-size: var(--fs-2);
-  font-weight: 400;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
 
   &:hover {
-    color: var(--accent);
-    text-decoration-color: currentColor;
+    transform: translateY(-2px);
+    border-color: var(--accent-2-line);
+    color: var(--accent-2-text);
+    background: var(--accent-2-soft);
   }
 }
+
 .tag-cloud__name {
   text-transform: lowercase;
 }
+
 .tag-cloud__count {
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
   color: var(--text-muted);
+  background: var(--bg-elevated);
+  padding: 0.15rem 0.45rem;
+  border-radius: 2px;
 }
 
 .tags-index__empty {
@@ -199,26 +212,30 @@ useSeo(() => ({
   gap: 0.6rem;
   color: var(--text-primary);
   text-decoration: none;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;
+  transition: all 0.25s ease;
 
   &:hover {
     color: var(--accent);
     border-color: var(--accent);
     background: var(--accent-soft);
+    box-shadow: var(--card-shadow-hover);
 
     .tags-index__back-arrow {
+      transform: translateX(-4px);
     }
   }
 }
 
 .tags-index__back-arrow {
   display: inline-block;
+  transition: transform 0.25s ease;
 }
 </style>

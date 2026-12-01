@@ -50,7 +50,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; {{ new Date().getFullYear() }} Jean-Luc Houédanou. {{ $t('allRightsReserved') }}</p>
+                <p>&copy; {{ new Date().getFullYear() }} Jean-Luc Houédanou · {{ $t('allRightsReserved') }}</p>
                 <p>Abidjan, Côte d'Ivoire</p>
             </div>
         </footer>
@@ -113,7 +113,7 @@ const SOCIAL_LINKS = [
     justify-content: space-between;
     gap: 2rem;
     padding: clamp(1.75rem, 4vw, 3rem);
-    border: 0;
+    border: 1px solid var(--accent-line);
     border-radius: var(--radius);
     background: var(--accent-soft);
 }
@@ -121,8 +121,8 @@ const SOCIAL_LINKS = [
 .portfolio-band__title {
     margin: 0 0 0.5rem;
     font-family: var(--font-display);
-    font-size: var(--fs-3);
-    font-weight: 700;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 600;
     line-height: 1.1;
     letter-spacing: -0.04em;
     color: var(--text-primary);
@@ -133,7 +133,7 @@ const SOCIAL_LINKS = [
     margin: 0;
     max-width: 52ch;
     color: var(--text-muted);
-    font-size: var(--fs-2);
+    font-size: 1rem;
     line-height: 1.6;
 }
 
@@ -173,6 +173,7 @@ const SOCIAL_LINKS = [
     border-radius: var(--radius);
     display: block;
     transform: rotate(-3deg);
+    box-shadow: 0 0 0 1px var(--accent-line);
 }
 
 .footer-brand__wordmark {
@@ -180,14 +181,14 @@ const SOCIAL_LINKS = [
     flex-direction: column;
     gap: 0.2rem;
     font-family: var(--font-brand);
-    font-size: var(--fs-2);
+    font-size: 1.12rem;
     line-height: 1;
 }
 
 .footer-brand__kicker {
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--accent-2-text);
@@ -197,7 +198,7 @@ const SOCIAL_LINKS = [
     margin: 1rem 0 0;
     max-width: 38ch;
     color: var(--text-muted);
-    font-size: var(--fs-1);
+    font-size: 0.95rem;
     line-height: 1.6;
 }
 
@@ -209,9 +210,9 @@ const SOCIAL_LINKS = [
 
 .footer-col__title {
     margin: 0 0 0.5rem;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--accent-2-text);
@@ -223,8 +224,9 @@ const SOCIAL_LINKS = [
     min-height: 36px;
     min-width: 28px;
     color: var(--text-primary);
-    font-size: var(--fs-1);
+    font-size: 0.95rem;
     text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 .footer-col a:hover {
@@ -244,8 +246,8 @@ const SOCIAL_LINKS = [
 
 .footer-bottom p {
     margin: 0;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
     letter-spacing: 0.04em;
     color: var(--text-muted);
 }
