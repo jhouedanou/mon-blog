@@ -56,25 +56,18 @@ defineProps({
   overflow: hidden;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
 
   &:hover {
-    transform: translateY(-3px);
     border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
 
     .article-nav__title {
       color: var(--accent);
     }
 
     .article-nav__arrow {
-      transform: translateX(3px);
     }
 
     &.article-nav__link--prev .article-nav__arrow {
-      transform: translateX(-3px);
     }
   }
 }
@@ -101,7 +94,7 @@ defineProps({
   filter: saturate(0.9);
 
   &--no-image {
-    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary), color-mix(in srgb, var(--accent) 28%, var(--bg-secondary)));
+    background: var(--bg-card);
   }
 }
 
@@ -114,18 +107,17 @@ defineProps({
 .article-nav__direction {
   position: relative;
   z-index: 1;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: #fff;
-  background: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(4px);
+  color: var(--c-ink);
+  background: var(--c-bg);
   padding: 0.3rem 0.7rem;
   border-radius: 2px;
   margin: 0.65rem;
-  border: 1px solid var(--accent);
+  border: 0;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -133,23 +125,21 @@ defineProps({
 
 .article-nav__arrow {
   display: inline-block;
-  transition: transform 0.25s ease;
   color: var(--accent);
 }
 
 .article-nav__title {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1.1rem;
+  font-weight: 700;
+  font-size: var(--fs-2);
   line-height: 1.25;
   letter-spacing: -0.025em;
   color: var(--text-primary);
-  padding: 1rem 1.1rem;
+  margin: 1rem 1.1rem;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  transition: color 0.25s ease;
 }
 
 @media screen and (max-width: 768px) {

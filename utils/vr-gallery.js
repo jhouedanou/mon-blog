@@ -9,14 +9,16 @@
  */
 
 // Charte du blog (assets/custom.scss).
+// Règles du blog : 2 couleurs (bleu nuit, cuivre) et 3 nuances (encre, gris,
+// surface). Plus de lavande : ses anciens noms pointent vers le cuivre ou le gris.
 const C = {
-  bg: '#111522', surface: '#192236', paper: '#202b43', ink: '#f3eee5', muted: '#a8adbb',
-  orange: '#c27a5b', orangeDark: '#e0a083',
-  sage: '#8994e4', sageDark: '#b8beff',
-  line: 'rgba(243, 238, 229, .16)', grid: 'rgba(137, 148, 228, .22)',
+  bg: '#111522', surface: '#192236', paper: '#192236', ink: '#f3eee5', muted: '#a8adbb',
+  orange: '#e0a083', orangeDark: '#e0a083',
+  sage: '#e0a083', sageDark: '#a8adbb',
+  line: '#192236', grid: 'rgba(168, 173, 187, .18)',
 }
 const SANS = '"Figtree", system-ui, sans-serif'
-const MONO = '"JetBrains Mono", ui-monospace, Menlo, monospace'
+const MONO = SANS // pas de monospace dans l'interface
 
 // Géométrie de la galerie (valeurs du CV).
 const RADIUS = 5.6 // distance des panneaux
@@ -108,7 +110,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
   }
   function gridPattern(ctx, x, y, w, h, cell) {
     ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip()
-    ctx.strokeStyle = 'rgba(137, 148, 228, .16)'; ctx.lineWidth = 1
+    ctx.strokeStyle = C.grid; ctx.lineWidth = 1
     for (let gx = x; gx <= x + w; gx += cell) { ctx.beginPath(); ctx.moveTo(gx, y); ctx.lineTo(gx, y + h); ctx.stroke() }
     for (let gy = y; gy <= y + h; gy += cell) { ctx.beginPath(); ctx.moveTo(x, gy); ctx.lineTo(x + w, gy); ctx.stroke() }
     ctx.restore()
@@ -162,12 +164,12 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     else { ctx.fillStyle = C.paper; ctx.fillRect(0, 0, W, TH); gridPattern(ctx, 0, 0, W, TH, 40) }
     ctx.fillStyle = C.line; ctx.fillRect(0, TH, W, 2)
 
-    ctx.fillStyle = C.sageDark; ctx.font = `600 19px ${MONO}`; spacing(ctx, 2)
+    ctx.fillStyle = C.sageDark; ctx.font = `700 19px ${MONO}`; spacing(ctx, 2)
     const meta = [formatDate(article.createdAt), article.readingTime ? `${article.readingTime} ${texts.readingTime}` : '']
       .filter(Boolean).join(' · ')
     ctx.fillText(meta.toUpperCase(), 34, 446)
 
-    ctx.fillStyle = C.ink; ctx.font = `600 38px ${SANS}`; spacing(ctx, -1.5)
+    ctx.fillStyle = C.ink; ctx.font = `700 38px ${SANS}`; spacing(ctx, -1.5)
     paragraph(ctx, article.title, 34, 500, 572, 44, 3)
     border(ctx, W, W)
     card.panel.tex.needsUpdate = true
@@ -182,14 +184,14 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     gridPattern(ctx, 0, 0, W, H, 72)
     const x = 110
     const maxW = W - 220
-    ctx.fillStyle = C.sageDark; ctx.font = `600 28px ${MONO}`; spacing(ctx, 4)
+    ctx.fillStyle = C.sageDark; ctx.font = `700 28px ${MONO}`; spacing(ctx, 4)
     ctx.fillText(texts.kicker.toUpperCase(), x, 250)
-    ctx.fillStyle = C.ink; ctx.font = `600 104px ${SANS}`; spacing(ctx, -4)
+    ctx.fillStyle = C.ink; ctx.font = `700 104px ${SANS}`; spacing(ctx, -4)
     let y = paragraph(ctx, texts.title, x, 380, maxW, 110, 2)
     ctx.fillStyle = C.muted; ctx.font = `400 40px ${SANS}`; spacing(ctx, 0)
     y = paragraph(ctx, texts.lede, x, y + 10, maxW, 58, 3)
     ctx.fillStyle = C.line; ctx.fillRect(x, 760, maxW, 2)
-    ctx.fillStyle = C.orangeDark; ctx.font = `600 26px ${MONO}`; spacing(ctx, 2)
+    ctx.fillStyle = C.orangeDark; ctx.font = `700 26px ${MONO}`; spacing(ctx, 2)
     ctx.fillText(texts.lookAround.toUpperCase(), x, 824)
     ctx.fillStyle = C.muted
     ctx.fillText(`${articles.length} ${texts.articles.toUpperCase()}`, x, 868)
@@ -204,11 +206,11 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     const H = 104
     const active = btn.filter === state.filter
     ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H)
-    ctx.fillStyle = active ? 'rgba(137, 148, 228, .30)' : C.surface
+    ctx.fillStyle = C.surface
     ctx.fillRect(0, 0, W, H)
     border(ctx, W, H, active || btn.hover ? C.sage : C.line, active || btn.hover ? 5 : 2)
-    ctx.fillStyle = active ? C.sageDark : (btn.hover ? C.ink : C.muted)
-    ctx.font = `600 30px ${SANS}`; spacing(ctx, 0); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
+    ctx.fillStyle = active ? C.orangeDark : (btn.hover ? C.ink : C.muted)
+    ctx.font = `700 30px ${SANS}`; spacing(ctx, 0); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText(wrap(ctx, btn.label, W - 30, 1)[0] || '', W / 2, H / 2 + 2)
     ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'
     btn.panel.tex.needsUpdate = true
@@ -230,15 +232,15 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
 
     const x = 640
     const mw = 584
-    ctx.fillStyle = C.sageDark; ctx.font = `600 20px ${MONO}`; spacing(ctx, 2)
+    ctx.fillStyle = C.sageDark; ctx.font = `700 20px ${MONO}`; spacing(ctx, 2)
     ctx.fillText(formatDate(article.createdAt).toUpperCase(), x, 86)
-    ctx.fillStyle = C.ink; ctx.font = `600 50px ${SANS}`; spacing(ctx, -2)
+    ctx.fillStyle = C.ink; ctx.font = `700 50px ${SANS}`; spacing(ctx, -2)
     const y = paragraph(ctx, article.title, x, 150, mw, 56, 4)
     ctx.fillStyle = C.muted; ctx.font = `400 27px ${SANS}`; spacing(ctx, 0)
     paragraph(ctx, article.description, x, y + 26, mw, 38, 8)
 
     ctx.fillStyle = C.line; ctx.fillRect(56, H - 78, W - 112, 2)
-    ctx.fillStyle = C.muted; ctx.font = `600 19px ${MONO}`; spacing(ctx, 2)
+    ctx.fillStyle = C.muted; ctx.font = `700 19px ${MONO}`; spacing(ctx, 2)
     ctx.fillText(texts.clickClose.toUpperCase(), 56, H - 36)
     border(ctx, W, H, C.sage, 3)
     detail.panel.tex.needsUpdate = true

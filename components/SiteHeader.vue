@@ -120,8 +120,6 @@ onMounted(() => {
   top: 0;
   z-index: 100;
   background: var(--bg-glass);
-  backdrop-filter: blur(14px) saturate(130%);
-  -webkit-backdrop-filter: blur(14px) saturate(130%);
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -156,8 +154,6 @@ onMounted(() => {
   border-radius: var(--radius);
   display: block;
   transform: rotate(-3deg);
-  box-shadow: 0 0 0 1px var(--accent-line);
-  transition: transform 0.3s var(--ease-out);
 }
 
 .site-header__wordmark {
@@ -168,9 +164,9 @@ onMounted(() => {
 }
 
 .site-header__kicker {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -178,7 +174,7 @@ onMounted(() => {
 
 .site-header__name {
   font-family: var(--font-brand);
-  font-size: 1.12rem;
+  font-size: var(--fs-2);
   font-weight: 400;
   letter-spacing: 0;
   color: var(--text-primary);
@@ -197,12 +193,11 @@ onMounted(() => {
   min-height: 44px;
   padding: 0 0.7rem;
   font-family: var(--font-sans);
-  font-size: 0.92rem;
-  font-weight: 500;
+  font-size: var(--fs-1);
+  font-weight: 400;
   color: var(--text-primary);
   text-decoration: none;
   border-radius: var(--radius);
-  transition: color 0.2s ease, background-color 0.2s ease;
 
   &:hover {
     color: var(--accent);
@@ -235,7 +230,6 @@ onMounted(() => {
   color: var(--text-primary);
   border-radius: var(--radius);
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 
   .material-icons {
     font-size: 1.3rem;
@@ -253,8 +247,8 @@ onMounted(() => {
   padding: 0 0.8rem;
   border-color: var(--accent-2-line);
   color: var(--accent-2-text);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
   letter-spacing: 0.06em;
 
   &:hover {
@@ -291,7 +285,6 @@ onMounted(() => {
     height: 2px;
     border-radius: 2px;
     background: currentColor;
-    transition: transform 0.2s ease, background-color 0.2s ease;
   }
 
   span {
@@ -346,7 +339,6 @@ onMounted(() => {
     padding: 0.25rem var(--gutter) 0.9rem;
     background: var(--bg-primary);
     border-bottom: 1px solid var(--border-color);
-    box-shadow: 0 24px 40px rgba(2, 6, 18, 0.35);
 
     &.is-open {
       display: flex;
@@ -361,8 +353,8 @@ onMounted(() => {
     padding: 0 0.25rem;
     border-top: 1px solid var(--border-color);
     border-radius: 0;
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: var(--fs-2);
+    font-weight: 700;
 
     &::after {
       content: '→';
@@ -388,7 +380,7 @@ onMounted(() => {
   }
 
   .site-header__name {
-    font-size: 1rem;
+    font-size: var(--fs-2);
     line-height: 1.1;
     max-width: 7.5em;
   }
