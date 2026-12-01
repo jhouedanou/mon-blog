@@ -66,7 +66,7 @@ onUnmounted(() => {
   position: absolute;
   width: 100%;
   height: 100%;
-  background: color-mix(in srgb, var(--c-bg) 80%, transparent);
+  background: rgba(0, 0, 0, 0.8);
 }
 
 .modal-content {
@@ -89,13 +89,15 @@ iframe {
   right: 0;
   background: white;
   border: none;
-  font-size: var(--fs-3);
+  font-size: 24px;
   cursor: pointer;
   padding: 5px 10px;
   border-radius: 50%;
   line-height: 1;
+  transition: transform 0.2s ease;
 }
 
 .close-button:hover {
+  transform: scale(1.1);
 }
 </style>

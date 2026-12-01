@@ -19,7 +19,7 @@ h1, h2, h3, h4, h5, h6 {
 
 h1, h2, h3, h4, h5, h6 {
   font-size: 100%;
-  font-weight: 400;
+  font-weight: normal;
 }
 
 ul {
@@ -62,73 +62,64 @@ th:not([align]) {
 }
 
 /* ==========================================
-   Design system : bleu nuit et cuivre, comme le CV en ligne
+   Design system — aligné sur le portfolio
    https://jhouedanou.github.io/Curriculum-vitae/
    ==========================================
-   Règles « anti-slop » (détail dans DESIGN.md) : 2 couleurs et 3 nuances,
-   Figtree en 400 et 700, 4 tailles de texte, pas de monospace hors code,
-   pas de pastilles, de bordures décoratives, de séparateurs ni d'animations
-   (sauf les modes Blogvision et VR). Angles de 4 px. */
+   Même monde que le CV en ligne : bleu nuit, cuivre et lavande, Figtree
+   serré pour les titres, labels en monospace pour les données (dates, temps
+   de lecture, étiquettes), angles de 4 px. Le détail est dans DESIGN.md. */
 
 /* Thème sombre : le défaut, comme sur le CV. Sans JavaScript,
    `html:not([data-theme])` le reçoit aussi. */
 :root,
 html:not([data-theme]),
 html[data-theme="dark"] {
-  /* Règles « anti-slop » (DESIGN.md) : 2 couleurs, bleu nuit et cuivre,
-     et 3 nuances neutres, encre, gris et surface. Les anciens noms de
-     jetons restent, mais pointent tous vers ces cinq valeurs. */
-  --c-bg: #111522;
-  --c-accent: #e0a083;
-  --c-ink: #f3eee5;
-  --c-muted: #a8adbb;
-  --c-surface: #192236;
+  --bg-primary: #111522;
+  --bg-secondary: #161d2e;
+  --bg-card: #192236;
+  --bg-elevated: #202b43;
+  --bg-glass: rgba(17, 21, 34, 0.86);
 
-  --bg-primary: var(--c-bg);
-  --bg-secondary: var(--c-surface);
-  --bg-card: var(--c-surface);
-  --bg-elevated: var(--c-surface);
-  --bg-glass: var(--c-bg);
+  /* Contrastes sur #111522 : 16,1:1 / 11,2:1 / 8,0:1 / 4,6:1. */
+  --text-primary: #f3eee5;
+  --text-secondary: #ccd0da;
+  --text-muted: #a8adbb;
+  --text-faded: #7c8296;
 
-  /* Contrastes sur le fond : encre 16,1:1, gris 8,0:1. */
-  --text-primary: var(--c-ink);
-  --text-secondary: var(--c-ink);
-  --text-muted: var(--c-muted);
-  --text-faded: var(--c-muted);
+  --border-color: rgba(243, 238, 229, 0.14);
+  --border-strong: rgba(243, 238, 229, 0.28);
 
-  /* Pas de bordures décoratives : les blocs se distinguent par la surface. */
-  --border-color: transparent;
-  --border-strong: transparent;
+  /* Cuivre : `--accent` pour le texte et les filets (8,2:1 sur le fond),
+     `--accent-fill` pour les aplats des boutons, avec `--accent-contrast`
+     dessus (5,4:1). */
+  --accent: #e0a083;
+  --accent-hover: #f0bfa6;
+  --accent-fill: #c27a5b;
+  --accent-fill-hover: #e0a083;
+  --accent-contrast: #1b1420;
+  --accent-soft: rgba(194, 122, 91, 0.16);
+  --accent-line: rgba(194, 122, 91, 0.42);
 
-  /* Cuivre : liens, boutons, focus (8,2:1 sur le fond). Texte bleu nuit
-     sur les aplats cuivre (8,3:1). */
-  --accent: var(--c-accent);
-  --accent-hover: var(--c-accent);
-  --accent-fill: var(--c-accent);
-  --accent-fill-hover: var(--c-accent);
-  --accent-contrast: var(--c-bg);
-  --accent-soft: var(--c-surface);
-  --accent-line: transparent;
+  /* Lavande : second repère, pour les dates, les labels et les encadrés. */
+  --accent-2: #8994e4;
+  --accent-2-text: #b8beff;
+  --accent-2-soft: rgba(137, 148, 228, 0.14);
+  --accent-2-line: rgba(137, 148, 228, 0.42);
 
-  /* L'ancienne lavande est retirée : ses usages passent au gris ou au cuivre. */
-  --accent-2: var(--c-accent);
-  --accent-2-text: var(--c-muted);
-  --accent-2-soft: var(--c-surface);
-  --accent-2-line: transparent;
+  /* Anciens noms encore lus par quelques composants. */
+  --accent-violet: var(--accent-2-text);
+  --accent-magenta: var(--accent);
+  --accent-amber: var(--accent-2-text);
 
-  --accent-violet: var(--c-muted);
-  --accent-magenta: var(--c-accent);
-  --accent-amber: var(--c-muted);
+  --code-bg: #0c101b;
+  --blockquote-bg: var(--accent-2-soft);
 
-  --code-bg: var(--c-surface);
-  --blockquote-bg: var(--c-surface);
+  --card-shadow: 0 22px 60px -30px rgba(2, 6, 18, 0.7);
+  --card-shadow-hover: 0 26px 64px -28px rgba(2, 6, 18, 0.85);
 
-  --card-shadow: none;
-  --card-shadow-hover: none;
-
-  --grid-line: transparent;
-  --glow: transparent;
-  --overlay-bg: var(--c-bg);
+  --grid-line: rgba(137, 148, 228, 0.06);
+  --glow: rgba(137, 148, 228, 0.1);
+  --overlay-bg: rgba(17, 21, 34, 0.94);
 
   color-scheme: dark;
 }
@@ -137,12 +128,41 @@ html[data-theme="dark"] {
    le même trio, sur papier bleuté. Encre bleu nuit, cuivre foncé (5,6:1 sur
    le fond, 4,9:1 sur les fonds cuivrés), lavande foncée (6,9:1). */
 html[data-theme="light"] {
-  /* Même règle en clair : papier bleuté et cuivre foncé (5,6:1). */
-  --c-bg: #f3f4f8;
-  --c-accent: #984c28;
-  --c-ink: #111522;
-  --c-muted: #555c70;
-  --c-surface: #e6e8f0;
+  --bg-primary: #f3f4f8;
+  --bg-secondary: #e9ebf2;
+  --bg-card: #fbfbfd;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(243, 244, 248, 0.88);
+
+  --text-primary: #111522;
+  --text-secondary: #333a4d;
+  --text-muted: #555c70;
+  --text-faded: #8a90a2;
+
+  --border-color: rgba(17, 21, 34, 0.13);
+  --border-strong: rgba(17, 21, 34, 0.26);
+
+  --accent: #984c28;
+  --accent-hover: #7a3a1b;
+  --accent-fill: #c27a5b;
+  --accent-fill-hover: #ad6747;
+  --accent-contrast: #1b1420;
+  --accent-soft: rgba(194, 122, 91, 0.14);
+  --accent-line: rgba(152, 76, 40, 0.4);
+
+  --accent-2: #4f5bc4;
+  --accent-2-text: #3f4aab;
+  --accent-2-soft: rgba(79, 91, 196, 0.09);
+  --accent-2-line: rgba(79, 91, 196, 0.36);
+
+  --code-bg: #e8eaf2;
+
+  --card-shadow: 0 22px 50px -34px rgba(17, 21, 34, 0.35);
+  --card-shadow-hover: 0 26px 60px -32px rgba(17, 21, 34, 0.45);
+
+  --grid-line: rgba(79, 91, 196, 0.07);
+  --glow: rgba(79, 91, 196, 0.08);
+  --overlay-bg: rgba(243, 244, 248, 0.94);
 
   color-scheme: light;
 }
@@ -151,22 +171,13 @@ html[data-theme="light"] {
    Typography
    ========================================== */
 :root {
-  /* Figtree pour tout le texte, en Regular (400) et Bold (700) seulement ;
-     Caprasimo pour le nom dans l'en-tête et le pied de page. Pas de
-     monospace dans l'interface : `--font-mono` pointe vers Figtree pour les
-     anciens usages, et JetBrains Mono ne sert qu'au code des billets. */
+  /* Figtree partout, comme sur le CV ; Caprasimo seulement pour le nom dans
+     l'en-tête et le pied de page ; JetBrains Mono pour les données. */
   --font-display: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-brand: 'Caprasimo', Georgia, serif;
-  --font-mono: var(--font-body);
-  --font-code: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-
-  /* Quatre tailles de texte, pas une de plus. */
-  --fs-1: 0.875rem;                    /* petit : dates, étiquettes, boutons */
-  --fs-2: 1.125rem;                    /* texte */
-  --fs-3: 1.5rem;                      /* intertitres, titres de section */
-  --fs-4: clamp(2rem, 4.4vw, 3.25rem); /* titres de page */
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --radius: 4px;
   --wrap: 1240px;
@@ -189,15 +200,17 @@ html[data-theme="light"] {
 html {
   background: var(--bg-primary);
   color: var(--text-primary);
+  scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 1rem);
 }
 
 body {
   font-family: var(--font-body);
-  font-size: var(--fs-2);
+  font-size: 17px;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.7;
+  transition: background-color 0.4s ease, color 0.4s ease;
   position: relative;
   /* `hidden` sur body force `overflow-y: auto` et transfère le défilement
      du viewport vers body, ce qui neutralise `position: sticky` dans la
@@ -208,13 +221,29 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
   color: var(--text-primary);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
 a {
   text-underline-offset: 0.2em;
+}
+
+/* ==========================================
+   Fond : la grille du CV
+   ========================================== */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(48vw 48vw at 88% -6%, var(--glow), transparent 62%),
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: auto, 72px 72px, 72px 72px;
 }
 
 /* Ensure content sits above the overlay */
@@ -263,12 +292,30 @@ main,
 }
 
 /* ==========================================
-   Pas de séparateurs : un <hr> ne laisse que de l'espace
+   Page transitions
    ========================================== */
-hr {
-  height: 0;
-  margin: 2.5rem 0;
-  border: 0;
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* ==========================================
@@ -294,7 +341,7 @@ textarea {
 }
 
 html {
-  scrollbar-color: var(--text-muted) var(--bg-primary);
+  scrollbar-color: var(--border-strong) var(--bg-primary);
 }
 
 ::-webkit-scrollbar {
@@ -305,29 +352,30 @@ html {
   background: var(--bg-primary);
 }
 ::-webkit-scrollbar-thumb {
-  background: var(--text-muted);
+  background: var(--border-strong);
   border-radius: var(--radius);
+
+  &:hover {
+    background: var(--accent-2);
+  }
 }
 
 /* ==========================================
    Utilitaires partagés
    ========================================== */
 
-/* Label de données : dates, temps de lecture, compteurs. Petite taille,
-   gris, en Figtree comme le reste. */
+/* Label de données en monospace : dates, temps de lecture, compteurs. */
 .eyebrow,
 .data-label {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  color: var(--accent-2-text);
 }
 
-/* Boutons : aplat cuivre (action principale) ou surface (secondaire).
-   Pas de bordure, pas d'ombre, pas d'animation : au survol, le texte se
-   souligne. */
+/* Boutons du CV : aplat cuivre (action principale) ou contour. */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -335,58 +383,76 @@ html {
   gap: 0.45rem;
   min-height: 44px;
   padding: 0 1.1rem;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: var(--radius);
   font-family: var(--font-sans);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-out);
 
-  &:hover {
-    text-decoration: underline;
-    text-underline-offset: 0.25em;
+  &:active {
+    transform: translateY(1px);
   }
 
   &--primary {
     background: var(--accent-fill);
     color: var(--accent-contrast);
+    box-shadow: 0 8px 24px -10px rgba(194, 122, 91, 0.55);
+
+    &:hover {
+      background: var(--accent-fill-hover);
+    }
   }
 
   &--secondary {
-    background: var(--bg-card);
+    border-color: var(--border-strong);
+    background: transparent;
     color: var(--text-primary);
+
+    &:hover {
+      background: var(--bg-elevated);
+      border-color: var(--accent-2-line);
+    }
   }
 }
 
-/* Étiquettes : de simples liens texte, sans cadre ni fond. */
+/* Étiquettes : mono, 4 px, trois variantes comme sur le CV. */
 .chip {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 0;
-  border: 0;
-  background: none;
+  min-height: 32px;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: transparent;
   color: var(--text-muted);
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.25em;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 
   &:hover {
-    color: var(--text-primary);
-    text-decoration-color: currentColor;
+    border-color: var(--accent-2-line);
+    background: var(--accent-2-soft);
+    color: var(--accent-2-text);
   }
 
   &--copper {
+    border-color: var(--accent-line);
+    background: var(--accent-soft);
     color: var(--accent);
 
     &:hover {
-      color: var(--accent);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent-hover);
     }
   }
 }
@@ -419,6 +485,7 @@ html {
     position: sticky;
     top: 0;
     background: var(--bg-glass);
+    border-bottom: 1px solid var(--border-color);
   }
 }
 
@@ -429,7 +496,7 @@ html {
   min-height: 44px;
   color: var(--text-primary);
   font-family: var(--font-brand);
-  font-size: var(--fs-2);
+  font-size: 1.05rem;
   text-decoration: none;
 
   img {
@@ -440,11 +507,15 @@ html {
 
 .mode-bar__name {
   margin: 0;
-  color: var(--text-muted);
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--accent-2-line);
+  border-radius: var(--radius);
+  background: var(--accent-2-soft);
+  color: var(--accent-2-text);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 

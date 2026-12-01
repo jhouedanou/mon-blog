@@ -342,6 +342,7 @@ onUnmounted(() => {
   &:hover,
   &:focus-visible {
     border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-line), var(--card-shadow-hover);
   }
 
   .bv-stage & {
@@ -381,9 +382,9 @@ onUnmounted(() => {
 
 .bv-card__meta {
   padding: 0.75rem 0.9rem 0;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -394,8 +395,8 @@ onUnmounted(() => {
      sous la coupe à 3 lignes. */
   margin-bottom: 0.9rem;
   padding: 0.3rem 0.9rem 0;
-  font-size: var(--fs-2);
-  font-weight: 700;
+  font-size: 1.25rem;
+  font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.03em;
   display: -webkit-box;
@@ -440,9 +441,9 @@ onUnmounted(() => {
 .bv-caption__meta {
   flex-basis: 100%;
   margin: 0;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -452,8 +453,8 @@ onUnmounted(() => {
   flex: 1 1 16rem;
   min-width: 0;
   margin: 0;
-  font-size: var(--fs-2);
-  font-weight: 700;
+  font-size: 1.15rem;
+  font-weight: 600;
   line-height: 1.25;
   letter-spacing: -0.03em;
   color: var(--text-primary);
@@ -484,9 +485,9 @@ onUnmounted(() => {
 .bv-controls__count {
   min-width: 5.5em;
   text-align: center;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: var(--text-primary);
 }

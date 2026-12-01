@@ -12,6 +12,7 @@
       <p class="sheet__meta">
         <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
         <template v-if="article.readingTime">
+          <span aria-hidden="true">·</span>
           <span>{{ article.readingTime }} {{ $t('readingTime') }}</span>
         </template>
       </p>
@@ -70,13 +71,14 @@ function formatDate(createdAt) {
   width: min(460px, calc(100vw - 2rem));
   max-height: calc(100dvh - 2rem);
   padding: 0;
-  border: 0;
+  border: 1px solid var(--accent-2-line);
   border-radius: var(--radius);
   background: var(--bg-card);
   color: var(--text-primary);
+  box-shadow: var(--card-shadow-hover);
 
   &::backdrop {
-    background: color-mix(in srgb, var(--c-bg) 62%, transparent);
+    background: rgba(8, 11, 20, 0.62);
   }
 }
 
@@ -124,11 +126,11 @@ function formatDate(createdAt) {
 .sheet__meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1.1rem;
+  gap: 0.45rem;
   margin: 0 0 0.6rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -136,7 +138,7 @@ function formatDate(createdAt) {
 
 .sheet__title {
   margin: 0 0 0.7rem;
-  font-size: var(--fs-3);
+  font-size: 1.5rem;
   line-height: 1.15;
   letter-spacing: -0.035em;
 }
@@ -144,7 +146,7 @@ function formatDate(createdAt) {
 .sheet__text {
   margin: 0 0 1.25rem;
   color: var(--text-muted);
-  font-size: var(--fs-2);
+  font-size: 0.98rem;
   line-height: 1.6;
 }
 
