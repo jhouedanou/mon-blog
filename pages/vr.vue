@@ -151,7 +151,7 @@ const SCENE_HTML = `
   <a-entity id="vr-rig">
     <a-entity camera="fov: 70" position="0 1.6 0" look-controls="pointerLockEnabled: false" wasd-controls="acceleration: 22" stay-inside="radius: 2.4"></a-entity>
     <a-entity laser-controls="hand: right" raycaster="objects: .clickable; far: 30; lineColor: #e0a083; lineOpacity: .8"></a-entity>
-    <a-entity laser-controls="hand: left" raycaster="objects: .clickable; far: 30; lineColor: #b8beff; lineOpacity: .8"></a-entity>
+    <a-entity laser-controls="hand: left" raycaster="objects: .clickable; far: 30; lineColor: #e0a083; lineOpacity: .8"></a-entity>
   </a-entity>
   <a-entity id="vr-floor"></a-entity>
   <a-entity id="vr-intro"></a-entity>
@@ -167,7 +167,7 @@ onMounted(async () => {
     // Les polices doivent être prêtes avant de dessiner dans les canvas.
     if (document.fonts) {
       await Promise.race([
-        Promise.all(['400 30px Figtree', '600 40px Figtree', '600 20px "JetBrains Mono"'].map((f) => document.fonts.load(f))),
+        Promise.all(['400 30px Figtree', '700 40px Figtree'].map((f) => document.fonts.load(f))),
         new Promise((resolve) => setTimeout(resolve, 3000)),
       ]).catch(() => {})
     }
@@ -257,9 +257,9 @@ onUnmounted(() => {
 
 .vr-loader__label {
   margin: 0 0 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent-2-text);
@@ -267,7 +267,7 @@ onUnmounted(() => {
 
 .vr-loader__title {
   margin: 0 0 0.6rem;
-  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-size: var(--fs-3);
   letter-spacing: -0.035em;
 }
 
@@ -294,9 +294,9 @@ onUnmounted(() => {
 
 .vr-bottom__hint {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-muted);

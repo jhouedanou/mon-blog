@@ -164,22 +164,11 @@ const stageStyle = computed(() =>
 .carousel__veil {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.78) 0%,
-        rgba(0, 0, 0, 0.32) 45%,
-        rgba(0, 0, 0, 0.12) 100%
-    );
-    transition: background 0.3s ease;
+    background: color-mix(in srgb, var(--c-bg) 55%, transparent);
 }
 
 .carousel__poster:hover .carousel__veil {
-    background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.82) 0%,
-        rgba(0, 0, 0, 0.4) 50%,
-        rgba(0, 0, 0, 0.18) 100%
-    );
+    background: color-mix(in srgb, var(--c-bg) 55%, transparent);
 }
 
 .carousel__play {
@@ -193,12 +182,9 @@ const stageStyle = computed(() =>
     width: 66px;
     height: 66px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.14);
-    backdrop-filter: blur(6px);
-    -webkit-backdrop-filter: blur(6px);
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    color: #fff;
-    transition: background 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    background: color-mix(in srgb, var(--c-bg) 70%, transparent);
+    border: 0;
+    color: var(--c-ink);
 
     .material-icons {
         font-size: 2.1rem;
@@ -208,7 +194,7 @@ const stageStyle = computed(() =>
 .carousel__poster:hover .carousel__play {
     background: var(--accent-fill);
     border-color: var(--accent-fill);
-    transform: translate(-50%, -50%) scale(1.08);
+    transform: translate(-50%, -50%);
 }
 
 .carousel__caption {
@@ -223,19 +209,19 @@ const stageStyle = computed(() =>
 }
 
 .carousel__index {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 600;
+    font-family: var(--font-body);
+    font-size: var(--fs-1);
+    font-weight: 700;
     letter-spacing: 0.16em;
-    color: rgba(255, 255, 255, 0.62);
+    color: var(--c-ink);
 }
 
 .carousel__title {
     font-family: var(--font-display);
-    font-size: 1.28rem;
-    font-weight: 600;
+    font-size: var(--fs-2);
+    font-weight: 700;
     letter-spacing: -0.015em;
-    color: #fff;
+    color: var(--c-ink);
 }
 
 /* ---------- Barre de navigation ---------- */
@@ -257,10 +243,9 @@ const stageStyle = computed(() =>
     border-radius: var(--radius);
     background: transparent;
     color: var(--text-secondary);
-    font-family: var(--font-mono);
-    font-size: 1rem;
+    font-family: var(--font-body);
+    font-size: var(--fs-2);
     cursor: pointer;
-    transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 
     &:hover:not(:disabled) {
         color: var(--accent);
@@ -306,14 +291,12 @@ const stageStyle = computed(() =>
     cursor: pointer;
     opacity: 0.55;
     overflow: hidden;
-    transition: opacity 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 
     &::after {
         content: '';
         position: absolute;
         inset: 0;
-        background: rgba(0, 0, 0, 0.28);
-        transition: background 0.22s ease;
+        background: color-mix(in srgb, var(--c-bg) 28%, transparent);
     }
 
     &:hover {
@@ -324,10 +307,9 @@ const stageStyle = computed(() =>
     &.is-active {
         opacity: 1;
         border-color: var(--accent);
-        box-shadow: 0 0 0 2px var(--accent-soft);
 
         &::after {
-            background: rgba(0, 0, 0, 0.12);
+            background: color-mix(in srgb, var(--c-bg) 12%, transparent);
         }
     }
 }
@@ -337,17 +319,16 @@ const stageStyle = computed(() =>
     left: 5px;
     bottom: 3px;
     z-index: 1;
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
-    font-weight: 600;
+    font-family: var(--font-body);
+    font-size: var(--fs-1);
+    font-weight: 700;
     letter-spacing: 0.08em;
-    color: #fff;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+    color: var(--c-ink);
 }
 
 @media screen and (max-width: 640px) {
     .carousel__title {
-        font-size: 1.05rem;
+        font-size: var(--fs-2);
     }
 
     .carousel__caption {

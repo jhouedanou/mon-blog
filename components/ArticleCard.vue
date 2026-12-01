@@ -104,19 +104,16 @@ function getNetworkIcon(network) {
     font-family: var(--font-body);
     margin: 2rem auto;
     padding: 2rem;
-    background-color: #fff;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    background-color: var(--c-ink);
     border-radius: 4px;
-    transition: box-shadow 0.3s ease;
 }
 
 .article-card:hover {
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .article-title {
     font-family: var(--font-display);
-    font-size: 1.8rem;
+    font-size: var(--fs-3);
     font-weight: 700;
     margin-bottom: 0.5rem;
     color: #292929;
@@ -126,7 +123,7 @@ function getNetworkIcon(network) {
 .article-meta {
     display: flex;
     align-items: center;
-    font-size: 0.9rem;
+    font-size: var(--fs-1);
     color: #757575;
     margin-bottom: 1rem;
 }
@@ -136,7 +133,7 @@ function getNetworkIcon(network) {
 }
 
 .article-read-time::before {
-    content: '•';
+    content: '';
     margin-right: 0.5rem;
 }
 
@@ -156,12 +153,11 @@ function getNetworkIcon(network) {
     display: inline-block;
     text-decoration: none;
     color: #666;
-    font-weight: 600;
-    transition: color 0.3s ease;
+    font-weight: 700;
 }
 
 .read-more:hover {
-    color: #018f69;
+    color: var(--accent);
 }
 
 .share-buttons {
@@ -175,17 +171,16 @@ function getNetworkIcon(network) {
     width: 32px;
     height: 32px;
     margin-left: 0.5rem;
-    font-size: 0.8rem;
+    font-size: var(--fs-1);
     color: #757575;
-    background-color: #f2f2f2;
+    background-color: var(--bg-card);
     border: none;
     border-radius: 50%;
     cursor: pointer;
-    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .share-network-button:hover {
-    background-color: #e0e0e0;
+    background-color: var(--bg-card);
     color: #292929;
 }
 
@@ -200,12 +195,11 @@ function getNetworkIcon(network) {
         margin-right: 1rem;
         text-decoration: none;
         color: #666;
-        font-weight: 600;
-        transition: color 0.3s ease;
+        font-weight: 700;
     }
 
     a:hover {
-        color: #018f69;
+        color: var(--accent);
     }
 }
 </style>

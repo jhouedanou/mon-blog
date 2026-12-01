@@ -42,14 +42,14 @@ Et sur le chemin du retour, la voiture me sort un gros STOP lié à une panne de
 
 Au matin, j'avais rangé l'affaire dans la case « perdu ». J'étais passé au deuil, la phase acceptation. Et c'est précisément à ce moment que l'autre téléphone sonne, et c'est M. Houédanou Senior, le père.
 
-> — Allô
-> — Allô
-> — Ça va ?
-> — Mouais.
-> — As-tu égaré ton téléphone ?
-> — Euh… oui.
-> — Une dame m'a appelé ce matin pour me dire qu'elle l'a trouvé dans un Yango.
-> — Ok, Papa. Donne-moi son numéro, je vais l'appeler.
+> – Allô
+> – Allô
+> – Ça va ?
+> – Mouais.
+> – As-tu égaré ton téléphone ?
+> – Euh… oui.
+> – Une dame m'a appelé ce matin pour me dire qu'elle l'a trouvé dans un Yango.
+> – Ok, Papa. Donne-moi son numéro, je vais l'appeler.
 
 Il faut dire que, sur tous mes téléphones, le message de l'écran de verrouillage est : « Prière de me contacter au… » (le numéro de la Casa Houédanou). Mon père est donc informé, et il m'appelle.
 

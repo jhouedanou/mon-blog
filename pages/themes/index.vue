@@ -83,9 +83,9 @@ useSeo({
 .themes-index__eyebrow,
 .theme-index-card__label {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent);
@@ -98,8 +98,8 @@ useSeo({
 .themes-index__title {
   margin: 0 0 1.15rem;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7vw, 5.4rem);
-  font-weight: 600;
+  font-size: var(--fs-4);
+  font-weight: 700;
   line-height: 0.98;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -108,7 +108,7 @@ useSeo({
 .themes-index__lede {
   max-width: 62ch;
   margin: 0;
-  font-size: 1.12rem;
+  font-size: var(--fs-2);
   line-height: 1.65;
   color: var(--text-secondary);
 }
@@ -130,18 +130,15 @@ useSeo({
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
-  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 
   &:hover {
-    transform: translateY(-4px);
     border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
   }
 
   &--featured {
     grid-row: span 2;
     min-height: 532px;
-    background: linear-gradient(150deg, var(--bg-card), var(--accent-soft));
+    background: var(--bg-card);
   }
 }
 
@@ -149,8 +146,8 @@ useSeo({
   position: absolute;
   top: 1rem;
   right: 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
   color: var(--text-muted);
 }
 
@@ -162,8 +159,8 @@ useSeo({
   max-width: 16ch;
   margin: 2rem 0 0.75rem;
   font-family: var(--font-display);
-  font-size: clamp(1.6rem, 3vw, 2.45rem);
-  font-weight: 600;
+  font-size: var(--fs-3);
+  font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.035em;
   color: var(--text-primary);
@@ -180,8 +177,8 @@ useSeo({
   display: inline-flex;
   gap: 0.5rem;
   margin-top: auto;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--accent);
@@ -197,8 +194,8 @@ useSeo({
 }
 
 .themes-index__back {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-secondary);
