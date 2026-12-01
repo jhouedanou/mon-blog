@@ -67,7 +67,7 @@ const showVideo = ref(false);
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.8);
+    background: color-mix(in srgb, var(--c-bg) 80%, transparent);
     display: flex;
     align-items: center;
     justify-content: center;

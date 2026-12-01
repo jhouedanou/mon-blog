@@ -1,6 +1,5 @@
 <template>
   <NuxtLayout>
-    <NuxtLoadingIndicator color="var(--accent)" :height="2" />
 
     <a href="#main-content" class="skip-link">{{ $t('skipToContent') }}</a>
 
@@ -33,7 +32,7 @@ const immersive = computed(() => Boolean(route.meta.immersive))
 import { safeJsonLd } from '~/composables/useSeo.js'
 import { LANGUAGE_REDIRECT_SCRIPT } from '~/utils/i18n.js'
 
-const HOME_TITLE = 'Le Blog de Jean-Luc Houédanou — Tech, culture numérique et réflexions depuis Abidjan'
+const HOME_TITLE = 'Le Blog de Jean-Luc Houédanou : tech, culture numérique et réflexions depuis Abidjan'
 
 // Graphe d'entité servi sur toutes les pages : c'est lui qui permet aux
 // références `{ '@id': '…#person' }` des articles et de /a-propos de se
@@ -130,7 +129,7 @@ useHead(() => ({
   // Pas de doublon quand le titre contient déjà le nom (À propos, CV).
   titleTemplate: (title) => {
     if (!title) return HOME_TITLE
-    return title.includes(AUTHOR_NAME) ? title : `${title} — ${AUTHOR_NAME}`
+    return title.includes(AUTHOR_NAME) ? title : `${title} | ${AUTHOR_NAME}`
   },
   script: [
     {
@@ -169,7 +168,7 @@ useHead(() => ({
     {
       rel: 'alternate',
       type: 'application/rss+xml',
-      title: `${SITE_NAME} — Flux RSS`,
+      title: `${SITE_NAME}, flux RSS`,
       href: `${SITE_URL}/feed.xml`,
     },
   ],
@@ -179,7 +178,6 @@ useHead(() => ({
 <style lang="scss">
 html {
   background: var(--bg-primary);
-  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 main {
@@ -200,9 +198,8 @@ main {
   padding: 0.75rem 1.5rem;
   border-radius: 0 0 var(--radius) var(--radius);
   font-family: var(--font-sans);
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
-  transition: top 0.2s ease;
 
   &:focus {
     top: 0;

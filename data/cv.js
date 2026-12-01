@@ -1,4 +1,4 @@
-// Bilingual CV data — sourced from public/cv_HOUEDANOU.md (FR) and public/cv_HOUEDANOUen.md (EN).
+// Bilingual CV data, sourced from public/cv_HOUEDANOU.md (FR) and public/cv_HOUEDANOUen.md (EN).
 // Update one place to update both locales.
 
 const identity = {
@@ -76,7 +76,7 @@ const skills = [
 
 const experience = [
   {
-    period: { fr: 'Juin 2019 — aujourd\'hui', en: 'June 2019 — present' },
+    period: { fr: 'Juin 2019 – aujourd\'hui', en: 'June 2019 – present' },
     role: { fr: 'Directeur solutions digitales', en: 'Digital Solutions Director' },
     company: 'Big Five Solutions',
     location: 'Abidjan, Côte d\'Ivoire',
@@ -87,20 +87,20 @@ const experience = [
     achievements: {
       fr: [
         'Développement et lancement de 17+ projets web majeurs (Vodacom, CASTEL Afrique, CIPREL), +40% de trafic en moyenne',
-        'Supervision et mentoring d\'une équipe de 2 développeurs/designers — satisfaction client 95 %, livraison à 100 % dans les délais',
-        'Gestion et sécurisation de 8 serveurs Linux (CentOS, Ubuntu) — -90 % de downtime',
-        'Stack moderne (VueJS, Supabase, Filament) — +60 % de performance applicative',
+        'Supervision et mentoring d\'une équipe de 2 développeurs/designers : satisfaction client 95 %, livraison à 100 % dans les délais',
+        'Gestion et sécurisation de 8 serveurs Linux (CentOS, Ubuntu) : -90 % de downtime',
+        'Stack moderne (VueJS, Supabase, Filament) : +60 % de performance applicative',
       ],
       en: [
         'Launched 17+ major web projects (Vodacom, CASTEL Africa, CIPREL), averaging +40% client traffic',
-        'Mentored a team of 2 developers/designers — 95% client satisfaction, 100% on-time delivery',
-        'Secured & maintained 8 Linux servers (CentOS, Ubuntu) — -90% downtime',
-        'Modern stack (VueJS, Supabase, Filament) — +60% application performance',
+        'Mentored a team of 2 developers/designers: 95% client satisfaction, 100% on-time delivery',
+        'Secured & maintained 8 Linux servers (CentOS, Ubuntu): -90% downtime',
+        'Modern stack (VueJS, Supabase, Filament): +60% application performance',
       ],
     },
   },
   {
-    period: { fr: 'Juin 2017 — Juin 2019 (2 ans)', en: 'June 2017 — June 2019 (2 yrs)' },
+    period: { fr: 'Juin 2017 – Juin 2019 (2 ans)', en: 'June 2017 – June 2019 (2 yrs)' },
     role: { fr: 'Head of Design', en: 'Head of Design' },
     company: 'WeDev Group',
     location: 'Abidjan, Côte d\'Ivoire',
@@ -122,7 +122,7 @@ const experience = [
     },
   },
   {
-    period: { fr: 'Février — Juin 2017 (5 mois)', en: 'February — June 2017 (5 months)' },
+    period: { fr: 'Février – Juin 2017 (5 mois)', en: 'February – June 2017 (5 months)' },
     role: { fr: 'Responsable communication digitale', en: 'Digital Communications Manager' },
     company: 'Adonai Agri Batis',
     location: 'Abidjan, Côte d\'Ivoire',
@@ -132,19 +132,19 @@ const experience = [
     },
     achievements: {
       fr: [
-        'Refonte du site corporate — +20 % de conversion, -30 % de bounce',
+        'Refonte du site corporate : +20 % de conversion, -30 % de bounce',
         '+150 % d\'engagement social en 4 mois',
-        'Framework de communication digitale — +45 % d\'efficacité des campagnes',
+        'Framework de communication digitale : +45 % d\'efficacité des campagnes',
       ],
       en: [
-        'Full corporate website redesign — +20% conversion, -30% bounce rate',
+        'Full corporate website redesign: +20% conversion, -30% bounce rate',
         '+150% social engagement in 4 months',
-        'Digital communication framework — +45% campaign efficiency',
+        'Digital communication framework: +45% campaign efficiency',
       ],
     },
   },
   {
-    period: { fr: 'Juillet 2016 — Janvier 2017 (7 mois)', en: 'July 2016 — January 2017 (7 months)' },
+    period: { fr: 'Juillet 2016 – Janvier 2017 (7 mois)', en: 'July 2016 – January 2017 (7 months)' },
     role: { fr: 'Chargé de projet web et communication digitale', en: 'Web Project & Digital Communications Lead' },
     company: 'CIFIDE',
     location: 'Abidjan, Côte d\'Ivoire',
@@ -154,19 +154,19 @@ const experience = [
     },
     achievements: {
       fr: [
-        'Stratégie de contenu — +35 % de trafic organique en 6 mois',
-        'Gestion simultanée de 8 projets — 100 % livrés dans les délais',
-        'Portefeuille de 12 clients — 85 % de rétention',
+        'Stratégie de contenu : +35 % de trafic organique en 6 mois',
+        'Gestion simultanée de 8 projets : 100 % livrés dans les délais',
+        'Portefeuille de 12 clients : 85 % de rétention',
       ],
       en: [
-        'Content strategy — +35% organic traffic in 6 months',
-        'Managed 8 simultaneous projects — 100% on-time delivery',
-        '12-client portfolio — 85% retention',
+        'Content strategy: +35% organic traffic in 6 months',
+        'Managed 8 simultaneous projects: 100% on-time delivery',
+        '12-client portfolio: 85% retention',
       ],
     },
   },
   {
-    period: { fr: 'Août 2013 — Mars 2016 (3 ans 2 mois)', en: 'August 2013 — March 2016 (3 yrs 2 mo)' },
+    period: { fr: 'Août 2013 – Mars 2016 (3 ans 2 mois)', en: 'August 2013 – March 2016 (3 yrs 2 mo)' },
     role: { fr: 'Webmaster', en: 'Webmaster' },
     company: 'CERAP (ex-Inades)',
     location: 'Abidjan, Côte d\'Ivoire',
@@ -176,13 +176,13 @@ const experience = [
     },
     achievements: {
       fr: [
-        'Migration vers un CMS moderne — -75 % de délai de mise en ligne',
-        'Sécurité renforcée — 100 % d\'incidents éliminés',
+        'Migration vers un CMS moderne : -75 % de délai de mise en ligne',
+        'Sécurité renforcée : 100 % d\'incidents éliminés',
         '99 % de temps de disponibilité',
       ],
       en: [
-        'Migration to a modern CMS — -75% time-to-publish',
-        'Hardened security — 100% incident reduction',
+        'Migration to a modern CMS: -75% time-to-publish',
+        'Hardened security: 100% incident reduction',
         '99% uptime',
       ],
     },
@@ -193,7 +193,7 @@ const previousRoles = [
   {
     role: { fr: 'Responsable du site web', en: 'Website Manager' },
     company: 'Electoral Reform International Services',
-    period: { fr: 'Jan—Juin 2013', en: 'Jan—June 2013' },
+    period: { fr: 'Jan–Juin 2013', en: 'Jan–June 2013' },
   },
   {
     role: { fr: 'Consultant formateur TIC', en: 'ICT Trainer Consultant' },
@@ -203,18 +203,18 @@ const previousRoles = [
   {
     role: { fr: 'Web designer & infographiste', en: 'Web & Graphic Designer' },
     company: 'Chrisalys Group',
-    period: { fr: 'Mai—Déc 2012', en: 'May—Dec 2012' },
+    period: { fr: 'Mai–Déc 2012', en: 'May–Dec 2012' },
   },
   {
     role: { fr: 'Responsable associé e-commerce', en: 'Associate Manager E-commerce' },
     company: 'Groupe Kamit Communications Inc, Montréal',
-    period: { fr: 'Sept 2009 — Avr 2011', en: 'Sep 2009 — Apr 2011' },
+    period: { fr: 'Sept 2009 – Avr 2011', en: 'Sep 2009 – Apr 2011' },
   },
 ]
 
 const education = [
   {
-    period: '2008 — 2009',
+    period: '2008 : 2009',
     degree: {
       fr: 'Certificat en gestion de l\'information et des systèmes',
       en: 'Certificate in Information and Systems Management',
@@ -222,12 +222,12 @@ const education = [
     school: { fr: 'Université de Sherbrooke, Canada', en: 'University of Sherbrooke, Canada' },
   },
   {
-    period: '2007 — 2008',
+    period: '2007 : 2008',
     degree: { fr: 'Master en gestion du commerce électronique', en: 'Master\'s in E-Commerce Management' },
     school: { fr: 'Université de Sherbrooke, Canada', en: 'University of Sherbrooke, Canada' },
   },
   {
-    period: '2002 — 2006',
+    period: '2002 : 2006',
     degree: { fr: 'Baccalauréat en administration des affaires', en: 'Bachelor\'s in Business Administration' },
     school: {
       fr: 'Université Canadienne des Arts, Sciences et Management, Côte d\'Ivoire',
@@ -235,7 +235,7 @@ const education = [
     },
   },
   {
-    period: '1995 — 2002',
+    period: '1995 : 2002',
     degree: { fr: 'Baccalauréat en économie et sciences', en: 'Bachelor\'s in Economics and Science' },
     school: { fr: 'Collège Jean Mermoz, Côte d\'Ivoire', en: 'Jean Mermoz College, Côte d\'Ivoire' },
   },
@@ -255,12 +255,12 @@ const projects = [
 
 const profile = {
   fr: [
-    'Développeur web expérimenté — plus de 12 ans en développement full-stack, design UI/UX et gestion de projets digitaux.',
+    'Développeur web expérimenté : plus de 12 ans en développement full-stack, design UI/UX et gestion de projets digitaux.',
     'Spécialiste front-end (VueJS, Angular). Expertise technique + vision stratégique pour des solutions web performantes et mesurables.',
     'Passionné d\'innovation et de leadership d\'équipe. Je transforme des défis complexes en opportunités de croissance.',
   ],
   en: [
-    'Experienced web developer — 12+ years in full-stack development, UI/UX design and digital project management.',
+    'Experienced web developer: 12+ years in full-stack development, UI/UX design and digital project management.',
     'Front-end specialist (VueJS, Angular). Technical expertise plus strategic vision to ship high-performance, measurable web solutions.',
     'Passionate about innovation and team leadership. I turn complex challenges into growth opportunities.',
   ],
@@ -281,7 +281,7 @@ const levelLabels = {
 const labels = {
   fr: {
     title: 'Curriculum vitæ',
-    subtitle: 'Jean-Luc Houédanou — développeur web & directeur solutions digitales',
+    subtitle: 'Jean-Luc Houédanou, développeur web & directeur solutions digitales',
     profile: 'Profil',
     experience: 'Expérience professionnelle',
     previousRoles: 'Expériences antérieures',
@@ -302,7 +302,7 @@ const labels = {
   },
   en: {
     title: 'Résumé',
-    subtitle: 'Jean-Luc Houédanou — web developer & digital solutions director',
+    subtitle: 'Jean-Luc Houédanou, web developer & digital solutions director',
     profile: 'Profile',
     experience: 'Professional experience',
     previousRoles: 'Previous experience',
