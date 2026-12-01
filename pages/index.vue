@@ -23,8 +23,8 @@ const homeDescription = isEnglish
 useSeo({
   // Titre complet : la home ne prend pas le suffixe du titleTemplate global.
   title: isEnglish
-    ? 'Jean-Luc Houédanou\'s Blog: tech, digital culture and thoughts from Abidjan'
-    : 'Le Blog de Jean-Luc Houédanou : tech, culture numérique et réflexions depuis Abidjan',
+    ? 'Jean-Luc Houédanou\'s Blog — Tech, digital culture and thoughts from Abidjan'
+    : 'Le Blog de Jean-Luc Houédanou — Tech, culture numérique et réflexions depuis Abidjan',
   titleTemplate: null,
   description: homeDescription,
   canonical: homeUrl,

@@ -43,6 +43,7 @@
                 <p class="card-meta">
                     <span v-if="isNew(featured)" class="card-meta__new">{{ $t('newBadge') }}</span>
                     <time :datetime="featured.createdAt">{{ formatDate(featured.createdAt) }}</time>
+                    <span v-if="featured.readingTime" aria-hidden="true">·</span>
                     <span v-if="featured.readingTime">{{ featured.readingTime }} {{ $t('readingTime') }}</span>
                 </p>
                 <h2 class="featured__title">{{ frenchSpacing(featured.title, locale) }}</h2>
@@ -82,6 +83,7 @@
                             <p class="card-meta">
                                 <span v-if="isNew(article)" class="card-meta__new">{{ $t('newBadge') }}</span>
                                 <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
+                                <span v-if="article.readingTime" aria-hidden="true">·</span>
                                 <span v-if="article.readingTime">{{ article.readingTime }} {{ $t('readingTime') }}</span>
                             </p>
                             <h3 class="card__title">{{ frenchSpacing(article.title, locale) }}</h3>
@@ -256,8 +258,8 @@ function formatDate(createdAt) {
 
 .home-intro__title {
     margin: 0 0 0.35rem;
-    font-size: var(--fs-3);
-    font-weight: 700;
+    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+    font-weight: 600;
     line-height: 1.15;
     letter-spacing: -0.03em;
 }
@@ -265,7 +267,7 @@ function formatDate(createdAt) {
 .home-intro__lede {
     max-width: 60ch;
     margin: 0;
-    font-size: var(--fs-2);
+    font-size: 1rem;
     line-height: 1.55;
     color: var(--text-muted);
 }
@@ -280,8 +282,8 @@ function formatDate(createdAt) {
 
 .home-intro__themes-title {
     margin-right: 0.35rem;
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-size: 0.9rem;
+    font-weight: 600;
     color: var(--text-primary);
 }
 
@@ -292,19 +294,23 @@ function formatDate(createdAt) {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.35rem 1.1rem;
+    gap: 0.45rem;
     margin: 0 0 0.75rem;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 400;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--accent-2-text);
 }
 
 .card-meta__new {
+    padding: 0.15rem 0.45rem;
+    border: 1px solid var(--accent-line);
+    border-radius: var(--radius);
+    background: var(--accent-soft);
     color: var(--accent);
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .card-link {
@@ -312,14 +318,15 @@ function formatDate(createdAt) {
     align-items: center;
     gap: 0.35rem;
     margin-top: auto;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
     letter-spacing: 0.04em;
     color: var(--accent);
 
     .material-icons {
         font-size: 1rem;
+        transition: transform 0.25s var(--ease-out);
     }
 }
 
@@ -339,13 +346,15 @@ function formatDate(createdAt) {
     margin-top: 1.5rem;
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
-    background: var(--bg-card);
+    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
     overflow: hidden;
     text-decoration: none;
     color: inherit;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 
     &:hover {
         border-color: var(--accent-2-line);
+        box-shadow: var(--card-shadow-hover);
 
         .featured__media img { transform: scale(1.03); }
         .featured__title { color: var(--accent); }
@@ -367,6 +376,7 @@ function formatDate(createdAt) {
         width: 100%;
         height: 100%;
         object-fit: cover;
+        transition: transform 0.6s var(--ease-out);
     }
 }
 
@@ -378,15 +388,16 @@ function formatDate(createdAt) {
 
 .featured__title {
     margin: 0 0 1rem;
-    font-size: var(--fs-3);
+    font-size: clamp(1.6rem, 2.6vw, 2.35rem);
     line-height: 1.08;
     letter-spacing: -0.04em;
+    transition: color 0.2s ease;
 }
 
 .featured__excerpt {
     margin: 0 0 1.75rem;
     color: var(--text-muted);
-    font-size: var(--fs-2);
+    font-size: 1.02rem;
     line-height: 1.6;
 }
 
@@ -407,16 +418,16 @@ function formatDate(createdAt) {
 
 .home-list__title {
     margin: 0;
-    font-size: var(--fs-3);
+    font-size: clamp(1.3rem, 1.8vw, 1.55rem);
     line-height: 1.15;
     letter-spacing: -0.03em;
 }
 
 .home-list__count {
     margin: 0;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
     letter-spacing: 0.08em;
     color: var(--text-muted);
     font-variant-numeric: tabular-nums;
@@ -442,13 +453,16 @@ function formatDate(createdAt) {
     width: 100%;
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
-    background: var(--bg-card);
+    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
     overflow: hidden;
     text-decoration: none;
     color: inherit;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
 
     &:hover {
         border-color: var(--accent-2-line);
+        box-shadow: var(--card-shadow-hover);
+        transform: translateY(-2px);
 
         .card__media img { transform: scale(1.04); }
         .card__title { color: var(--accent); }
@@ -468,6 +482,7 @@ function formatDate(createdAt) {
         width: 100%;
         height: 100%;
         object-fit: cover;
+        transition: transform 0.6s var(--ease-out);
     }
 }
 
@@ -480,15 +495,16 @@ function formatDate(createdAt) {
 
 .card__title {
     margin: 0 0 0.6rem;
-    font-size: var(--fs-2);
+    font-size: 1.22rem;
     line-height: 1.2;
     letter-spacing: -0.03em;
+    transition: color 0.2s ease;
 }
 
 .card__excerpt {
     margin: 0;
     color: var(--text-muted);
-    font-size: var(--fs-1);
+    font-size: 0.95rem;
     line-height: 1.55;
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -520,8 +536,8 @@ function formatDate(createdAt) {
 .home-end {
     margin: 2.5rem 0 0;
     text-align: center;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-muted);

@@ -173,6 +173,7 @@ async function toggleZoom(event) {
   color: var(--text-primary);
   cursor: pointer;
   opacity: 0.85;
+  transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .zoomable__btn:hover,
@@ -201,7 +202,7 @@ async function toggleZoom(event) {
 }
 
 .lightbox::backdrop {
-  background: color-mix(in srgb, var(--c-bg) 92%, transparent);
+  background: rgba(8, 12, 9, 0.92);
 }
 
 .lightbox__scroller {
@@ -243,17 +244,17 @@ async function toggleZoom(event) {
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 1px solid transparent;
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 50%;
-  background: color-mix(in srgb, var(--c-bg) 70%, transparent);
-  color: var(--c-ink);
+  background: rgba(18, 23, 20, 0.7);
+  color: #fff;
   cursor: pointer;
 }
 
 .lightbox__close:hover,
 .lightbox__close:focus-visible {
-  background: color-mix(in srgb, var(--c-bg) 95%, transparent);
-  border-color: var(--c-ink);
+  background: rgba(18, 23, 20, 0.95);
+  border-color: #fff;
 }
 </style>
 

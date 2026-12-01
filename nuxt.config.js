@@ -133,7 +133,7 @@ i18n: {
         // dans l'en-tête), JetBrains Mono (dates, temps de lecture, étiquettes).
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400&display=swap'
+          href: 'https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;600&display=swap'
         },
         // Icônes : sous-ensemble de Material Symbols, limité aux glyphes
         // affichés (liste triée par ordre alphabétique, exigé par Google).
