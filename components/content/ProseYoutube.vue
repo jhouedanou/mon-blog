@@ -76,12 +76,13 @@ onUnmounted(() => {
     transform: translate(-50%, -50%);
     width: 68px;
     height: 48px;
-    background-color: color-mix(in srgb, var(--c-bg) 70%, transparent);
+    background-color: rgba(0, 0, 0, 0.7);
     border-radius: var(--radius);
+    transition: background-color 0.2s ease;
 }
 
 .youtube-thumbnail:hover .play-button {
-    background-color: var(--c-accent);
+    background-color: rgba(255, 0, 0, 0.85);
 }
 
 .play-button::before {
@@ -111,7 +112,7 @@ onUnmounted(() => {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: color-mix(in srgb, var(--c-bg) 80%, transparent);
+    background: rgba(0, 0, 0, 0.8);
 }
 
 .modal-content {
@@ -134,13 +135,15 @@ iframe {
     right: 0;
     background: white;
     border: none;
-    font-size: var(--fs-3);
+    font-size: 24px;
     cursor: pointer;
     padding: 5px 10px;
     border-radius: 50%;
     line-height: 1;
+    transition: transform 0.2s ease;
 }
 
 .close-button:hover {
+    transform: scale(1.1);
 }
 </style>

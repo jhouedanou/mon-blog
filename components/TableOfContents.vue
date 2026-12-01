@@ -45,7 +45,7 @@ let observer = null
 function scrollToSection(id) {
     const el = document.getElementById(id)
     if (el) {
-        el.scrollIntoView({ behavior: 'auto', block: 'start' })
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
         isOpen.value = false
     }
 }
@@ -101,11 +101,14 @@ onUnmounted(() => {
     cursor: pointer;
     align-items: center;
     justify-content: center;
+    box-shadow: var(--card-shadow);
     z-index: 89;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 
     &:hover {
         border-color: var(--accent-2-line);
         color: var(--accent-2-text);
+        transform: translateY(-2px);
     }
 
     .material-icons {
@@ -118,7 +121,7 @@ onUnmounted(() => {
     max-height: calc(100dvh - 104px);
     overflow-y: auto;
     padding: 1.1rem 0 0.9rem;
-    background: var(--bg-card);
+    background: color-mix(in srgb, var(--bg-card) 82%, transparent);
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
     scrollbar-width: thin;
@@ -126,9 +129,9 @@ onUnmounted(() => {
 }
 
 .toc__heading {
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--accent-2-text);
@@ -147,28 +150,47 @@ onUnmounted(() => {
 
     &--depth-3 {
         .toc__link {
-            padding-left: 2rem;
-            font-size: var(--fs-1);
+            padding-left: 2.6rem;
+            font-size: 0.84rem;
         }
     }
 
-    /* Section lue : en cuivre et en gras, sans pastille. */
+    /* Pastille pleine, comme l'entrée active du menu latéral du CV. */
     &--active > .toc__link {
         color: var(--accent);
-        font-weight: 700;
+
+        &::before {
+            background: currentColor;
+            transform: scale(1.35);
+        }
     }
 }
 
+/* Chaque entrée porte une pastille : le repère du menu latéral du CV. */
 .toc__link {
+    position: relative;
     display: block;
-    padding: 0.45rem 1rem;
+    padding: 0.45rem 1rem 0.45rem 2rem;
     font-family: var(--font-sans);
-    font-size: var(--fs-1);
-    font-weight: 400;
+    font-size: 0.9rem;
+    font-weight: 500;
     color: var(--text-muted);
     text-decoration: none;
+    transition: color 0.2s ease;
     line-height: 1.45;
     text-wrap: pretty;
+
+    &::before {
+        content: '';
+        position: absolute;
+        left: 1rem;
+        top: calc(0.45rem + 0.5em);
+        width: 6px;
+        height: 6px;
+        border: 1px solid currentColor;
+        border-radius: 50%;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+    }
 
     &:hover {
         color: var(--text-primary);
@@ -196,6 +218,7 @@ onUnmounted(() => {
         background: var(--bg-card);
         border: 1px solid var(--border-strong);
         border-radius: var(--radius);
+        box-shadow: var(--card-shadow-hover);
         padding: 1rem 0;
         z-index: 88;
 

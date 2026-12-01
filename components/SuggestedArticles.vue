@@ -62,9 +62,9 @@ function formatDate(createdAt) {
 
 .suggested__label {
   display: block;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--accent-2-text);
@@ -73,8 +73,8 @@ function formatDate(createdAt) {
 
 .suggested__heading {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--fs-3);
+  font-weight: 600;
+  font-size: 1.85rem;
   letter-spacing: -0.04em;
   color: var(--text-primary);
   margin: 0 0 1.5rem 0;
@@ -94,12 +94,18 @@ function formatDate(createdAt) {
   border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
 
   &:hover {
+    transform: translateY(-3px);
     border-color: var(--accent);
+    box-shadow: var(--card-shadow-hover);
 
     .suggested__arrow {
       color: var(--accent);
+      transform: translateX(3px);
     }
 
     .suggested__title {
@@ -120,7 +126,7 @@ function formatDate(createdAt) {
   filter: saturate(0.9);
 
   &--no-image {
-    background: var(--bg-card);
+    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary), color-mix(in srgb, var(--accent) 28%, var(--bg-secondary)));
   }
 }
 
@@ -133,9 +139,9 @@ function formatDate(createdAt) {
 }
 
 .suggested__date {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--text-muted);
@@ -143,8 +149,8 @@ function formatDate(createdAt) {
 
 .suggested__title {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--fs-2);
+  font-weight: 600;
+  font-size: 1.05rem;
   line-height: 1.25;
   letter-spacing: -0.025em;
   color: var(--text-primary);
@@ -153,14 +159,16 @@ function formatDate(createdAt) {
   -webkit-box-orient: vertical;
   overflow: hidden;
   flex: 1;
+  transition: color 0.25s ease;
 }
 
 .suggested__arrow {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--text-secondary);
+  transition: color 0.25s ease, transform 0.25s ease;
   margin-top: 0.25rem;
 }
 

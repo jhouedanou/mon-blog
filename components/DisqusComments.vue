@@ -57,17 +57,18 @@ function loadDisqus() {
     display: inline-flex;
     align-items: center;
     gap: 0.6rem;
-    background: var(--bg-card);
-    border: 0;
+    background: transparent;
+    border: 1px solid var(--accent);
     border-radius: 2px;
     padding: 0.85rem 1.75rem;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 400;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.14em;
     color: var(--accent);
     cursor: pointer;
+    transition: all 0.25s ease;
 
     .material-icons {
         font-size: 1.1rem;
@@ -76,6 +77,7 @@ function loadDisqus() {
     &:hover {
         background: var(--accent-fill);
         color: var(--accent-contrast);
+        box-shadow: var(--card-shadow-hover);
     }
 }
 </style>

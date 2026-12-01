@@ -5,6 +5,9 @@
         <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" />
       </NuxtLink>
       <span class="reading-bar__title">{{ title }}</span>
+      <div class="reading-bar__share">
+        <div class="sharethis-inline-share-buttons" data-description="" data-title=""></div>
+      </div>
     </div>
     <div class="reading-bar__progress" :style="{ width: progress + '%' }"></div>
   </div>
@@ -17,7 +20,7 @@ const imgText = useImageText()
 import { useLocalePath } from '#i18n'
 
 const localePath = useLocalePath()
-import { ref, onMounted, onUnmounted } from "vue";
+import { ref, watch, onMounted, onUnmounted, nextTick } from "vue";
 
 const props = defineProps({
   title: {
@@ -28,6 +31,18 @@ const props = defineProps({
 
 const isVisible = ref(false);
 const progress = ref(0);
+let shareInitialized = false;
+
+watch(isVisible, (val) => {
+  if (val && !shareInitialized) {
+    nextTick(() => {
+      if (window.__sharethis__?.initialize) {
+        window.__sharethis__.initialize();
+      }
+      shareInitialized = true;
+    });
+  }
+});
 
 function onScroll() {
   isVisible.value = window.scrollY > 300;
@@ -55,8 +70,11 @@ onUnmounted(() => {
   right: 0;
   z-index: 1000;
   background: var(--bg-glass, var(--bg-card));
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
   border-bottom: 1px solid var(--border-color);
   transform: translateY(-100%);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 
   &--visible {
     transform: translateY(0);
@@ -88,8 +106,8 @@ onUnmounted(() => {
 
 .reading-bar__title {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--fs-1);
+  font-weight: 600;
+  font-size: 0.95rem;
   letter-spacing: -0.02em;
   color: var(--text-primary);
   white-space: nowrap;
@@ -99,9 +117,50 @@ onUnmounted(() => {
   flex: 1;
 }
 
+.reading-bar__share {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+
+  :deep(.sharethis-inline-share-buttons) {
+    display: flex !important;
+    align-items: center;
+    gap: 4px;
+  }
+
+  :deep(.st-btn) {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+    padding: 0 !important;
+
+    img, svg {
+      width: 16px !important;
+      height: 16px !important;
+    }
+  }
+
+  :deep(.st-label) {
+    display: none !important;
+  }
+
+  :deep(.st-total) {
+    display: none !important;
+  }
+
+  :deep(.st-count) {
+    display: none !important;
+  }
+}
+
 .reading-bar__progress {
   height: 2px;
   background: var(--accent);
+  transition: width 0.1s linear;
 }
 
 @media screen and (max-width: 768px) {
@@ -116,7 +175,7 @@ onUnmounted(() => {
   }
 
   .reading-bar__title {
-    font-size: var(--fs-1);
+    font-size: 0.8rem;
   }
 
   .reading-bar__share {

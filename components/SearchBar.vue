@@ -62,8 +62,9 @@ const query = computed({
     background: var(--bg-card);
     color: var(--text-primary);
     font-family: var(--font-sans);
-    font-size: var(--fs-2);
+    font-size: 0.98rem;
     letter-spacing: 0;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
     outline: none;
 
     &::placeholder {
@@ -71,12 +72,13 @@ const query = computed({
         font-family: var(--font-sans);
         text-transform: none;
         letter-spacing: 0;
-        font-size: var(--fs-1);
+        font-size: 0.95rem;
     }
 
     &:focus-visible,
     &:focus {
         border-color: var(--accent-2);
+        box-shadow: 0 0 0 3px var(--accent-2-soft);
     }
 }
 </style>

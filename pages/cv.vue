@@ -73,7 +73,7 @@
                   <div>
                     <h3 class="cv-experience__role">{{ job.role[lang] }}</h3>
                     <p class="cv-experience__company">
-                      <strong>{{ job.company }}</strong>, {{ job.location }}
+                      <strong>{{ job.company }}</strong> · {{ job.location }}
                     </p>
                   </div>
                 </div>
@@ -94,8 +94,8 @@
             <ul class="cv-previous" role="list">
               <li v-for="(p, i) in previousRoles" :key="i">
                 <strong>{{ p.role[lang] }}</strong>
-                <span>, {{ p.company }}</span>
-                <time class="cv-previous__period">, {{ p.period[lang] }}</time>
+                <span> · {{ p.company }}</span>
+                <time class="cv-previous__period"> · {{ p.period[lang] }}</time>
               </li>
             </ul>
           </section>
@@ -255,8 +255,8 @@ function print() {
 const cvUrl = canonicalUrl('/cv')
 const cvTitle = computed(() => (lang.value === 'fr' ? 'CV de Jean-Luc Houédanou' : 'Résumé of Jean-Luc Houédanou'))
 const cvDescription = computed(() => lang.value === 'fr'
-  ? 'Curriculum vitæ de Jean-Luc Houédanou, développeur web full-stack et directeur solutions digitales basé à Abidjan.'
-  : 'Résumé of Jean-Luc Houédanou, full-stack web developer and digital solutions director based in Abidjan.')
+  ? 'Curriculum vitæ de Jean-Luc Houédanou — développeur web full-stack et directeur solutions digitales basé à Abidjan.'
+  : 'Résumé of Jean-Luc Houédanou — full-stack web developer and digital solutions director based in Abidjan.')
 
 useSeo(() => ({
   title: cvTitle.value,
@@ -324,6 +324,7 @@ useHead(() => ({
   border: 1px solid var(--border-color);
   border-radius: 2px;
   background: var(--bg-glass);
+  backdrop-filter: blur(12px);
   flex-wrap: wrap;
 }
 
@@ -335,15 +336,16 @@ useHead(() => ({
 }
 
 .cv-toolbar__lang-btn {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
   letter-spacing: 0.14em;
   padding: 0.5rem 0.9rem;
   background: transparent;
   border: none;
   color: var(--text-secondary);
   cursor: pointer;
+  transition: all 0.2s ease;
 
   & + & {
     border-left: 1px solid var(--border-color);
@@ -356,6 +358,7 @@ useHead(() => ({
   &.is-active {
     background: var(--accent-fill);
     color: var(--accent-contrast);
+    box-shadow: inset 0 0 0 1px var(--accent-fill);
   }
 }
 
@@ -373,14 +376,15 @@ useHead(() => ({
   border: 1px solid var(--border-color);
   border-radius: 2px;
   color: var(--text-primary);
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   padding: 0.55rem 0.85rem;
   cursor: pointer;
   text-decoration: none;
+  transition: all 0.25s ease;
 
   .material-icons {
     font-size: 0.95rem;
@@ -390,6 +394,8 @@ useHead(() => ({
   &:hover {
     border-color: var(--accent);
     color: var(--accent);
+    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-1px);
   }
 }
 
@@ -414,7 +420,8 @@ useHead(() => ({
     height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    border: 0;
+    border: 2px solid var(--accent);
+    box-shadow: var(--card-shadow);
   }
 }
 
@@ -425,9 +432,9 @@ useHead(() => ({
 
 .cv-header__eyebrow {
   display: block;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   color: var(--accent-2-text);
@@ -436,8 +443,8 @@ useHead(() => ({
 
 .cv-header__name {
   font-family: var(--font-display);
-  font-size: var(--fs-4);
-  font-weight: 700;
+  font-size: clamp(2.25rem, 5vw, 3.6rem);
+  font-weight: 600;
   letter-spacing: -0.04em;
   line-height: 1.02;
   color: var(--text-primary);
@@ -446,7 +453,7 @@ useHead(() => ({
 
 .cv-header__subtitle {
   font-family: var(--font-sans);
-  font-size: var(--fs-2);
+  font-size: 1.05rem;
   color: var(--text-secondary);
   margin: 0 0 0.85rem;
   max-width: 600px;
@@ -456,8 +463,8 @@ useHead(() => ({
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--text-muted);
@@ -495,8 +502,8 @@ useHead(() => ({
 
 .cv-section__title {
   font-family: var(--font-display);
-  font-size: var(--fs-3);
-  font-weight: 700;
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 600;
   letter-spacing: -0.035em;
   color: var(--text-primary);
   margin: 0 0 1.5rem;
@@ -506,7 +513,7 @@ useHead(() => ({
    Profile
    ========================================== */
 .cv-profile p {
-  font-size: var(--fs-2);
+  font-size: 1.05rem;
   line-height: 1.7;
   color: var(--text-secondary);
   margin: 0 0 0.85rem;
@@ -530,9 +537,11 @@ useHead(() => ({
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: 2px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 
   &:hover {
     border-color: var(--accent);
+    box-shadow: var(--card-shadow-hover);
   }
 }
 
@@ -549,9 +558,9 @@ useHead(() => ({
 }
 
 .cv-experience__period {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
@@ -560,8 +569,8 @@ useHead(() => ({
 
 .cv-experience__role {
   font-family: var(--font-display);
-  font-size: var(--fs-2);
-  font-weight: 700;
+  font-size: 1.25rem;
+  font-weight: 600;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   margin: 0 0 0.2rem;
@@ -569,18 +578,18 @@ useHead(() => ({
 
 .cv-experience__company {
   font-family: var(--font-sans);
-  font-size: var(--fs-1);
+  font-size: 0.92rem;
   color: var(--text-secondary);
   margin: 0;
 
   strong {
     color: var(--text-primary);
-    font-weight: 700;
+    font-weight: 600;
   }
 }
 
 .cv-experience__summary {
-  font-size: var(--fs-2);
+  font-size: 1rem;
   line-height: 1.65;
   color: var(--text-secondary);
   margin: 0 0 1rem;
@@ -593,9 +602,9 @@ useHead(() => ({
 
 .cv-experience__label {
   display: block;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--accent-magenta);
@@ -611,7 +620,7 @@ useHead(() => ({
 .cv-experience__achievements li {
   position: relative;
   padding: 0.25rem 0 0.25rem 1.5rem;
-  font-size: var(--fs-1);
+  font-size: 0.95rem;
   line-height: 1.55;
   color: var(--text-secondary);
 
@@ -639,20 +648,20 @@ useHead(() => ({
 .cv-previous li {
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--border-color);
-  font-size: var(--fs-1);
+  font-size: 0.95rem;
   color: var(--text-secondary);
 
   &:last-child { border-bottom: none; }
 
   strong {
     color: var(--text-primary);
-    font-weight: 700;
+    font-weight: 600;
   }
 }
 
 .cv-previous__period {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
   color: var(--text-muted);
   letter-spacing: 0.06em;
 }
@@ -682,9 +691,9 @@ useHead(() => ({
 }
 
 .cv-education__period {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
@@ -693,15 +702,15 @@ useHead(() => ({
 
 .cv-education__degree {
   font-family: var(--font-display);
-  font-size: var(--fs-2);
-  font-weight: 700;
+  font-size: 1.15rem;
+  font-weight: 600;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   margin: 0 0 0.2rem;
 }
 
 .cv-education__school {
-  font-size: var(--fs-1);
+  font-size: 0.92rem;
   color: var(--text-secondary);
   margin: 0;
 }
@@ -727,9 +736,9 @@ useHead(() => ({
 }
 
 .cv-skills__cat {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--accent);
@@ -755,17 +764,17 @@ useHead(() => ({
 
 .cv-skill__name {
   font-family: var(--font-sans);
-  font-size: var(--fs-1);
+  font-size: 0.92rem;
   color: var(--text-primary);
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .cv-skill__meta {
   display: inline-flex;
   align-items: baseline;
   gap: 0.6rem;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
   letter-spacing: 0.08em;
   white-space: nowrap;
 }
@@ -774,15 +783,17 @@ useHead(() => ({
   color: var(--text-muted);
 }
 
-/* Niveau : texte seul, sans cadre. */
 .cv-skill__level {
+  padding: 0.1rem 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 2px;
   text-transform: uppercase;
 }
 
 .cv-skill--expert .cv-skill__level { color: var(--accent); }
-.cv-skill--advanced .cv-skill__level,
-.cv-skill--intermediate-plus .cv-skill__level,
-.cv-skill--intermediate .cv-skill__level { color: var(--text-muted); }
+.cv-skill--advanced .cv-skill__level { color: var(--accent-magenta); }
+.cv-skill--intermediate-plus .cv-skill__level { color: var(--accent-violet); }
+.cv-skill--intermediate .cv-skill__level { color: var(--accent-amber); }
 
 /* ==========================================
    Projects
@@ -805,9 +816,12 @@ useHead(() => ({
   border: 1px solid var(--border-color);
   border-radius: 2px;
   padding: 1.1rem 1.25rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 
   &:hover {
     border-color: var(--accent);
+    box-shadow: var(--card-shadow-hover);
+    transform: translateY(-2px);
   }
 }
 
@@ -822,8 +836,8 @@ useHead(() => ({
 
 .cv-project__name {
   font-family: var(--font-display);
-  font-size: var(--fs-2);
-  font-weight: 700;
+  font-size: 1.1rem;
+  font-weight: 600;
   letter-spacing: -0.025em;
   margin: 0;
 
@@ -833,6 +847,7 @@ useHead(() => ({
     display: inline-flex;
     align-items: center;
     gap: 0.25rem;
+    transition: color 0.25s ease;
 
     .material-icons {
       font-size: 0.85rem;
@@ -846,23 +861,23 @@ useHead(() => ({
 }
 
 .cv-project__role {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--accent-magenta);
 }
 
 .cv-project__desc {
-  font-size: var(--fs-1);
+  font-size: 0.9rem;
   line-height: 1.5;
   color: var(--text-secondary);
   margin: 0 0 0.5rem;
 }
 
 .cv-project__stack {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   letter-spacing: 0.04em;
   color: var(--text-muted);
   margin: 0;
@@ -888,9 +903,9 @@ useHead(() => ({
 }
 
 .cv-side__title {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   color: var(--accent);
@@ -908,7 +923,7 @@ useHead(() => ({
     gap: 0.6rem;
     padding: 0.45rem 0;
     border-bottom: 1px dashed var(--border-color);
-    font-size: var(--fs-1);
+    font-size: 0.88rem;
     color: var(--text-secondary);
 
     &:last-child { border-bottom: none; }
@@ -922,6 +937,7 @@ useHead(() => ({
     a {
       color: var(--text-primary);
       text-decoration: none;
+      transition: color 0.2s ease;
       word-break: break-all;
 
       &:hover {
@@ -949,13 +965,13 @@ useHead(() => ({
 
 .cv-languages__name {
   font-family: var(--font-display);
-  font-size: var(--fs-2);
+  font-size: 1.05rem;
   color: var(--text-primary);
 }
 
 .cv-languages__level {
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
@@ -976,27 +992,31 @@ useHead(() => ({
   gap: 0.6rem;
   color: var(--text-primary);
   text-decoration: none;
-  font-family: var(--font-body);
-  font-size: var(--fs-1);
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;
+  transition: all 0.25s ease;
 
   &:hover {
     color: var(--accent);
     border-color: var(--accent);
     background: var(--accent-soft);
+    box-shadow: var(--card-shadow-hover);
 
     .cv-back__arrow {
+      transform: translateX(-4px);
     }
   }
 }
 
 .cv-back__arrow {
   display: inline-block;
+  transition: transform 0.25s ease;
 }
 
 /* ==========================================
@@ -1042,7 +1062,7 @@ useHead(() => ({
 
   .cv-wrapper {
     color: #000;
-    background: var(--c-ink);
+    background: #fff;
   }
 
   .cv-container { max-width: none; padding: 0; }
@@ -1056,6 +1076,7 @@ useHead(() => ({
   .cv-skills__group,
   .cv-project,
   .cv-side__section {
+    box-shadow: none !important;
     border-color: #000 !important;
   }
 

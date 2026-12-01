@@ -73,12 +73,13 @@ const items = computed(() =>
     min-width: 38px;
     padding: 0 0.5rem;
     border-radius: 2px;
-    font-family: var(--font-body);
-    font-size: var(--fs-1);
-    font-weight: 700;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
     letter-spacing: 0.08em;
     color: var(--text-muted);
     text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .language-switcher__link:hover {
