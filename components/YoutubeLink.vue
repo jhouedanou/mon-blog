@@ -46,7 +46,7 @@ const closeModal = () => {
     transform: translate(-50%, -50%);
     width: 68px;
     height: 48px;
-    background-color: rgba(0, 0, 0, 0.7);
+    background-color: color-mix(in srgb, var(--c-bg) 70%, transparent);
     border-radius: var(--radius);
 }
 

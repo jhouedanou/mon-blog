@@ -115,7 +115,6 @@ const figureStyle = computed(() =>
     border-radius: var(--radius);
     cursor: pointer;
     font-family: var(--font-sans);
-    transition: border-color 0.25s ease, background-color 0.25s ease;
 
     &:hover {
         border-color: var(--accent);
@@ -124,23 +123,19 @@ const figureStyle = computed(() =>
             background: var(--accent-fill);
             color: var(--accent-contrast);
             border-color: var(--accent-fill);
-            transform: scale(1.06);
         }
     }
 
     /* Avec une affiche, le texte passe en blanc sur voile sombre. */
     &--image {
         .embed__play {
-            border-color: rgba(255, 255, 255, 0.5);
-            background: rgba(255, 255, 255, 0.14);
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-            color: #fff;
+            border-color: var(--c-ink);
+            background: transparent;
+            color: var(--c-ink);
         }
 
         .embed__label {
-            color: #fff;
-            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+            color: var(--c-ink);
         }
     }
 
@@ -153,12 +148,7 @@ const figureStyle = computed(() =>
 .embed__veil {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.7) 0%,
-        rgba(0, 0, 0, 0.3) 55%,
-        rgba(0, 0, 0, 0.14) 100%
-    );
+    background: color-mix(in srgb, var(--c-bg) 55%, transparent);
 }
 
 .embed__play {
@@ -170,7 +160,6 @@ const figureStyle = computed(() =>
     border-radius: 50%;
     border: 1px solid var(--border-strong);
     color: var(--text-primary);
-    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
 
     .material-icons {
         font-size: 1.7rem;
@@ -178,8 +167,8 @@ const figureStyle = computed(() =>
 }
 
 .embed__label {
-    font-size: 0.98rem;
-    font-weight: 600;
+    font-size: var(--fs-2);
+    font-weight: 700;
     color: var(--text-primary);
 }
 </style>

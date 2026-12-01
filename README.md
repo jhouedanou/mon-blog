@@ -33,7 +33,10 @@ Ce projet est un blog personnel construit avec Nuxt 3, utilisant le système de 
 
 Le blog reprend l'identité du CV en ligne,
 [jhouedanou.github.io/Curriculum-vitae](https://jhouedanou.github.io/Curriculum-vitae/) :
-bleu nuit, cuivre et lavande, Figtree, labels en monospace, angles de 4 px.
+bleu nuit et cuivre, Figtree, angles de 4 px. Depuis décembre 2026, il suit des
+règles « anti-slop » : 2 couleurs et 3 nuances, Figtree en 400 et 700, 4 tailles de
+texte, ni pastilles, ni bordures décoratives, ni séparateurs, ni animations (sauf
+les modes Blogvision et VR), et du monospace seulement pour le code des billets.
 Le site est sombre par défaut ; le bouton de l'en-tête passe en clair pour la visite.
 
 - Règles et jetons : [`DESIGN.md`](DESIGN.md) (format du skill impeccable, comme

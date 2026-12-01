@@ -174,9 +174,8 @@ useSeo({
     position: absolute;
     inset: -8px;
     border-radius: 50%;
-    border: 1px solid var(--accent);
+    border: 0;
     opacity: 0.4;
-    animation: avatarPulse 3s ease-in-out infinite;
   }
 
   img {
@@ -184,29 +183,24 @@ useSeo({
     height: 130px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid var(--accent);
-    box-shadow: var(--card-shadow);
+    border: 0;
   }
 }
 
-@keyframes avatarPulse {
-  0%, 100% { transform: scale(1); opacity: 0.4; }
-  50%      { transform: scale(1.06); opacity: 0.15; }
-}
 
 .about-header__title {
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 5vw, 3.4rem);
-  font-weight: 600;
+  font-size: var(--fs-4);
+  font-weight: 700;
   letter-spacing: -0.04em;
   color: var(--text-primary);
   margin: 0 0 0.75rem 0;
 }
 
 .about-header__subtitle {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   color: var(--accent);
@@ -218,8 +212,8 @@ useSeo({
   align-items: center;
   gap: 0.35rem;
   color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   margin: 0;
@@ -235,8 +229,8 @@ useSeo({
 
   h2 {
     font-family: var(--font-display);
-    font-size: clamp(1.7rem, 3vw, 2.2rem);
-    font-weight: 600;
+    font-size: var(--fs-3);
+    font-weight: 700;
     letter-spacing: -0.035em;
     color: var(--text-primary);
     margin: 0 0 1.25rem 0;
@@ -244,7 +238,7 @@ useSeo({
 
   p {
     font-family: var(--font-body);
-    font-size: 1.05rem;
+    font-size: var(--fs-2);
     line-height: 1.78;
     color: var(--text-secondary);
     margin: 0 0 1.25rem 0;
@@ -263,12 +257,9 @@ useSeo({
   border: 1px solid var(--border-color);
   border-radius: 4px;
   padding: 1.5rem;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 
   &:hover {
-    transform: translateY(-3px);
     border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
 
     .material-icons {
       color: var(--accent);
@@ -279,13 +270,12 @@ useSeo({
     font-size: 1.85rem;
     color: var(--accent);
     margin-bottom: 0.85rem;
-    transition: color 0.3s ease;
   }
 
   h3 {
     font-family: var(--font-display);
-    font-size: 1.15rem;
-    font-weight: 600;
+    font-size: var(--fs-2);
+    font-weight: 700;
     letter-spacing: -0.025em;
     color: var(--text-primary);
     margin: 0 0 0.5rem 0;
@@ -293,7 +283,7 @@ useSeo({
 
   p {
     font-family: var(--font-body);
-    font-size: 0.9rem;
+    font-size: var(--fs-1);
     color: var(--text-muted);
     margin: 0;
     line-height: 1.55;
@@ -317,12 +307,11 @@ useSeo({
   background: var(--bg-card);
   color: var(--text-primary);
   text-decoration: none;
-  font-family: var(--font-mono);
-  font-weight: 500;
-  font-size: 0.78rem;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-1);
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  transition: all 0.25s ease;
 
   .material-icons {
     font-size: 1rem;
@@ -332,8 +321,6 @@ useSeo({
   &:hover {
     border-color: var(--accent);
     background: var(--accent-soft);
-    box-shadow: var(--card-shadow-hover);
-    transform: translateY(-2px);
   }
 }
 
@@ -349,32 +336,28 @@ useSeo({
   gap: 0.6rem;
   color: var(--text-primary);
   text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  font-weight: 500;
+  font-family: var(--font-body);
+  font-size: var(--fs-1);
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;
-  transition: all 0.25s ease;
 
   &:hover {
     color: var(--accent);
     border-color: var(--accent);
     background: var(--accent-soft);
-    box-shadow: var(--card-shadow-hover);
 
     .back-arrow {
-      transform: translateX(-4px);
     }
   }
 }
 
 .back-arrow {
   display: inline-block;
-  transition: transform 0.25s ease;
-  font-size: 1rem;
+  font-size: var(--fs-2);
 }
 
 @media screen and (max-width: 640px) {
