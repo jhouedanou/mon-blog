@@ -45,7 +45,12 @@ let observer = null
 function scrollToSection(id) {
     const el = document.getElementById(id)
     if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        // Avec Lenis, le glissé passe par lui. Il tient déjà compte de
+        // `scroll-padding-top` et de `scroll-margin-top`, qui s'additionnent :
+        // on rattrape l'un des deux pour s'arrêter juste sous l'en-tête.
+        const lenis = useNuxtApp().$lenis
+        if (lenis) lenis.scrollTo(el, { offset: 80 })
+        else el.scrollIntoView({ behavior: 'smooth', block: 'start' })
         isOpen.value = false
     }
 }

@@ -8,12 +8,13 @@
              vers ce blog : ici, le blog renvoie vers le portfolio. -->
         <aside v-if="!immersive" class="portfolio-band" :aria-label="$t('cv')">
             <div class="portfolio-band__inner">
-                <div class="portfolio-band__copy">
-                    <p class="portfolio-band__title">{{ $t('footerPanelTitle') }}</p>
-                    <p class="portfolio-band__text">{{ $t('footerPanelText') }}</p>
+                <div class="rail">
+                    <p v-reveal class="kicker"><b>03</b> / {{ $t('cv') }}</p>
+                    <ScrollWords class="portfolio-band__text" :text="`${$t('footerPanelTitle')} ${$t('footerPanelText')}`" />
                 </div>
-                <a :href="CV_URL" class="btn btn--primary" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
-                    {{ $t('footerPanelCta') }} <i class="material-icons" aria-hidden="true">north_east</i>
+                <a v-reveal :href="CV_URL" class="portfolio-band__cta" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
+                    <span class="title-giant">{{ $t('footerPanelCta') }}</span>
+                    <i class="material-icons" aria-hidden="true">north_east</i>
                 </a>
             </div>
         </aside>
@@ -58,6 +59,7 @@
 </template>
 
 <script setup>
+import ScrollWords from '~/components/ScrollWords.vue'
 import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
@@ -102,43 +104,53 @@ const SOCIAL_LINKS = [
    ========================================== */
 .portfolio-band {
     max-width: var(--wrap);
-    width: 100%;
-    margin: 5rem auto 0;
-    padding: 0 var(--gutter);
-}
-
-.portfolio-band__inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 2rem;
-    padding: clamp(1.75rem, 4vw, 3rem);
-    border: 1px solid var(--accent-line);
-    border-radius: var(--radius);
-    background: var(--accent-soft);
-}
-
-.portfolio-band__title {
-    margin: 0 0 0.5rem;
-    font-family: var(--font-display);
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: -0.04em;
-    color: var(--text-primary);
-    text-wrap: balance;
+    margin: 0 auto;
+    padding: clamp(3rem, 8vw, 7rem) var(--gutter) 0;
 }
 
 .portfolio-band__text {
+    max-width: 40ch;
     margin: 0;
-    max-width: 52ch;
-    color: var(--text-muted);
-    font-size: 1rem;
-    line-height: 1.6;
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 2.4vw, 2.1rem);
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
 }
 
-.portfolio-band .btn .material-icons {
-    font-size: 1.05rem;
+/* Le grand lien vers le CV, entre deux filets. */
+.portfolio-band__cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-top: clamp(2rem, 5vw, 4rem);
+    padding: clamp(1rem, 2.5vw, 2rem) 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: color 0.35s ease, border-color 0.35s ease, padding 0.6s var(--ease-out);
+
+    .title-giant {
+        color: inherit;
+    }
+
+    .material-icons {
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+        transition: transform 0.6s var(--ease-out);
+    }
+
+    &:hover {
+        padding-left: 1rem;
+        border-color: var(--accent);
+        color: var(--accent);
+
+        .material-icons {
+            transform: translate(8px, -8px);
+        }
+    }
 }
 
 /* ==========================================
@@ -263,16 +275,6 @@ const SOCIAL_LINKS = [
 }
 
 @media screen and (max-width: 640px) {
-    .portfolio-band {
-        margin-top: 3.5rem;
-    }
-
-    .portfolio-band__inner {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1.5rem;
-    }
-
     .footer-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 2rem 1.5rem;

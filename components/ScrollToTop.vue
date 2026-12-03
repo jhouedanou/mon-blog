@@ -21,7 +21,9 @@ function onScroll() {
 }
 
 function scrollToTop() {
-    window.scrollTo({ top: 0, behavior: 'smooth' })
+    const lenis = useNuxtApp().$lenis
+    if (lenis) lenis.scrollTo(0)
+    else window.scrollTo({ top: 0, behavior: 'smooth' })
 }
 
 onMounted(() => {

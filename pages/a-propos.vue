@@ -1,15 +1,17 @@
 <template>
   <div class="about-wrapper">
     <article class="about-container">
-      <header class="about-header">
-        <div class="about-header__avatar">
-          <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
+      <header class="about-header rail">
+        <div class="about-header__side">
+          <p class="kicker">Abidjan, Côte d'Ivoire</p>
+          <div class="about-header__avatar">
+            <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
+          </div>
         </div>
-        <h1 class="about-header__title">Jean-Luc Houédanou</h1>
-        <p class="about-header__subtitle">Développeur web full-stack & Administrateur systèmes</p>
-        <p class="about-header__location">
-          <i class="material-icons">location_on</i> Abidjan, Côte d'Ivoire
-        </p>
+        <div>
+          <p class="kicker"><b>Jean-Luc Houédanou</b></p>
+          <h1 class="title-huge about-header__title">Développeur web full-stack &amp; administrateur systèmes</h1>
+        </div>
       </header>
 
       <div class="about-content">
@@ -152,82 +154,55 @@ useSeo({
 }
 
 .about-container {
-  max-width: 820px;
+  max-width: var(--wrap);
   margin: 0 auto;
-  padding: 4rem 1.5rem;
+  padding: clamp(2.5rem, 7vw, 6rem) var(--gutter) clamp(3rem, 7vw, 6rem);
+}
+
+/* Le texte suit la colonne de droite du rail. */
+.about-content {
+  display: grid;
+  grid-template-columns: var(--rail);
+  column-gap: clamp(1.25rem, 3vw, 3rem);
+
+  > * {
+    grid-column: 2;
+    max-width: 46rem;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .about-content {
+    grid-template-columns: minmax(0, 1fr);
+
+    > * {
+      grid-column: 1;
+    }
+  }
 }
 
 .about-header {
-  text-align: center;
-  margin-bottom: 4rem;
-  padding-bottom: 3rem;
-  border-bottom: 1px solid var(--border-color);
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
 }
 
-.about-header__avatar {
-  margin-bottom: 2rem;
-  display: inline-block;
-  position: relative;
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: -8px;
-    border-radius: 50%;
-    border: 1px solid var(--accent);
-    opacity: 0.4;
-    animation: avatarPulse 3s ease-in-out infinite;
-  }
-
-  img {
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid var(--accent);
-    box-shadow: var(--card-shadow);
-  }
+.about-header__side {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: start;
 }
 
-@keyframes avatarPulse {
-  0%, 100% { transform: scale(1); opacity: 0.4; }
-  50%      { transform: scale(1.06); opacity: 0.15; }
+.about-header__avatar img {
+  display: block;
+  width: 130px;
+  height: 130px;
+  border-radius: var(--radius);
+  object-fit: cover;
 }
 
 .about-header__title {
-  font-family: var(--font-display);
-  font-size: clamp(2.25rem, 5vw, 3.4rem);
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  color: var(--text-primary);
-  margin: 0 0 0.75rem 0;
-}
-
-.about-header__subtitle {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
-  color: var(--accent);
-  margin: 0 0 1rem 0;
-}
-
-.about-header__location {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  margin: 0;
-
-  .material-icons {
-    font-size: 1rem;
-    color: var(--accent);
-  }
+  margin-top: 1rem;
 }
 
 .about-section {
@@ -236,7 +211,7 @@ useSeo({
   h2 {
     font-family: var(--font-display);
     font-size: clamp(1.7rem, 3vw, 2.2rem);
-    font-weight: 600;
+    font-weight: 400;
     letter-spacing: -0.035em;
     color: var(--text-primary);
     margin: 0 0 1.25rem 0;
@@ -285,7 +260,7 @@ useSeo({
   h3 {
     font-family: var(--font-display);
     font-size: 1.15rem;
-    font-weight: 600;
+    font-weight: 400;
     letter-spacing: -0.025em;
     color: var(--text-primary);
     margin: 0 0 0.5rem 0;
