@@ -444,7 +444,7 @@ useHead(() => ({
 .cv-header__name {
   font-family: var(--font-display);
   font-size: clamp(2.25rem, 5vw, 3.6rem);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.04em;
   line-height: 1.02;
   color: var(--text-primary);
@@ -503,7 +503,7 @@ useHead(() => ({
 .cv-section__title {
   font-family: var(--font-display);
   font-size: clamp(1.55rem, 2.4vw, 2rem);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.035em;
   color: var(--text-primary);
   margin: 0 0 1.5rem;
@@ -570,7 +570,7 @@ useHead(() => ({
 .cv-experience__role {
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   margin: 0 0 0.2rem;
@@ -703,7 +703,7 @@ useHead(() => ({
 .cv-education__degree {
   font-family: var(--font-display);
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   margin: 0 0 0.2rem;

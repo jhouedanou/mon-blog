@@ -13,6 +13,8 @@ export default {
   searchPlaceholder: "Rechercher un article...",
   searchLabel: "Rechercher un article",
   readingTime: "min de lecture",
+  latestPost: "Dernier billet",
+  journal: "Journal",
   newBadge: "Nouveau",
   showComments: "Afficher les commentaires",
   scrollToTop: "Retour en haut",
