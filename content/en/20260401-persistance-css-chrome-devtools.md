@@ -26,7 +26,7 @@ Action: Open the inspector (F12), go to the **Sources** tab, then locate the **O
 
 ### Step 2: enabling Overrides and approving the security prompt
 
-This is the step people forget most often. Chrome needs your explicit permission to write to your hard drive.
+Chrome needs your explicit permission to write to your hard drive.
 
 Action: Click the **+ Select folder for overrides** button. Choose the `devtools_overrides` folder created in step 1. A yellow bar appears at the top of Chrome: click **Allow**.
 

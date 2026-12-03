@@ -6,10 +6,10 @@
                 type="button"
                 class="embed__poster"
                 :class="{ 'embed__poster--image': poster }"
-                :style="posterStyle"
                 :aria-label="`Lire ${title || 'le média'}`"
                 @click="activate"
             >
+                <img v-if="poster" class="thumb-img" :src="poster" :alt="imgText(title)" :title="imgText(title)" loading="lazy" decoding="async" />
                 <span v-if="poster" class="embed__veil" aria-hidden="true"></span>
                 <span class="embed__play" aria-hidden="true">
                     <i class="material-icons">play_arrow</i>
@@ -32,6 +32,9 @@
 
 <script setup>
 import { computed } from 'vue'
+import { useImageText } from '~/composables/useImageText.js'
+
+const imgText = useImageText()
 
 const props = defineProps({
     src: { type: String, required: true },
@@ -71,9 +74,6 @@ const figureStyle = computed(() =>
         : {}
 )
 
-const posterStyle = computed(() =>
-    props.poster ? { backgroundImage: `url("${props.poster}")` } : {}
-)
 </script>
 
 <style lang="scss" scoped>
@@ -84,7 +84,7 @@ const posterStyle = computed(() =>
 .embed__frame {
     position: relative;
     width: 100%;
-    border-radius: 6px;
+    border-radius: var(--radius);
     overflow: hidden;
     background: var(--bg-secondary);
 }
@@ -100,6 +100,8 @@ const posterStyle = computed(() =>
 .embed__poster {
     position: absolute;
     inset: 0;
+    overflow: hidden;
+    isolation: isolate;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -110,7 +112,7 @@ const posterStyle = computed(() =>
     background-size: cover;
     background-position: center;
     border: 1px solid var(--border-color);
-    border-radius: 6px;
+    border-radius: var(--radius);
     cursor: pointer;
     font-family: var(--font-sans);
     transition: border-color 0.25s ease, background-color 0.25s ease;
@@ -119,9 +121,9 @@ const posterStyle = computed(() =>
         border-color: var(--accent);
 
         .embed__play {
-            background: var(--accent);
+            background: var(--accent-fill);
             color: var(--accent-contrast);
-            border-color: var(--accent);
+            border-color: var(--accent-fill);
             transform: scale(1.06);
         }
     }
@@ -142,7 +144,8 @@ const posterStyle = computed(() =>
         }
     }
 
-    > * {
+    /* L'affiche (.thumb-img) reste en absolu, sous le voile et le bouton. */
+    > *:not(.thumb-img) {
         position: relative;
     }
 }

@@ -9,7 +9,7 @@ tags: ["société", "afrique", "opinion"]
 summary: "Dans une agence bancaire, un agent de sécurité me propose de passer devant tout le monde contre de l'argent. Je refuse. Ceux qui ont payé sont servis en dernier : la corruption met tout le monde en retard."
 ---
 
-Voici une situation qui pourrait sembler banale, mais elle reflète une réalité bien ancrée en Afrique, souvent ignorée ou simplement acceptée : la petite corruption. 
+La petite corruption pourrait sembler banale, mais elle est bien ancrée en Afrique, souvent ignorée ou simplement acceptée. 
 
 Il y a des endroits où je déteste aller. 
 
@@ -17,7 +17,7 @@ Deux, en particulier :
 - 🏥 **Les hôpitaux**  
 - 🏦 **Les banques**  
 
-Pourquoi ? C'est simple : les files d'attente interminables et ces petites manigances où certains, grâce à des passe-droits, tentent de griller tout le monde. Un jeu auquel je n'ai jamais voulu participer.  
+À cause des files d'attente interminables et de ces petites manigances où certains, grâce à des passe-droits, tentent de griller tout le monde. Un jeu auquel je n'ai jamais voulu participer.  
 
 Mais parfois, on n'a pas le choix.  
 
@@ -27,7 +27,7 @@ En novembre dernier, me voilà contraint de me rendre au centre d'Ecobank à Agh
 
 Pas le choix, je prends mon mal en patience.  
 
-## Petite corruption : un « service » bien rodé  
+## Un « service » de petite corruption bien rodé  
 
 Après 30 minutes d'attente, je suis interpellé par **👮🏿‍♂️ « le chef du service sécurité »**, qui s'approche et me lance d'un ton complice :  
 
@@ -78,4 +78,4 @@ Au contraire, **elle vous met tous en retard.**
 PS : dans un autre genre, [la dame d'Abobo qui m'a rendu mon téléphone perdu](/fr/20260730-telephone-perdu-retrouve-abobo-findhub) n'a rien demandé en échange. Et pour envoyer de l'argent, plus besoin de passer au guichet : [PI-SPI relie la banque au mobile money](/fr/20261105-pi-spi-bceao-banque-mobile-money-explique), et [Djamo le faisait déjà avec Orange Money](/fr/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret).
 
 ---
-*[Jean-Luc Houédanou](https://houedanou.com) — lanceur d'alertes amateur*
+*[Jean-Luc Houédanou](https://houedanou.com), lanceur d'alertes amateur*
