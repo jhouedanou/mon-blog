@@ -395,10 +395,11 @@ onUnmounted(() => {
      sous la coupe à 3 lignes. */
   margin-bottom: 0.9rem;
   padding: 0.3rem 0.9rem 0;
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.03em;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
@@ -453,10 +454,11 @@ onUnmounted(() => {
   flex: 1 1 16rem;
   min-width: 0;
   margin: 0;
-  font-size: 1.15rem;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: -0.03em;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
 }
 
