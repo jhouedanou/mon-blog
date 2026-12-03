@@ -39,12 +39,12 @@
 
         <section class="journal" aria-labelledby="home-list-title">
             <div class="journal__head rail">
-                <p v-reveal class="kicker"><b>01</b> / {{ $t('journal') }}</p>
-                <div>
-                    <h2 id="home-list-title" v-reveal class="title-huge">
+                <p class="kicker"><b>01</b> / {{ $t('journal') }}</p>
+                <div class="journal__bar">
+                    <h2 id="home-list-title" class="journal__title">
                         {{ isSearching ? $t('searchResults') : $t('latestArticles') }}
                     </h2>
-                    <div v-reveal="1" class="journal__tools">
+                    <div class="journal__tools">
                         <SearchBar v-model="searchQuery" class="journal__search" />
                         <p class="kicker journal__count" aria-live="polite">
                             <template v-if="isSearching">{{ pad3(filteredArticles.length) }} / {{ pad3(total) }}</template>
@@ -149,7 +149,7 @@ const total = computed(() => (articles.value ? articles.value.length : 0))
 const rowsStart = computed(() => (isSearching.value ? filteredArticles.value.length : Math.max(total.value - 1, 0)))
 const pad3 = (n) => String(n).padStart(3, '0')
 // Un titre long ne tient pas en lettres géantes : il passe à la taille du dessous.
-const heroTitleClass = computed(() => ((featured.value?.title || '').length > 46 ? 'title-huge' : 'title-giant'))
+const heroTitleClass = computed(() => ((featured.value?.title || '').length > 30 ? 'title-huge' : 'title-giant'))
 
 const shownCount = computed(() => listed.value.length + (featured.value ? 1 : 0))
 
@@ -242,8 +242,8 @@ function formatDate(createdAt) {
    Ouverture : le dernier billet
    ========================================== */
 .hero {
-    min-height: calc(100svh - var(--header-h));
-    padding: clamp(2rem, 5vw, 4.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+    /* Ouverture courte : les billets suivants se voient dès le premier écran. */
+    padding: clamp(1.5rem, 3vw, 2.5rem) 0 0;
     align-items: stretch;
 }
 
@@ -267,9 +267,9 @@ function formatDate(createdAt) {
 
 .hero__media {
     display: block;
-    width: min(100%, 26rem);
+    width: min(100%, 24rem);
     margin-top: auto;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
     border-radius: var(--radius);
     background: var(--bg-card);
@@ -288,7 +288,7 @@ function formatDate(createdAt) {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    gap: 1.5rem;
+    gap: 1.1rem;
     color: inherit;
     text-decoration: none;
 }
@@ -368,11 +368,30 @@ function formatDate(createdAt) {
    01 / Journal
    ========================================== */
 .journal {
-    padding: clamp(3rem, 8vw, 7rem) 0 0;
+    padding: clamp(2rem, 4vw, 3.25rem) 0 0;
 }
 
 .journal__head {
-    padding-bottom: clamp(2rem, 4vw, 3.5rem);
+    align-items: center;
+    padding-bottom: 1.25rem;
+}
+
+/* Titre de liste discret : ce sont les billets qu'on veut voir. */
+.journal__title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--fs-row);
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+.journal__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
 }
 
 .journal__tools {
@@ -381,7 +400,8 @@ function formatDate(createdAt) {
     align-items: center;
     justify-content: space-between;
     gap: 1rem 2rem;
-    margin-top: 2rem;
+    flex: 1 1 22rem;
+    max-width: 34rem;
 }
 
 .journal__search {
