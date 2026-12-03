@@ -122,7 +122,6 @@ onMounted(() => {
   background: var(--bg-glass);
   backdrop-filter: blur(14px) saturate(130%);
   -webkit-backdrop-filter: blur(14px) saturate(130%);
-  border-bottom: 1px solid var(--border-color);
 }
 
 .site-header__inner {
@@ -230,7 +229,7 @@ onMounted(() => {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--border-color);
+  border: 1px solid transparent;
   background: transparent;
   color: var(--text-primary);
   border-radius: var(--radius);
@@ -250,9 +249,8 @@ onMounted(() => {
 
 /* Modes VR et Blogvision : contour lavande, comme le bouton « VR / 3D » du CV. */
 .site-header__mode {
-  padding: 0 0.8rem;
-  border-color: var(--accent-2-line);
-  color: var(--accent-2-text);
+  padding: 0 0.6rem;
+  color: var(--text-muted);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   letter-spacing: 0.06em;

@@ -1,37 +1,41 @@
 <template>
-  <div class="tags-index">
-    <div class="tags-index__container">
-      <header class="tags-index__header">
-        <span class="tags-index__eyebrow">{{ $t('exploreByTag') }}</span>
-        <h1 class="tags-index__title">{{ $t('tagsTitle') }}</h1>
-        <p class="tags-index__intro">{{ $t('tagsIntro') }}</p>
-        <p class="tags-index__lede" v-if="tagEntries.length">
-          {{ tagEntries.length }} {{ $t('tagsCountLabel') }}
+  <div class="page-wrap">
+    <header class="page-hero rail">
+      <div class="page-hero__side">
+        <p class="kicker">{{ $t('exploreByTag') }}</p>
+        <p v-if="tagEntries.length" class="kicker">
+          <b>{{ String(tagEntries.length).padStart(3, '0') }}</b> / {{ $t('tagsCountLabel') }}
         </p>
-      </header>
+      </div>
+      <div>
+        <h1 class="title-giant">{{ $t('tagsTitle') }}</h1>
+        <p class="page-hero__lede">{{ $t('tagsIntro') }}</p>
+      </div>
+    </header>
 
-      <ul v-if="tagEntries.length" class="tag-cloud" role="list">
-        <li v-for="entry in tagEntries" :key="entry.slug">
-          <NuxtLink
-            :to="localePath(`/tags/${entry.slug}`)"
-            class="tag-cloud__pill"
-            :style="{ '--tag-color': getTagColor(entry.tag) }"
-            :aria-label="`${entry.tag} — ${entry.count} ${entry.count > 1 ? $t('articles') : $t('article')}`"
-          >
-            <span class="tag-cloud__name">{{ entry.tag }}</span>
-            <span class="tag-cloud__count" aria-hidden="true">{{ entry.count }}</span>
-          </NuxtLink>
-        </li>
-      </ul>
-      <p v-else class="tags-index__empty">{{ $t('noTags') }}</p>
-
-      <footer class="tags-index__footer">
-        <NuxtLink :to="localePath('/')" class="tags-index__back">
-          <span class="tags-index__back-arrow">←</span>
-          <span>{{ $t('backToArticles') }}</span>
+    <!-- Les étiquettes en serif, de plus en plus petites : la taille dit le
+         nombre de billets. -->
+    <ul v-if="tagEntries.length" class="tag-cloud" role="list">
+      <li v-for="(entry, i) in tagEntries" :key="entry.slug" v-reveal="i % 8">
+        <NuxtLink
+          :to="localePath(`/tags/${entry.slug}`)"
+          class="tag-cloud__link"
+          :class="`tag-cloud__link--${sizeOf(entry.count)}`"
+          :aria-label="`${entry.tag}, ${entry.count} ${entry.count > 1 ? $t('articles') : $t('article')}`"
+        >
+          <span class="tag-cloud__name">{{ entry.tag }}</span>
+          <sup class="tag-cloud__count" aria-hidden="true">{{ entry.count }}</sup>
         </NuxtLink>
-      </footer>
-    </div>
+      </li>
+    </ul>
+    <p v-else class="page-empty">{{ $t('noTags') }}</p>
+
+    <footer class="page-foot rail">
+      <span></span>
+      <NuxtLink :to="localePath('/themes')" class="line-link">
+        {{ $t('themes') }} <i class="material-icons" aria-hidden="true">north_east</i>
+      </NuxtLink>
+    </footer>
   </div>
 </template>
 
@@ -89,153 +93,72 @@ useSeo(() => ({
       })
     : null,
 }))
+
+// La taille d'une étiquette suit son nombre de billets.
+function sizeOf(count) {
+  if (count >= 20) return 'xl'
+  if (count >= 8) return 'l'
+  if (count >= 3) return 'm'
+  return 's'
+}
 </script>
 
 <style lang="scss" scoped>
-.tags-index {
-  background: transparent;
-  font-family: var(--font-body);
-}
-
-.tags-index__container {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 4rem 1.5rem 5rem;
-}
-
-.tags-index__header {
-  padding-bottom: 2.5rem;
-  border-bottom: 1px solid var(--border-color);
-  margin-bottom: 3rem;
-}
-
-.tags-index__eyebrow {
-  display: block;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--accent-2-text);
-  margin-bottom: 1rem;
-}
-
-.tags-index__title {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  color: var(--text-primary);
-  margin: 0 0 1rem;
-}
-
-.tags-index__lede {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  margin: 0;
-}
-
-.tags-index__intro {
-  max-width: 62ch;
-  margin: 0 0 1.25rem;
-  font-size: 1.08rem;
-  line-height: 1.65;
-  color: var(--text-secondary);
-}
-
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
-  list-style: none;
+  align-items: baseline;
+  gap: 0.35rem clamp(1rem, 2.4vw, 2.25rem);
   margin: 0;
-  padding: 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem) 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
 }
 
-.tag-cloud__pill {
+.tag-cloud__link {
   display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
+  align-items: baseline;
+  gap: 0.3rem;
   min-height: 44px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius);
-  padding: 0.55rem 0.9rem;
-  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
   color: var(--text-primary);
-  font-family: var(--font-sans);
-  font-size: 0.9rem;
-  font-weight: 500;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
-
-  &:hover {
-    transform: translateY(-2px);
-    border-color: var(--accent-2-line);
-    color: var(--accent-2-text);
-    background: var(--accent-2-soft);
-  }
-}
-
-.tag-cloud__name {
+  text-decoration: none;
   text-transform: lowercase;
+  transition: color 0.3s ease, opacity 0.35s ease;
+
+  &--xl { font-size: var(--fs-giant); }
+  &--l { font-size: var(--fs-huge); }
+  &--m { font-size: clamp(1.75rem, 3.2vw, 3rem); }
+  &--s { font-size: clamp(1.35rem, 2vw, 1.85rem); color: var(--text-secondary); }
 }
 
 .tag-cloud__count {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   letter-spacing: 0.06em;
-  color: var(--text-muted);
-  background: var(--bg-elevated);
-  padding: 0.15rem 0.45rem;
-  border-radius: 2px;
+  color: var(--accent);
 }
 
-.tags-index__empty {
-  color: var(--text-muted);
-  text-align: center;
-  padding: 2rem 0;
-}
+@media (hover: hover) {
+  .tag-cloud:hover .tag-cloud__link:not(:hover) {
+    opacity: 0.38;
+  }
 
-.tags-index__footer {
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border-color);
-}
-
-.tags-index__back {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--text-primary);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  padding: 0.85rem 1.25rem;
-  border: 1px solid var(--border-color);
-  border-radius: 2px;
-  transition: all 0.25s ease;
-
-  &:hover {
+  .tag-cloud__link:hover {
     color: var(--accent);
-    border-color: var(--accent);
-    background: var(--accent-soft);
-    box-shadow: var(--card-shadow-hover);
-
-    .tags-index__back-arrow {
-      transform: translateX(-4px);
-    }
   }
 }
 
-.tags-index__back-arrow {
-  display: inline-block;
-  transition: transform 0.25s ease;
+.page-empty {
+  padding: 2rem 0;
+  color: var(--text-muted);
+}
+
+.page-foot {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
 }
 </style>

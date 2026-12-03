@@ -118,6 +118,31 @@ mènent au CV.
 Sources : `assets/custom.scss` (jetons), `components/SiteHeader.vue`,
 `layouts/default.vue`, `components/ArticleList.vue`, `pages/[...slug].vue`.
 
+## Esprit éditorial (décembre 2026)
+
+Référence donnée par l'auteur : [wbbr.co](https://wbbr.co/), « un truc qui pète ».
+On en reprend les principes, pas les polices ni les couleurs :
+
+- **Titres géants en serif fine** : Newsreader 300, `--fs-giant` (jusqu'à 7,25 rem)
+  et `--fs-huge`. Le titre géant de l'accueil est celui du dernier billet, jamais
+  le nom de l'auteur (règle « priorité au contenu »). Un titre de plus de 46 signes
+  passe à `--fs-huge`.
+- **Le rail** : deux colonnes (`.rail`, `--rail`), labels et vignettes à gauche,
+  contenu à droite. Sous 900 px, tout s'empile.
+- **Listes en lignes numérotées** (`components/ArticleRows.vue`) : numéro du billet
+  (son rang depuis le premier), vignette, titre en serif, accroche, date, durée,
+  entre deux filets (`--rule`). Plus de cartes sur l'accueil, les étiquettes et les
+  thématiques.
+- **Labels** : `.kicker`, en mono capitales, « 01 / Journal ». Le chiffre est en cuivre.
+- **Mouvement** :
+  - défilement lissé par Lenis (`plugins/lenis.client.js`), coupé sur Blogvision
+    et VR, et avec « réduire les animations » ;
+  - `v-reveal` (`plugins/reveal.js`) fait monter les éléments quand ils entrent à
+    l'écran ; seuls ceux encore sous l'écran au chargement sont concernés ;
+  - `ScrollWords` allume un paragraphe mot à mot pendant le défilement ;
+  - au survol d'une liste, la ligne visée reste nette et les autres s'effacent.
+- Bleu nuit, cuivre et lavande ne changent pas.
+
 ## Colors
 
 Trois couleurs, comme sur le CV : bleu nuit (fond), cuivre (action et
@@ -155,7 +180,8 @@ emphase), lavande (données et repères). Les photos gardent leurs couleurs.
 
 ## Typography
 
-- **Figtree** (400–700) pour tout : titres, texte, boutons.
+- **Newsreader** (300 à 500, serif) pour les titres.
+- **Figtree** (400–700) pour le texte et les boutons.
 - **Caprasimo** uniquement pour le nom « Jean-Luc Houédanou » dans l'en-tête et
   le pied de page, comme sur le CV.
 - **JetBrains Mono** pour les données : dates, temps de lecture, étiquettes,

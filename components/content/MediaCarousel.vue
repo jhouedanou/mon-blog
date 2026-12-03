@@ -233,7 +233,7 @@ const stageStyle = computed(() =>
 .carousel__title {
     font-family: var(--font-display);
     font-size: 1.28rem;
-    font-weight: 600;
+    font-weight: 400;
     letter-spacing: -0.015em;
     color: #fff;
 }
