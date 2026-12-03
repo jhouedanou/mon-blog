@@ -2,7 +2,7 @@
   <div class="reading-bar" :class="{ 'reading-bar--visible': isVisible }">
     <div class="reading-bar__content">
       <NuxtLink :to="localePath('/')" class="reading-bar__logo">
-        <img src="/images/1837389.webp" :alt="$t('home')" />
+        <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" />
       </NuxtLink>
       <span class="reading-bar__title">{{ title }}</span>
       <div class="reading-bar__share">
@@ -14,6 +14,9 @@
 </template>
 
 <script setup>
+import { useImageText } from '~/composables/useImageText.js'
+
+const imgText = useImageText()
 import { useLocalePath } from '#i18n'
 
 const localePath = useLocalePath()
@@ -103,9 +106,9 @@ onUnmounted(() => {
 
 .reading-bar__title {
   font-family: var(--font-display);
-  font-weight: 650;
+  font-weight: 600;
   font-size: 0.95rem;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
   white-space: nowrap;
   overflow: hidden;

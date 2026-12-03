@@ -29,6 +29,29 @@ Ce projet est un blog personnel construit avec Nuxt 3, utilisant le système de 
 - Intégration de Google Analytics
 - Boutons de partage social
 
+## Design
+
+Le blog reprend l'identité du CV en ligne,
+[jhouedanou.github.io/Curriculum-vitae](https://jhouedanou.github.io/Curriculum-vitae/) :
+bleu nuit, cuivre et lavande, Figtree, labels en monospace, angles de 4 px.
+Le site est sombre par défaut ; le bouton de l'en-tête passe en clair pour la visite.
+
+- Règles et jetons : [`DESIGN.md`](DESIGN.md) (format du skill impeccable, comme
+  sur le projet de refonte du Parc des Expositions).
+- Jetons CSS : `assets/custom.scss`. En-tête : `components/SiteHeader.vue`
+  (partagé avec la page 404). Pied de page : `layouts/default.vue`.
+- Icônes : sous-ensemble Material Symbols listé dans `nuxt.config.js`
+  (`icon_names`, ordre alphabétique). `yarn build` vérifie d'abord que chaque
+  icône utilisée y figure (`scripts/check-icons.mjs`).
+
+## Modes VR et Blogvision
+
+- `/vr` : les 24 articles les plus récents (par thème) dans une galerie 3D, sur écran ou
+  dans un casque. A-Frame 1.6.0 n'est chargé que sur cette page.
+- `/blogvision` : un tunnel d'articles, miniatures à gauche et à droite. On avance à la
+  molette, au doigt ou aux flèches. Avec le réglage « réduire les mouvements », la page
+  affiche une grille simple.
+
 ## Comment démarrer
 
 1. Cloner le repository
@@ -58,7 +81,7 @@ Rôle de chaque champ :
 - `updatedAt` (optionnel) : à renseigner uniquement quand le fond du billet change (fait corrigé, procédure mise à jour). Alimente `dateModified` et le sitemap.
 - Liens internes : `[texte](/fr/slug)` ou `[text](/en/slug)`. Liens externes à ouvrir dans un nouvel onglet : `[texte](https://…){target="_blank" rel="noopener"}`.
 
-Les skills Claude Code `claude-blog` et `claude-seo` sont installés dans `.claude/skills` (voir `.claude/skills/VENDORED.md`) : `/blog analyze`, `/blog seo-check`, `/seo technical`, etc.
+Les skills Claude Code `claude-blog`, `claude-seo`, `humanizer`, `no-ai-slop` et `design-taste-frontend` (copie légère) sont installés dans `.claude/skills` (voir `.claude/skills/VENDORED.md`) : `/blog analyze`, `/blog seo-check`, `/seo technical`, etc.
 
 Les tags servent à relier les articles entre eux. Les pages thématiques disponibles sont `/themes/tutoriels`, `/themes/apple`, `/themes/developpement`, `/themes/afrique-numerique` et `/themes/opinions`.
 

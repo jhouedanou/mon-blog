@@ -1,7 +1,7 @@
 <template>
     <div class="youtube-container">
         <div class="youtube-thumbnail" @click="openModal" role="button" tabindex="0" @keydown.enter="openModal" aria-label="Lire la vidéo YouTube">
-            <img :src="`https://img.youtube.com/vi/${id}/maxresdefault.jpg`" :alt="`Miniature vidéo YouTube: ${id}`">
+            <img :src="`https://img.youtube.com/vi/${id}/maxresdefault.jpg`" :alt="imgText($t('youtubeThumbAlt'))" :title="imgText($t('youtubeThumbAlt'))">
             <div class="play-button"></div>
         </div>
         <div v-if="isModalOpen" class="youtube-modal" role="dialog" aria-modal="true" aria-label="Lecteur vidéo YouTube" @keydown.escape="closeModal">
@@ -17,6 +17,9 @@
 </template>
 
 <script setup>
+import { useImageText } from '~/composables/useImageText.js'
+
+const imgText = useImageText()
 import { ref, watch, nextTick, onUnmounted } from 'vue'
 
 const props = defineProps({
@@ -56,7 +59,7 @@ onUnmounted(() => {
     position: relative;
     cursor: pointer;
     width: 100%;
-    border-radius: 8px;
+    border-radius: var(--radius);
     overflow: hidden;
 }
 
@@ -74,7 +77,7 @@ onUnmounted(() => {
     width: 68px;
     height: 48px;
     background-color: rgba(0, 0, 0, 0.7);
-    border-radius: 14px;
+    border-radius: var(--radius);
     transition: background-color 0.2s ease;
 }
 
@@ -123,7 +126,7 @@ onUnmounted(() => {
 iframe {
     width: 100%;
     height: 100%;
-    border-radius: 8px;
+    border-radius: var(--radius);
 }
 
 .close-button {

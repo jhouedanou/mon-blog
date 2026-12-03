@@ -1,12 +1,15 @@
 <template>
     <div class="youtube-thumbnail" @click="openModal">
-        <img :src="`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`" alt="YouTube Thumbnail">
+        <img :src="`https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`" :alt="imgText($t('youtubeThumbAlt'))" :title="imgText($t('youtubeThumbAlt'))">
         <div class="play-button"></div>
     </div>
     <YoutubePopup :video-id="videoId" :is-open="isModalOpen" @close="closeModal" />
 </template>
 
 <script setup>
+import { useImageText } from '~/composables/useImageText.js'
+
+const imgText = useImageText()
 import { ref } from 'vue'
 import YoutubePopup from './YoutubePopup.vue'
 
@@ -44,7 +47,7 @@ const closeModal = () => {
     width: 68px;
     height: 48px;
     background-color: rgba(0, 0, 0, 0.7);
-    border-radius: 14px;
+    border-radius: var(--radius);
 }
 
 .play-button::before {

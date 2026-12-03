@@ -3,7 +3,7 @@
     <article class="about-container">
       <header class="about-header">
         <div class="about-header__avatar">
-          <img src="/images/1837389.webp" alt="Jean-Luc Houédanou" width="120" height="120" />
+          <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
         </div>
         <h1 class="about-header__title">Jean-Luc Houédanou</h1>
         <p class="about-header__subtitle">Développeur web full-stack & Administrateur systèmes</p>
@@ -111,6 +111,9 @@
 </template>
 
 <script setup>
+import { useImageText } from '~/composables/useImageText.js'
+
+const imgText = useImageText()
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl, PERSON_ID } from '~/utils/site.js'
@@ -194,8 +197,8 @@ useSeo({
 .about-header__title {
   font-family: var(--font-display);
   font-size: clamp(2.25rem, 5vw, 3.4rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.04em;
   color: var(--text-primary);
   margin: 0 0 0.75rem 0;
 }
@@ -233,23 +236,10 @@ useSeo({
   h2 {
     font-family: var(--font-display);
     font-size: clamp(1.7rem, 3vw, 2.2rem);
-    font-weight: 400;
-    letter-spacing: -0.025em;
+    font-weight: 600;
+    letter-spacing: -0.035em;
     color: var(--text-primary);
-    margin: 0 0 1.5rem 0;
-    padding-left: 1.25rem;
-    position: relative;
-
-    &::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 0.5em;
-      bottom: 0.3em;
-      width: 3px;
-      background: var(--accent);
-      border-radius: 2px;
-    }
+    margin: 0 0 1.25rem 0;
   }
 
   p {
@@ -295,8 +285,8 @@ useSeo({
   h3 {
     font-family: var(--font-display);
     font-size: 1.15rem;
-    font-weight: 650;
-    letter-spacing: -0.015em;
+    font-weight: 600;
+    letter-spacing: -0.025em;
     color: var(--text-primary);
     margin: 0 0 0.5rem 0;
   }
