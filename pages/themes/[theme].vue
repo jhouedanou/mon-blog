@@ -1,61 +1,42 @@
 <template>
-  <div v-if="theme" class="theme-archive">
-    <div class="theme-archive__container">
-      <header class="theme-archive__header">
-        <NuxtLink :to="localePath('/themes')" class="theme-archive__crumb">{{ $t('themes') }}</NuxtLink>
-        <span class="theme-archive__eyebrow">{{ theme.label }}</span>
-        <h1 class="theme-archive__title">{{ theme.title }}</h1>
-        <p class="theme-archive__intro">{{ theme.intro }}</p>
-        <p class="theme-archive__meta">
-          {{ filteredArticles.length }} {{ filteredArticles.length > 1 ? $t('articles') : $t('article') }} {{ $t('inThisSelection') }}
+  <div v-if="theme" class="page-wrap">
+    <header class="page-hero rail">
+      <div class="page-hero__side">
+        <NuxtLink :to="localePath('/themes')" class="page-hero__crumb">← {{ $t('themes') }}</NuxtLink>
+        <p class="kicker"><b>{{ theme.label }}</b></p>
+        <p class="kicker">
+          {{ String(filteredArticles.length).padStart(3, '0') }} / {{ filteredArticles.length > 1 ? $t('articles') : $t('article') }} {{ $t('inThisSelection') }}
         </p>
-      </header>
+      </div>
+      <div>
+        <h1 class="title-giant">{{ theme.title }}</h1>
+        <p class="page-hero__lede">{{ theme.intro }}</p>
+      </div>
+    </header>
 
-      <section aria-labelledby="theme-articles-title">
-        <div class="theme-archive__section-head">
-          <h2 id="theme-articles-title">{{ $t('themeArticlesHeading') }}</h2>
-          <NuxtLink :to="localePath('/tags')" class="theme-archive__tags-link">{{ $t('exploreTags') }} →</NuxtLink>
-        </div>
+    <section aria-labelledby="theme-articles-title">
+      <h2 id="theme-articles-title" class="visually-hidden">{{ $t('themeArticlesHeading') }}</h2>
+      <ArticleRows v-if="filteredArticles.length" :articles="filteredArticles" />
+      <p v-else class="page-empty">{{ $t('noArticlesForTheme') }}</p>
+    </section>
 
-        <div v-if="filteredArticles.length" class="theme-archive__grid">
-          <NuxtLink
-            v-for="article in filteredArticles"
-            :key="article._path"
-            :to="article._path"
-            class="theme-card"
-          >
-            <div
-              class="theme-card__thumb"
-              :class="{ 'theme-card__thumb--no-image': !article.image }"
-            >
-              <img v-if="article.image" class="thumb-img" :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" loading="lazy" decoding="async" />
-            </div>
-            <div class="theme-card__body">
-              <div class="theme-card__meta">
-                <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
-                <span v-for="tag in getArticleTags(article).slice(0, 2)" :key="tag">#{{ tag }}</span>
-              </div>
-              <h3>{{ frenchSpacing(article.title, locale) }}</h3>
-              <p v-if="getArticleSearchIntent(article)">{{ getArticleSearchIntent(article) }}</p>
-              <span class="theme-card__more">{{ $t('readArticle') }} <span aria-hidden="true">→</span></span>
-            </div>
-          </NuxtLink>
-        </div>
-
-        <p v-else class="theme-archive__empty">{{ $t('noArticlesForTheme') }}</p>
-      </section>
-
-      <footer class="theme-archive__footer">
-        <NuxtLink :to="localePath('/themes')" class="theme-archive__back">← {{ $t('allThemes') }}</NuxtLink>
-        <NuxtLink :to="localePath('/')" class="theme-archive__back">{{ $t('backToArticlesShort') }} →</NuxtLink>
-      </footer>
-    </div>
+    <footer class="page-foot rail">
+      <span></span>
+      <div>
+        <NuxtLink :to="localePath('/themes')" class="line-link">
+          {{ $t('allThemes') }} <i class="material-icons" aria-hidden="true">north_east</i>
+        </NuxtLink>
+        <NuxtLink :to="localePath('/tags')" class="line-link page-foot__second">
+          {{ $t('exploreTags') }} <i class="material-icons" aria-hidden="true">north_east</i>
+        </NuxtLink>
+      </div>
+    </footer>
   </div>
 </template>
 
 <script setup>
 import { useImageText } from '~/composables/useImageText.js'
-import { frenchSpacing } from '~/utils/typography.js'
+import ArticleRows from '~/components/ArticleRows.vue'
 
 const imgText = useImageText()
 import { computed } from 'vue'
@@ -126,220 +107,16 @@ useSeo(() => ({
 </script>
 
 <style lang="scss" scoped>
-.theme-archive { font-family: var(--font-body); }
-
-.theme-archive__container {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 3.5rem 1.5rem 5rem;
-}
-
-.theme-archive__header {
-  max-width: 820px;
-  margin-bottom: 3rem;
-  padding-bottom: 2.5rem;
-  border-bottom: 1px solid var(--border-color);
-}
-
-.theme-archive__crumb,
-.theme-archive__tags-link,
-.theme-archive__back {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-.theme-archive__crumb {
-  display: block;
-  margin-bottom: 1.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.theme-archive__eyebrow {
-  display: block;
-  margin-bottom: 0.8rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--accent-2-text);
-}
-
-.theme-archive__title {
-  max-width: 17ch;
-  margin: 0 0 1.25rem;
-  font-family: var(--font-display);
-  font-size: clamp(2.7rem, 7vw, 5.4rem);
-  font-weight: 600;
-  line-height: 0.98;
-  letter-spacing: -0.04em;
-  color: var(--text-primary);
-}
-
-.theme-archive__intro {
-  max-width: 64ch;
-  margin: 0 0 1.25rem;
-  font-size: 1.12rem;
-  line-height: 1.7;
-  color: var(--text-secondary);
-}
-
-.theme-archive__meta {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.theme-archive__section-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-}
-
-.theme-archive__section-head h2 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.8rem;
-  font-weight: 600;
-  color: var(--text-primary);
-}
-
-.theme-archive__tags-link,
-.theme-archive__back {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.theme-archive__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-}
-
-.theme-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  text-decoration: none;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius);
-  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-
-  &:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
-
-    h3 { color: var(--accent); }
-    .theme-card__more { transform: translateX(3px); color: var(--accent); }
-  }
-}
-
-.theme-card__thumb {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  height: 170px;
-  background-position: center;
-  background-size: cover;
-  filter: saturate(0.9);
-
-  &--no-image {
-    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary), var(--accent-soft));
-  }
-}
-
-.theme-card__body {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 0.65rem;
-  padding: 1.15rem 1.2rem 1.25rem;
-}
-
-.theme-card__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-}
-
-.theme-card h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
-  color: var(--text-primary);
-  transition: color 0.2s ease;
-}
-
-.theme-card p {
-  display: -webkit-box;
-  margin: 0;
-  overflow: hidden;
-  color: var(--text-secondary);
-  line-height: 1.55;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-}
-
-.theme-card__more {
-  margin-top: auto;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  transition: color 0.2s ease, transform 0.2s ease;
-}
-
-.theme-archive__empty {
+.page-empty {
   padding: 2rem 0;
   color: var(--text-muted);
 }
 
-.theme-archive__footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 3.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--border-color);
+.page-foot {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
 }
 
-@media (max-width: 900px) {
-  .theme-archive__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media (max-width: 640px) {
-  .theme-archive__container { padding: 3rem 1rem 4rem; }
-  .theme-archive__section-head,
-  .theme-archive__footer { align-items: flex-start; flex-direction: column; }
-  .theme-archive__grid { grid-template-columns: 1fr; }
-}
-
-/* Cibles tactiles d'au moins 24 px de haut (WCAG 2.5.8). */
-.theme-archive__crumb,
-.theme-archive__tags-link,
-.theme-archive__back {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
+.page-foot__second {
+  border-top: 0;
 }
 </style>

@@ -1,54 +1,33 @@
 <template>
-  <div class="tag-archive">
-    <div class="tag-archive__container">
-      <header class="tag-archive__header">
-        <NuxtLink :to="localePath('/tags')" class="tag-archive__crumb">{{ $t('tagsTitle') }}</NuxtLink>
-        <h1 class="tag-archive__title">
-          <span class="tag-archive__hash" aria-hidden="true">#</span>{{ displayTag }}
-        </h1>
-        <p class="tag-archive__meta" v-if="filtered.length">
-          {{ filtered.length }} {{ filtered.length > 1 ? $t('articles') : $t('article') }}
+  <div class="page-wrap">
+    <header class="page-hero rail">
+      <div class="page-hero__side">
+        <NuxtLink :to="localePath('/tags')" class="page-hero__crumb">← {{ $t('tagsTitle') }}</NuxtLink>
+        <p v-if="filtered.length" class="kicker">
+          <b>{{ String(filtered.length).padStart(3, '0') }}</b> / {{ filtered.length > 1 ? $t('articles') : $t('article') }}
         </p>
-        <p class="tag-archive__intro">{{ tagIntroduction }}</p>
-      </header>
-
-      <div v-if="filtered.length" class="tag-archive__grid">
-        <NuxtLink
-          v-for="article in filtered"
-          :key="article._path"
-          :to="article._path"
-          class="tag-card"
-        >
-          <div
-            class="tag-card__thumb"
-            :class="{ 'tag-card__thumb--no-image': !article.image }"
-          >
-            <img v-if="article.image" class="thumb-img" :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" loading="lazy" decoding="async" />
-          </div>
-          <div class="tag-card__body">
-            <span class="tag-card__date">{{ formatDate(article.createdAt) }}</span>
-            <h2 class="tag-card__title">{{ frenchSpacing(article.title, locale) }}</h2>
-            <p class="tag-card__excerpt" v-if="article.description">{{ truncate(article.description, 140) }}</p>
-            <span class="tag-card__more">{{ $t('readMore') }} →</span>
-          </div>
-        </NuxtLink>
       </div>
+      <div>
+        <h1 class="title-giant tag-title"><span class="tag-title__hash" aria-hidden="true">#</span>{{ displayTag }}</h1>
+        <p class="page-hero__lede">{{ tagIntroduction }}</p>
+      </div>
+    </header>
 
-      <p v-else class="tag-archive__empty">{{ $t('noArticlesForTag') }}</p>
+    <ArticleRows v-if="filtered.length" :articles="filtered" heading-tag="h2" />
+    <p v-else class="page-empty">{{ $t('noArticlesForTag') }}</p>
 
-      <footer class="tag-archive__footer">
-        <NuxtLink :to="localePath('/tags')" class="tag-archive__back">
-          <span class="tag-archive__back-arrow">←</span>
-          <span>{{ $t('backToTags') }}</span>
-        </NuxtLink>
-      </footer>
-    </div>
+    <footer class="page-foot rail">
+      <span></span>
+      <NuxtLink :to="localePath('/tags')" class="line-link">
+        {{ $t('backToTags') }} <i class="material-icons" aria-hidden="true">north_east</i>
+      </NuxtLink>
+    </footer>
   </div>
 </template>
 
 <script setup>
 import { useImageText } from '~/composables/useImageText.js'
-import { frenchSpacing } from '~/utils/typography.js'
+import ArticleRows from '~/components/ArticleRows.vue'
 
 const imgText = useImageText()
 import { computed } from 'vue'
@@ -138,219 +117,21 @@ useSeo(() => ({
 </script>
 
 <style lang="scss" scoped>
-.tag-archive {
-  background: transparent;
-  font-family: var(--font-body);
-}
-
-.tag-archive__container {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 3.5rem 1.5rem 5rem;
-}
-
-.tag-archive__header {
-  padding-bottom: 2.5rem;
-  border-bottom: 1px solid var(--border-color);
-  margin-bottom: 3rem;
-}
-
-.tag-archive__crumb {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--accent);
-  text-decoration: none;
-  margin-bottom: 1rem;
-
-  &:hover { color: var(--accent-hover); }
-
-  &::before { content: '↩ '; }
-}
-
-.tag-archive__title {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  line-height: 1;
-  color: var(--text-primary);
-  margin: 0 0 0.85rem;
-
+.tag-title {
   text-transform: lowercase;
 }
 
-.tag-archive__hash {
-  font-style: normal;
+.tag-title__hash {
   color: var(--accent);
-  margin-right: 0.05em;
+  margin-right: 0.04em;
 }
 
-.tag-archive__meta {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  margin: 0;
-}
-
-.tag-archive__intro {
-  max-width: 64ch;
-  margin: 1.25rem 0 0;
-  font-size: 1.08rem;
-  line-height: 1.65;
-  color: var(--text-secondary);
-}
-
-.tag-archive__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.25rem;
-
-  @media (max-width: 900px) { grid-template-columns: repeat(2, 1fr); }
-  @media (max-width: 600px) { grid-template-columns: 1fr; }
-}
-
-.tag-card {
-  display: flex;
-  flex-direction: column;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 4px;
-  overflow: hidden;
-  text-decoration: none;
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-              border-color 0.3s ease,
-              box-shadow 0.3s ease;
-
-  &:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
-
-    .tag-card__title {
-      color: var(--accent);
-    }
-
-    .tag-card__more {
-      color: var(--accent);
-      transform: translateX(3px);
-    }
-  }
-}
-
-.tag-card__thumb {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  width: 100%;
-  height: 160px;
-  background-size: cover;
-  background-position: center;
-  filter: saturate(0.9);
-
-  &--no-image {
-    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary), color-mix(in srgb, var(--accent) 28%, var(--bg-secondary)));
-  }
-}
-
-.tag-card__body {
-  padding: 1.1rem 1.2rem 1.25rem;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.tag-card__date {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+.page-empty {
+  padding: 2rem 0;
   color: var(--text-muted);
 }
 
-.tag-card__title {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
-  line-height: 1.2;
-  color: var(--text-primary);
-  margin: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  transition: color 0.25s ease;
-}
-
-.tag-card__excerpt {
-  font-size: 0.88rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
-  margin: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.tag-card__more {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: var(--text-muted);
-  margin-top: auto;
-  transition: color 0.25s ease, transform 0.25s ease;
-}
-
-.tag-archive__empty {
-  text-align: center;
-  color: var(--text-muted);
-  padding: 3rem 0;
-}
-
-.tag-archive__footer {
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border-color);
-}
-
-.tag-archive__back {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  color: var(--text-primary);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  padding: 0.85rem 1.25rem;
-  border: 1px solid var(--border-color);
-  border-radius: 2px;
-  transition: all 0.25s ease;
-
-  &:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-    background: var(--accent-soft);
-    box-shadow: var(--card-shadow-hover);
-
-    .tag-archive__back-arrow {
-      transform: translateX(-4px);
-    }
-  }
-}
-
-.tag-archive__back-arrow {
-  display: inline-block;
-  transition: transform 0.25s ease;
+.page-foot {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
 }
 </style>

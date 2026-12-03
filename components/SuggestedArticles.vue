@@ -73,7 +73,7 @@ function formatDate(createdAt) {
 
 .suggested__heading {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: 1.85rem;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -149,7 +149,7 @@ function formatDate(createdAt) {
 
 .suggested__title {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: 1.05rem;
   line-height: 1.25;
   letter-spacing: -0.025em;
