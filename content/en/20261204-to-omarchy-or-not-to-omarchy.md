@@ -1,6 +1,7 @@
 ---
 title: "To Omarchy or not to Omarchy: two websites, two immature footers"
 createdAt: "2026-12-04T09:00:00Z"
+draft: true
 image: "/images/articles/stopomarchy-dontstopomarchy.webp"
 description: "stopomarchy.org calls for a boycott of Omarchy, dontstopomarchy.org answers it. What both sites say, their footers, and the Vercel precedent."
 searchIntent: "Should you boycott Omarchy, DHH's Linux distribution? What do stopomarchy.org and dontstopomarchy.org say, and how does it compare with the Vercel boycott after Guillermo Rauch's photo with Netanyahu?"
