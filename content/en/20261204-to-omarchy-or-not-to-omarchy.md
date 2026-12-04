@@ -53,7 +53,7 @@ So yes, I know, people can tell me you have to start somewhere and everyone boyc
 
 ## Omarchy stays on my MacBook
 
-So there you go, Omarchy is a good Linux distribution that runs the Intel Macs Apple abandoned, and my 2017 MacBook Pro runs it every day. As for the rest, I'll let people tear each other apart on Twitter.
+So there you go, we live in sad times. Omarchy is an awesome Linux distribution that runs the Intel Macs Apple abandoned, and my 2017 MacBook Pro runs it every day. Shame on everyone trying to politicize every single FOSS project, on either side. What you do at home is none of my business, but leave politics out of the community. As for the rest, I'll let people tear each other apart on Twitter.
 
 _Screenshots: [stopomarchy.org](https://stopomarchy.org/){target="_blank" rel="noopener"} (public domain, CC0) and [dontstopomarchy.org](https://dontstopomarchy.org/){target="_blank" rel="noopener"}, taken on December 4, 2026._
 
