@@ -81,7 +81,8 @@ i18n: {
     },
   },  
   content: {
-    // Ajoutez cette ligne pour voir les logs de Nuxt Content
+    // Mode « document driven » : Nuxt Content sert chaque fichier Markdown
+    // à l'URL de son chemin (content/fr/x.md → /fr/x).
     documentDriven: true,
     navigation: {
       fields: ['title', 'description', '_path']

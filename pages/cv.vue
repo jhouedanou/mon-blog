@@ -340,6 +340,8 @@ useHead(() => ({
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
+  min-height: 44px;
+  min-width: 44px;
   padding: 0.5rem 0.9rem;
   background: transparent;
   border: none;
@@ -847,6 +849,7 @@ useHead(() => ({
     display: inline-flex;
     align-items: center;
     gap: 0.25rem;
+    min-height: 44px;
     transition: color 0.25s ease;
 
     .material-icons {

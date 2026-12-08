@@ -982,10 +982,10 @@ function formatDate(createdAt) {
   }
 }
 
-/* Cible tactile d'au moins 24 px de haut (WCAG 2.5.8). */
+/* Cible tactile de 44 px de haut, la taille d'un doigt. */
 .article-header__author {
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
+  min-height: 44px;
 }
 </style>

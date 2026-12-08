@@ -59,8 +59,8 @@ const items = computed(() =>
 .language-switcher {
     display: inline-flex;
     align-items: stretch;
-    height: 44px;
-    padding: 3px;
+    min-height: 44px;
+    padding: 0;
     gap: 2px;
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
@@ -70,7 +70,8 @@ const items = computed(() =>
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 38px;
+    min-width: 44px;
+    min-height: 44px;
     padding: 0 0.5rem;
     border-radius: 2px;
     font-family: var(--font-mono);

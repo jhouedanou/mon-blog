@@ -24,22 +24,27 @@ typography:
     fontFamily: "Caprasimo, Georgia, serif"
     fontSize: "1.12rem"
     fontWeight: 400
-  title-home:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "clamp(1.45rem, 2.2vw, 1.85rem)"
-    fontWeight: 600
-    lineHeight: 1.15
+  title-giant:
+    fontFamily: "Newsreader, Georgia, serif"
+    fontSize: "clamp(2.75rem, 7.4vw, 7.25rem)"
+    fontWeight: 300
+    lineHeight: 0.98
     letterSpacing: "-0.03em"
-  title-article:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "clamp(2.2rem, 4.2vw, 3.75rem)"
-    fontWeight: 600
-    lineHeight: 1.02
-    letterSpacing: "-0.04em"
+  title-huge:
+    fontFamily: "Newsreader, Georgia, serif"
+    fontSize: "clamp(2.25rem, 5.2vw, 4.75rem)"
+    fontWeight: 300
+    lineHeight: 0.98
+    letterSpacing: "-0.03em"
+  title-row:
+    fontFamily: "Newsreader, Georgia, serif"
+    fontSize: "clamp(1.5rem, 2.6vw, 2.35rem)"
+    fontWeight: 300
+    lineHeight: 1.08
   h2:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "1.85rem"
-    fontWeight: 600
+    fontFamily: "Newsreader, Georgia, serif"
+    fontSize: "2.3rem"
+    fontWeight: 400
     lineHeight: 1.15
     letterSpacing: "-0.035em"
   body-article:
@@ -189,13 +194,15 @@ emphase), lavande (données et repères). Les photos gardent leurs couleurs.
 
 ### Hierarchy
 
-| Rôle | Taille | Graisse | Interlettrage |
-|---|---|---|---|
-| Titre d'accueil | clamp(1.45rem, 2.2vw, 1.85rem) | 600 | -0.03em |
-| Titre de billet | clamp(2.2rem, 4.2vw, 3.75rem) | 600 | -0.04em |
-| H2 de billet | 1.85rem | 600 | -0.035em |
-| Texte de billet | 1.1875rem / 1.78 | 400 | normal |
-| Label de données | 0.72rem, capitales | 600 | 0.1em |
+| Rôle | Taille | Police, graisse |
+|---|---|---|
+| Titre géant (dernier billet, titre de page) | `--fs-giant`, jusqu'à 7,25 rem | Newsreader 300 |
+| Titre long (plus de 46 signes) | `--fs-huge`, jusqu'à 4,75 rem | Newsreader 300 |
+| Titre d'une ligne de liste | `--fs-row`, jusqu'à 2,35 rem | Newsreader 300 |
+| H2 de billet | 2,3 rem (1,85 rem sur mobile) | Newsreader 400 |
+| H3 de billet | 1,6 rem | Newsreader 400 |
+| Texte de billet | 1,1875 rem / 1,78 | Figtree 400 |
+| Label de données | 0,72 à 0,78 rem, capitales | JetBrains Mono |
 
 ### Named Rules
 
@@ -209,33 +216,38 @@ emphase), lavande (données et repères). Les photos gardent leurs couleurs.
 ## Layout
 
 - Largeur max : 1240 px (`--wrap`), gouttière `--gutter`.
-- Accueil : ouverture courte (titre du blog en petit, phrase de présentation,
-  recherche, ligne de thèmes), puis billet à la une et grille de cartes (3, 2
-  puis 1 colonne). Le premier billet est visible dès le premier écran. Un bouton « Afficher plus » remplace le
+- **Le rail** : deux colonnes (`.rail`), labels et vignettes à gauche, contenu à
+  droite ; tout s'empile sous 900 px.
+- Accueil : le dernier billet en titre géant, puis « 01 / Journal » (titre de liste,
+  recherche, compteur sur une ligne) et les lignes numérotées (`ArticleRows`), puis
+  « 02 / Thématiques » et le grand lien vers le portfolio. Le billet suivant se voit
+  dès le premier écran sur ordinateur. Un bouton « Afficher plus » remplace le
   défilement infini, pour que le pied de page reste atteignable.
-- Billet : visuel à gauche et titre à droite, puis sommaire à gauche et texte
-  à droite. Sous 1150 px, le sommaire devient un bouton flottant.
+- Billet : visuel à gauche et titre géant à droite (rail), puis sommaire à gauche et
+  texte à droite. Sous 1150 px, le sommaire devient un bouton flottant.
+- Mobile : vérifier en 390 px **et en 360 px** (petits Android). Sous 400 px, le nom
+  de l'en-tête rétrécit pour laisser la place aux boutons.
 
 ## Elevation & Depth
 
-Bordures de 1 px plutôt qu'ombres. Une ombre douce seulement au survol des
-cartes et sous le bouton cuivre. Pas de verre décoratif, sauf l'en-tête
-(lisibilité au-dessus du contenu).
+Bordures de 1 px plutôt qu'ombres ; filets fins (`--rule`) entre les lignes de liste.
+Pas de verre décoratif, sauf l'en-tête (lisibilité au-dessus du contenu).
 
 ## Shapes
 
-- 4 px partout (`--radius`).
-- Exception : le visuel d'ouverture des billets a les coins asymétriques du
-  portrait du CV (12 / 44 px) et un cadre cuivre décalé derrière lui.
+- 4 px partout (`--radius`), visuel d'ouverture des billets compris.
 - Fond : la grille de 72 px du CV, lignes lavande à 6 %.
 
 ## Components
 
+- **Cibles tactiles : 44 px minimum** (boutons, étiquettes, FR/EN, liens du pied de
+  page, lien auteur, boutons du portfolio).
 - **Boutons** : `.btn.btn--primary` (aplat cuivre) et `.btn.btn--secondary`
   (contour), 44 px de haut.
 - **Étiquettes** : `.chip` (neutre, survol lavande) et `.chip--copper`.
-- **Cartes de billet** : vignette 16:10, filet, métadonnées mono, titre,
-  extrait sur 3 lignes.
+- **Lignes de billet** (`components/ArticleRows.vue`) : numéro, vignette, titre en
+  serif, accroche, date et durée, entre deux filets. Remplacent les cartes sur
+  l'accueil, les étiquettes et les thématiques.
 - **Encadrés** : cuivre (Résumé, encadré CV du pied de page), lavande
   (citations). Bordure complète, jamais de filet sur un seul côté.
 - **Sommaire** : pastilles, comme le menu latéral du CV ; la pastille de la

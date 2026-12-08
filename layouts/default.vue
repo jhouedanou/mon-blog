@@ -233,8 +233,8 @@ const SOCIAL_LINKS = [
 .footer-col a {
     display: inline-flex;
     align-items: center;
-    min-height: 36px;
-    min-width: 28px;
+    min-height: 44px;
+    min-width: 44px;
     color: var(--text-primary);
     font-size: 0.95rem;
     text-decoration: none;
