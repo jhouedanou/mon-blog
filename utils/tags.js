@@ -1,4 +1,4 @@
-// Tag utilities — single source of truth for slug/normalise/extract.
+// Étiquettes : slug, normalisation et extraction, utilisés par tout le site.
 
 const STOPWORDS = new Set([
   'le', 'la', 'les', 'un', 'une', 'des', 'de', 'du', 'au', 'aux',

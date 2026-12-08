@@ -99,9 +99,7 @@ const SOCIAL_LINKS = [
     background: transparent;
 }
 
-/* ==========================================
-   Encadré portfolio — panneau cuivre du CV
-   ========================================== */
+/* Encadré portfolio : panneau cuivre du CV */
 .portfolio-band {
     max-width: var(--wrap);
     margin: 0 auto;
@@ -153,9 +151,7 @@ const SOCIAL_LINKS = [
     }
 }
 
-/* ==========================================
-   Footer
-   ========================================== */
+/* Footer */
 .footer {
     margin-top: 4rem;
     border-top: 1px solid var(--border-color);
