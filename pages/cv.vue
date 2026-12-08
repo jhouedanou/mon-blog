@@ -1,7 +1,6 @@
 <template>
   <div class="cv-wrapper">
     <div class="cv-container">
-      <!-- Toolbar : locale toggle + actions -->
       <div class="cv-toolbar" role="toolbar" :aria-label="lang === 'fr' ? 'Outils du CV' : 'CV tools'">
         <div class="cv-toolbar__lang" role="group" :aria-label="lang === 'fr' ? 'Langue' : 'Language'">
           <button
@@ -36,7 +35,6 @@
         </div>
       </div>
 
-      <!-- Header -->
       <header class="cv-header">
         <div class="cv-header__photo">
           <img :src="identity.photo" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
@@ -53,9 +51,7 @@
       </header>
 
       <div class="cv-grid">
-        <!-- ===== Main column ===== -->
         <div class="cv-main">
-          <!-- Profile -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-profile`">
             <h2 :id="`cv-${lang}-profile`" class="cv-section__title">{{ l.profile }}</h2>
             <div class="cv-profile">
@@ -63,7 +59,6 @@
             </div>
           </section>
 
-          <!-- Experience -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-experience`">
             <h2 :id="`cv-${lang}-experience`" class="cv-section__title">{{ l.experience }}</h2>
             <ol class="cv-experience">
@@ -88,7 +83,6 @@
             </ol>
           </section>
 
-          <!-- Previous roles -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-previous`">
             <h2 :id="`cv-${lang}-previous`" class="cv-section__title">{{ l.previousRoles }}</h2>
             <ul class="cv-previous" role="list">
@@ -100,7 +94,6 @@
             </ul>
           </section>
 
-          <!-- Education -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-education`">
             <h2 :id="`cv-${lang}-education`" class="cv-section__title">{{ l.education }}</h2>
             <ol class="cv-education">
@@ -114,7 +107,6 @@
             </ol>
           </section>
 
-          <!-- Skills -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-skills`">
             <h2 :id="`cv-${lang}-skills`" class="cv-section__title">{{ l.skills }}</h2>
             <div class="cv-skills">
@@ -133,7 +125,6 @@
             </div>
           </section>
 
-          <!-- Projects -->
           <section class="cv-section" :aria-labelledby="`cv-${lang}-projects`">
             <h2 :id="`cv-${lang}-projects`" class="cv-section__title">{{ l.projects }}</h2>
             <ul class="cv-projects" role="list">
@@ -154,7 +145,6 @@
           </section>
         </div>
 
-        <!-- ===== Sidebar ===== -->
         <aside class="cv-side" :aria-label="lang === 'fr' ? 'Coordonnées' : 'Contact details'">
           <section class="cv-side__section">
             <h2 class="cv-side__title">{{ l.contact }}</h2>
@@ -255,8 +245,8 @@ function print() {
 const cvUrl = canonicalUrl('/cv')
 const cvTitle = computed(() => (lang.value === 'fr' ? 'CV de Jean-Luc Houédanou' : 'Résumé of Jean-Luc Houédanou'))
 const cvDescription = computed(() => lang.value === 'fr'
-  ? 'Curriculum vitæ de Jean-Luc Houédanou — développeur web full-stack et directeur solutions digitales basé à Abidjan.'
-  : 'Résumé of Jean-Luc Houédanou — full-stack web developer and digital solutions director based in Abidjan.')
+  ? 'Curriculum vitæ de Jean-Luc Houédanou, développeur web full-stack et directeur solutions digitales basé à Abidjan.'
+  : 'Résumé of Jean-Luc Houédanou, full-stack web developer and digital solutions director based in Abidjan.')
 
 useSeo(() => ({
   title: cvTitle.value,
@@ -311,9 +301,7 @@ useHead(() => ({
   padding: 3rem 1.5rem 4rem;
 }
 
-/* ==========================================
-   Toolbar
-   ========================================== */
+/* Toolbar */
 .cv-toolbar {
   display: flex;
   align-items: center;
@@ -401,9 +389,7 @@ useHead(() => ({
   }
 }
 
-/* ==========================================
-   Header
-   ========================================== */
+/* Header */
 .cv-header {
   display: flex;
   gap: 2rem;
@@ -478,9 +464,7 @@ useHead(() => ({
   }
 }
 
-/* ==========================================
-   Grid layout
-   ========================================== */
+/* Grid layout */
 .cv-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 280px;
@@ -491,9 +475,7 @@ useHead(() => ({
   min-width: 0;
 }
 
-/* ==========================================
-   Section primitives
-   ========================================== */
+/* Section primitives */
 .cv-section {
   margin-bottom: 3rem;
 
@@ -511,9 +493,7 @@ useHead(() => ({
   margin: 0 0 1.5rem;
 }
 
-/* ==========================================
-   Profile
-   ========================================== */
+/* Profile */
 .cv-profile p {
   font-size: 1.05rem;
   line-height: 1.7;
@@ -523,9 +503,7 @@ useHead(() => ({
   &:last-child { margin-bottom: 0; }
 }
 
-/* ==========================================
-   Experience
-   ========================================== */
+/* Experience */
 .cv-experience {
   list-style: none;
   margin: 0;
@@ -637,9 +615,7 @@ useHead(() => ({
   }
 }
 
-/* ==========================================
-   Previous roles
-   ========================================== */
+/* Previous roles */
 .cv-previous {
   list-style: none;
   padding: 0;
@@ -668,9 +644,7 @@ useHead(() => ({
   letter-spacing: 0.06em;
 }
 
-/* ==========================================
-   Education
-   ========================================== */
+/* Education */
 .cv-education {
   list-style: none;
   margin: 0;
@@ -717,9 +691,7 @@ useHead(() => ({
   margin: 0;
 }
 
-/* ==========================================
-   Skills
-   ========================================== */
+/* Skills */
 .cv-skills {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -797,9 +769,7 @@ useHead(() => ({
 .cv-skill--intermediate-plus .cv-skill__level { color: var(--accent-violet); }
 .cv-skill--intermediate .cv-skill__level { color: var(--accent-amber); }
 
-/* ==========================================
-   Projects
-   ========================================== */
+/* Projects */
 .cv-projects {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -886,9 +856,7 @@ useHead(() => ({
   margin: 0;
 }
 
-/* ==========================================
-   Sidebar
-   ========================================== */
+/* Sidebar */
 .cv-side {
   position: sticky;
   top: 90px;
@@ -980,9 +948,7 @@ useHead(() => ({
   color: var(--accent);
 }
 
-/* ==========================================
-   Footer
-   ========================================== */
+/* Footer */
 .cv-footer {
   margin-top: 3rem;
   padding-top: 2rem;
@@ -1022,9 +988,7 @@ useHead(() => ({
   transition: transform 0.25s ease;
 }
 
-/* ==========================================
-   Responsive
-   ========================================== */
+/* Responsive */
 @media (max-width: 980px) {
   .cv-grid {
     grid-template-columns: 1fr;
@@ -1053,9 +1017,7 @@ useHead(() => ({
   }
 }
 
-/* ==========================================
-   Print styles
-   ========================================== */
+/* Print styles */
 @media print {
   :deep(body)::before,
   :deep(body)::after { display: none !important; }

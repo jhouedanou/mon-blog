@@ -1,11 +1,5 @@
-/* ==========================================
-   Reset
-   ==========================================
-   Repris de minireset.sass, la seule partie de Bulma dont le site dépendait :
-   aucune de ses classes n'était utilisée, mais ses marges à zéro et ses titres
-   à 100% tenaient la mise en page. Sans ce bloc, retirer Bulma ferait revenir
-   les marges et les tailles de titre par défaut du navigateur.
-   Il reste au-dessus du reste : les règles qui suivent doivent gagner. */
+/* Reset (repris de minireset.sass) : marges à zéro, titres à 100 %.
+   En tête du fichier : les règles qui suivent doivent gagner. */
 html,
 body,
 p, ol, ul, li,
@@ -61,10 +55,8 @@ th:not([align]) {
   text-align: inherit;
 }
 
-/* ==========================================
-   Design system — aligné sur le portfolio
+/* Design system : aligné sur le portfolio
    https://jhouedanou.github.io/Curriculum-vitae/
-   ==========================================
    Même monde que le CV en ligne : bleu nuit, cuivre et lavande, Figtree
    serré pour les titres, labels en monospace pour les données (dates, temps
    de lecture, étiquettes), angles de 4 px. Le détail est dans DESIGN.md. */
@@ -167,9 +159,7 @@ html[data-theme="light"] {
   color-scheme: light;
 }
 
-/* ==========================================
-   Typography
-   ========================================== */
+/* Typography */
 :root {
   /* Figtree partout, comme sur le CV ; Caprasimo seulement pour le nom dans
      l'en-tête et le pied de page ; JetBrains Mono pour les données. */
@@ -239,9 +229,7 @@ a {
   text-underline-offset: 0.2em;
 }
 
-/* ==========================================
-   Fond : la grille du CV
-   ========================================== */
+/* Fond : la grille du CV */
 body::before {
   content: '';
   position: fixed;
@@ -255,7 +243,6 @@ body::before {
   background-size: auto, 72px 72px, 72px 72px;
 }
 
-/* Ensure content sits above the overlay */
 .site-header,
 main,
 .footer,
@@ -264,9 +251,7 @@ main,
   z-index: 2;
 }
 
-/* ==========================================
-   Icônes : Material Symbols, sous-ensemble
-   ==========================================
+/* Icônes : Material Symbols, sous-ensemble
    La feuille de Google ne livre que les glyphes listés dans nuxt.config.js
    (`icon_names`) : quelques Ko au lieu de la police complète. La classe
    historique `.material-icons` reste celle des templates. */
@@ -291,18 +276,14 @@ main,
   user-select: none;
 }
 
-/* ==========================================
-   Focus visible — accessibility
-   ========================================== */
+/* Focus visible : accessibility */
 *:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: var(--radius);
 }
 
-/* ==========================================
-   Page transitions
-   ========================================== */
+/* Page transitions */
 .page-enter-active,
 .page-leave-active {
   transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
@@ -327,18 +308,14 @@ main,
   }
 }
 
-/* ==========================================
-   Layout overrides
-   ========================================== */
+/* Layout overrides */
 .main {
   background: transparent !important;
   padding: 0 !important;
   margin: 0 !important;
 }
 
-/* ==========================================
-   Selection, caret, scrollbar
-   ========================================== */
+/* Selection, caret, scrollbar */
 ::selection {
   background: var(--accent-fill);
   color: var(--accent-contrast);
@@ -369,9 +346,7 @@ html {
   }
 }
 
-/* ==========================================
-   Utilitaires partagés
-   ========================================== */
+/* Utilitaires partagés */
 
 /* Label de données en monospace : dates, temps de lecture, compteurs. */
 .eyebrow,
@@ -558,9 +533,7 @@ html {
 }
 
 
-/* ==========================================
-   Esprit éditorial : rail, labels, titres géants, lignes
-   ========================================== */
+/* Esprit éditorial : rail, labels, titres géants, lignes */
 
 /* Deux colonnes : labels et vignettes à gauche, contenu à droite. Sous
    900 px, tout s'empile. */

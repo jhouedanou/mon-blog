@@ -4,7 +4,6 @@
       <ReadingBar :key="article._path" :title="article.title" />
     </ClientOnly>
 
-    <!-- Hero façon remarkable : visuel à gauche, titre à droite -->
     <section class="article-hero" :class="{ 'article-hero--full': !article.image }">
       <div v-if="article.image" class="article-hero__media">
         <img :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" width="1200" height="900" fetchpriority="high" decoding="async" />
@@ -120,12 +119,9 @@ const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useImageText();
 
-// La transition de page est en `out-in` : en quittant un article, `route.path`
-// vaut déjà la nouvelle route alors que ce composant est encore monté le temps
-// de l'animation de sortie. Un `watch` sur `route.path` relançait donc la requête
-// sur `/` ou `/tags`, qui n'ont pas de document : l'article basculait sur
-// « Article introuvable » sous les yeux du lecteur. La clé de page recrée le
-// composant à chaque chemin, ce qui rend le watcher inutile.
+// Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
+// requête sur la page suivante et affichait « Article introuvable ». La clé de
+// page recrée déjà le composant à chaque chemin.
 const { data: article } = await useAsyncData(
   `article-${route.path}`,
   () => queryContent(route.path).findOne()
@@ -358,9 +354,7 @@ function formatDate(createdAt) {
   }
 }
 
-/* ==========================================
-   Ouverture — visuel encadré comme le portrait du CV
-   ========================================== */
+/* Ouverture : visuel encadré comme le portrait du CV */
 .article-hero {
   display: grid;
   grid-template-columns: var(--rail);
@@ -399,9 +393,7 @@ function formatDate(createdAt) {
   }
 }
 
-/* ==========================================
-   Article header
-   ========================================== */
+/* Article header */
 .article-header {
   position: relative;
   min-width: 0;
@@ -480,9 +472,7 @@ function formatDate(createdAt) {
   font-size: 0.9rem;
 }
 
-/* ==========================================
-   Article body
-   ========================================== */
+/* Article body */
 .article-container {
   max-width: 100%;
   width: 100%;
@@ -518,9 +508,7 @@ function formatDate(createdAt) {
   margin: 0;
 }
 
-/* ==========================================
-   Article content — typographie de lecture
-   ========================================== */
+/* Article content : typographie de lecture */
 .article-content {
   width: 100%;
   min-width: 0;
@@ -814,9 +802,7 @@ function formatDate(createdAt) {
   }
 }
 
-/* ==========================================
-   Fin d'article
-   ========================================== */
+/* Fin d'article */
 .article-links {
   margin-top: 3rem;
   padding-top: 1.5rem;
@@ -863,9 +849,7 @@ function formatDate(createdAt) {
   transform: translateX(-3px);
 }
 
-/* ==========================================
-   Social share
-   ========================================== */
+/* Social share */
 .social-share {
   margin-top: 3.5rem;
   padding-top: 2rem;
@@ -921,9 +905,7 @@ function formatDate(createdAt) {
   color: var(--accent-2-text);
 }
 
-/* ==========================================
-   Responsive
-   ========================================== */
+/* Responsive */
 @media screen and (max-width: 1150px) {
   .article-layout {
     display: block;

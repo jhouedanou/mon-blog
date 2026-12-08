@@ -238,9 +238,7 @@ function formatDate(createdAt) {
     padding: 0 var(--gutter);
 }
 
-/* ==========================================
-   Ouverture : le dernier billet
-   ========================================== */
+/* Ouverture : le dernier billet */
 .hero {
     /* Ouverture courte : les billets suivants se voient dès le premier écran. */
     padding: clamp(1.5rem, 3vw, 2.5rem) 0 0;
@@ -364,9 +362,7 @@ function formatDate(createdAt) {
     }
 }
 
-/* ==========================================
-   01 / Journal
-   ========================================== */
+/* 01 / Journal */
 .journal {
     padding: clamp(2rem, 4vw, 3.25rem) 0 0;
 }
@@ -430,9 +426,7 @@ function formatDate(createdAt) {
     text-align: right;
 }
 
-/* ==========================================
-   02 / Thématiques
-   ========================================== */
+/* 02 / Thématiques */
 .topics {
     padding: clamp(4rem, 10vw, 9rem) 0 clamp(3rem, 8vw, 7rem);
 }

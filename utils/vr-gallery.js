@@ -62,7 +62,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     })
   }
 
-  // ── Outils de dessin ─────────────────────────────────────────────────
+  // Outils de dessin
   function makeCanvas(w, h) {
     const cv = document.createElement('canvas')
     cv.width = w; cv.height = h
@@ -116,7 +116,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     ctx.restore()
   }
 
-  // ── Panneaux 3D ──────────────────────────────────────────────────────
+  // Panneaux 3D
   function addPanel(parent, cv, w, h, clickable) {
     const el = document.createElement('a-entity')
     if (clickable) el.classList.add('clickable')
@@ -152,7 +152,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     return null
   }
 
-  // ── Carte d'un article (640 × 640) ───────────────────────────────────
+  // Carte d'un article (640 × 640)
   function drawCard(card) {
     const { ctx, article } = card
     const W = 640
@@ -175,7 +175,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     card.panel.tex.needsUpdate = true
   }
 
-  // ── Panneau d'accueil (1440 × 960) : le blog, pas l'auteur en vedette ─
+  // Panneau d'accueil (1440 × 960) : le blog, pas l'auteur en vedette
   function drawIntro() {
     const { ctx } = intro
     const W = 1440
@@ -199,7 +199,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     intro.panel.tex.needsUpdate = true
   }
 
-  // ── Bouton de la console (320 × 104) ─────────────────────────────────
+  // Bouton de la console (320 × 104)
   function drawButton(btn) {
     const { ctx } = btn
     const W = 320
@@ -216,7 +216,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     btn.panel.tex.needsUpdate = true
   }
 
-  // ── Fiche dans la scène, pour le casque (1280 × 880) ─────────────────
+  // Fiche dans la scène, pour le casque (1280 × 880)
   function drawDetail(card) {
     const { ctx } = detail
     const article = card.article
@@ -246,7 +246,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     detail.panel.tex.needsUpdate = true
   }
 
-  // ── Décor : sol quadrillé, anneaux, points lumineux ──────────────────
+  // Décor : sol quadrillé, anneaux, points lumineux
   function buildFloor(root) {
     const c = makeCanvas(128, 128)
     c.ctx.fillStyle = C.bg; c.ctx.fillRect(0, 0, 128, 128)
@@ -278,7 +278,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     root.object3D.add(new THREE.Points(geo, new THREE.PointsMaterial({ color: C.sageDark, size: 0.09, transparent: true, opacity: 0.55, fog: false })))
   }
 
-  // ── Assemblage ───────────────────────────────────────────────────────
+  // Assemblage
   function refreshRaycasters() {
     scene.querySelectorAll('[raycaster]').forEach((el) => el.components.raycaster?.refreshObjects())
     scene.components.raycaster?.refreshObjects()

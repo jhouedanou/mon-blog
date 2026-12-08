@@ -127,7 +127,7 @@ const stageStyle = computed(() =>
     margin: 2.75rem 0;
 }
 
-/* ---------- Scène ---------- */
+/* Scène */
 .carousel__stage {
     position: relative;
     width: 100%;
@@ -238,7 +238,7 @@ const stageStyle = computed(() =>
     color: #fff;
 }
 
-/* ---------- Barre de navigation ---------- */
+/* Barre de navigation */
 .carousel__bar {
     display: flex;
     align-items: center;

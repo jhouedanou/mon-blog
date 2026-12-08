@@ -35,7 +35,6 @@ export default defineEventHandler(async (event) => {
   const feedTitle = SITE_NAME
   const feedDescription = 'Chroniques sur l\'innovation numérique, la transformation digitale en Afrique et pérégrinations technologiques.'
 
-  // Récupérer tous les articles, triés par date décroissante
   // Flux français uniquement : les traductions de content/en ont les mêmes
   // slugs et doubleraient chaque billet.
   const articles = await serverQueryContent(event, 'fr')
@@ -43,12 +42,10 @@ export default defineEventHandler(async (event) => {
     .sort({ createdAt: -1 })
     .find()
 
-  // Date de dernière mise à jour du flux
   const lastBuildDate = articles.length > 0
     ? new Date(articles[0].createdAt || Date.now()).toUTCString()
     : new Date().toUTCString()
 
-  // Construire les items RSS
   const items = articles.map((article) => {
     const articleUrl = `${siteUrl}${article._path}`
     const pubDate = article.createdAt
@@ -70,7 +67,6 @@ export default defineEventHandler(async (event) => {
     </item>`
   }).join('\n')
 
-  // Générer le XML RSS 2.0
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" 
   xmlns:atom="http://www.w3.org/2005/Atom"
@@ -86,7 +82,6 @@ ${items}
   </channel>
 </rss>`
 
-  // Définir le Content-Type XML
   setResponseHeader(event, 'Content-Type', 'application/xml; charset=utf-8')
 
   return rss
