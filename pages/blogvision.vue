@@ -261,9 +261,7 @@ onUnmounted(() => {
   }
 }
 
-/* ==========================================
-   Tunnel
-   ========================================== */
+/* Tunnel */
 .bv-stage {
   position: absolute;
   inset: 0;
@@ -406,9 +404,7 @@ onUnmounted(() => {
   overflow: hidden;
 }
 
-/* ==========================================
-   Commandes
-   ========================================== */
+/* Commandes */
 .bv-controls {
   position: absolute;
   inset: auto 0 0;
@@ -494,9 +490,7 @@ onUnmounted(() => {
   color: var(--text-primary);
 }
 
-/* ==========================================
-   Grille sans animation
-   ========================================== */
+/* Grille sans animation */
 .bv-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
