@@ -40,7 +40,7 @@ export function getArticleTags(article) {
   return []
 }
 
-// Stable hash → pick a color from a palette (used by TagFilter).
+// Couleur stable par étiquette, tirée de la palette (utilisée par la page /tags).
 const TAG_PALETTE = [
   '#2f6b5f',
   '#5f6d76',

@@ -142,6 +142,7 @@ onMounted(() => {
   text-decoration: none;
   color: var(--text-primary);
   flex-shrink: 0;
+  min-width: 0;
 
   &:hover .site-header__mark {
     transform: rotate(0deg);
@@ -394,6 +395,28 @@ onMounted(() => {
   .site-header__mark {
     width: 30px;
     height: 30px;
+  }
+}
+
+/* Petits Android (360 px) : le logo cède de la place, pour que les boutons
+   de droite tiennent sans faire déborder la page. */
+@media screen and (max-width: 400px) {
+  .site-header__inner {
+    gap: 0.5rem;
+  }
+
+  .site-header__brand {
+    flex-shrink: 1;
+    gap: 0.5rem;
+  }
+
+  .site-header__name {
+    font-size: 0.92rem;
+    max-width: 6.5em;
+  }
+
+  .site-header__actions {
+    gap: 0.25rem;
   }
 }
 </style>
