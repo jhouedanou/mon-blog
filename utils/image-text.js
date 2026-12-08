@@ -1,5 +1,5 @@
-// Mention du blog ajoutée à l'`alt` et au `title` de toutes les images du site,
-// à la demande de l'auteur (novembre 2026) : « <description> - Le Blog de
+// Mention du blog ajoutée à l'`alt` et au `title` de toutes les images du site :
+// « <description> - Le Blog de
 // Jean-Luc Houédanou » sur les pages françaises, « <description> - Jean-Luc
 // Houédanou's Blog » sur les pages anglaises.
 import { SITE_NAME } from './site.js'

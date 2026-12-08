@@ -1,6 +1,4 @@
-// Implémentation unique du temps de lecture. Elle était auparavant recopiée dans
-// pages/[...slug].vue et components/ArticleList.vue, avec une troisième variante
-// divergente dans ArticleCard.vue.
+// Temps de lecture : la seule implémentation du site.
 const WORDS_PER_MINUTE = 200
 
 /** Aplatit l'AST de @nuxt/content en texte brut. */

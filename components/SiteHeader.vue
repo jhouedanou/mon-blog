@@ -112,9 +112,7 @@ onMounted(() => {
 </script>
 
 <style lang="scss">
-/* ==========================================
-   En-tête — celui du portfolio
-   ========================================== */
+/* En-tête : celui du portfolio */
 .site-header {
   position: sticky;
   top: 0;
@@ -267,9 +265,7 @@ onMounted(() => {
   font-size: 1.05rem;
 }
 
-/* ==========================================
-   Menu mobile — même tiroir que le CV
-   ========================================== */
+/* Menu mobile : même tiroir que le CV */
 .site-header__burger {
   display: none;
   place-items: center;

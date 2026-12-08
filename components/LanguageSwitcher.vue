@@ -31,10 +31,8 @@ const switchLocalePath = useSwitchLocalePath()
 // Pour le reste du site (accueil, tags, thématiques), on s'appuie sur i18n.
 //
 // Exception : un tag n'a pas le même slug d'une langue à l'autre (afrique,
-// africa). switchLocalePath menait de /en/tags/africa à /tags/africa, une page
-// vide en noindex que le prerender générait puis que le sitemap annonçait
-// (53 pages). Depuis une page de tag, l'autre langue renvoie vers son index
-// des tags ; la langue courante reste sur la page.
+// africa). Depuis une page de tag, l'autre langue renvoie vers son index des
+// tags ; la langue courante reste sur la page.
 const TAG_PAGE = /^(\/en)?\/tags\/[^/]+\/?$/
 
 function otherLocalePath(code) {
