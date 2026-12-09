@@ -139,7 +139,7 @@ defineProps({
 
 .article-nav__title {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: 1.1rem;
   line-height: 1.25;
   letter-spacing: -0.025em;
