@@ -127,6 +127,16 @@ omarchy plugin add https://github.com/allisonhere/omarchy-theme-shelf.git --enab
 
 On ouvre le menu des thèmes comme d'habitude, ou avec `Super + Ctrl + T`. `Ctrl + H` cache le thème du milieu, et `Ctrl + Shift + H` ouvre la liste des thèmes cachés, d'où on peut les remettre. Il faut Omarchy 4.6. La version actuelle est la 1.0.0, sous licence MIT.
 
+## Mon thème, Monokai Gradient
+
+J'ai trouvé mon thème, [Monokai Gradient](https://github.com/jaapie/omarchy-monokai-gradient-theme){target="_blank" rel="noopener"}, de jaapie, dans [la galerie des thèmes d'Omarchy](https://omarchy.org/themes/){target="_blank" rel="noopener"}. C'est un Monokai sombre, avec une bordure en dégradé vert, cyan et rose autour de la fenêtre active, et deux fonds d'écran. Neovim, le terminal et le reste d'Omarchy prennent ses couleurs.
+
+```bash
+omarchy theme install https://github.com/jaapie/omarchy-monokai-gradient-theme
+```
+
+Ensuite, on le choisit dans le sélecteur de thèmes, avec `Super + Ctrl + T`. Il est sous licence MIT. Pour l'écran de démarrage, je garde celui d'Omarchy 4.6, il est parfait.
+
 ## Omacale, très bon, mais je ne l'utilise pas
 
 ![L'aperçu d'Omacale, une barre verticale fine à gauche, un tableau de bord avec la météo, le calendrier et la musique, le lanceur d'applications et la colonne des notifications](/images/articles/omarchy-omacale.webp)
