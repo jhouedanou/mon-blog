@@ -27,7 +27,7 @@ writeFileSync(fcFile, `<?xml version="1.0"?>
 process.env.FONTCONFIG_FILE = fcFile
 const { default: sharp } = await import('sharp')
 
-const CONTENT_DIR = path.join(ROOT, 'content', 'fr')
+const CONTENT_DIRS = ['fr', 'en'].map((lang) => path.join(ROOT, 'content', lang))
 const PUBLIC_DIR = path.join(ROOT, 'public')
 const OUT_DIR = path.join(PUBLIC_DIR, 'og')
 const MANIFEST = path.join(ROOT, 'data', 'og-cards.js')
@@ -93,14 +93,16 @@ function slugBase(imagePath) {
 }
 
 async function readFrontMatterImages() {
-  const files = (await readdir(CONTENT_DIR)).filter((f) => f.endsWith('.md'))
   const images = new Set()
-  for (const f of files) {
-    const src = await readFile(path.join(CONTENT_DIR, f), 'utf8')
-    const fm = src.match(/^---\n([\s\S]*?)\n---/)
-    if (!fm) continue
-    const m = fm[1].match(/^image:\s*["']?([^"'\n]+)["']?\s*$/m)
-    if (m) images.add(m[1].trim())
+  for (const dir of CONTENT_DIRS) {
+    const files = (await readdir(dir)).filter((f) => f.endsWith('.md'))
+    for (const f of files) {
+      const src = await readFile(path.join(dir, f), 'utf8')
+      const fm = src.match(/^---\n([\s\S]*?)\n---/)
+      if (!fm) continue
+      const m = fm[1].match(/^image:\s*["']?([^"'\n]+)["']?\s*$/m)
+      if (m) images.add(m[1].trim())
+    }
   }
   return [...images].sort()
 }
