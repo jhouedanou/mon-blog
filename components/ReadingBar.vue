@@ -106,7 +106,7 @@ onUnmounted(() => {
 
 .reading-bar__title {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: 0.95rem;
   letter-spacing: -0.02em;
   color: var(--text-primary);

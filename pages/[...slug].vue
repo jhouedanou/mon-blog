@@ -19,7 +19,7 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
-        <h1 class="article-header__title" :class="{ 'article-header__title--long': article.title.length > 46 }">{{ frenchSpacing(article.title, locale) }}</h1>
+        <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -356,12 +356,14 @@ function formatDate(createdAt) {
   }
 }
 
-/* Ouverture : visuel encadré comme le portrait du CV */
+/* ==========================================
+   Ouverture — visuel encadré comme le portrait du CV
+   ========================================== */
 .article-hero {
   display: grid;
-  grid-template-columns: var(--rail);
-  gap: clamp(1.25rem, 3vw, 3rem);
-  align-items: end;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: center;
   max-width: var(--wrap);
   margin: 0 auto;
   padding: clamp(2.5rem, 6vh, 4.5rem) var(--gutter) clamp(3rem, 7vh, 5rem);
@@ -378,20 +380,26 @@ function formatDate(createdAt) {
   min-width: 0;
   isolation: isolate;
 
+  /* Cadre cuivre décalé, comme derrière le portrait du portfolio. */
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 7% -4% -5% 6%;
+    border: 1px solid var(--accent-line);
+    border-radius: 12px 44px 12px 44px;
+    background: var(--accent-soft);
+    transform: rotate(-3deg);
+  }
+
   img {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    border-radius: var(--radius);
-    animation: article-media-in 1.4s var(--ease-out) both;
-  }
-}
-
-@keyframes article-media-in {
-  from {
-    opacity: 0;
-    transform: scale(1.06);
+    border: 1px solid var(--border-color);
+    border-radius: 12px 44px 12px 44px;
+    box-shadow: var(--card-shadow);
   }
 }
 
@@ -426,35 +434,13 @@ function formatDate(createdAt) {
 
 .article-header__title {
   font-family: var(--font-display);
-  font-size: var(--fs-giant);
-  font-weight: 300;
-  line-height: 0.98;
+  font-size: clamp(2.2rem, 4.2vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.02;
   color: var(--text-primary);
-  margin: 0 0 2rem 0;
-  letter-spacing: -0.03em;
+  margin: 0 0 1.75rem 0;
+  letter-spacing: -0.04em;
   text-wrap: balance;
-  overflow-wrap: anywhere;
-  animation: article-title-in 1.1s var(--ease-out) both;
-
-  /* Un titre long ne tient pas en lettres géantes. */
-  &--long {
-    font-size: var(--fs-huge);
-    line-height: 1.02;
-  }
-}
-
-@keyframes article-title-in {
-  from {
-    opacity: 0;
-    transform: translateY(2.5rem);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .article-header__title,
-  .article-hero__media img {
-    animation: none;
-  }
 }
 
 .article-header__tags,
@@ -517,8 +503,8 @@ function formatDate(createdAt) {
 
   /* Échelle modulaire (tierce majeure, ratio 1.25) ancrée sur le corps. */
   --t-body: 1.1875rem;
-  --t-h3: 1.6rem;
-  --t-h2: 2.3rem;
+  --t-h3: 1.45rem;
+  --t-h2: 1.85rem;
   --leading-body: 1.78;
 
   font-kerning: normal;
@@ -528,7 +514,7 @@ function formatDate(createdAt) {
   :deep(h2) {
     font-family: var(--font-display);
     font-size: var(--t-h2);
-    font-weight: 400;
+    font-weight: 600;
     color: var(--text-primary);
     /* Plus d'espace au-dessus qu'en dessous : le titre se rattache au
        texte qu'il annonce. */
@@ -543,7 +529,7 @@ function formatDate(createdAt) {
   :deep(h3) {
     font-family: var(--font-display);
     font-size: var(--t-h3);
-    font-weight: 400;
+    font-weight: 600;
     color: var(--text-primary);
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
@@ -946,8 +932,8 @@ function formatDate(createdAt) {
 
   .article-content {
     --t-body: 1.0625rem;
-    --t-h3: 1.4rem;
-    --t-h2: 1.85rem;
+    --t-h3: 1.3rem;
+    --t-h2: 1.6rem;
     --leading-body: 1.72;
 
     :deep(h2),

@@ -167,7 +167,7 @@ onMounted(async () => {
     // Les polices doivent être prêtes avant de dessiner dans les canvas.
     if (document.fonts) {
       await Promise.race([
-        Promise.all(['400 30px Figtree', '600 40px Figtree', '600 20px "JetBrains Mono"', '300 116px Newsreader', '400 56px Newsreader'].map((f) => document.fonts.load(f))),
+        Promise.all(['400 30px Figtree', '600 40px Figtree', '600 20px "JetBrains Mono"'].map((f) => document.fonts.load(f))),
         new Promise((resolve) => setTimeout(resolve, 3000)),
       ]).catch(() => {})
     }
