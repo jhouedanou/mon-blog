@@ -100,9 +100,10 @@ import { getArticleTags, slugifyTag } from "~/utils/tags.js";
 import { getReadingStats } from "~/utils/reading.js";
 import { canonicalUrl, absoluteUrl } from "~/utils/site.js";
 import { ogImageFor } from "~/utils/og.js";
+import { articleImageText } from "~/utils/image-text.js";
 import { articleGraph } from "~/utils/schema.js";
 import { frenchSpacing } from "~/utils/typography.js";
-import { useImageText } from "~/composables/useImageText.js";
+import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
@@ -117,7 +118,7 @@ definePageMeta({ key: (route) => route.path });
 const route = useRoute();
 const { locale, t } = useI18n();
 const localePath = useLocalePath();
-const imgText = useImageText();
+const imgText = useArticleImageText();
 
 // Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
 // requête sur la page suivante et affichait « Article introuvable ». La clé de
@@ -251,7 +252,8 @@ useSeo(() => ({
   description: metaDescription.value,
   canonical: currentUrl.value,
   image: ogImage.value,
-  imageAlt: article.value?.title,
+  // Même texte que les images du billet : mention du blog et « développeur web freelance à Abidjan ».
+  imageAlt: articleImageText(article.value?.title, locale.value),
   imageIsCard: true,
   type: "article",
   publishedTime: article.value?.createdAt,

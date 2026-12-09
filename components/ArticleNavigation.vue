@@ -29,9 +29,9 @@
 </template>
 
 <script setup>
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
-const imgText = useImageText()
+const imgText = useArticleImageText()
 defineProps({
   prev: { type: Object, default: null },
   next: { type: Object, default: null },

@@ -27,9 +27,9 @@
 </template>
 
 <script setup>
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
-const imgText = useImageText()
+const imgText = useArticleImageText()
 import { useI18n } from 'vue-i18n'
 import { dateLocale } from '~/utils/i18n.js'
 

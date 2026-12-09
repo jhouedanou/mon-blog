@@ -43,7 +43,7 @@ import { useI18n } from 'vue-i18n'
 import { getArticleSearchIntent } from '~/data/editorial.js'
 import { dateLocale } from '~/utils/i18n.js'
 import { frenchSpacing } from '~/utils/typography.js'
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
 const props = defineProps({
   articles: { type: Array, required: true },
@@ -56,7 +56,7 @@ const props = defineProps({
 })
 
 const { locale } = useI18n()
-const imgText = useImageText()
+const imgText = useArticleImageText()
 
 const pad = (n, size = 2) => String(n).padStart(size, '0')
 
