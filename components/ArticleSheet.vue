@@ -28,7 +28,7 @@
 <script setup>
 import { ref, watch, nextTick } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 import { frenchSpacing } from '~/utils/typography.js'
 import { dateLocale } from '~/utils/i18n.js'
 
@@ -39,7 +39,7 @@ const props = defineProps({
 defineEmits(['close'])
 
 const { locale } = useI18n()
-const imgText = useImageText()
+const imgText = useArticleImageText()
 const dialogEl = ref(null)
 
 watch(() => props.article, async (article) => {

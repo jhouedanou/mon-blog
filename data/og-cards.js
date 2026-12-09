@@ -45,6 +45,7 @@ export const OG_CARDS = {
   "/images/articles/opendisplay-macbook-omarchy-imac.webp": "/og/opendisplay-macbook-omarchy-imac.jpg",
   "/images/articles/oraimo-produits.webp": "/og/oraimo-produits.jpg",
   "/images/articles/pexels-5380664.webp": "/og/pexels-5380664.jpg",
+  "/images/articles/pexels-abidjan-tour-16940721.webp": "/og/pexels-abidjan-tour-16940721.jpg",
   "/images/articles/pexels-brett-sayles-2881229.webp": "/og/pexels-brett-sayles-2881229.jpg",
   "/images/articles/pexels-cottonbro-4631077.webp": "/og/pexels-cottonbro-4631077.jpg",
   "/images/articles/pexels-darlene-alderson-7970821.webp": "/og/pexels-darlene-alderson-7970821.jpg",

@@ -32,9 +32,9 @@
 
 <script setup>
 import { computed } from 'vue'
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
-const imgText = useImageText()
+const imgText = useArticleImageText()
 
 const props = defineProps({
     src: { type: String, required: true },
