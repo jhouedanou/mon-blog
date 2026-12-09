@@ -106,10 +106,10 @@ import ScrollWords from '~/components/ScrollWords.vue'
 import { getArticleSearchIntent, getArticleSearchText, THEME_DEFINITIONS, localizeTheme } from '~/data/editorial.js'
 import { dateLocale } from '~/utils/i18n.js'
 import { frenchSpacing } from '~/utils/typography.js'
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
 const localePath = useLocalePath()
-const imgText = useImageText()
+const imgText = useArticleImageText()
 const { locale } = useI18n()
 const route = useRoute()
 const router = useRouter()

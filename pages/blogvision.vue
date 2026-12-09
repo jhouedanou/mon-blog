@@ -44,8 +44,8 @@
             <img
               v-if="item.article.image"
               :src="item.article.image"
-              :alt="imgText(item.article.title)"
-              :title="imgText(item.article.title)"
+              :alt="articleImgText(item.article.title)"
+              :title="articleImgText(item.article.title)"
               :loading="item.near ? 'eager' : 'lazy'"
               decoding="async"
             />
@@ -66,8 +66,8 @@
             <img
               v-if="article.image"
               :src="article.image"
-              :alt="imgText(article.title)"
-              :title="imgText(article.title)"
+              :alt="articleImgText(article.title)"
+              :title="articleImgText(article.title)"
               loading="lazy"
               decoding="async"
             />
@@ -109,7 +109,7 @@ import { useLocalePath } from '#i18n'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
 import ArticleSheet from '~/components/ArticleSheet.vue'
 import { useArticleList } from '~/composables/useArticleList.js'
-import { useImageText } from '~/composables/useImageText.js'
+import { useImageText, useArticleImageText } from '~/composables/useImageText.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { frenchSpacing } from '~/utils/typography.js'
 import { dateLocale } from '~/utils/i18n.js'
@@ -120,6 +120,8 @@ definePageMeta({ immersive: true })
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const imgText = useImageText()
+// Couvertures des billets : avec « développeur web freelance à Abidjan ».
+const articleImgText = useArticleImageText()
 
 const { data: articles } = await useArticleList()
 const list = computed(() => articles.value || [])
