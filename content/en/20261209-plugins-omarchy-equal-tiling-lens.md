@@ -80,7 +80,7 @@ omarchy plugin disable io.github.dumpsteredition.omarchy-lens
 
 ## My dotfiles
 
-The rest of my setup, with my themes, my shortcuts and my home-made plugins for the iMac cable, [the thermal printer](/en/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) and the MacBook fan, is in [my dotfiles on GitHub](https://github.com/jhouedanou/dotfiles){target="_blank" rel="noopener"}. They sync on their own once a day.
+The rest of my setup, with my themes, my shortcuts and my home-made plugins for the iMac cable, [the thermal printer](/en/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) and the MacBook fan, is in my dotfiles on GitHub. They sync on their own once a day.
 
 ## No going back to the dock
 
