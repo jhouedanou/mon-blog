@@ -49,9 +49,9 @@ In December 2024, Meta researchers presented [Coconut](https://arxiv.org/abs/241
 
 There are also two stories that often get presented as neuralese, and that aren't.
 
-**Bob and Alice, at Facebook, in 2017.** Two negotiation bots started writing sentences like "i can i i everything else" and "balls have zero to me to me to me to me". The press talked about an invented language, and the researchers changed the experiment because the gibberish was useless for what they were studying, not because they were scared. It was broken English, and you could read it.
+**Bob and Alice, at Facebook, in 2017.** Two negotiation bots started writing [sentences like](https://www.theatlantic.com/technology/archive/2017/06/what-an-ais-non-human-language-actually-looks-like/530934/){target="_blank" rel="noopener"} "i can i i everything else" and "balls have zero to me to me to me to me". A few weeks later, the press was talking about an AI shut down in a panic, when the researchers had simply [changed their experiment](https://engineering.fb.com/2017/06/14/ml-applications/deal-or-no-deal-training-ai-bots-to-negotiate/){target="_blank" rel="noopener"} because the bots were drifting away from human language. It was broken English, and you could read it.
 
-**Gibberlink, in 2025.** Two voice assistants that realize they're talking to another AI drop speech and switch to beeps that carry data. It was a demo built during a hackathon, with a transmission format that already existed, and anyone can decode the beeps.
+**Gibberlink, in 2025.** Two voice assistants that realize they're talking to another AI drop speech and switch to beeps that carry data. It was [a demo](https://techcrunch.com/2025/03/05/gibberlink-lets-ai-agents-call-each-other-in-robo-language/){target="_blank" rel="noopener"} built by Boris Starkov and Anton Pidkuiko during an ElevenLabs hackathon in London, using ggwave, an open-source library that already existed, and anyone can decode the beeps with that same library.
 
 ## Why it's worrying
 
