@@ -1,96 +1,110 @@
 <template>
     <div class="home">
-        <!-- Ouverture : le dernier billet en lettres géantes. Le contenu passe
-             avant l'auteur ; le h1 garde le nom du blog (c'est son texte qui
-             compte pour Google, pas sa taille) et vit dans le rail. -->
-        <section class="hero rail" aria-labelledby="home-title">
-            <div class="hero__side">
-                <h1 id="home-title" class="kicker hero__blog">{{ $t('blogOf') }} Jean-Luc Houédanou</h1>
-                <p class="hero__lede">{{ $t('heroLede') }}</p>
-                <NuxtLink v-if="featured" :to="featured._path" class="hero__media" tabindex="-1" aria-hidden="true">
-                    <img
-                        v-if="featured.image"
-                        :src="featured.image"
-                        :alt="imgText(featured.title)"
-                        :title="imgText(featured.title)"
-                        width="1200"
-                        height="900"
-                        fetchpriority="high"
-                        decoding="async"
-                    />
-                    <ArticleThumbFallback v-else :seed="featured._path" />
-                </NuxtLink>
+        <!-- Ouverture courte : le contenu passe avant l'auteur. Le h1 garde le
+             nom du blog, car c'est son texte qui compte pour Google, pas sa taille. -->
+        <section class="home-intro" aria-labelledby="home-title">
+            <div class="home-intro__text">
+                <h1 id="home-title" class="home-intro__title">{{ $t('blogOf') }} Jean-Luc Houédanou</h1>
+                <p class="home-intro__lede">{{ $t('heroLede') }}</p>
             </div>
-            <NuxtLink v-if="featured" :to="featured._path" class="hero__main">
-                <p class="kicker">
-                    <b>N° {{ pad3(total) }}</b> / {{ $t('latestPost') }}
-                </p>
-                <h2 :class="['hero__title', heroTitleClass]">{{ frenchSpacing(featured.title, locale) }}</h2>
-                <p v-if="getExcerptText(featured, 220)" class="hero__excerpt">{{ getExcerptText(featured, 220) }}</p>
-                <p class="hero__foot">
-                    <span class="hero__cta">{{ $t('readArticle') }} <i class="material-icons" aria-hidden="true">arrow_forward</i></span>
-                    <span class="kicker">
-                        <time :datetime="featured.createdAt">{{ formatDate(featured.createdAt) }}</time>
-                        <template v-if="featured.readingTime"> / {{ featured.readingTime }} {{ $t('readingTime') }}</template>
-                    </span>
-                </p>
-            </NuxtLink>
+            <SearchBar v-model="searchQuery" class="home-intro__search" />
+            <nav class="home-intro__themes" :aria-label="$t('themesNavLabel')">
+                <span class="home-intro__themes-title">{{ $t('browseThemes') }}</span>
+                <NuxtLink
+                    v-for="theme in themes"
+                    :key="theme.slug"
+                    :to="localePath(`/themes/${theme.slug}`)"
+                    class="chip"
+                >{{ theme.label }}</NuxtLink>
+                <NuxtLink :to="localePath('/tags')" class="chip chip--copper">{{ $t('allTags') }}</NuxtLink>
+            </nav>
         </section>
 
-        <section class="journal" aria-labelledby="home-list-title">
-            <div class="journal__head rail">
-                <p class="kicker"><b>01</b> / {{ $t('journal') }}</p>
-                <div class="journal__bar">
-                    <h2 id="home-list-title" class="journal__title">
-                        {{ isSearching ? $t('searchResults') : $t('latestArticles') }}
-                    </h2>
-                    <div class="journal__tools">
-                        <SearchBar v-model="searchQuery" class="journal__search" />
-                        <p class="kicker journal__count" aria-live="polite">
-                            <template v-if="isSearching">{{ pad3(filteredArticles.length) }} / {{ pad3(total) }}</template>
-                            <template v-else>{{ pad3(shownCount) }} / {{ pad3(total) }}</template>
-                        </p>
-                    </div>
-                </div>
+        <!-- Billet à la une : le plus récent, hors recherche -->
+        <NuxtLink
+            v-if="featured"
+            :to="featured._path"
+            class="featured"
+        >
+            <div class="featured__media">
+                <img
+                    v-if="featured.image"
+                    :src="featured.image"
+                    :alt="imgText(featured.title)"
+                    :title="imgText(featured.title)"
+                    width="1200"
+                    height="750"
+                    fetchpriority="high"
+                    decoding="async"
+                />
+                <ArticleThumbFallback v-else class="thumb-fallback-fill" :seed="featured._path" />
+            </div>
+            <div class="featured__body">
+                <p class="card-meta">
+                    <span v-if="isNew(featured)" class="card-meta__new">{{ $t('newBadge') }}</span>
+                    <time :datetime="featured.createdAt">{{ formatDate(featured.createdAt) }}</time>
+                    <span v-if="featured.readingTime" aria-hidden="true">·</span>
+                    <span v-if="featured.readingTime">{{ featured.readingTime }} {{ $t('readingTime') }}</span>
+                </p>
+                <h2 class="featured__title">{{ frenchSpacing(featured.title, locale) }}</h2>
+                <p v-if="getExcerptText(featured, 200)" class="featured__excerpt">{{ getExcerptText(featured, 200) }}</p>
+                <span class="card-link" aria-hidden="true">{{ $t('readArticle') }} <i class="material-icons">arrow_forward</i></span>
+            </div>
+        </NuxtLink>
+
+        <section class="home-list" aria-labelledby="home-list-title">
+            <div class="home-list__head">
+                <h2 id="home-list-title" class="home-list__title">
+                    {{ isSearching ? $t('searchResults') : $t('latestArticles') }}
+                </h2>
+                <p class="home-list__count" aria-live="polite">
+                    <template v-if="isSearching">{{ filteredArticles.length }} / {{ articles ? articles.length : 0 }}</template>
+                    <template v-else>{{ shownCount }} / {{ articles ? articles.length : 0 }}</template>
+                </p>
             </div>
 
-            <ArticleRows v-if="listed.length" :articles="listed" :start="rowsStart" />
+            <ul v-if="listed.length" class="card-grid">
+                <li v-for="article in listed" :key="article._path">
+                    <NuxtLink :to="article._path" class="card">
+                        <div class="card__media">
+                            <img
+                                v-if="article.image"
+                                :src="article.image"
+                                :alt="imgText(article.title)"
+                                :title="imgText(article.title)"
+                                width="640"
+                                height="400"
+                                loading="lazy"
+                                decoding="async"
+                            />
+                            <ArticleThumbFallback v-else class="thumb-fallback-fill" :seed="article._path" />
+                        </div>
+                        <div class="card__body">
+                            <p class="card-meta">
+                                <span v-if="isNew(article)" class="card-meta__new">{{ $t('newBadge') }}</span>
+                                <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
+                                <span v-if="article.readingTime" aria-hidden="true">·</span>
+                                <span v-if="article.readingTime">{{ article.readingTime }} {{ $t('readingTime') }}</span>
+                            </p>
+                            <h3 class="card__title">{{ frenchSpacing(article.title, locale) }}</h3>
+                            <p v-if="getExcerptText(article)" class="card__excerpt">{{ getExcerptText(article) }}</p>
+                        </div>
+                    </NuxtLink>
+                </li>
+            </ul>
 
             <div v-else-if="isSearching" class="home-empty">
                 <p>{{ $t('noArticles') }}</p>
                 <button type="button" class="btn btn--secondary" @click="searchQuery = ''">{{ $t('clearSearch') }}</button>
             </div>
 
-            <div v-if="!allLoaded" class="rail journal__more">
-                <span></span>
-                <button type="button" class="line-link" @click="loadMore">
-                    {{ $t('loadMore') }} <i class="material-icons" aria-hidden="true">arrow_downward</i>
+            <div v-if="!allLoaded" class="home-more">
+                <button type="button" class="btn btn--secondary" @click="loadMore">
+                    {{ $t('loadMore') }}
                 </button>
             </div>
-            <p v-else-if="!isSearching && listed.length" class="kicker home-end">{{ $t('endOfBlog') }}</p>
+            <p v-else-if="!isSearching && listed.length" class="home-end">{{ $t('endOfBlog') }}</p>
         </section>
-
-        <!-- Les thématiques, en grandes lignes numérotées. -->
-        <nav class="topics" aria-labelledby="home-topics-title">
-            <div class="topics__head rail">
-                <p v-reveal class="kicker"><b>02</b> / {{ $t('themes') }}</p>
-                <ScrollWords id="home-topics-title" class="topics__lede" :text="$t('themesLede')" />
-            </div>
-            <ul class="topics__list">
-                <li v-for="(theme, i) in themes" :key="theme.slug" v-reveal="i">
-                    <NuxtLink :to="localePath(`/themes/${theme.slug}`)" class="topic rail">
-                        <span class="kicker" aria-hidden="true">{{ pad3(i + 1) }}</span>
-                        <span class="topic__name title-huge">{{ theme.label }}</span>
-                    </NuxtLink>
-                </li>
-                <li v-reveal="themes.length">
-                    <NuxtLink :to="localePath('/tags')" class="topic rail">
-                        <span class="kicker" aria-hidden="true">{{ pad3(themes.length + 1) }}</span>
-                        <span class="topic__name title-huge">{{ $t('allTags') }}</span>
-                    </NuxtLink>
-                </li>
-            </ul>
-        </nav>
     </div>
 </template>
 
@@ -101,8 +115,6 @@ import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
 import SearchBar from '~/components/SearchBar.vue'
-import ArticleRows from '~/components/ArticleRows.vue'
-import ScrollWords from '~/components/ScrollWords.vue'
 import { getArticleSearchIntent, getArticleSearchText, THEME_DEFINITIONS, localizeTheme } from '~/data/editorial.js'
 import { dateLocale } from '~/utils/i18n.js'
 import { frenchSpacing } from '~/utils/typography.js'
@@ -142,14 +154,6 @@ const listed = computed(() => {
     const limit = isSearching.value ? displayCount.value : displayCount.value - 1
     return pool.slice(0, Math.max(limit, 0))
 })
-
-// Numéro du billet : son rang depuis le premier billet du blog (le plus
-// récent porte le plus grand). En recherche, on numérote les résultats.
-const total = computed(() => (articles.value ? articles.value.length : 0))
-const rowsStart = computed(() => (isSearching.value ? filteredArticles.value.length : Math.max(total.value - 1, 0)))
-const pad3 = (n) => String(n).padStart(3, '0')
-// Un titre long ne tient pas en lettres géantes : il passe à la taille du dessous.
-const heroTitleClass = computed(() => ((featured.value?.title || '').length > 30 ? 'title-huge' : 'title-giant'))
 
 const shownCount = computed(() => listed.value.length + (featured.value ? 1 : 0))
 
@@ -236,274 +240,361 @@ function formatDate(createdAt) {
     max-width: var(--wrap);
     margin: 0 auto;
     padding: 0 var(--gutter);
+    /* Sur mobile, la ligne d'étiquettes déborde jusqu'aux bords de l'écran :
+       `clip` coupe sans créer de zone de défilement (contrairement à `hidden`). */
+    overflow-x: clip;
 }
 
-/* Ouverture : le dernier billet */
-.hero {
-    /* Ouverture courte : les billets suivants se voient dès le premier écran. */
-    padding: clamp(1.5rem, 3vw, 2.5rem) 0 0;
-    align-items: stretch;
+/* ==========================================
+   Ouverture — courte : priorité aux billets
+   ========================================== */
+.home-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
+    align-items: center;
+    gap: 1.25rem 2.5rem;
+    padding: clamp(1.75rem, 3vw, 2.5rem) 0 0;
 }
 
-.hero__side {
-    display: flex;
-    flex-direction: column;
-    gap: 0.9rem;
+.home-intro__title {
+    margin: 0 0 0.35rem;
+    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
 }
 
-.hero__blog {
-    color: var(--text-primary);
-}
-
-.hero__lede {
-    max-width: 34ch;
+.home-intro__lede {
+    max-width: 60ch;
     margin: 0;
-    color: var(--text-muted);
     font-size: 1rem;
-    line-height: 1.5;
-}
-
-.hero__media {
-    display: block;
-    width: min(100%, 24rem);
-    margin-top: auto;
-    aspect-ratio: 16 / 10;
-    overflow: hidden;
-    border-radius: var(--radius);
-    background: var(--bg-card);
-
-    img,
-    :deep(svg) {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 1.2s var(--ease-out);
-    }
-}
-
-.hero__main {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    gap: 1.1rem;
-    color: inherit;
-    text-decoration: none;
-}
-
-.hero__title {
-    transition: color 0.4s ease;
-}
-
-.hero__excerpt {
-    max-width: 50ch;
-    margin: 0;
-    font-size: 1.2rem;
-    line-height: 1.5;
+    line-height: 1.55;
     color: var(--text-muted);
 }
 
-.hero__foot {
+.home-intro__themes {
+    grid-column: 1 / -1;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 2rem;
-    margin: 0;
-    padding-top: 1.1rem;
-    border-top: 1px solid var(--rule);
-    transition: border-color 0.4s ease;
+    gap: 0.45rem;
 }
 
-.hero__cta {
+.home-intro__themes-title {
+    margin-right: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* ==========================================
+   Métadonnées partagées par les cartes
+   ========================================== */
+.card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0 0 0.75rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-2-text);
+}
+
+.card-meta__new {
+    padding: 0.15rem 0.45rem;
+    border: 1px solid var(--accent-line);
+    border-radius: var(--radius);
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.card-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    min-height: 44px;
-    font-size: 1.15rem;
-    font-weight: 500;
+    gap: 0.35rem;
+    margin-top: auto;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
     color: var(--accent);
 
     .material-icons {
-        font-size: 1.4rem;
-        transition: transform 0.5s var(--ease-out);
+        font-size: 1rem;
+        transition: transform 0.25s var(--ease-out);
     }
 }
 
-@media (hover: hover) {
-    .hero:has(.hero__main:hover, .hero__media:hover) {
-        .hero__media img {
-            transform: scale(1.05);
-        }
+.thumb-fallback-fill {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
 
-        .hero__foot {
-            border-color: var(--accent);
-        }
+/* ==========================================
+   À la une
+   ========================================== */
+.featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    margin-top: 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 
-        .hero__cta .material-icons {
-            transform: translateX(8px);
-        }
+    &:hover {
+        border-color: var(--accent-2-line);
+        box-shadow: var(--card-shadow-hover);
+
+        .featured__media img { transform: scale(1.03); }
+        .featured__title { color: var(--accent); }
+        .card-link .material-icons { transform: translateX(3px); }
     }
 }
 
-/* Entrée du titre au chargement : il monte, une fois. */
-.hero__main > * {
-    animation: hero-in 1.1s var(--ease-out) both;
-}
+.featured__media {
+    position: relative;
+    min-height: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-right: 1px solid var(--border-color);
+    background: var(--bg-secondary);
 
-.hero__main > :nth-child(2) { animation-delay: 0.08s; }
-.hero__main > :nth-child(3) { animation-delay: 0.16s; }
-.hero__main > :nth-child(4) { animation-delay: 0.24s; }
-
-@keyframes hero-in {
-    from {
-        opacity: 0;
-        transform: translateY(2.5rem);
+    img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s var(--ease-out);
     }
 }
 
-/* 01 / Journal */
-.journal {
-    padding: clamp(2rem, 4vw, 3.25rem) 0 0;
+.featured__body {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 3vw, 2.5rem);
 }
 
-.journal__head {
-    align-items: center;
-    padding-bottom: 1.25rem;
+.featured__title {
+    margin: 0 0 1rem;
+    font-size: clamp(1.6rem, 2.6vw, 2.35rem);
+    line-height: 1.08;
+    letter-spacing: -0.04em;
+    transition: color 0.2s ease;
 }
 
-/* Titre de liste discret : ce sont les billets qu'on veut voir. */
-.journal__title {
+.featured__excerpt {
+    margin: 0 0 1.75rem;
+    color: var(--text-muted);
+    font-size: 1.02rem;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   Liste
+   ========================================== */
+.home-list {
+    margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.home-list__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.1rem;
+}
+
+.home-list__title {
     margin: 0;
-    font-family: var(--font-display);
-    font-size: var(--fs-row);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: -0.025em;
+    font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
 }
 
-.journal__bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 2rem;
-}
-
-.journal__tools {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem 2rem;
-    flex: 1 1 22rem;
-    max-width: 34rem;
-}
-
-.journal__search {
-    flex: 1 1 18rem;
-    max-width: 30rem;
-}
-
-.journal__count {
+.home-list__count {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
     font-variant-numeric: tabular-nums;
 }
 
-.journal__more {
-    padding-top: clamp(2rem, 4vw, 3.5rem);
-}
-
-.home-empty {
+.card-grid {
     display: grid;
-    justify-items: start;
-    gap: 1rem;
-    padding: 2rem 0;
-    color: var(--text-muted);
-}
-
-.home-end {
-    padding-top: 2rem;
-    text-align: right;
-}
-
-/* 02 / Thématiques */
-.topics {
-    padding: clamp(4rem, 10vw, 9rem) 0 clamp(3rem, 8vw, 7rem);
-}
-
-.topics__head {
-    padding-bottom: clamp(2rem, 4vw, 3.5rem);
-}
-
-.topics__lede {
-    max-width: 44ch;
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(1.4rem, 2.4vw, 2.1rem);
-    font-weight: 300;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-}
-
-.topics__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.125rem;
     margin: 0;
     padding: 0;
     list-style: none;
-    border-bottom: 1px solid var(--rule);
+
+    > li {
+        display: flex;
+    }
 }
 
-.topic {
-    align-items: baseline;
-    padding: clamp(0.9rem, 1.8vw, 1.5rem) 0;
-    border-top: 1px solid var(--rule);
-    color: inherit;
+/* Carte projet du portfolio : vignette, filet, métadonnées en mono. */
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
+    overflow: hidden;
     text-decoration: none;
-    transition: opacity 0.35s ease;
-}
+    color: inherit;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
 
-.topic__name {
-    transition: transform 0.6s var(--ease-out), color 0.3s ease;
-}
+    &:hover {
+        border-color: var(--accent-2-line);
+        box-shadow: var(--card-shadow-hover);
+        transform: translateY(-2px);
 
-@media (hover: hover) {
-    .topics__list:hover .topic:not(:hover) {
-        opacity: 0.38;
-    }
-
-    .topic:hover .topic__name {
-        transform: translateX(1.1rem);
-        color: var(--accent);
+        .card__media img { transform: scale(1.04); }
+        .card__title { color: var(--accent); }
     }
 }
 
-@media screen and (max-width: 900px) {
-    .hero {
-        min-height: 0;
-    }
+.card__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-color);
+    background: var(--bg-secondary);
 
-    .hero__media {
+    img {
+        position: absolute;
+        inset: 0;
         width: 100%;
-        margin-top: 0.75rem;
-        aspect-ratio: 16 / 10;
-    }
-
-    .hero__side {
-        order: 2;
-    }
-
-    .hero__blog {
-        order: -1;
-    }
-
-    .topic {
-        row-gap: 0.15rem;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s var(--ease-out);
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .hero__main > * {
-        animation: none;
+.card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.25rem 1.35rem 1.5rem;
+}
+
+.card__title {
+    margin: 0 0 0.6rem;
+    font-size: 1.22rem;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    transition: color 0.2s ease;
+}
+
+.card__excerpt {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.home-more,
+.home-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2.5rem 0 0;
+}
+
+.home-empty {
+    padding: 3rem 1rem;
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+    text-align: center;
+
+    p {
+        margin: 0;
+        color: var(--text-muted);
+    }
+}
+
+.home-end {
+    margin: 2.5rem 0 0;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+/* ==========================================
+   Responsive
+   ========================================== */
+@media screen and (max-width: 1023px) {
+    .home-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured {
+        grid-template-columns: 1fr;
+    }
+
+    .featured__media {
+        border-right: 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .home-intro {
+        padding-top: 1.25rem;
+        gap: 1rem;
+    }
+
+    /* Une seule ligne d'étiquettes qui défile, au lieu de trois lignes
+       empilées avant le premier billet. */
+    .home-intro__themes {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin: 0 calc(-1 * var(--gutter));
+        padding: 0 var(--gutter) 0.25rem;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        > * {
+            flex-shrink: 0;
+        }
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-list__head {
+        flex-wrap: wrap;
     }
 }
 </style>
