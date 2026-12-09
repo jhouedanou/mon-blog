@@ -49,9 +49,9 @@ En décembre 2024, des chercheurs de Meta présentent [Coconut](https://arxiv.or
 
 Il y a aussi deux histoires qu'on présente souvent comme du neuralese, et qui n'en sont pas.
 
-**Bob et Alice, chez Facebook, en 2017.** Deux robots de négociation se sont mis à écrire des phrases comme « i can i i everything else » et « balls have zero to me to me to me to me ». Les journaux ont parlé d'une langue inventée, et les chercheurs ont modifié l'expérience parce que ce charabia ne servait à rien pour ce qu'ils cherchaient, et pas parce qu'ils avaient peur. C'était de l'anglais cassé, et on pouvait le lire.
+**Bob et Alice, chez Facebook, en 2017.** Deux robots de négociation se sont mis à écrire [des phrases comme](https://www.theatlantic.com/technology/archive/2017/06/what-an-ais-non-human-language-actually-looks-like/530934/){target="_blank" rel="noopener"} « i can i i everything else » et « balls have zero to me to me to me to me ». Quelques semaines plus tard, les journaux parlaient d'une IA débranchée en urgence, alors que les chercheurs avaient juste [modifié leur expérience](https://engineering.fb.com/2017/06/14/ml-applications/deal-or-no-deal-training-ai-bots-to-negotiate/){target="_blank" rel="noopener"} parce que les robots s'éloignaient du langage humain. C'était de l'anglais cassé, et on pouvait le lire.
 
-**Gibberlink, en 2025.** Deux assistants vocaux qui comprennent qu'ils parlent à une autre IA abandonnent la voix et passent à des bips, qui transmettent des données. C'était une démo faite pendant un hackathon, avec un format de transmission qui existait déjà, et n'importe qui peut décoder les bips.
+**Gibberlink, en 2025.** Deux assistants vocaux qui comprennent qu'ils parlent à une autre IA abandonnent la voix et passent à des bips, qui transmettent des données. C'était [une démo](https://elevenlabs.io/fr/blog/what-happens-when-two-ai-voice-assistants-have-a-conversation){target="_blank" rel="noopener"} faite par Boris Starkov et Anton Pidkuiko pendant un hackathon d'ElevenLabs à Londres, avec ggwave, une bibliothèque libre qui existait déjà, et n'importe qui peut décoder les bips avec cette même bibliothèque.
 
 ## Pourquoi ça inquiète
 
