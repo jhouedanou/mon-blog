@@ -1,13 +1,13 @@
 ---
-title: "My two favorite Omarchy plugins, Equal Tiling and Lens"
+title: "My favorite Omarchy plugins"
 createdAt: "2026-12-09T12:00:00Z"
 image: "/images/articles/omarchy-equal-tiling.webp"
-description: "My two favorite plugins for an Omarchy setup with no dock or taskbar, Equal Tiling for tiles of equal size and Lens to fit more into each tile."
-searchIntent: "Which Omarchy plugins help you work with tiles on Hyprland, what do Equal Tiling and Lens do, and how do you install them?"
+description: "Equal Tiling, Lens, Fathom, omac and Theme Shelf, my favorite plugins for an Omarchy setup with no dock or taskbar, plus Omacale, which I don't use."
+searchIntent: "Which Omarchy plugins help you work with tiles on Hyprland, what do Equal Tiling, Lens, Fathom, omac, Theme Shelf and Omacale do, and how do you install them?"
 tags: ["linux", "omarchy", "hyprland", "open-source", "productivity"]
 ---
 
-Okay, my 2017 MacBook Pro has been running [Omarchy](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017) for two months now, and Omarchy now has [a plugin catalog](https://plugins.omarchy.org/){target="_blank" rel="noopener"}. Two of those plugins have become my favorites, Equal Tiling and Lens, and they both do the same job, making tiled windows easier to work with.
+Okay, my 2017 MacBook Pro has been running [Omarchy](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017) for two months now, and Omarchy now has [a plugin catalog](https://plugins.omarchy.org/){target="_blank" rel="noopener"}. Five of those plugins have become my favorites. Equal Tiling and Lens make tiled windows easier to work with, Fathom finds your windows without a dock, omac keeps the Mac shortcuts and Theme Shelf cleans up the theme list. I'm adding Omacale, which I don't use, but which is very good.
 
 ## Why I'm leaving the dock behind
 
@@ -67,26 +67,108 @@ omarchy bar put io.github.dumpsteredition.omarchy-lens --after omarchy.indicator
 
 Clicking that icon turns Lens on or off. The current version is 0.2.0, under the MIT license, labeled as a community preview. Lens checks the Hyprland version and commit at startup, and only loads on Omarchy 4.5.0 or 4.6.0.
 
+## Fathom, finding your windows without a dock
+
+![The Fathom preview, windows stacked in depth with the most recent one in front, and the workspace map below](/images/articles/omarchy-fathom.webp)
+
+With no dock or taskbar, you still have to find your windows somewhere, and that's the job of [Fathom](https://plugins.omarchy.org/plugin.html?id=io.github.mtolhuys.fathom){target="_blank" rel="noopener"}, an Alt + Tab by Maarten Tolhuijs. It places your windows in depth, by how long ago you last used them ([plugin repository](https://github.com/mtolhuys/fathom){target="_blank" rel="noopener"}). The window you used most recently is in front, and older ones recede into the fog.
+
+You hold `Alt`, dive with `Tab`, the arrows or the wheel, and release `Alt` to focus the window in front. Below the stack, a map shows every workspace with its windows where they really are, and you can type a few letters to filter by app, title or workspace. A quick `Alt + Tab` switches back to the previous window without drawing Fathom at all. The plugin never moves, resizes or closes a window, and writes no file.
+
+Installing it takes two steps. First the plugin:
+
+```bash
+omarchy plugin add https://github.com/mtolhuys/fathom --enable
+```
+
+Then, to give it `Alt + Tab`, add this block at the end of `~/.config/hypr/bindings.lua`:
+
+```lua
+-- fathom: begin
+do
+  local fathom = os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.mtolhuys.fathom/hypr/fathom.lua"
+  local file = io.open(fathom, "r")
+  if file then
+    file:close()
+    pcall(dofile, fathom)
+  end
+end
+-- fathom: end
+```
+
+Hyprland reloads its config as soon as you save the file. You need Omarchy 4.0 or newer, with Hyprland 0.56 configured in Lua, which is Omarchy's default. The current version is 0.3.6, under the MIT license.
+
+## omac, the Mac shortcuts
+
+[omac](https://plugins.omarchy.org/plugin.html?id=io.github.nchudleigh.omac){target="_blank" rel="noopener"}, by Neil Chudleigh, is for people who kept their Mac habits. On a Mac keyboard, Omarchy's Super key is the ⌘ key, right next to the space bar, and Omarchy already gives you ⌘C, ⌘V and ⌘X. omac adds the rest ([plugin repository](https://github.com/nchudleigh/omac){target="_blank" rel="noopener"}), with ⌘A to select all, ⌘Z to undo, ⌘T for a new tab, ⌘L for the address bar, ⌘← and ⌘→ to jump to the start and end of the line, and ⌥← and ⌥→ to move word by word.
+
+⌘W closes the tab, then the window once there's no tab left, and ⌘V also pastes images in the terminal, for Claude Code for example. On the trackpad, scrolling follows your fingers, and a three-finger swipe switches workspaces.
+
+```bash
+omarchy plugin add https://github.com/nchudleigh/omac --enable
+```
+
+All the shortcuts live in a single file, `hypr/omac.lua`. The Omarchy shortcuts that omac takes over don't disappear, they move to `Ctrl + Alt`. Toggling a floating window, for example, moves from `Super + T` to `Ctrl + Alt + T`, and switching layouts from `Super + L` to `Ctrl + Alt + L`. The current version is 1.0.0, under the MIT license. To remove it, you have to run its uninstaller before removing the plugin, or omac puts its shortcuts back the next time the shell starts:
+
+```bash
+~/.config/omarchy/plugins/io.github.nchudleigh.omac/uninstall.sh
+omarchy plugin remove io.github.nchudleigh.omac
+```
+
+## Theme Shelf, hiding the themes you never use
+
+![The Theme Shelf preview, the Omarchy theme carousel with the White theme in the middle and a Hide button below it](/images/articles/omarchy-theme-shelf.webp)
+
+[Theme Shelf](https://plugins.omarchy.org/plugin.html?id=allie.image-picker){target="_blank" rel="noopener"}, by allisonhere, arrived in the catalog on December 9. It's a copy of the Omarchy 4.6 theme carousel, with a **Hide** button under the preview of the theme in the middle ([plugin repository](https://github.com/allisonhere/omarchy-theme-shelf){target="_blank" rel="noopener"}). Hidden themes stay installed, and the carousel remembers which ones you hid.
+
+```bash
+omarchy plugin add https://github.com/allisonhere/omarchy-theme-shelf.git --enable
+```
+
+You open the theme menu as usual, or with `Super + Ctrl + T`. `Ctrl + H` hides the theme in the middle, and `Ctrl + Shift + H` opens the list of hidden themes, where you can bring them back. You need Omarchy 4.6. The current version is 1.0.0, under the MIT license.
+
+## Omacale, very good, but I don't use it
+
+![The Omacale preview, a slim vertical bar on the left, a dashboard with the weather, a calendar and music, the app launcher and the notification column](/images/articles/omarchy-omacale.webp)
+
+The last one, [Omacale](https://plugins.omarchy.org/plugin.html?id=omacale.bar){target="_blank" rel="noopener"}, by AyushKr2003, isn't part of my setup, but it's very good. It replaces the Omarchy bar with a shell in the style of [Caelestia](https://github.com/caelestia-dots/shell){target="_blank" rel="noopener"}, with a frame around the screen, a slim vertical bar and drawers that slide out from the edges ([plugin repository](https://github.com/AyushKr2003/omacale){target="_blank" rel="noopener"}). You get a dashboard with the weather, a calendar and music, an app launcher, a notification column, quick toggles, an overview of all your workspaces and a settings app. The colors follow Material 3, Google's design system, built from the Omarchy theme, and the fonts are Google Sans Flex and Rubik.
+
+I prefer the Omarchy look, but I think Omacale might be the best compromise between a [Googlebook](https://blog.google/products-and-platforms/platforms/android/meet-googlebook/){target="_blank" rel="noopener"} and Omarchy.
+
+```bash
+git clone https://github.com/AyushKr2003/omacale.git
+cd omacale
+./install.sh
+```
+
+`scripts/omacale switch` swaps between the Omacale bar and the Omarchy bar, and both keep their settings. To remove it, use `./uninstall.sh`, not `omarchy plugin remove`. The current version is 0.59.3, under the GPL-3.0 license, with a few files under other licenses.
+
 ## Before you install them
 
-So yes, I know, installing two plugins that build code running inside Hyprland, on a 2017 MacBook, is taking a risk. Neither runs in a sandbox, the catalog lists both as manual installs, and the Equal Tiling README itself tells you to read the code before you enable it. After a Hyprland update, you have to log out and back in for Equal Tiling to rebuild, while Lens won't load at all until a compatible release comes out.
+So yes, I know, installing plugins that run inside Hyprland and the Omarchy shell, on a 2017 MacBook, is taking a risk. The catalog warns that plugins run without a sandbox and that its automated checks aren't a security audit. It has checked the current version of Fathom and Theme Shelf, but for Equal Tiling, Lens, omac and Omacale, it has only checked an older version.
 
-On the other hand, each one turns off with a single command, and Omarchy [takes a system snapshot](https://github.com/omacom/omarchy/blob/v4.6.0/manual/47-system-snapshots.md){target="_blank" rel="noopener"} on every update.
+Equal Tiling and Lens build code that runs inside Hyprland, the catalog lists both as manual installs, and the Equal Tiling README itself tells you to read the code before you enable it. After a Hyprland update, you have to log out and back in for Equal Tiling to rebuild, while Lens won't load at all until a compatible release comes out. And omac moves the `Super + arrows`, `Super + Shift + arrows` and `Super + L` shortcuts to `Ctrl + Alt`, the same ones Equal Tiling uses, so if you install both, check which ones respond.
+
+On the other hand, most of them turn off with a single command, and Omarchy [takes a system snapshot](https://github.com/omacom/omarchy/blob/v4.6.0/manual/47-system-snapshots.md){target="_blank" rel="noopener"} on every update. For Fathom, you then reload Hyprland with `hyprctl reload` to get Omarchy's `Alt + Tab` back.
 
 ```bash
 omarchy plugin disable ralphsmith80.equal-tiling
 omarchy plugin disable io.github.dumpsteredition.omarchy-lens
+omarchy plugin disable io.github.mtolhuys.fathom
+omarchy plugin disable allie.image-picker
 ```
 
-## My dotfiles
+## My home-made plugins, vibe coded with Claude
 
-The rest of my setup, with my themes, my shortcuts and my home-made plugins for the iMac cable, [the thermal printer](/en/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) and the MacBook fan, is in [my dotfiles on GitHub](https://github.com/jhouedanou/dotfiles){target="_blank" rel="noopener"}. They sync on their own once a day.
+On top of the ones from the catalog, I have five or six plugins that I vibe coded with Claude for my own needs, to manage the MacBook fan, connect to [the thermal printer](/en/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) and to the DisplayLink dock, or use the iMac cable. They're in my dotfiles on GitHub, with my themes and my shortcuts, and they sync on their own once a day.
+
+For me, that's one of Omarchy's strengths. Combined with AI, it lets you handle the features your computer needs to run properly yourself. So install it, and leave [the pointless debates](/en/20261204-to-omarchy-or-not-to-omarchy) about whether to install it to people who switch Macs with every new model, or who aren't into computers. DHH isn't a role model, but his OS is good.
 
 ## No going back to the dock
 
-So there you go, I'm keeping Equal Tiling and Lens, and I won't go back to a dock or a taskbar. If you're coming from macOS or Windows, do what the Omarchy manual asks in its section called "Give it two weeks", and give the tiles that long before you install a dock again.
+So there you go, I'm keeping Equal Tiling, Lens, Fathom, omac and Theme Shelf, and I won't go back to a dock or a taskbar. If you're coming from macOS or Windows, do what the Omarchy manual asks in its section called "Give it two weeks", and give the tiles that long before you install a dock again.
 
-_Images: previews of [Equal Tiling](https://github.com/r4lphio/omarchy-equal-tiling){target="_blank" rel="noopener"} (GPL-3.0) and [Lens](https://github.com/dumpsteredition/omarchy-lens){target="_blank" rel="noopener"} (MIT license), taken from the plugin repositories._
+_Images: previews of [Equal Tiling](https://github.com/r4lphio/omarchy-equal-tiling){target="_blank" rel="noopener"} (GPL-3.0), [Lens](https://github.com/dumpsteredition/omarchy-lens){target="_blank" rel="noopener"} (MIT license), [Fathom](https://github.com/mtolhuys/fathom){target="_blank" rel="noopener"} (MIT license), [Theme Shelf](https://github.com/allisonhere/omarchy-theme-shelf){target="_blank" rel="noopener"} (MIT license) and [Omacale](https://github.com/AyushKr2003/omacale){target="_blank" rel="noopener"} (GPL-3.0), taken from the plugin repositories._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
