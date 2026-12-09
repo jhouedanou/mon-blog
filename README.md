@@ -1,4 +1,4 @@
-# Le Blog de Jean-Luc Houédanou
+# Jean-Luc Houédanou, développeur web freelance à Abidjan
 
 Ce projet est un blog personnel construit avec Nuxt 3, utilisant le système de gestion de contenu Nuxt Content pour les articles.
 

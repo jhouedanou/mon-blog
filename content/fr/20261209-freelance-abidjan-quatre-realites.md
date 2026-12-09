@@ -35,7 +35,7 @@ Au total, plusieurs mois pour une page d'accueil, avec plusieurs intervenants, d
 
 ## Tout le monde vibe code
 
-Tout le monde vibe code, Marc compris. Pour vous distinguer de la masse, voici les skills à installer dans Claude Code. Un skill est un dossier d'instructions que l'agent lit avant de travailler, pour coder ou écrire d'une certaine façon.
+Tout le monde vibe code, Marc compris. Votre concurrence produit vite, et pas toujours bien. Il faut donc vous démarquer d'elle. Soit en codant à l'ancienne : c'est alors votre créativité qui fait la différence. Soit en utilisant l'IA de façon intelligente, avec les skills ci-dessous, à installer dans Claude Code. Un skill est un dossier d'instructions que l'agent lit avant de travailler, pour coder ou écrire d'une certaine façon.
 
 Toutes les commandes prennent `-a claude-code -y`. L'option `-a` choisit l'agent, et `-y` saute les confirmations.
 
