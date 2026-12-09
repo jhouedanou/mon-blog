@@ -257,6 +257,11 @@ Pas de verre décoratif, sauf l'en-tête (lisibilité au-dessus du contenu).
   `useImageText()` (`composables/useImageText.js`, `utils/image-text.js`). Les vignettes
   sont de vraies `<img class="thumb-img">` (plus de `background-image`), pour porter
   ce texte. Choix de l'auteur, fait en connaissance du risque de répétition.
+  Les images des billets (couvertures partout où elles s'affichent, images dans le
+  texte, vignettes de vidéos, texte de l'image de partage) ajoutent
+  « - développeur web freelance à Abidjan » (« - freelance web developer in
+  Abidjan » sur `/en`), via `useArticleImageText()` et `articleImageText()`.
+  Logo, portraits et autres pages gardent la seule mention du blog.
 - **Modes immersifs** : `/vr` (galerie A-Frame adaptée de celle du CV, `utils/vr-gallery.js`)
   et `/blogvision` (tunnel en CSS 3D). Pages plein écran (`definePageMeta({ immersive: true })`),
   sans en-tête ni pied de page, avec leur barre `.mode-bar`. Un clic sur une miniature ouvre

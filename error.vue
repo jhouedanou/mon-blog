@@ -42,9 +42,9 @@
 </template>
 
 <script setup>
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
-const imgText = useImageText()
+const imgText = useArticleImageText()
 import { useError } from '#app'
 import SiteHeader from '~/components/SiteHeader.vue'
 import { useI18n } from 'vue-i18n'

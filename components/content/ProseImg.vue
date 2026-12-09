@@ -53,7 +53,7 @@ import { computed, nextTick, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { withTrailingSlash, withLeadingSlash, joinURL } from 'ufo'
 import ImageComponent from '#build/mdc-image-component.mjs'
-import { useImageText } from '~/composables/useImageText.js'
+import { useArticleImageText } from '~/composables/useImageText.js'
 
 const props = defineProps({
   src: { type: String, default: '' },
@@ -63,8 +63,9 @@ const props = defineProps({
 })
 
 const { t } = useI18n()
-const imgText = useImageText()
-// alt et title de chaque image des billets : description + mention du blog.
+const imgText = useArticleImageText()
+// alt et title de chaque image des billets : description + mention du blog
+// + « développeur web freelance à Abidjan » (utils/image-text.js).
 const imageText = computed(() => imgText(props.alt))
 
 // Même calcul que le ProseImg d'origine (@nuxtjs/mdc).
