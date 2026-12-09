@@ -117,7 +117,7 @@ function getNetworkIcon(network) {
 .article-title {
     font-family: var(--font-display);
     font-size: 1.8rem;
-    font-weight: 400;
+    font-weight: 700;
     margin-bottom: 0.5rem;
     color: #292929;
     line-height: 1.3;

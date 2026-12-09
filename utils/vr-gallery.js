@@ -16,8 +16,6 @@ const C = {
   line: 'rgba(243, 238, 229, .16)', grid: 'rgba(137, 148, 228, .22)',
 }
 const SANS = '"Figtree", system-ui, sans-serif'
-// Titres : la serif fine du blog (chargée avant le dessin, voir pages/vr.vue).
-const SERIF = '"Newsreader", Georgia, serif'
 const MONO = '"JetBrains Mono", ui-monospace, Menlo, monospace'
 
 // Géométrie de la galerie (valeurs du CV).
@@ -169,7 +167,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
       .filter(Boolean).join(' · ')
     ctx.fillText(meta.toUpperCase(), 34, 446)
 
-    ctx.fillStyle = C.ink; ctx.font = `400 42px ${SERIF}`; spacing(ctx, -1)
+    ctx.fillStyle = C.ink; ctx.font = `600 38px ${SANS}`; spacing(ctx, -1.5)
     paragraph(ctx, article.title, 34, 500, 572, 44, 3)
     border(ctx, W, W)
     card.panel.tex.needsUpdate = true
@@ -186,7 +184,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     const maxW = W - 220
     ctx.fillStyle = C.sageDark; ctx.font = `600 28px ${MONO}`; spacing(ctx, 4)
     ctx.fillText(texts.kicker.toUpperCase(), x, 250)
-    ctx.fillStyle = C.ink; ctx.font = `300 116px ${SERIF}`; spacing(ctx, -3)
+    ctx.fillStyle = C.ink; ctx.font = `600 104px ${SANS}`; spacing(ctx, -4)
     let y = paragraph(ctx, texts.title, x, 380, maxW, 110, 2)
     ctx.fillStyle = C.muted; ctx.font = `400 40px ${SANS}`; spacing(ctx, 0)
     y = paragraph(ctx, texts.lede, x, y + 10, maxW, 58, 3)
@@ -234,7 +232,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
     const mw = 584
     ctx.fillStyle = C.sageDark; ctx.font = `600 20px ${MONO}`; spacing(ctx, 2)
     ctx.fillText(formatDate(article.createdAt).toUpperCase(), x, 86)
-    ctx.fillStyle = C.ink; ctx.font = `400 56px ${SERIF}`; spacing(ctx, -1.5)
+    ctx.fillStyle = C.ink; ctx.font = `600 50px ${SANS}`; spacing(ctx, -2)
     const y = paragraph(ctx, article.title, x, 150, mw, 56, 4)
     ctx.fillStyle = C.muted; ctx.font = `400 27px ${SANS}`; spacing(ctx, 0)
     paragraph(ctx, article.description, x, y + 26, mw, 38, 8)
