@@ -158,9 +158,11 @@ omarchy plugin disable io.github.mtolhuys.fathom
 omarchy plugin disable allie.image-picker
 ```
 
-## Mes dotfiles
+## Mes plugins maison, vibe codés avec Claude
 
-Le reste de ma configuration, avec mes thèmes, mes raccourcis et mes plugins maison pour le câble de l'iMac, [l'imprimante thermique](/fr/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) et le ventilateur du MacBook, est dans mes dotfiles sur GitHub. Ils se synchronisent tout seuls une fois par jour.
+En plus de ceux du catalogue, j'ai cinq ou six plugins que j'ai vibe codés avec Claude pour mes besoins à moi, pour gérer le ventilateur du MacBook, me connecter à [l'imprimante thermique](/fr/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) et au dock DisplayLink, ou utiliser le câble de l'iMac. Ils sont dans mes dotfiles sur GitHub, avec mes thèmes et mes raccourcis, et se synchronisent tout seuls une fois par jour.
+
+Pour moi, c'est l'un des points forts d'Omarchy. Combiné à l'IA, il permet de gérer soi-même les fonctions dont l'ordinateur a besoin pour bien marcher. Alors installez-le, et laissez [les débats stériles](/fr/20261204-to-omarchy-or-not-to-omarchy) sur la question de l'installer ou non à ceux qui changent de Mac à chaque nouveau modèle, ou que l'informatique ne passionne pas. DHH n'est pas un modèle, mais son OS est bien.
 
 ## Pas de retour au dock
 
