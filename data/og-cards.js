@@ -39,6 +39,7 @@ export const OG_CARDS = {
   "/images/articles/mockup.webp": "/og/mockup.jpg",
   "/images/articles/mouff.webp": "/og/mouff.jpg",
   "/images/articles/niece.webp": "/og/niece.jpg",
+  "/images/articles/omarchy-equal-tiling.webp": "/og/omarchy-equal-tiling.jpg",
   "/images/articles/omarchy-macbook-pro-2017-deux-ecrans.webp": "/og/omarchy-macbook-pro-2017-deux-ecrans.jpg",
   "/images/articles/opendisplay-macbook-omarchy-imac.webp": "/og/opendisplay-macbook-omarchy-imac.jpg",
   "/images/articles/oraimo-produits.webp": "/og/oraimo-produits.jpg",
