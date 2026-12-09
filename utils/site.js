@@ -22,7 +22,7 @@ export const AUTHOR_JOB_TITLE = {
 
 // Le CV en ligne (portfolio), dont le blog reprend l'identité visuelle. Il renvoie
 // lui-même vers le blog (« Lire le blog ») : le lien est réciproque.
-export const CV_URL = 'https://jhouedanou.github.io/Curriculum-vitae/'
+export const CV_URL = 'https://portfolio.houedanou.com/'
 
 // Les cartes sociales doivent être en JPEG : X et LinkedIn ne rendent pas le WebP.
 export const DEFAULT_OG_IMAGE = '/og/default.jpg'
@@ -49,7 +49,7 @@ export const SAME_AS = [
   'https://www.quora.com/profile/Jean-Luc-Houedanou',
   'https://x.com/afrowebdesigner',
   'https://www.instagram.com/jlhouedanou/',
-  'https://jhouedanou.github.io/Curriculum-vitae/',
+  'https://portfolio.houedanou.com/',
 ]
 
 /** Absolutise un chemin ; laisse passer une URL déjà absolue. */

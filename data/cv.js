@@ -6,7 +6,7 @@ const identity = {
   photo: '/images/1837389.webp',
   email: 'jeanluc@houedanou.com',
   phone: '+225 07 48 34 82 21',
-  portfolio: 'https://jhouedanou.github.io/Curriculum-vitae/',
+  portfolio: 'https://portfolio.houedanou.com/',
   github: 'https://github.com/jhouedanou',
   blog: 'https://houedanou.com',
   instagram: '@jlhouedanou',

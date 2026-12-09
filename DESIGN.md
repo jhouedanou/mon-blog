@@ -1,6 +1,6 @@
 ---
 name: Le Blog de Jean-Luc Houédanou
-description: Identité du CV en ligne (jhouedanou.github.io/Curriculum-vitae) appliquée au blog — bleu nuit, cuivre et lavande, Figtree serré, labels de données en monospace, angles de 4 px
+description: Identité du CV en ligne (portfolio.houedanou.com) appliquée au blog — bleu nuit, cuivre et lavande, Figtree serré, labels de données en monospace, angles de 4 px
 colors:
   bg: "#111522"
   bg-secondary: "#161d2e"
@@ -108,7 +108,7 @@ components:
 ## Overview
 
 Le blog reprend le monde visuel du CV en ligne,
-[jhouedanou.github.io/Curriculum-vitae](https://jhouedanou.github.io/Curriculum-vitae/).
+[portfolio.houedanou.com](https://portfolio.houedanou.com/).
 Les deux sites se renvoient l'un à l'autre : l'encadré « Carnet de bord » du CV
 mène au blog, le bouton « CV » de l'en-tête et l'encadré du pied de page du blog
 mènent au CV.
