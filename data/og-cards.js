@@ -12,6 +12,7 @@ export const OG_CARDS = {
   "/images/articles/apple.webp": "/og/apple.jpg",
   "/images/articles/artcraft-photocraft.webp": "/og/artcraft-photocraft.jpg",
   "/images/articles/bescherelle/01.webp": "/og/bescherelle-01.jpg",
+  "/images/articles/bigfive-v3-nuxt-content.webp": "/og/bigfive-v3-nuxt-content.jpg",
   "/images/articles/bill-gates-ia-cash.jpeg": "/og/bill-gates-ia-cash.jpg",
   "/images/articles/claude-caveman.webp": "/og/claude-caveman.jpg",
   "/images/articles/clauderemote.webp": "/og/clauderemote.jpg",
