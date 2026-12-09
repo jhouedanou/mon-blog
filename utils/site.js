@@ -5,7 +5,7 @@
 // @nuxtjs/sitemap) : son implémentation retourne `{}` si le plugin d'init n'a pas
 // tourné, ce qui ferait émettre des canonicals relatifs.
 export const SITE_URL = 'https://houedanou.com'
-export const SITE_NAME = 'Le Blog de Jean-Luc Houédanou'
+export const SITE_NAME = 'Jean-Luc Houédanou, développeur web freelance à Abidjan'
 export const SITE_LANG = 'fr'
 export const OG_LOCALE = 'fr_FR'
 // og:locale par langue de page : les billets EN ne doivent pas se déclarer en français.

@@ -1,5 +1,5 @@
 ---
-name: Le Blog de Jean-Luc Houédanou
+name: Jean-Luc Houédanou, développeur web freelance à Abidjan
 description: Identité du CV en ligne (portfolio.houedanou.com) appliquée au blog — bleu nuit, cuivre et lavande, Figtree serré, labels de données en monospace, angles de 4 px
 colors:
   bg: "#111522"
@@ -98,7 +98,7 @@ components:
     height: "72px"
 ---
 
-# Design System : Le Blog de Jean-Luc Houédanou
+# Design System : Jean-Luc Houédanou, développeur web freelance à Abidjan
 
 ## Overview
 
@@ -214,15 +214,15 @@ cartes et sous le bouton cuivre. Pas de verre décoratif, sauf l'en-tête
   (citations). Bordure complète, jamais de filet sur un seul côté.
 - **Sommaire** : pastilles, comme le menu latéral du CV ; la pastille de la
   section lue est pleine.
-- **Images** : toutes portent un `alt` et un `title` terminés par « - Le Blog de
-  Jean-Luc Houédanou » (« - Jean-Luc Houédanou's Blog » sur les pages `/en`), via
+- **Images** : toutes portent un `alt` et un `title` terminés par « - Jean-Luc
+  Houédanou, développeur web freelance à Abidjan » (« - Jean-Luc Houédanou,
+  freelance web developer in Abidjan » sur les pages `/en`), via
   `useImageText()` (`composables/useImageText.js`, `utils/image-text.js`). Les vignettes
   sont de vraies `<img class="thumb-img">` (plus de `background-image`), pour porter
   ce texte. Choix de l'auteur, fait en connaissance du risque de répétition.
-  Les images des billets (couvertures partout où elles s'affichent, images dans le
-  texte, vignettes de vidéos, texte de l'image de partage) ajoutent
-  « - développeur web freelance à Abidjan » (« - freelance web developer in
-  Abidjan » sur `/en`), via `useArticleImageText()` et `articleImageText()`.
+  Les images des billets passent par `useArticleImageText()` et
+  `articleImageText()`, qui ne doublent jamais la phrase « développeur web
+  freelance à Abidjan », déjà dans le nom du site.
   Logo, portraits et autres pages gardent la seule mention du blog.
 - **Défilement** : lissé par Lenis (`plugins/lenis.client.js`). La molette fait
   glisser la page ; au doigt, rien ne change. Coupé avec « réduire les

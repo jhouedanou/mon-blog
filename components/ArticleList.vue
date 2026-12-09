@@ -1,10 +1,10 @@
 <template>
     <div class="home">
-        <!-- Ouverture courte : le contenu passe avant l'auteur. Le h1 garde le
-             nom du blog, car c'est son texte qui compte pour Google, pas sa taille. -->
+        <!-- Ouverture courte : le contenu passe avant l'auteur. Le h1 porte le
+             nom du site, car c'est son texte qui compte pour Google, pas sa taille. -->
         <section class="home-intro" aria-labelledby="home-title">
             <div class="home-intro__text">
-                <h1 id="home-title" class="home-intro__title">{{ $t('blogOf') }} Jean-Luc Houédanou</h1>
+                <h1 id="home-title" class="home-intro__title">{{ $t('blogName') }}</h1>
                 <p class="home-intro__lede">{{ $t('heroLede') }}</p>
             </div>
             <SearchBar v-model="searchQuery" class="home-intro__search" />

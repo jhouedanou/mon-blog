@@ -23,12 +23,12 @@ const homeDescription = isEnglish
 useSeo({
   // Titre complet : la home ne prend pas le suffixe du titleTemplate global.
   title: isEnglish
-    ? 'Jean-Luc Houédanou\'s Blog: tech, digital culture and thoughts from Abidjan'
-    : 'Le Blog de Jean-Luc Houédanou : tech, culture numérique et réflexions depuis Abidjan',
+    ? 'Jean-Luc Houédanou, freelance web developer in Abidjan'
+    : 'Jean-Luc Houédanou, développeur web freelance à Abidjan',
   titleTemplate: null,
   description: homeDescription,
   canonical: homeUrl,
   imageIsCard: true,
-  jsonLd: webPageLd({ url: homeUrl, name: 'Le Blog de Jean-Luc Houédanou', description: homeDescription, breadcrumb: false }),
+  jsonLd: webPageLd({ url: homeUrl, name: isEnglish ? 'Jean-Luc Houédanou, freelance web developer in Abidjan' : 'Jean-Luc Houédanou, développeur web freelance à Abidjan', description: homeDescription, breadcrumb: false }),
 })
 </script>

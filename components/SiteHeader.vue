@@ -1,9 +1,9 @@
 <template>
   <header class="site-header" @keydown.esc="closeMenu">
     <div class="site-header__inner">
-      <NuxtLink :to="localePath('/')" class="site-header__brand" :aria-label="`${$t('home')} - Le Blog de Jean-Luc Houédanou`">
+      <NuxtLink :to="localePath('/')" class="site-header__brand" :aria-label="`${$t('home')} - ${$t('blogName')}`">
         <img class="site-header__mark" src="/favicon-96x96.png" :alt="imgText($t('logoAlt'))" :title="imgText($t('logoAlt'))" width="34" height="34" />
-        <span class="site-header__wordmark"><span class="site-header__kicker">Le Blog de </span><span class="site-header__name">Jean-Luc Houédanou</span></span>
+        <span class="site-header__wordmark"><span class="site-header__name">Jean-Luc Houédanou<span class="visually-hidden">,</span></span><span class="site-header__kicker">{{ $t('jobTitle') }}</span></span>
       </NuxtLink>
 
       <nav id="nav-menu" class="site-header__nav" :class="{ 'is-open': mobileMenuOpen }" :aria-label="$t('mainNav')">
@@ -373,7 +373,7 @@ onMounted(() => {
 }
 
 @media screen and (max-width: 480px) {
-  // Sur petit écran, « Le Blog de » reste dans le lien (nom du site pour les
+  // Sur petit écran, le métier reste dans le lien (nom du site pour les
   // robots et les lecteurs d'écran) mais n'est plus affiché.
   .site-header__kicker {
     position: absolute;

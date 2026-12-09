@@ -23,7 +23,7 @@
                 <div class="footer-brand">
                     <NuxtLink :to="localePath('/')" class="footer-brand__link">
                         <img class="footer-brand__mark" src="/favicon-96x96.png" :alt="imgText($t('logoAlt'))" :title="imgText($t('logoAlt'))" width="34" height="34" loading="lazy" />
-                        <span class="footer-brand__wordmark"><span class="footer-brand__kicker">Le Blog de </span>Jean-Luc Houédanou</span>
+                        <span class="footer-brand__wordmark"><span>Jean-Luc Houédanou<span class="visually-hidden">,</span></span><span class="footer-brand__kicker">{{ $t('jobTitle') }}</span></span>
                     </NuxtLink>
                     <p class="footer-brand__lede">{{ $t('heroLede') }}</p>
                 </div>
