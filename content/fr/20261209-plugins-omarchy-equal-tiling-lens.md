@@ -1,13 +1,13 @@
 ---
-title: "Mes deux plugins préférés pour Omarchy, Equal Tiling et Lens"
+title: "Mes plugins préférés pour Omarchy"
 createdAt: "2026-12-09T12:00:00Z"
 image: "/images/articles/omarchy-equal-tiling.webp"
-description: "Mes deux plugins préférés pour un Omarchy sans dock ni barre des tâches, Equal Tiling pour des tuiles de taille égale et Lens pour gagner de la place."
-searchIntent: "Quels plugins Omarchy installer pour mieux travailler en tuiles sous Hyprland, à quoi servent Equal Tiling et Lens, et comment les installer ?"
+description: "Equal Tiling, Lens, Fathom, omac et Theme Shelf, mes plugins préférés pour un Omarchy sans dock ni barre des tâches, et Omacale, que je n'utilise pas."
+searchIntent: "Quels plugins Omarchy installer pour mieux travailler en tuiles sous Hyprland, à quoi servent Equal Tiling, Lens, Fathom, omac, Theme Shelf et Omacale, et comment les installer ?"
 tags: ["linux", "omarchy", "hyprland", "open-source", "productivité"]
 ---
 
-Bon, ça fait deux mois que mon MacBook Pro 2017 tourne sous [Omarchy](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017), qui a maintenant [un catalogue de plugins](https://plugins.omarchy.org/){target="_blank" rel="noopener"}. Deux d'entre eux sont devenus mes préférés, Equal Tiling et Lens, et ils servent tous les deux à la même chose, mieux travailler avec des fenêtres en tuiles.
+Bon, ça fait deux mois que mon MacBook Pro 2017 tourne sous [Omarchy](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017), qui a maintenant [un catalogue de plugins](https://plugins.omarchy.org/){target="_blank" rel="noopener"}. Cinq d'entre eux sont devenus mes préférés. Equal Tiling et Lens servent à mieux travailler avec des fenêtres en tuiles, Fathom à retrouver ses fenêtres sans dock, omac à garder les raccourcis du Mac et Theme Shelf à faire le tri dans les thèmes. J'ajoute Omacale, que je n'utilise pas, mais qui est très bon.
 
 ## Pourquoi je laisse le dock de côté
 
@@ -67,26 +67,108 @@ omarchy bar put io.github.dumpsteredition.omarchy-lens --after omarchy.indicator
 
 Un clic sur cette icône active ou coupe Lens. La version actuelle est la 0.2.0, sous licence MIT, présentée comme un aperçu communautaire. Lens vérifie la version et le commit d'Hyprland au démarrage, et ne se charge que sur Omarchy 4.5.0 ou 4.6.0.
 
+## Fathom, retrouver ses fenêtres sans dock
+
+![L'aperçu de Fathom, des fenêtres empilées en profondeur, la plus récente devant, et la carte des espaces de travail en dessous](/images/articles/omarchy-fathom.webp)
+
+Sans dock ni barre des tâches, il faut bien retrouver ses fenêtres quelque part, et c'est le rôle de [Fathom](https://plugins.omarchy.org/plugin.html?id=io.github.mtolhuys.fathom){target="_blank" rel="noopener"}, un Alt + Tab de Maarten Tolhuijs. Il range les fenêtres en profondeur, selon le temps passé depuis leur dernière utilisation ([dépôt du plugin](https://github.com/mtolhuys/fathom){target="_blank" rel="noopener"}). La fenêtre utilisée le plus récemment est devant, et les plus anciennes s'éloignent dans le brouillard.
+
+On garde `Alt` enfoncé, on descend avec `Tab`, les flèches ou la molette, et on relâche `Alt` pour passer sur la fenêtre de devant. En dessous, une carte montre chaque espace de travail avec ses fenêtres à leur vraie place, et on peut taper quelques lettres pour filtrer par application, par titre ou par espace de travail. Un `Alt + Tab` rapide revient à la fenêtre précédente sans afficher Fathom. Le plugin ne déplace, ne redimensionne et ne ferme aucune fenêtre, et n'écrit aucun fichier.
+
+L'installation se fait en deux temps. D'abord le plugin :
+
+```bash
+omarchy plugin add https://github.com/mtolhuys/fathom --enable
+```
+
+Ensuite, pour lui donner `Alt + Tab`, on ajoute ce bloc à la fin de `~/.config/hypr/bindings.lua` :
+
+```lua
+-- fathom: begin
+do
+  local fathom = os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.mtolhuys.fathom/hypr/fathom.lua"
+  local file = io.open(fathom, "r")
+  if file then
+    file:close()
+    pcall(dofile, fathom)
+  end
+end
+-- fathom: end
+```
+
+Hyprland recharge sa configuration dès que le fichier est enregistré. Il faut Omarchy 4.0 ou plus récent, avec Hyprland 0.56 configuré en Lua, ce qu'Omarchy fait par défaut. La version actuelle est la 0.3.6, sous licence MIT.
+
+## omac, les raccourcis du Mac
+
+[omac](https://plugins.omarchy.org/plugin.html?id=io.github.nchudleigh.omac){target="_blank" rel="noopener"}, de Neil Chudleigh, est fait pour ceux qui ont gardé les réflexes du Mac. Sur un clavier de Mac, la touche Super d'Omarchy est la touche ⌘, à côté de la barre d'espace, et Omarchy donne déjà ⌘C, ⌘V et ⌘X. omac ajoute le reste ([dépôt du plugin](https://github.com/nchudleigh/omac){target="_blank" rel="noopener"}), avec ⌘A pour tout sélectionner, ⌘Z pour annuler, ⌘T pour un nouvel onglet, ⌘L pour la barre d'adresse, ⌘← et ⌘→ pour aller au début et à la fin de la ligne, et ⌥← et ⌥→ pour avancer mot par mot.
+
+⌘W ferme l'onglet, puis la fenêtre quand il n'y a plus d'onglet, et ⌘V colle aussi les images dans le terminal, pour Claude Code par exemple. Sur le pavé tactile, le défilement suit les doigts, et un glissement à trois doigts change d'espace de travail.
+
+```bash
+omarchy plugin add https://github.com/nchudleigh/omac --enable
+```
+
+Tous les raccourcis sont dans un seul fichier, `hypr/omac.lua`. Ceux d'Omarchy qu'omac reprend ne disparaissent pas, ils passent sur `Ctrl + Alt`. La fenêtre flottante passe par exemple de `Super + T` à `Ctrl + Alt + T`, et le changement de disposition de `Super + L` à `Ctrl + Alt + L`. La version actuelle est la 1.0.0, sous licence MIT. Pour l'enlever, il faut lancer son script de désinstallation avant de retirer le plugin, sinon omac remet ses raccourcis en place au prochain démarrage du shell :
+
+```bash
+~/.config/omarchy/plugins/io.github.nchudleigh.omac/uninstall.sh
+omarchy plugin remove io.github.nchudleigh.omac
+```
+
+## Theme Shelf, cacher les thèmes inutiles
+
+![L'aperçu de Theme Shelf, le carrousel des thèmes d'Omarchy avec le thème White au centre et un bouton Hide en dessous](/images/articles/omarchy-theme-shelf.webp)
+
+[Theme Shelf](https://plugins.omarchy.org/plugin.html?id=allie.image-picker){target="_blank" rel="noopener"}, d'allisonhere, est arrivé dans le catalogue le 9 décembre. C'est une copie du carrousel de thèmes d'Omarchy 4.6, avec un bouton **Hide** sous l'aperçu du thème du milieu ([dépôt du plugin](https://github.com/allisonhere/omarchy-theme-shelf){target="_blank" rel="noopener"}). Les thèmes cachés restent installés, et le carrousel se souvient de ceux qu'on a cachés.
+
+```bash
+omarchy plugin add https://github.com/allisonhere/omarchy-theme-shelf.git --enable
+```
+
+On ouvre le menu des thèmes comme d'habitude, ou avec `Super + Ctrl + T`. `Ctrl + H` cache le thème du milieu, et `Ctrl + Shift + H` ouvre la liste des thèmes cachés, d'où on peut les remettre. Il faut Omarchy 4.6. La version actuelle est la 1.0.0, sous licence MIT.
+
+## Omacale, très bon, mais je ne l'utilise pas
+
+![L'aperçu d'Omacale, une barre verticale fine à gauche, un tableau de bord avec la météo, le calendrier et la musique, le lanceur d'applications et la colonne des notifications](/images/articles/omarchy-omacale.webp)
+
+Le dernier, [Omacale](https://plugins.omarchy.org/plugin.html?id=omacale.bar){target="_blank" rel="noopener"}, d'AyushKr2003, ne fait pas partie de ma configuration, mais il est très bon. Il remplace la barre d'Omarchy par un shell dans le style de [Caelestia](https://github.com/caelestia-dots/shell){target="_blank" rel="noopener"}, avec un cadre autour de l'écran, une barre verticale fine et des tiroirs qui sortent des bords ([dépôt du plugin](https://github.com/AyushKr2003/omacale){target="_blank" rel="noopener"}). On y trouve un tableau de bord avec la météo, le calendrier et la musique, un lanceur d'applications, une colonne de notifications, des réglages rapides, une vue de tous les espaces de travail et une application de réglages. Les couleurs suivent Material 3, le système de design de Google, à partir du thème d'Omarchy, et les polices sont Google Sans Flex et Rubik.
+
+Je préfère le look d'Omarchy, mais je trouve qu'Omacale est peut-être le meilleur compromis entre un [Googlebook](https://blog.google/products-and-platforms/platforms/android/meet-googlebook/){target="_blank" rel="noopener"} et Omarchy.
+
+```bash
+git clone https://github.com/AyushKr2003/omacale.git
+cd omacale
+./install.sh
+```
+
+`scripts/omacale switch` passe de la barre d'Omacale à celle d'Omarchy et inversement, en gardant les réglages des deux. Pour le retirer, c'est `./uninstall.sh`, et pas `omarchy plugin remove`. La version actuelle est la 0.59.3, sous licence GPL-3.0, avec quelques fichiers sous d'autres licences.
+
 ## Avant de les installer
 
-Alors oui, je sais, installer deux plugins qui compilent du code exécuté dans Hyprland, sur un MacBook de 2017, c'est prendre un risque. Les deux tournent sans bac à sable, le catalogue les classe en installation manuelle, et le README d'Equal Tiling conseille lui-même de lire le code avant de l'activer. Après une mise à jour d'Hyprland, il faut se déconnecter et se reconnecter pour qu'Equal Tiling se recompile, alors que Lens ne se charge plus du tout tant qu'une version compatible n'est pas sortie.
+Alors oui, je sais, installer des plugins qui tournent dans Hyprland et dans le shell d'Omarchy, sur un MacBook de 2017, c'est prendre un risque. Le catalogue prévient que les plugins tournent sans bac à sable et que ses vérifications automatiques ne sont pas un audit de sécurité. Il a vérifié la version actuelle de Fathom et de Theme Shelf, mais pour Equal Tiling, Lens, omac et Omacale, il n'a vérifié qu'une version plus ancienne.
 
-Par contre, ils se désactivent en une commande chacun, et Omarchy [prend un instantané du système](https://github.com/omacom/omarchy/blob/v4.6.0/manual/fr/47-system-snapshots.md){target="_blank" rel="noopener"} à chaque mise à jour.
+Equal Tiling et Lens compilent du code exécuté dans Hyprland, le catalogue les classe en installation manuelle, et le README d'Equal Tiling conseille lui-même de lire le code avant de l'activer. Après une mise à jour d'Hyprland, il faut se déconnecter et se reconnecter pour qu'Equal Tiling se recompile, alors que Lens ne se charge plus du tout tant qu'une version compatible n'est pas sortie. Et omac déplace sur `Ctrl + Alt` les raccourcis `Super + flèches`, `Super + Shift + flèches` et `Super + L`, ceux qu'Equal Tiling utilise, alors si vous installez les deux, vérifiez lesquels répondent.
+
+Par contre, la plupart se désactivent en une commande, et Omarchy [prend un instantané du système](https://github.com/omacom/omarchy/blob/v4.6.0/manual/fr/47-system-snapshots.md){target="_blank" rel="noopener"} à chaque mise à jour. Pour Fathom, il faut ensuite recharger Hyprland avec `hyprctl reload` pour retrouver l'`Alt + Tab` d'Omarchy.
 
 ```bash
 omarchy plugin disable ralphsmith80.equal-tiling
 omarchy plugin disable io.github.dumpsteredition.omarchy-lens
+omarchy plugin disable io.github.mtolhuys.fathom
+omarchy plugin disable allie.image-picker
 ```
 
-## Mes dotfiles
+## Mes plugins maison, vibe codés avec Claude
 
-Le reste de ma configuration, avec mes thèmes, mes raccourcis et mes plugins maison pour le câble de l'iMac, [l'imprimante thermique](/fr/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) et le ventilateur du MacBook, est dans [mes dotfiles sur GitHub](https://github.com/jhouedanou/dotfiles){target="_blank" rel="noopener"}. Ils se synchronisent tout seuls une fois par jour.
+En plus de ceux du catalogue, j'ai cinq ou six plugins que j'ai vibe codés avec Claude pour mes besoins à moi, pour gérer le ventilateur du MacBook, me connecter à [l'imprimante thermique](/fr/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude) et au dock DisplayLink, ou utiliser le câble de l'iMac. Ils sont dans mes dotfiles sur GitHub, avec mes thèmes et mes raccourcis, et se synchronisent tout seuls une fois par jour.
+
+Pour moi, c'est l'un des points forts d'Omarchy. Combiné à l'IA, il permet de gérer soi-même les fonctions dont l'ordinateur a besoin pour bien marcher. Alors installez-le, et laissez [les débats stériles](/fr/20261204-to-omarchy-or-not-to-omarchy) sur la question de l'installer ou non à ceux qui changent de Mac à chaque nouveau modèle, ou que l'informatique ne passionne pas. DHH n'est pas un modèle, mais son OS est bien.
 
 ## Pas de retour au dock
 
-Donc voilà, je garde Equal Tiling et Lens, et je ne reviendrai ni au dock ni à la barre des tâches. Si vous venez de macOS ou de Windows, faites ce que demande le manuel d'Omarchy dans sa section « Donnez-lui deux semaines », et laissez ce temps aux tuiles avant de réinstaller un dock.
+Donc voilà, je garde Equal Tiling, Lens, Fathom, omac et Theme Shelf, et je ne reviendrai ni au dock ni à la barre des tâches. Si vous venez de macOS ou de Windows, faites ce que demande le manuel d'Omarchy dans sa section « Donnez-lui deux semaines », et laissez ce temps aux tuiles avant de réinstaller un dock.
 
-_Images : aperçus d'[Equal Tiling](https://github.com/r4lphio/omarchy-equal-tiling){target="_blank" rel="noopener"} (GPL-3.0) et de [Lens](https://github.com/dumpsteredition/omarchy-lens){target="_blank" rel="noopener"} (licence MIT), tirés des dépôts des plugins._
+_Images : aperçus d'[Equal Tiling](https://github.com/r4lphio/omarchy-equal-tiling){target="_blank" rel="noopener"} (GPL-3.0), de [Lens](https://github.com/dumpsteredition/omarchy-lens){target="_blank" rel="noopener"} (licence MIT), de [Fathom](https://github.com/mtolhuys/fathom){target="_blank" rel="noopener"} (licence MIT), de [Theme Shelf](https://github.com/allisonhere/omarchy-theme-shelf){target="_blank" rel="noopener"} (licence MIT) et d'[Omacale](https://github.com/AyushKr2003/omacale){target="_blank" rel="noopener"} (GPL-3.0), tirés des dépôts des plugins._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
