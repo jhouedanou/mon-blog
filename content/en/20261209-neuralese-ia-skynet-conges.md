@@ -1,5 +1,5 @@
 ---
-title: "AIs speak neuralese and I'm not booking my time off yet"
+title: "AIs have their own language, neuralese"
 createdAt: "2026-12-09T19:30:00Z"
 image: "/images/articles/pexels-pavel-danilyuk-8294622.webp"
 description: "Microsoft is worried about neuralese, the number language of AI agents. What it is, real examples, and why I'm not booking time off for Skynet."

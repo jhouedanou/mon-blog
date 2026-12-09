@@ -1,5 +1,5 @@
 ---
-title: "Les IA parlent neuralese et je ne pose pas encore mes congés"
+title: "Les IA ont leur propre langue, le neuralese"
 createdAt: "2026-12-09T19:30:00Z"
 image: "/images/articles/pexels-pavel-danilyuk-8294622.webp"
 description: "Microsoft s'inquiète du neuralese, la langue en nombres des agents IA. Ce que c'est, des exemples réels, et pourquoi je ne pose pas mes congés pour Skynet."
