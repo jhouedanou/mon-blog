@@ -1,6 +1,6 @@
 /**
  * Galerie VR des articles, adaptée de `portfolio-vr.js` du CV en ligne
- * (jhouedanou.github.io/Curriculum-vitae). Même principe : chaque panneau est
+ * (portfolio.houedanou.com). Même principe : chaque panneau est
  * un canvas 2D plaqué sur un plan A-Frame, ce qui garde Figtree et les accents.
  *
  * `createVrGallery(options)` suppose qu'A-Frame est chargé (window.AFRAME,

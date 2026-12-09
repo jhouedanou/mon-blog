@@ -32,7 +32,7 @@ Ce projet est un blog personnel construit avec Nuxt 3, utilisant le système de 
 ## Design
 
 Le blog reprend l'identité du CV en ligne,
-[jhouedanou.github.io/Curriculum-vitae](https://jhouedanou.github.io/Curriculum-vitae/) :
+[portfolio.houedanou.com](https://portfolio.houedanou.com/) :
 bleu nuit, cuivre et lavande, Figtree, labels en monospace, angles de 4 px.
 Le site est sombre par défaut ; le bouton de l'en-tête passe en clair pour la visite.
 
