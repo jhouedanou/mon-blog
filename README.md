@@ -43,6 +43,10 @@ Le site est sombre par défaut ; le bouton de l'en-tête passe en clair pour la 
 - Icônes : sous-ensemble Material Symbols listé dans `nuxt.config.js`
   (`icon_names`, ordre alphabétique). `yarn build` vérifie d'abord que chaque
   icône utilisée y figure (`scripts/check-icons.mjs`).
+- Cartes sociales (Open Graph) : après l'ajout d'un billet ou d'une image,
+  lancer `yarn og:cards` et committer `public/og/` et `data/og-cards.js`.
+  `yarn build` échoue si l'image d'un billet n'a pas sa carte
+  (`scripts/check-og-cards.mjs`).
 
 ## Modes VR et Blogvision
 
