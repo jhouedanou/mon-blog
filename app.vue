@@ -33,7 +33,7 @@ const immersive = computed(() => Boolean(route.meta.immersive))
 import { safeJsonLd } from '~/composables/useSeo.js'
 import { LANGUAGE_REDIRECT_SCRIPT } from '~/utils/i18n.js'
 
-const HOME_TITLE = 'Le Blog de Jean-Luc Houédanou : tech, culture numérique et réflexions depuis Abidjan'
+const HOME_TITLE = SITE_NAME
 
 // Graphe d'entité servi sur toutes les pages : c'est lui qui permet aux
 // références `{ '@id': '…#person' }` des articles et de /a-propos de se

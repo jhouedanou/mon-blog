@@ -77,14 +77,14 @@ export default {
   switchToFrench: "Lire ce blog en français",
 
   // Accueil
-  blogOf: "Le blog de",
   browseThemes: "Parcourir par thème",
   latestArticles: "Derniers articles",
   searchResults: "Résultats de la recherche",
   loadMore: "Afficher plus d'articles",
   clearSearch: "Effacer la recherche",
   heroLede: "Retours d'expérience, outils web, administration système et culture numérique depuis Abidjan.",
-  blogName: "Le Blog de Jean-Luc Houédanou",
+  blogName: "Jean-Luc Houédanou, développeur web freelance à Abidjan",
+  jobTitle: "développeur web freelance à Abidjan",
   endOfBlog: "Fin du blog",
 
   // Article
