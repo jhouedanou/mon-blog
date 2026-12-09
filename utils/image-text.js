@@ -1,15 +1,14 @@
-// Mention du blog ajoutée à l'`alt` et au `title` de toutes les images du site :
-// « <description> - Le Blog de
-// Jean-Luc Houédanou » sur les pages françaises, « <description> - Jean-Luc
-// Houédanou's Blog » sur les pages anglaises.
-// Les images des billets (couvertures, images dans le texte, vignettes de
-// vidéos) portent en plus « - développeur web freelance à Abidjan »
-// (« - freelance web developer in Abidjan » en anglais) : voir articleImageText.
+// Nom du site ajouté à l'`alt` et au `title` de toutes les images :
+// « <description> - Jean-Luc Houédanou, développeur web freelance à Abidjan »
+// sur les pages françaises, « <description> - Jean-Luc Houédanou, freelance
+// web developer in Abidjan » sur les pages anglaises.
+// articleImageText (images des billets) n'ajoute rien de plus : le nom du site
+// contient déjà la phrase, qui n'est jamais doublée.
 import { SITE_NAME } from './site.js'
 
 export const IMAGE_BRAND = {
   fr: SITE_NAME,
-  en: "Jean-Luc Houédanou's Blog",
+  en: 'Jean-Luc Houédanou, freelance web developer in Abidjan',
 }
 
 export const IMAGE_KEYWORD = {

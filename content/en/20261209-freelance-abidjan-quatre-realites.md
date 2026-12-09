@@ -35,7 +35,7 @@ In the end, several months for one home page, with several people involved, many
 
 ## Everyone is vibe coding
 
-Everyone is vibe coding, Marc included. To stand out from the crowd, here are the skills to install in Claude Code. A skill is a folder of instructions the agent reads before it works, so it codes or writes in a certain way.
+Everyone is vibe coding, Marc included. Your competition produces fast, and not always well. So you have to stand out from it. Either by coding the old way: then your creativity makes the difference. Or by using AI intelligently, with the skills below, to install in Claude Code. A skill is a folder of instructions the agent reads before it works, so it codes or writes in a certain way.
 
 All the commands take `-a claude-code -y`. The `-a` option picks the agent, and `-y` skips the confirmations.
 
