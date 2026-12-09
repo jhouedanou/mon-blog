@@ -61,6 +61,11 @@
               <i class="material-icons">language</i>
               houedanou.com
             </a>
+            <!-- Le portfolio, avec le texte de la recherche qu'il vise. -->
+            <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener" class="about-contact__link">
+              <i class="material-icons">north_east</i>
+              Développeur web freelance à Abidjan
+            </a>
             <a href="/feed.xml" target="_blank" class="about-contact__link">
               <i class="material-icons">rss_feed</i>
               Flux RSS
