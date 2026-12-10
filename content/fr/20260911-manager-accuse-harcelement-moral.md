@@ -1,5 +1,6 @@
 ---
 title: "Accusé de harcèlement moral pour une question"
+draft: true
 createdAt: "2026-09-11T20:04:00Z"
 updatedAt: "2026-11-26T12:00:00Z"
 image: "/images/articles/harceleur-moral.webp"
@@ -71,7 +72,7 @@ Se taire pour avoir la paix, c'est laisser tomber ceux qui bossent.
 
 ## Ce que j'ai fait à la place
 
-Malheureusement pour mon image, je n'ai pas réussi à appliquer les trois règles. J'ai accepté d'être le méchant, j'ai continué à demander des comptes et j'ai dit ce que je pensais des livrables. J'ai seulement soigné la forme : mes demandes partent par email, avec une date, [jamais sur WhatsApp](/fr/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel), et je [vérifie moi-même ce qu'on m'annonce comme terminé](/fr/20260908-cest-integre-dans-la-maquette) avant que le client ne s'en charge. Le jour où on m'accusera de nouveau, il y aura au moins une trace de ce que j'ai dit, et sur quel ton.
+Malheureusement pour mon image, je n'ai pas réussi à appliquer les trois règles. J'ai accepté d'être le méchant, j'ai continué à demander des comptes et j'ai dit ce que je pensais des livrables. J'ai seulement soigné la forme : mes demandes partent par email, avec une date, [jamais sur WhatsApp](/fr/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel), et je vérifie moi-même ce qu'on m'annonce comme terminé avant que le client ne s'en charge. Le jour où on m'accusera de nouveau, il y aura au moins une trace de ce que j'ai dit, et sur quel ton.
 
 Et je suis toujours là. L'entreprise aussi, ainsi que les clients qui ont survécu à l'épisode. Les choses se sont même améliorées, lentement mais sûrement.
 

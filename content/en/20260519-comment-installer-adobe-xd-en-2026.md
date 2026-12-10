@@ -8,7 +8,7 @@ searchIntent: "How to install Adobe XD in 2026 (Creative Cloud Pro plan or free 
 tags: ["tutorial", "design", "adobe", "figma"]
 ---
 
-You need to [build out a mockup](/en/20260908-cest-integre-dans-la-maquette) that a contact sent you on Adobe XD, in 2026. Yes, I know.
+You need to build out a mockup that a contact sent you on Adobe XD, in 2026. Yes, I know.
 
 Good news, you can still install Adobe XD in 2026. You have to go through the Creative Cloud app and have the Creative Cloud Pro plan (formerly "All Apps"), or its free trial.
 

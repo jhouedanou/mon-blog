@@ -23,19 +23,19 @@ Payments are unpredictable. Keep your emails, because they are what proves what 
 
 You need to avoid WhatsApp and set limits. I learned it with a client, I'll call him Marc, who wanted to redo the home page of his company's website.
 
-Everything happened on WhatsApp. Marc didn't like the background image on the home page, "it's not good", the site had to be "authentic", modern, and reuse the look and colours of his brochure. I explained that a brochure made for print can't be turned into a website as it is, and that the best thing was to start from a mockup that we'd both work from.
+Everything happened on WhatsApp. I explained that the best thing was to start from a mockup that we'd both work from.
 
-A few weeks later, I send him the new mockup. His answer: "not bad but there are things to fix", the heading font, check with someone else on the project, and the whole thing had to be ready ten days later. I ask him for the list of things to fix, so I can tell whether the date is realistic.
+A few weeks later, I send him the new mockup. His answer: there are things to fix, and the whole thing has to be ready ten days later. I ask him for the list of things to fix, so I can tell whether the date is realistic.
 
 No answer.
 
-Three weeks later, he asks when I'm available, then asks me to create two email addresses for him, then wants to see progress on the site the next day. I send my request for the list again, and I get "the way you started is good, you need to add this, in the spirit of the site". Six weeks after that, Marc sends me on WhatsApp some HTML code and instructions for putting a site online with Netlify, copied from a conversation with Claude.
+Three weeks later, the requests start again, one at a time. I send my request for the list again, and I get a vague answer.
 
 In the end, several months for one home page, with several people involved, many rounds of back and forth, and never the list of what had to change. On WhatsApp, requests come in as short messages, at 11 p.m. as well as 8 a.m., and nothing keeps track of what was approved.
 
 ## Everyone is vibe coding
 
-Everyone is vibe coding, Marc included. Your competition produces fast, and not always well. So you have to stand out from it. Either by coding the old way: then your creativity makes the difference. Or by using AI intelligently, with the skills below, to install in Claude Code. A skill is a folder of instructions the agent reads before it works, so it codes or writes in a certain way.
+Everyone is vibe coding. Your competition produces fast, and not always well. So you have to stand out from it. Either by coding the old way: then your creativity makes the difference. Or by using AI intelligently, with the skills below, to install in Claude Code. A skill is a folder of instructions the agent reads before it works, so it codes or writes in a certain way.
 
 All the commands take `-a claude-code -y`. The `-a` option picks the agent, and `-y` skips the confirmations.
 

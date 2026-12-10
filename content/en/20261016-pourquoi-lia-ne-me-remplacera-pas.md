@@ -2,8 +2,8 @@
 title: "Will AI replace developers? Not me"
 createdAt: "2026-10-16T01:00:00Z"
 image: "/images/articles/pexels-tara-winstead-8386435.webp"
-description: "Will AI replace developers? I refused AI for a long time. Then a hack forced us to vibe code an app with Claude, and the technical debt followed."
-searchIntent: "Will AI replace developers? A developer's experience: emergency vibe coding with Claude, technical debt, and everyday uses of AI."
+description: "Will AI replace developers? I refused AI for a long time, and now I use it every day, without it replacing me."
+searchIntent: "Will AI replace developers? A developer's experience: what a language model is, its everyday uses, and what remains the developer's job."
 tags: ["AI", "development", "opinion", "linux", "omarchy"]
 ---
 
@@ -29,28 +29,6 @@ Then I tried Claude. I asked it precise questions, I used it for debugging, I ke
 
 But I refused to hand it a whole application, and I watched [vibe coding](/en/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite) from a distance and thought the worst of it.
 
-Then reality caught up with me.
-
-## The day we had to vibe code
-
-A former colleague hacked our GitLab and deleted the database of one of our applications.
-
-We had no time to do things right, we needed a mobile app, and fast. So we did what I had refused to do, we vibe coded in a rush with Claude Sonnet.
-
-At the time, it bailed us out.
-
-![A person in a hoodie, seen from behind, in front of several screens full of code](/images/articles/pexels-julio-lopez-34258667.webp)
-
-## What it cost us
-
-The technical debt that followed was huge.
-
-Technical debt is the extra work that today's shortcuts demand tomorrow, and we had taken nothing but shortcuts. The code was written fast, with no overall plan, and nobody on the team had thought it through.
-
-So we had to rewrite a good part of the app.
-
-Some will say that with Fable, the most powerful model Anthropic offers the public, it would have been better. Maybe it would have done better than Sonnet, but nothing guarantees it. A better model writes better code, but it's no better at guessing what you want, and in the rush, even we didn't know what we wanted.
-
 ## AI is useful
 
 I won't lie, I use it every day.
@@ -59,7 +37,7 @@ I won't lie, I use it every day.
 
 **For debugging.** I paste the error message, explain the context and we look for the cause together. AI doesn't always find it, but it's faster than reading answers from 2014 on a forum.
 
-**For the tedious jobs.** Filling in the frontmatter of my posts, finding images on Pexels like the ones in this post, rewording an email to a difficult colleague, none of it is exciting. AI does it, I check, and I move on.
+**For the tedious jobs.** Filling in the frontmatter of my posts, finding images on Pexels like the ones in this post, rewording a delicate email, none of it is exciting. AI does it, I check, and I move on.
 
 ![A schoolgirl doing her homework at a table, next to an alarm clock](/images/articles/pexels-gabby-k-5200784.webp)
 
@@ -77,12 +55,12 @@ Before, a bug on Linux meant a lost evening, whereas now I paste the error messa
 
 Maybe one day an AI will be able to write a whole application, clean, with no technical debt, and I'm not going to make predictions about it.
 
-But look at what cost us dearly. Sonnet wrote the code fast, and what costs a lot is the rest:
+AI writes the code fast. What costs a lot is the rest:
 
 - knowing what you want to build;
 - checking what the AI wrote;
 - understanding the code six months later;
-- [being there when it breaks](/en/20260707-je-suis-encore-vivant), including when a former colleague decides to delete everything.
+- [being there when it breaks](/en/20260707-je-suis-encore-vivant).
 
 One day, an AI may be able to decide what to build, say no to a client and fix the debt it created. That day, maybe we won't need developers anymore, but we'll still need someone who understands the code, whether we call them a developer or something else.
 

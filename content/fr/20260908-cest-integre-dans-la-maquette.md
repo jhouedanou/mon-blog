@@ -1,5 +1,6 @@
 ---
 title: "Vérifier un handoff : c'est intégré ? Non."
+draft: true
 createdAt: "2026-09-08T20:17:00Z"
 image: "/images/articles/maquette-integree-non.webp"
 description: "Vérifier un handoff avec grep : deux écrans « intégrés » sur quatre l'étaient vraiment. Et cinq pièges de projet web que je gère autrement."

@@ -59,7 +59,7 @@ Ensuite vient la preuve, un contrôle fait directement sur la base, étape par �
 
 Quand il m'a écrit que des comptes ne fonctionnaient plus, ma réponse faisait une ligne, je lui ai demandé la liste des comptes à recréer, sans commentaire sur la cause, puisqu'elle est déjà écrite plus haut dans le fil et que tout le monde l'a lue.
 
-J'utilise la même méthode pour [vérifier un livrable annoncé comme terminé](/fr/20260908-cest-integre-dans-la-maquette), parce qu'un numéro de ligne ne se discute pas.
+J'utilise la même méthode pour vérifier un livrable annoncé comme terminé, parce qu'un numéro de ligne ne se discute pas.
 
 ### Et ça marche
 

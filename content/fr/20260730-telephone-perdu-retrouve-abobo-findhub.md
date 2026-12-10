@@ -20,7 +20,7 @@ La journée se passe ensuite comme d'habitude ([prises de murs](/fr/20260707-je-
 
 Une fois arrivé vers le Lycée Français, je me rends compte qu'un de mes téléphones (un CMF Phone 1 que j'utilise pour du développement mobile) est resté dans le Yango.
 
-Par réflexe de développeur, j'attrape un autre téléphone et j'ouvre **[Find Hub](https://www.google.com/android/find)** (le nouveau « Localiser » de Google). Et là, le point bleu s'affiche tranquillement… à Abobo, derrière le nouveau CHU. Pour une fois, la géolocalisation joue pour moi, alors que d'habitude, sur ce blog, c'est plutôt [l'AirTag de la voiture de fonction qui raconte tout au patron](/fr/20250705-cherscommerciaux).
+Par réflexe de développeur, j'attrape un autre téléphone et j'ouvre **[Find Hub](https://www.google.com/android/find)** (le nouveau « Localiser » de Google). Et là, le point bleu s'affiche tranquillement… à Abobo, derrière le nouveau CHU. Pour une fois, [la géolocalisation](/fr/20250705-cherscommerciaux) joue pour moi.
 
 ## La parenthèse Abobo (parce qu'il faut la faire)
 

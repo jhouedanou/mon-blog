@@ -15,7 +15,7 @@ When it comes to employee location tracking, your work iPhone, your MacBook and 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Is335kg_bjs?si=p8y19nzm0SQzkjRi" title="Work tools on iOS: silent witnesses of your digital life (YouTube video)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Hello everyone. It's been a while since I last updated the blog. It wasn't laziness, I've had a lot of work these past few weeks, with more responsibilities, more projects and fewer hours of sleep. But I'm hanging in there, and it's almost over.
+Hello everyone. It's been a while since I last updated the blog. It wasn't laziness, I've had a lot of work these past few weeks.
 
 Today I want to talk about something that concerns a lot of professionals in Abidjan: company-provided equipment. These tools are there for work, but they also record a good part of what you do.
 
@@ -23,7 +23,7 @@ Today I want to talk about something that concerns a lot of professionals in Abi
 
 In Abidjan, many professionals are equipped with high-end devices, but a lot of them seem to forget what these tools record. Your iPhone, MacBook or company car **observe, record and archive almost everything you do**.
 
-The classic case is an employee using his work iPhone for nights out in Yopougon, his MacBook for personal projects, or his company car for a weekend in Assinie, all while thinking nobody knows. That's a mistake that can cost you dearly.
+The classic case is an employee using his work iPhone for nights out, his MacBook for personal projects, or his company car for a weekend at the beach, all while thinking nobody knows. That's a mistake that can cost you dearly.
 
 ## Devices that are also sensors
 
@@ -31,11 +31,11 @@ Whether you're a sales rep, a developer or a community manager, your employer eq
 
 This trio is a good productivity kit, but it's also a **network of silent sensors**, since these devices log your trips, your connections and your habits. And even when it's locked, an iPhone can still answer an NFC terminal, as the [Apple Pay Visa hack in Express Transit mode](/en/20260417-apple-pay-visa-faille-tap-to-pay) showed.
 
-And yes, the car too, especially if an AirTag has been discreetly placed in it "for security". Officially, it's there to protect the vehicle, but it can also be used to keep an eye on your every detour. It won't stay discreet forever, though, because an AirTag separated from its owner that is moving with you eventually triggers the "AirTag Found Moving With You" alert on an iPhone, and phones running Android 6.0 or later also warn you automatically ([Apple Support](https://support.apple.com/en-us/119874){target="_blank" rel="noopener"}).
+And yes, the car too, especially if an AirTag has been discreetly placed in it. Officially, it's there to protect the vehicle, but it can also be used to keep an eye on your every detour. It won't stay discreet forever, though, because an AirTag separated from its owner that is moving with you eventually triggers the "AirTag Found Moving With You" alert on an iPhone, and phones running Android 6.0 or later also warn you automatically ([Apple Support](https://support.apple.com/en-us/119874){target="_blank" rel="noopener"}).
 
 ## The dashboard example
 
-One morning, your boss opens a dashboard and he **sees** your trips across Abidjan, the repeated stops in neighbourhoods with no connection to your clients, or the unplanned breaks. And one question comes up: "Why that detour to Cocody?"
+One morning, your boss opens a dashboard and he **sees** your trips across Abidjan, the repeated stops in neighbourhoods with no connection to your clients, or the unplanned breaks. And one question comes up: "Why that detour?"
 
 Technically, it relies on three things:
 

@@ -31,24 +31,6 @@ Pendant longtemps, [je ne voulais pas de l'IA](/fr/20261016-pourquoi-lia-ne-me-r
 
 Ce blog tourne sous Nuxt depuis que j'ai [quitté WordPress](/fr/20261018-migration-wordpress-nuxt-referencement-perdu-recupere), et c'est pour ça que je suis des cours au lieu de demander à une IA d'écrire le site à ma place. J'ai déjà dit ce que je pense des [limites du vibe coding](/fr/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite), générer du code qu'on ne sait pas lire, ça marche jusqu'au premier bug sérieux, et ce jour-là il faut bien quelqu'un qui connaît Vue.
 
-## Ce que je vis en ce moment avec le vibe coding
-
-Et ce problème, je le vis en ce moment au travail. Des gens qui ne codent pas mettent toutes leurs specs dans Claude, sortent une application, et ne peuvent ensuite expliquer ni le code ni les fonctionnalités.
-
-Voici un exemple récent, dont j'ai retiré les noms et les détails qui permettraient de reconnaître le projet. Quelqu'un qui ne code pas, biberonné à Claude Code, m'envoie un ticket de recette sur un projet que je développe. Il veut savoir pourquoi une liste ne propose que quelques profils et pourquoi certains contenus n'apparaissent pas dans un menu, et il termine en me demandant de lui confirmer, sujet par sujet, ce qui demande une correction et ce qui relève d'un simple paramétrage.
-
-Aucun de ces points n'était un bug. À chaque fois, la réponse était une règle de gestion du projet, du genre « un profil apparaît dans la liste quand il a un contenu publié ». Et au passage, le ticket contenait de nouvelles demandes, introduites par des « il faudrait également », que j'ai renvoyées à un cahier des charges additionnel, pour une version 2 après la livraison.
-
-Il y a aussi celui qui fournit les écrans et l'architecture et qui, une fois le site déployé en bêta sur la base de sa maquette, me demande de vérifier si ça fonctionne.
-
-Non monsieur, ça s'appelle faire une recette, et c'est ta responsabilité, en tant que chef de projet.
-
-Je passerai sur ce cas où on me donne un brief généré par ChatGPT, sans le point final, c'est-à-dire l'écran que le client obtient une fois qu'il a payé. Bref, qu'est-ce que vous donnez au client quand il a payé ?
-
-« Euh… on ne sait pas. »
-
-Là, on quitte le groupe, on se lève et on va poser la question en face à l'individu. J'ai vite vu les limites du vibe thinking ici, puisque les intéressés ont produit un diagramme après une heure de réunion.
-
 Celui qui a écrit une règle peut l'expliquer, alors que celui qui l'a obtenue avec un prompt doit demander à quelqu'un d'autre ce que fait sa propre application, et c'est pour ça que je continue d'apprendre.
 
 ## Le rap a connu la même chose

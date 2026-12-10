@@ -7,7 +7,7 @@ searchIntent: "How to avoid useless meetings and turn a \"let's talk about it\" 
 tags: ["opinion", "society"]
 ---
 
-In my line of work, there is a very common disease, the useless meeting.
+In many teams, there is a very common disease, the useless meeting.
 
 I don't mean the "crisis meeting" or the "kickoff".
 
@@ -29,7 +29,7 @@ Which, translated, means:
 
 *"I have no counter-argument, I only have a conviction."*
 
-The problem runs deeper than a colleague's ego or a company's culture, it is structural.
+The problem isn't down to one person or one company, it is structural.
 
 Our education system, in French-speaking Africa, in France, or anywhere else in the sphere inherited from the French model, trains people to regurgitate, whereas the Anglo-Saxon world trains them for adversarial thinking and pragmatism.
 
@@ -45,17 +45,11 @@ So a meeting gets called, because the meeting, at least, gives the illusion of s
 ## How do you avoid a useless meeting?
 
 At that moment, you have to avoid accepting yet another meeting that will lead nowhere, because you have already proposed a reasoned and documented solution. Nothing productive will come out of that meeting, I guarantee it.
-Be pragmatic, and ask the other person to [put their concerns in writing](/en/20260908-cest-integre-dans-la-maquette). That is a healthy basis for continuing the conversation.
+Be pragmatic, and ask the other person to put their concerns in writing. That is a healthy basis for continuing the conversation.
 
 ## And did it work in your case?
 
-Yes, but only by insisting… In many (too many) cases, I got one of these replies:
-
-"We'll see."\
-"It's not that urgent."\
-"I'm busy right now."
-
-In those cases, keep insisting, not to humiliate anyone, but to help the person articulate what is bothering them and turn vague ideas into real objections. And if, despite your efforts, the written answer never comes (or comes back empty), then no meeting, because a useful meeting starts with a useful sentence.
+Yes, but only by insisting. Keep insisting, not to humiliate anyone, but to help the person articulate what is bothering them and turn vague ideas into real objections. And if, despite your efforts, the written answer never comes (or comes back empty), then no meeting, because a useful meeting starts with a useful sentence.
 
 PS: If you decide to hold that meeting anyway, plan an agenda, a time limit (10 minutes max, no lateness tolerated) and a single question to settle, with arguments.
 

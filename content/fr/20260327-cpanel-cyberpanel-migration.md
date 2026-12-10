@@ -22,9 +22,9 @@ Mais honnêtement, les augmentations de cPanel seules ne m'auraient probablement
 
 Début janvier 2026, les paiements en ligne par carte bancaire émise dans la zone UEMOA (Union économique et monétaire ouest-africaine) ont commencé à tomber. Dès le 2 janvier, Air Côte d'Ivoire et d'autres compagnies de la région affichaient que la vente en ligne par carte était « momentanément suspendue » ([Barid TV, 16 janvier 2026](https://barid.tv/2026/01/16/uemoa-le-bras-de-fer-des-paiements-en-ligne-gim-switch-defie-visa-et-mastercard/){target="_blank" rel="noopener"}). La cause n'était pas une mesure de l'administration Trump, comme je l'ai d'abord écrit, mais la décision n° 31 du GIM-UEMOA, le groupement interbancaire régional, validée par la BCEAO. Elle exige que toute transaction faite avec une carte émise dans la zone, même quand elle passe par Visa ou Mastercard, soit aussi routée et compensée par la plateforme régionale GIM-Switch. Visa et Mastercard n'ont pas suivi à temps. Le 29 janvier, ils ont reçu un ultimatum de 90 jours pour se conformer ([Financial Afrik, 29 janvier 2026](https://www.financialafrik.com/2026/01/29/uemoa-les-cartes-visa-et-mastercard-ont-90-jours-pour-se-conformer/){target="_blank" rel="noopener"}). C'était donc un conflit de souveraineté monétique, et ce sont nos cartes bancaires qui en ont subi les conséquences.
 
-Pour moi, concrètement, il a été impossible de payer la licence cPanel pendant presque un mois. La trésorerie était là, mais les cartes ne passaient plus. Les alternatives (PayPal, Stripe) étaient instables ou indisponibles depuis la zone UEMOA. Et quand ta licence cPanel expire, WHM te le fait savoir, poliment d'abord, puis de moins en moins.
+Pour moi, concrètement, il a été impossible de payer la licence cPanel pendant presque un mois. Les cartes ne passaient plus. Les alternatives (PayPal, Stripe) étaient instables ou indisponibles depuis la zone UEMOA. Et quand ta licence cPanel expire, WHM te le fait savoir, poliment d'abord, puis de moins en moins.
 
-Le stress que ça génère quand tu gères les sites de plusieurs clients importants... je vous laisse imaginer. Chaque matin, tu vérifies que les sites sont encore en ligne. Chaque nuit, tu te demandes si demain la licence sera désactivée et si les sites vont basculer en erreur.
+Le stress que ça génère quand tu gères les sites de plusieurs clients... je vous laisse imaginer. Chaque matin, tu vérifies que les sites sont encore en ligne. Chaque nuit, tu te demandes si demain la licence sera désactivée et si les sites vont basculer en erreur.
 
 C'est dans ce contexte-là que la décision a été prise, dans l'urgence.
 
@@ -88,7 +88,7 @@ Tout ne s'est pas passé en douceur. Voici ce qui m'a posé problème :
 
 ### 1. Les erreurs 503 au démarrage
 
-Au premier contact avec CyberPanel, le site affiche une erreur 503. Le diagnostic a révélé un chemin de socket LSAPI corrompu dans la configuration du vhost. Au lieu de pointer vers `/tmp/lshttpd/testa2500.sock`, la config contenait un caractère tronqué (`'d`). Il a fallu ouvrir les fichiers de configuration d'OpenLiteSpeed pour corriger à la main.
+Au premier contact avec CyberPanel, le site affiche une erreur 503. Le diagnostic a révélé un chemin de socket LSAPI corrompu dans la configuration du vhost. Au lieu de pointer vers `/tmp/lshttpd/exemple.sock`, la config contenait un caractère tronqué (`'d`). Il a fallu ouvrir les fichiers de configuration d'OpenLiteSpeed pour corriger à la main.
 
 ### 2. Le piège ionCube + PHP 8.4
 
