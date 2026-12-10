@@ -2,8 +2,8 @@
 title: "L'IA va remplacer les développeurs ? Pas moi"
 createdAt: "2026-10-16T01:00:00Z"
 image: "/images/articles/pexels-tara-winstead-8386435.webp"
-description: "L'IA va-t-elle remplacer les développeurs ? J'ai longtemps refusé l'IA, puis un piratage nous a forcés à vibe coder une app avec Claude. La dette a suivi."
-searchIntent: "L'IA va-t-elle remplacer les développeurs ? Retour d'expérience d'un développeur : vibe coding en urgence avec Claude, dette technique, et usages quotidiens de l'IA."
+description: "L'IA va-t-elle remplacer les développeurs ? J'ai longtemps refusé l'IA, et je m'en sers maintenant tous les jours, sans qu'elle me remplace."
+searchIntent: "L'IA va-t-elle remplacer les développeurs ? Retour d'expérience d'un développeur : ce qu'est un modèle de langage, ses usages quotidiens, et ce qui reste le travail du développeur."
 tags: ["IA", "développement", "opinion", "linux", "omarchy"]
 ---
 
@@ -29,28 +29,6 @@ Puis j'ai essayé Claude. Je lui posais des questions précises, je m'en servais
 
 Mais je refusais de lui confier une application entière, et [le vibe coding](/fr/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite), je le regardais de loin et j'en pensais tout le mal possible.
 
-Puis la réalité m'a rattrapé.
-
-## Le jour où on a dû vibe coder
-
-Un ancien collègue a piraté notre GitLab et a supprimé la base de données d'une de nos applications.
-
-On n'avait pas le temps de faire les choses bien, il nous fallait une application mobile, et vite. Alors on a fait ce que je refusais de faire, on a vibe codé dans l'urgence avec Claude Sonnet.
-
-Sur le moment, ça nous a dépannés.
-
-![Une personne en sweat à capuche, de dos, devant plusieurs écrans couverts de code](/images/articles/pexels-julio-lopez-34258667.webp)
-
-## Ce que ça nous a coûté
-
-Ensuite, la dette technique était énorme.
-
-La dette technique, c'est le travail en plus que demandent demain les raccourcis pris aujourd'hui, et nous, on n'avait pris que des raccourcis. Le code avait été écrit vite, sans plan d'ensemble, et personne dans l'équipe ne l'avait vraiment pensé.
-
-On a donc dû recoder une bonne partie de l'application.
-
-On va me dire qu'avec Fable, le modèle le plus puissant qu'Anthropic propose au public, ça aurait été mieux. Peut-être qu'il aurait fait mieux que Sonnet, mais rien ne le garantit. Un meilleur modèle écrit du meilleur code, mais il ne devine pas mieux ce qu'on veut, et dans l'urgence, nous-mêmes, on ne savait pas ce qu'on voulait.
-
 ## L'IA est utile
 
 Je ne vais pas mentir, je m'en sers tous les jours.
@@ -59,7 +37,7 @@ Je ne vais pas mentir, je m'en sers tous les jours.
 
 **Pour le debug.** Je colle le message d'erreur, j'explique le contexte et on cherche ensemble. L'IA ne trouve pas toujours, mais ça va plus vite que de lire des réponses de 2014 sur un forum.
 
-**Pour les tâches pénibles.** Remplir le frontmatter de mes articles, chercher des images sur Pexels comme celles de ce billet ou reformuler un mail pour un collaborateur difficile, ce n'est pas passionnant. L'IA le fait, je vérifie, et je passe à autre chose.
+**Pour les tâches pénibles.** Remplir le frontmatter de mes articles, chercher des images sur Pexels comme celles de ce billet ou reformuler un mail délicat, ce n'est pas passionnant. L'IA le fait, je vérifie, et je passe à autre chose.
 
 ![Une écolière fait ses devoirs à une table, à côté d'un réveil](/images/articles/pexels-gabby-k-5200784.webp)
 
@@ -77,12 +55,12 @@ Avant, un bug sous Linux, c'était une soirée perdue, alors que maintenant je c
 
 Peut-être qu'un jour une IA saura écrire une application entière, propre, sans dette technique, et je ne vais pas faire de prédiction là-dessus.
 
-Mais regardez ce qui nous a coûté cher. Le code, Sonnet l'a écrit vite, et ce qui coûte cher, c'est le reste :
+Le code, l'IA l'écrit vite. Ce qui coûte cher, c'est le reste :
 
 - savoir ce qu'on veut construire ;
 - vérifier ce que l'IA a écrit ;
 - comprendre le code six mois plus tard ;
-- [être là quand ça casse](/fr/20260707-je-suis-encore-vivant), y compris quand un ancien collègue décide de tout supprimer.
+- [être là quand ça casse](/fr/20260707-je-suis-encore-vivant).
 
 Un jour, une IA saura peut-être décider quoi construire, dire non à un client et réparer la dette qu'elle a créée. Ce jour-là, on n'aura peut-être plus besoin de développeurs, mais on aura toujours besoin de quelqu'un qui comprend le code, qu'on l'appelle développeur ou autrement.
 

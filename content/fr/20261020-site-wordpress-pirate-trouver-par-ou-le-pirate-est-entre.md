@@ -10,7 +10,7 @@ tags: ["tutoriel", "wordpress", "sécurité", "dev"]
 
 Sur un site WordPress piraté, avant de nettoyer quoi que ce soit, copiez les logs du serveur. Puis cherchez-y la porte d'entrée : une rafale de `POST /wp-login.php` suivie d'une connexion réussie veut dire que le mot de passe a été deviné ; un `upload-plugin` juste après veut dire que le pirate a installé son propre plugin depuis l'administration. Tant que vous ne savez pas par où il est entré, il reviendra par le même chemin, même après une restauration propre.
 
-C'est exactement ce que j'ai trouvé en août, sur un site d'actualité africain que je devais remettre d'aplomb. Voici la méthode, commandes comprises.
+C'est exactement ce que j'ai trouvé sur un site que je devais remettre d'aplomb. Voici la méthode, commandes comprises.
 
 ## Que faire en premier quand un site WordPress est piraté
 
@@ -204,7 +204,7 @@ Ces réglages ne valent que si on a d'abord vérifié qu'il ne reste rien : un p
 
 ## Ce que j'en retiens
 
-Sur le site d'août, il n'y avait ni faille inconnue ni pirate de génie. Le mot de passe administrateur a été deviné, et WordPress a fait le reste, puisqu'il propose à tout administrateur d'installer du code sur le serveur en trois clics. Tout était dans les logs, à condition de les lire avant de tout effacer.
+Sur ce site, il n'y avait ni faille inconnue ni pirate de génie. Le mot de passe administrateur a été deviné, et WordPress a fait le reste, puisqu'il propose à tout administrateur d'installer du code sur le serveur en trois clics. Tout était dans les logs, à condition de les lire avant de tout effacer.
 
 Ces robots ne visent personne en particulier. Ils essaient les mêmes adresses sur tous les sites, y compris ceux qui ne tournent plus sous WordPress. Ce blog l'a quitté [il y a deux ans](/fr/20261018-migration-wordpress-nuxt-referencement-perdu-recupere), et les robots cherchent toujours son `wp-login.php`, et c'est d'ailleurs [pourquoi mon blog dépassait la limite CPU de Cloudflare Workers](/fr/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec). Aucun site n'est donc trop petit pour être piraté.
 

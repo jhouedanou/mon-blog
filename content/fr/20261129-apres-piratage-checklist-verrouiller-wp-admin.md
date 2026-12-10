@@ -7,7 +7,7 @@ searchIntent: "Comment sécuriser l'admin WordPress (wp-admin) après un piratag
 tags: ["tutoriel", "wordpress", "sécurité", "dev"]
 ---
 
-En octobre, j'expliquais comment [trouver par où le pirate est entré dans un site WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), et je promettais un billet sur la suite, parce que trouver la porte ne suffit pas, il faut aussi vérifier qu'il n'en reste pas d'autres. Sur le dernier site que j'ai remis d'aplomb, il en restait trois : un wp-admin ouvert sans double authentification, des fichiers Duplicator oubliés sur le serveur et le plugin WP File Manager encore installé.
+En octobre, j'expliquais comment [trouver par où le pirate est entré dans un site WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), et je promettais un billet sur la suite, parce que trouver la porte ne suffit pas, il faut aussi vérifier qu'il n'en reste pas d'autres. Trois restent souvent ouvertes : un wp-admin sans double authentification, des fichiers Duplicator oubliés sur le serveur et le plugin WP File Manager encore installé.
 
 Voici la checklist, commandes comprises.
 
@@ -28,7 +28,7 @@ wp() { command wp --path=/var/www/monsite --skip-plugins --skip-themes "$@"; }
 
 ## 1. La double authentification, pour de vrai
 
-Sur le site d'août, c'est un mot de passe deviné qui a ouvert la porte, et la double authentification la ferme même quand le mot de passe est connu. Elle n'est pas intégrée à WordPress, il faut passer par un plugin. Le plus simple est [Two Factor](https://wordpress.org/plugins/two-factor/){target="_blank" rel="noopener"}, développé par des contributeurs de WordPress et [utilisé pour les comptes de WordPress.org eux-mêmes](https://make.wordpress.org/meta/2022/12/22/two-factor-auth-progress-for-wordpress-org/){target="_blank" rel="noopener"}.
+Sur le site du billet précédent, c'est un mot de passe deviné qui a ouvert la porte, et la double authentification la ferme même quand le mot de passe est connu. Elle n'est pas intégrée à WordPress, il faut passer par un plugin. Le plus simple est [Two Factor](https://wordpress.org/plugins/two-factor/){target="_blank" rel="noopener"}, développé par des contributeurs de WordPress et [utilisé pour les comptes de WordPress.org eux-mêmes](https://make.wordpress.org/meta/2022/12/22/two-factor-auth-progress-for-wordpress-org/){target="_blank" rel="noopener"}.
 
 ```bash
 wp plugin install two-factor --activate
@@ -148,7 +148,7 @@ Pour `xmlrpc.php`, bloquez-le seulement si aucun service ne s'en sert, comme l'a
 
 ## 6. Plus de code depuis l'administration
 
-C'était la fin du billet précédent, et je le remets dans la liste parce que sur le site d'août, le pirate a installé son propre plugin depuis l'administration. Dans `wp-config.php`, au minimum :
+C'était la fin du billet précédent, et je le remets dans la liste parce que sur le site du billet précédent, le pirate a installé son propre plugin depuis l'administration. Dans `wp-config.php`, au minimum :
 
 ```php
 define( 'DISALLOW_FILE_EDIT', true );

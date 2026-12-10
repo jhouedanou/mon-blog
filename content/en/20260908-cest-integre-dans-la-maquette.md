@@ -1,5 +1,6 @@
 ---
 title: "Design handoff check: 'it's integrated'? No."
+draft: true
 createdAt: "2026-09-08T20:17:00Z"
 image: "/images/articles/maquette-integree-non.webp"
 description: "Checking a design handoff with grep: only two of the four 'integrated' screens really were. Plus five web project traps I now handle differently."

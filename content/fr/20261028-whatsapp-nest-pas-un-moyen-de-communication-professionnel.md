@@ -19,7 +19,7 @@ Moi, je refuse.
 
 Une demande arrive entre une photo de famille, une vidéo drôle et une note vocale. Trois semaines plus tard, personne ne retrouve qui a validé quoi, ni quand.
 
-Un email a un objet, une date, des destinataires et des personnes en copie. On peut le classer, le chercher et le transférer. Le jour où une échéance saute, c'est cet historique daté qui vous protège. J'en parlais déjà en racontant [comment j'ai vérifié un livrable de handoff](/fr/20260908-cest-integre-dans-la-maquette).
+Un email a un objet, une date, des destinataires et des personnes en copie. On peut le classer, le chercher et le transférer. Le jour où une échéance saute, c'est cet historique daté qui vous protège.
 
 ### Il n'y a plus d'horaires
 
@@ -44,8 +44,6 @@ Un email oblige à écrire la demande en entier : le contexte, la question, l'é
 ## Comment refuser une demande pro sur WhatsApp
 
 Mon approche tient en trois étapes : dire non, envoyer un email, bloquer.
-
-Elle m'a valu, j'en suis sûr, quelques remarques dans mon dos. Elles vont du lien entre ma corpulence et mon intelligence jusqu'aux insultes contre ma mère, que j'aime tant et qui m'a donné une meilleure éducation que la leur.
 
 ### 1. Dire non
 

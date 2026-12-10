@@ -7,13 +7,13 @@ searchIntent: "How do you move a company website built with Vue from Nuxt 2 with
 tags: ["dev", "nuxt", "development", "vibe coding"]
 ---
 
-Okay, the website of Big Five, the company where I'm Digital Solutions Director, is now on its third version. All three are built with Vue, and they're all still online, so I can show them to you one after the other.
+Okay, the website of Big Five, the company where I was Digital Solutions Director, is now on its third version. All three are built with Vue, and they're all still online, so I can show them to you one after the other.
 
 In all three cases, it all started with a Figma mockup. What changes from one version to the next is how the site is built and where its content lives.
 
 ## v1, Vue 2 and BootstrapVue
 
-![Version 1 of the Big Five website, a large project carousel at the top, here the Aïn Ifrane campaign, with the Big Five logo above it](/images/articles/bigfive-v1-nuxt2-bootstrapvue.webp)
+![Version 1 of the Big Five website, a large project carousel at the top, with the Big Five logo above it](/images/articles/bigfive-v1-nuxt2-bootstrapvue.webp)
 
 The [first version](https://big-five-abidjan.onrender.com/){target="_blank" rel="noopener"} runs on [Nuxt 2](https://v2.nuxt.com/){target="_blank" rel="noopener"}, so on Vue 2, with [BootstrapVue](https://bootstrap-vue.org/){target="_blank" rel="noopener"}, which brings the Bootstrap 4 components to Vue 2. It opens on a large project carousel and comes in French and English. The content lives in JSON files, one per page and per language, read by the first version of Nuxt Content.
 

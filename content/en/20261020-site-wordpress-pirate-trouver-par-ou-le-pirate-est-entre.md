@@ -10,7 +10,7 @@ tags: ["tutorial", "wordpress", "security", "development"]
 
 On a hacked WordPress site, before you clean anything, copy the server logs. Then look for the way in: a burst of `POST /wp-login.php` followed by a successful login means the password was guessed; an `upload-plugin` right after means the attacker installed their own plugin from the dashboard. Until you know how they got in, they'll come back the same way, even after a clean restore.
 
-That's exactly what I found in August, on an African news site I had to get back on its feet. Here's the method, commands included.
+That's exactly what I found on a site I had to get back on its feet. Here's the method, commands included.
 
 ## What to do first when a WordPress site is hacked
 
@@ -204,7 +204,7 @@ These settings only help if you've first checked that nothing is left behind: a 
 
 ## What I take away from it
 
-On the August site, there was no unknown vulnerability and no genius hacker. The administrator password was guessed, and WordPress did the rest, since it lets any administrator install code on the server in three clicks. Everything was in the logs, as long as you read them before wiping everything.
+On that site, there was no unknown vulnerability and no genius hacker. The administrator password was guessed, and WordPress did the rest, since it lets any administrator install code on the server in three clicks. Everything was in the logs, as long as you read them before wiping everything.
 
 These bots aren't after anyone in particular. They try the same addresses on every site, including those that no longer run WordPress. This blog left it [two years ago](/en/20261018-migration-wordpress-nuxt-referencement-perdu-recupere), and bots still look for its `wp-login.php`, which is also [why my blog kept hitting the Cloudflare Workers CPU limit](/en/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec). So no site is too small to get hacked.
 

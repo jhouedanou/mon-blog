@@ -7,7 +7,7 @@ searchIntent: "Comment éviter les réunions inutiles et transformer une réunio
 tags: ["opinion", "société"]
 ---
 
-Dans mon domaine de travail, il existe un mal très répandu, la réunion inutile.
+Dans beaucoup d'équipes, il existe un mal très répandu, la réunion inutile.
 
 Je ne parle pas de la « réunion de crise » ni du « kickoff ».
 
@@ -29,7 +29,7 @@ Ce qui, traduit, donne :
 
 *« Je n'ai pas de contre-argument, j'ai seulement une conviction. »*
 
-Le problème est plus profond que l'ego d'un collègue ou la culture d'une boîte, il est structurel.
+Le problème ne tient pas à une personne ou à une entreprise, il est structurel.
 
 Notre système éducatif, en Afrique francophone, en France ou ailleurs dans la sphère héritée du modèle francophone, forme à la restitution, alors que le monde anglo-saxon forme à la réflexion contradictoire et au pragmatisme.
 
@@ -45,17 +45,11 @@ On convoque donc une réunion, parce que la réunion, elle, donne l'illusion du 
 ## Comment éviter une réunion inutile ?
 
 À cet instant, il faut éviter d'accepter une énième réunion qui ne servira à rien, car vous avez déjà proposé une solution argumentée et documentée. Rien de productif ne sortira de cette réunion, je vous le garantis.
-Soyez pragmatiques, et demandez à votre interlocuteur de [formuler par écrit ses appréhensions](/fr/20260908-cest-integre-dans-la-maquette). C'est une base saine pour continuer l'échange.
+Soyez pragmatiques, et demandez à votre interlocuteur de formuler par écrit ses appréhensions. C'est une base saine pour continuer l'échange.
 
 ## Et ça a marché dans ton cas ?
 
-Oui, mais en insistant… Dans beaucoup (trop) de cas, j'ai eu droit à l'une de ces réponses :
-
-« On verra. »\
-« C'est pas si urgent que ça. »\
-« Je suis occupé pour l'instant. »
-
-Dans ces cas, insistez, non pas pour humilier, mais pour aider la personne à formuler ce qui la gêne, et transformer les idées floues en vraies objections. Et si, malgré vos efforts, la réponse écrite ne vient pas (ou qu'elle est vide), pas de réunion, car une réunion utile commence par une phrase utile.
+Oui, mais en insistant. Insistez, non pas pour humilier, mais pour aider la personne à formuler ce qui la gêne, et transformer les idées floues en vraies objections. Et si, malgré vos efforts, la réponse écrite ne vient pas (ou qu'elle est vide), pas de réunion, car une réunion utile commence par une phrase utile.
 
 PS : Si malgré tout vous décidez de tenir cette réunion, prévoyez un ordre du jour, un temps limité (10 minutes max, sans retard toléré) et une question unique à trancher, avec des arguments.
 

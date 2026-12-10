@@ -52,7 +52,7 @@ C'est tout. Tous les appareils qui étaient connectés sont maintenant déconnec
 
 ## Quelques conseils pour le nouveau mot de passe
 
-- **Douze caractères minimum.** Un mot de passe court se devine en quelques minutes avec un logiciel gratuit. C'est un mot de passe deviné qui a permis d'entrer dans le [site WordPress piraté que j'ai dû remettre d'aplomb en août](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre).
+- **Douze caractères minimum.** Un mot de passe court se devine en quelques minutes avec un logiciel gratuit. C'est un mot de passe deviné qui a permis d'entrer dans le [site WordPress piraté que j'ai dû remettre d'aplomb](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre).
 - **Pas votre numéro de téléphone, ni votre date de naissance.** Ce sont les premières choses qu'un voisin essaie.
 - **Une phrase plutôt qu'un mot.** « MonRizGrasDuDimanche2026 » est plus long, plus solide et plus facile à retenir que « Xk7#p2 ».
 - **Notez-le quelque part.** Dans le gestionnaire de mots de passe de votre téléphone, par exemple, pas sur un post-it collé au routeur, sinon vous revenez au point de départ.
