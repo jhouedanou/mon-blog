@@ -19,7 +19,7 @@ I refuse.
 
 A request arrives between a family photo, a funny video and a voice note. Three weeks later, nobody can find who approved what, or when.
 
-An email has a subject, a date, recipients and people in copy. You can file it, search it and forward it. The day a deadline slips, that dated record is what protects you. I made the same point when I wrote about [how I checked a design handoff](/en/20260908-cest-integre-dans-la-maquette).
+An email has a subject, a date, recipients and people in copy. You can file it, search it and forward it. The day a deadline slips, that dated record is what protects you.
 
 ### There are no working hours anymore
 
@@ -44,8 +44,6 @@ An email forces you to write the whole request: the context, the question, the d
 ## How to turn down work requests on WhatsApp
 
 My approach comes down to three steps: say no, send an email, block.
-
-I'm sure it has earned me a few remarks behind my back. They range from linking my weight to my intelligence to insults about my mother, whom I love so much and who gave me a better upbringing than theirs.
 
 ### 1. Say no
 

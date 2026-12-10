@@ -20,7 +20,7 @@ The day then goes on as usual ([walls to climb over](/en/20260707-je-suis-encore
 
 Once I get near the Lycée Français, I realise that one of my phones, a CMF Phone 1 I use for mobile development, is still in the Yango.
 
-Out of developer reflex, I grab another phone and open **[Find Hub](https://www.google.com/android/find)** (Google's new "Find My Device"). And there's the blue dot, sitting quietly... in Abobo, behind the new CHU. For once, location tracking is working for me, while usually, on this blog, it's more [the AirTag in the company car telling the boss everything](/en/20250705-cherscommerciaux).
+Out of developer reflex, I grab another phone and open **[Find Hub](https://www.google.com/android/find)** (Google's new "Find My Device"). And there's the blue dot, sitting quietly... in Abobo, behind the new CHU. For once, [location tracking](/en/20250705-cherscommerciaux) is working for me.
 
 ## The Abobo aside (because it has to be said)
 

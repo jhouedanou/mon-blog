@@ -15,7 +15,7 @@ Quand on parle de géolocalisation des salariés, votre iPhone pro, votre MacBoo
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Is335kg_bjs?si=p8y19nzm0SQzkjRi" title="Outils pro sur iOS : témoins silencieux de votre vie numérique (vidéo YouTube)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Bonjour à tous. Ça faisait un moment que je n'avais pas mis à jour le blog. Ce n'était pas par paresse, mais parce que j'ai eu beaucoup de travail ces dernières semaines, avec plus de responsabilités, plus de projets et moins d'heures de sommeil. Mais je tiens le coup, et c'est bientôt fini.
+Bonjour à tous. Ça faisait un moment que je n'avais pas mis à jour le blog. Ce n'était pas par paresse, mais parce que j'ai eu beaucoup de travail ces dernières semaines.
 
 Aujourd'hui, je veux aborder un sujet qui concerne beaucoup de professionnels à Abidjan : l'équipement fourni par l'entreprise. Ces outils servent à travailler, mais ils enregistrent aussi une bonne partie de ce que vous faites.
 
@@ -23,7 +23,7 @@ Aujourd'hui, je veux aborder un sujet qui concerne beaucoup de professionnels à
 
 À Abidjan, de nombreux professionnels sont équipés d'appareils de pointe, mais beaucoup semblent oublier ce que ces outils enregistrent. Votre iPhone, MacBook ou votre voiture de fonction **observent, notent et archivent presque toutes vos actions**.
 
-Le cas classique, c'est un employé qui utilise son iPhone pro pour des sorties à Yopougon, son MacBook pour des projets personnels ou sa voiture de fonction pour un week-end à Assinie, en pensant que personne n'est au courant. C'est une erreur qui peut coûter cher.
+Le cas classique, c'est un employé qui utilise son iPhone pro pour des sorties le soir, son MacBook pour des projets personnels ou sa voiture de fonction pour un week-end à la plage, en pensant que personne n'est au courant. C'est une erreur qui peut coûter cher.
 
 ## Des appareils qui sont aussi des capteurs
 
@@ -31,11 +31,11 @@ Que vous soyez commercial, développeur ou community manager, votre employeur vo
 
 Ce trio est un bon kit de productivité, mais c'est aussi un **réseau de capteurs silencieux**, puisque ces appareils enregistrent vos trajets, vos connexions et vos habitudes. Et même verrouillé, un iPhone peut encore répondre à un terminal NFC, comme l'a montré la [faille Apple Pay Visa du mode Express Transit](/fr/20260417-apple-pay-visa-faille-tap-to-pay).
 
-Et oui, la voiture aussi, surtout si un AirTag y a été discrètement placé « pour la sécurité ». Officiellement, il est là pour protéger le véhicule, mais il peut également servir à surveiller vos moindres détours. Il ne reste pas discret indéfiniment, parce qu'un AirTag séparé de son propriétaire qui se déplace avec vous finit par déclencher sur iPhone l'alerte « Détection d'un AirTag suivant vos déplacements », et les téléphones sous Android 6.0 ou ultérieur préviennent eux aussi automatiquement ([assistance Apple](https://support.apple.com/fr-fr/119874){target="_blank" rel="noopener"}).
+Et oui, la voiture aussi, surtout si un AirTag y a été discrètement placé. Officiellement, il est là pour protéger le véhicule, mais il peut également servir à surveiller vos moindres détours. Il ne reste pas discret indéfiniment, parce qu'un AirTag séparé de son propriétaire qui se déplace avec vous finit par déclencher sur iPhone l'alerte « Détection d'un AirTag suivant vos déplacements », et les téléphones sous Android 6.0 ou ultérieur préviennent eux aussi automatiquement ([assistance Apple](https://support.apple.com/fr-fr/119874){target="_blank" rel="noopener"}).
 
 ## L'exemple du tableau de bord
 
-Un matin, votre supérieur ouvre un tableau de bord et il **voit** vos trajets à travers Abidjan, les arrêts répétés dans des quartiers sans lien avec vos clients, ou encore des pauses imprévues. Et une question s'impose : « Pourquoi ce détour à Cocody ? »
+Un matin, votre supérieur ouvre un tableau de bord et il **voit** vos trajets à travers Abidjan, les arrêts répétés dans des quartiers sans lien avec vos clients, ou encore des pauses imprévues. Et une question s'impose : « Pourquoi ce détour ? »
 
 Techniquement, ça repose sur trois choses :
 

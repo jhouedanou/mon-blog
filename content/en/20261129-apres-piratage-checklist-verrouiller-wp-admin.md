@@ -7,7 +7,7 @@ searchIntent: "How do I secure the WordPress admin (wp-admin) after a hack, and 
 tags: ["tutorial", "wordpress", "security", "development"]
 ---
 
-In October, I explained how to [find how the attacker got into a WordPress site](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), and I promised a follow-up, because finding the door isn't enough, you also have to check there isn't another one. On the last site I put back on its feet, there were three left: a wp-admin open without two-factor authentication, leftover Duplicator files on the server and the WP File Manager plugin still installed.
+In October, I explained how to [find how the attacker got into a WordPress site](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), and I promised a follow-up, because finding the door isn't enough, you also have to check there isn't another one. Three are often left open: a wp-admin without two-factor authentication, leftover Duplicator files on the server and the WP File Manager plugin still installed.
 
 Here's the checklist, commands included.
 
@@ -28,7 +28,7 @@ wp() { command wp --path=/var/www/mysite --skip-plugins --skip-themes "$@"; }
 
 ## 1. Two-factor authentication, for real
 
-On the August site, a guessed password opened the door, and two-factor authentication keeps it shut even when the password is known. It isn't built into WordPress, you need a plugin. The simplest is [Two Factor](https://wordpress.org/plugins/two-factor/){target="_blank" rel="noopener"}, developed by WordPress contributors and [used for WordPress.org's own accounts](https://make.wordpress.org/meta/2022/12/22/two-factor-auth-progress-for-wordpress-org/){target="_blank" rel="noopener"}.
+On the site from the previous post, a guessed password opened the door, and two-factor authentication keeps it shut even when the password is known. It isn't built into WordPress, you need a plugin. The simplest is [Two Factor](https://wordpress.org/plugins/two-factor/){target="_blank" rel="noopener"}, developed by WordPress contributors and [used for WordPress.org's own accounts](https://make.wordpress.org/meta/2022/12/22/two-factor-auth-progress-for-wordpress-org/){target="_blank" rel="noopener"}.
 
 ```bash
 wp plugin install two-factor --activate
@@ -148,7 +148,7 @@ As for `xmlrpc.php`, only block it if no service uses it, like the WordPress mob
 
 ## 6. No more code from the dashboard
 
-That was the end of the previous post, and I'm putting it back on the list because on the August site, the attacker installed their own plugin from the dashboard. In `wp-config.php`, at the very least:
+That was the end of the previous post, and I'm putting it back on the list because on the site from the previous post, the attacker installed their own plugin from the dashboard. In `wp-config.php`, at the very least:
 
 ```php
 define( 'DISALLOW_FILE_EDIT', true );
