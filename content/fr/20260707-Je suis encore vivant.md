@@ -31,7 +31,7 @@ Un nettoyage et une correction de logique plus tard, les performances sont enfin
 * Un message d'erreur aléatoire (le backend qui sature face à un pic de requêtes).
 * Un calendrier qui refuse obstinément de s'aligner (un grand moment de solitude signé Tailwind CSS... que je méprise de plus en plus à force de l'utiliser).
 
-À chaque fois, la cause était différente, et la même question revenait en boucle : *« Comment ça a pu tourner comme ça aussi longtemps sans que personne ne remarque rien ? »* Je les ai tous corrigés, un par un.
+À chaque fois, la cause était différente. Je les ai tous corrigés, un par un.
 
 ## Acte 3 : Harmonisation de l'UI
 
@@ -43,7 +43,7 @@ Pris séparément, ces ajustements n'ont rien de spectaculaire, mais mis bout à
 
 **Jour 3 :** Celui-là traînait depuis des semaines. Une moitié de l'application était en français et l'autre en anglais, un joyeux bazar.
 
-On s'attendait à un problème technique compliqué, alors que c'était un mauvais réglage de configuration, présent depuis le premier jour du projet.
+On s'attendait à un problème technique compliqué, alors que c'était un mauvais réglage de configuration.
 
 * **Temps pour corriger :** 3 minutes.
 * **Temps passé à chercher l'origine du problème au fil des semaines :** Trop long pour mon amour-propre. Classique.

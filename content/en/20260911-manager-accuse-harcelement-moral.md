@@ -1,5 +1,6 @@
 ---
 title: "Accused of workplace bullying for one question"
+draft: true
 createdAt: "2026-09-11T20:04:00Z"
 updatedAt: "2026-11-26T12:00:00Z"
 image: "/images/articles/harceleur-moral.webp"
@@ -71,7 +72,7 @@ Keeping quiet to have peace means dropping the ones who work.
 
 ## What I did instead
 
-Unfortunately for my image, I didn't manage to apply the three rules. I accepted being the bad guy, I kept asking for accountability and I said what I thought of the deliverables. I only took care of the form: my requests go by email, with a date, [never on WhatsApp](/en/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel), and I [check for myself what I'm told is finished](/en/20260908-cest-integre-dans-la-maquette) before the client takes care of it. The day I'm accused again, there will at least be a record of what I said, and in what tone.
+Unfortunately for my image, I didn't manage to apply the three rules. I accepted being the bad guy, I kept asking for accountability and I said what I thought of the deliverables. I only took care of the form: my requests go by email, with a date, [never on WhatsApp](/en/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel), and I check for myself what I'm told is finished before the client takes care of it. The day I'm accused again, there will at least be a record of what I said, and in what tone.
 
 And I'm still here. So is the company, along with the clients who survived the episode. Things have even improved, slowly but surely.
 

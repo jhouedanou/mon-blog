@@ -8,7 +8,7 @@ searchIntent: "Comment installer Adobe XD en 2026 (formule Creative Cloud Pro ou
 tags: ["tutoriel", "design", "adobe", "figma"]
 ---
 
-Vous devez [intégrer une maquette](/fr/20260908-cest-integre-dans-la-maquette) qu'un contact vous a envoyée sur Adobe XD, en 2026. Oui, je sais.
+Vous devez intégrer une maquette qu'un contact vous a envoyée sur Adobe XD, en 2026. Oui, je sais.
 
 Bonne nouvelle, on peut encore installer Adobe XD en 2026. Il faut passer par l'application Creative Cloud et avoir la formule Creative Cloud Pro (l'ex-« Tout Creative Cloud »), ou son essai gratuit.
 

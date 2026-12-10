@@ -52,7 +52,7 @@ That's it. Every device that was connected is now disconnected, including yours.
 
 ## A few tips for the new password
 
-- **Twelve characters minimum.** A short password can be guessed in minutes with free software. A guessed password is how someone got into [the hacked WordPress site I had to put back on its feet in August](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre).
+- **Twelve characters minimum.** A short password can be guessed in minutes with free software. A guessed password is how someone got into [the hacked WordPress site I had to put back on its feet](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre).
 - **Not your phone number, not your date of birth.** Those are the first things a neighbour tries.
 - **A phrase rather than a word.** "MySundayJollofRice2026" is longer, stronger and easier to remember than "Xk7#p2".
 - **Write it down somewhere.** In your phone's password manager, for instance, not on a sticky note on the router, or you're back to square one.

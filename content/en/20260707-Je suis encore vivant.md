@@ -31,7 +31,7 @@ One clean-up and a logic fix later, performance was finally back to decent.
 * A random error message (the backend choking on a spike of requests).
 * A calendar stubbornly refusing to line up (a real head-in-hands moment courtesy of Tailwind CSS... which I despise more and more the longer I use it).
 
-The cause was different every time, and the same question kept coming back: *"How did this run like that for so long without anyone noticing?"* I fixed them all, one by one.
+The cause was different every time. I fixed them all, one by one.
 
 ## Act 3: Harmonising the UI
 
@@ -43,7 +43,7 @@ Taken separately, none of these adjustments are spectacular, but put together, t
 
 **Day 3:** This one had been dragging on for weeks. Half the application was in French and the other half in English, a merry mess.
 
-We expected a complicated technical problem, when it was a single wrong configuration setting, there since day one of the project.
+We expected a complicated technical problem, when it was a single wrong configuration setting.
 
 * **Time to fix:** 3 minutes.
 * **Time spent hunting for the cause over the weeks:** Too long for my self-esteem. Classic.

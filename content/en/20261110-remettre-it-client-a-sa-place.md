@@ -59,7 +59,7 @@ Then comes the proof, a check run directly on the database, step by step, with t
 
 When they wrote that some accounts no longer worked, my answer was one line, I asked for the list of accounts to recreate, with no comment on the cause, since it is already written higher up in the thread and everyone has read it.
 
-I use the same method to [check a deliverable announced as done](/en/20260908-cest-integre-dans-la-maquette), because nobody argues with a line number.
+I use the same method to check a deliverable announced as done, because nobody argues with a line number.
 
 ### And it works
 

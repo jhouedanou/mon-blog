@@ -12,9 +12,9 @@ Avec Claude Code Remote Control, votre smartphone devient la télécommande d'un
 
 Il y a des jours où vous devez partir, mais votre code, lui, ne peut pas attendre.
 
-Il y a un bug en prod, un client qui rappelle, une réunion dans 20 minutes à l'autre bout d'Abidjan, ou ce collègue qui a pris l'habitude d'attendre la fin de journée pour mettre à jour la liste des fonctionnalités, quand il ne le fait pas le dimanche soir.
+Il y a un bug en prod, un client qui rappelle, une réunion dans 20 minutes à l'autre bout d'Abidjan, ou une demande qui tombe en fin de journée.
 
-On pourrait s'y résigner, appeler ça « la vie du bureau » et subir en pestant. Ce n'est pas mon approche. Dans les rares cas où je ne [bloque pas ces sollicitations tardives](/fr/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel) (*oui, bloquées. Je suis professionnel, mais j'ai une vie. Et l'expérience montre que les messages envoyés à 18h pétantes ne sont jamais de vraies urgences, juste une façon de donner l'impression qu'on est un « gros bosseur qui ne lâche rien », autrement connu sous un nom que ma bonne éducation m'empêche de donner ici*), je rentre, j'allume le MacBook, et je laisse tourner Claude Code pour livrer sans sacrifier mon bien-être.
+On pourrait s'y résigner, appeler ça « la vie du bureau » et subir en pestant. Ce n'est pas mon approche. Dans les rares cas où je ne [bloque pas ces sollicitations tardives](/fr/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel), je rentre, j'allume le MacBook, et je laisse tourner Claude Code pour livrer sans sacrifier mon bien-être.
 
 Ce workflow, je le dois à Remote Control, la fonction de Claude Code que j'appelais Dispatch par abus de langage dans la première version de ce billet. Le Dispatch proprement dit est son équivalent côté Cowork, dans l'app Claude Desktop ([MacStories l'a testé](https://www.macstories.net/stories/hands-on-with-claude-dispatch-for-cowork/)). Le principe de [Remote Control](https://code.claude.com/docs/en/remote-control) est de transformer votre smartphone en télécommande de votre session Claude Code active.
 

@@ -23,19 +23,19 @@ Les paiements sont aléatoires. Conservez vos e-mails, parce que ce sont eux qui
 
 Il faut éviter WhatsApp et mettre des limites. Je l'ai appris avec un client, que j'appellerai Marc, qui voulait refaire la page d'accueil du site de son entreprise.
 
-Tout s'est passé sur WhatsApp. Marc n'aimait pas l'image de fond de l'accueil, « c'est pas bon », il fallait que le site soit « authentique », moderne, et qu'il reprenne les codes et les couleurs de sa brochure. Je lui ai expliqué qu'une brochure faite pour l'impression ne se décline pas telle quelle en site web, et que le mieux était de partir d'une maquette qui servirait de plan de travail commun.
+Tout s'est passé sur WhatsApp. Je lui ai expliqué que le mieux était de partir d'une maquette qui servirait de plan de travail commun.
 
-Quelques semaines plus tard, je lui envoie la nouvelle maquette. Réponse : « c'est pas mal mais y'a des choses à corriger », la police des titres, voir avec une autre personne du projet, et le tout devait être prêt dix jours plus tard. Je lui demande la liste des points à corriger, pour savoir si la date est tenable.
+Quelques semaines plus tard, je lui envoie la nouvelle maquette. Réponse : il y a des choses à corriger, et le tout doit être prêt dix jours plus tard. Je lui demande la liste des points à corriger, pour savoir si la date est tenable.
 
 Pas de réponse.
 
-Trois semaines après, il me demande mes disponibilités, puis de lui créer deux adresses e-mail, puis de la visibilité sur le site pour le lendemain. Je renvoie ma demande de liste, et j'obtiens « comme tu as commencé c'est bien, faut intégrer ceci, dans l'esprit du site ». Six semaines plus tard, Marc m'envoie sur WhatsApp du code HTML et des explications pour mettre un site en ligne sur Netlify, copiés depuis une conversation avec Claude.
+Trois semaines après, les demandes reprennent, une par une. Je renvoie ma demande de liste, et j'obtiens une réponse vague.
 
 Au total, plusieurs mois pour une page d'accueil, avec plusieurs intervenants, de nombreux allers-retours, et jamais la liste de ce qu'il fallait changer. Sur WhatsApp, les demandes arrivent en petits messages, à 23 h comme à 8 h, et rien ne garde la trace de ce qui a été validé.
 
 ## Tout le monde vibe code
 
-Tout le monde vibe code, Marc compris. Votre concurrence produit vite, et pas toujours bien. Il faut donc vous démarquer d'elle. Soit en codant à l'ancienne : c'est alors votre créativité qui fait la différence. Soit en utilisant l'IA de façon intelligente, avec les skills ci-dessous, à installer dans Claude Code. Un skill est un dossier d'instructions que l'agent lit avant de travailler, pour coder ou écrire d'une certaine façon.
+Tout le monde vibe code. Votre concurrence produit vite, et pas toujours bien. Il faut donc vous démarquer d'elle. Soit en codant à l'ancienne : c'est alors votre créativité qui fait la différence. Soit en utilisant l'IA de façon intelligente, avec les skills ci-dessous, à installer dans Claude Code. Un skill est un dossier d'instructions que l'agent lit avant de travailler, pour coder ou écrire d'une certaine façon.
 
 Toutes les commandes prennent `-a claude-code -y`. L'option `-a` choisit l'agent, et `-y` saute les confirmations.
 

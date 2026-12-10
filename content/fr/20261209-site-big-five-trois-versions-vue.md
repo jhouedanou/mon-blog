@@ -7,13 +7,13 @@ searchIntent: "Comment faire évoluer un site d'entreprise en Vue, de Nuxt 2 ave
 tags: ["dev", "nuxt", "développement", "vibe coding"]
 ---
 
-Bon, le site de Big Five, la boîte où je suis directeur des solutions digitales, en est à sa troisième version. Les trois sont faites avec Vue, et elles sont toutes encore en ligne, donc je peux vous les montrer l'une après l'autre.
+Bon, le site de Big Five, la boîte où j'étais directeur des solutions digitales, en est à sa troisième version. Les trois sont faites avec Vue, et elles sont toutes encore en ligne, donc je peux vous les montrer l'une après l'autre.
 
 Dans les trois cas, tout a commencé par une maquette Figma. Ce qui change d'une version à l'autre, c'est la façon de construire le site et de ranger son contenu.
 
 ## La v1, Vue 2 et BootstrapVue
 
-![La v1 du site de Big Five, un grand carrousel de projets en ouverture, ici la campagne Aïn Ifrane, avec le logo de Big Five en haut](/images/articles/bigfive-v1-nuxt2-bootstrapvue.webp)
+![La v1 du site de Big Five, un grand carrousel de projets en ouverture, avec le logo de Big Five en haut](/images/articles/bigfive-v1-nuxt2-bootstrapvue.webp)
 
 La [première version](https://big-five-abidjan.onrender.com/){target="_blank" rel="noopener"} tourne sur [Nuxt 2](https://v2.nuxt.com/){target="_blank" rel="noopener"}, donc sur Vue 2, avec [BootstrapVue](https://bootstrap-vue.org/){target="_blank" rel="noopener"}, qui adapte les composants de Bootstrap 4 à Vue 2. Elle s'ouvre sur un grand carrousel de projets et existe en français et en anglais. Le contenu est rangé dans des fichiers JSON, un par page et par langue, que lit la première version de Nuxt Content.
 
