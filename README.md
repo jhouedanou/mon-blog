@@ -87,6 +87,8 @@ Rôle de chaque champ :
 
 Les skills Claude Code `claude-blog`, `claude-seo`, `humanizer`, `no-ai-slop`, `design-taste-frontend` (copie légère) et les cinq skills `antislop` sont installés dans `.claude/skills` (voir `.claude/skills/VENDORED.md`) : `/blog analyze`, `/blog seo-check`, `/seo technical`, etc.
 
+Le skill `signes-ecriture-ia` (`.claude/skills/signes-ecriture-ia`) est propre au projet : il liste, en anglais et en français, les signes d'un texte généré par IA d'après la page Wikipédia « Signs of AI writing ». `CLAUDE.md` impose de l'appliquer à toute création ou relecture de billet.
+
 Les tags servent à relier les articles entre eux. Les pages thématiques disponibles sont `/themes/tutoriels`, `/themes/apple`, `/themes/developpement`, `/themes/afrique-numerique` et `/themes/opinions`.
 
 ## Déploiement
