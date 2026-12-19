@@ -39,7 +39,7 @@ Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'
 
 ## Le Marvel qui a le plus de personnalité
 
-Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
+Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Et pour moi, le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
 
 Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris.
 
