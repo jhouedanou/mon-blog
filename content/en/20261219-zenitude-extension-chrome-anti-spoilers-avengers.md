@@ -37,11 +37,11 @@ So yes, I know, it has a limit. It reads the text of the page, so it doesn't see
 
 Hiding spoilers doesn't solve the cinema problem. If, like me, you end up preferring to watch films at home, you still need to know where to find them legally, and that was already my only complaint in the post about Doomsday: the film depends on Disney+, while Disney+ is out of reach here.
 
-So I added a "Where to watch" tab to Zenitude. You pick your country among the 54 African countries, and the extension shows the legal offers that [JustWatch](https://www.justwatch.com/ci){target="_blank" rel="noopener"} lists for Loki, Infinity War, Endgame, Thunderbolts*, The Fantastic Four: First Steps and Doomsday.
+So I added a "Where to watch" tab to Zenitude. You pick your country among the 54 African countries, and the extension shows the legal offers that [JustWatch](https://www.justwatch.com/ci){target="_blank" rel="noopener"} lists for Loki, Infinity War, Endgame, Shang-Chi, Thunderbolts*, The Fantastic Four: First Steps and Doomsday.
 
-![Zenitude's "Where to watch" tab, in French, set to Côte d'Ivoire, with "Aucune offre recensée" (no offer listed) under each of the six Marvel titles](/images/articles/zenitude-ou-regarder-cote-divoire.webp)
+![Zenitude's "Where to watch" tab, in French, set to Côte d'Ivoire, with "Aucune offre recensée" (no offer listed) under each of the seven Marvel titles](/images/articles/zenitude-ou-regarder-cote-divoire.webp)
 
-The result confirms what I wrote. I collected the data on December 19, 2026, and for Côte d'Ivoire, JustWatch lists no offer for these six titles, while in South Africa and Egypt, Loki is on Disney+. For 25 countries, including Benin and Togo, JustWatch has no page at all.
+The result confirms what I wrote. I collected the data on December 19, 2026, and for Côte d'Ivoire, JustWatch lists no offer for these seven titles, while in South Africa and Egypt, Loki is on Disney+. For 25 countries, including Benin and Togo, JustWatch has no page at all.
 
 However, JustWatch doesn't see everything. Disney+ [launched in Morocco in June 2022](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"}, and yet the data shows no offer for Morocco. So also check with the services available in your country.
 
