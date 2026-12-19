@@ -1,13 +1,13 @@
 ---
-title: "Shopmeaway Ivoire, mon avis après 13 jours de retard (et pourquoi je passe à Cart'In)"
+title: "Shopmeaway Ivoire, mon avis après 13 jours de retard (et pourquoi je reviens à Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Je ne le recommande pas, voici Cart'In."
+description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Je ne le recommande pas et je reviens à Cart'In."
 searchIntent: "Shopmeaway Ivoire est-il fiable ? Délais de livraison réels, suivi de commande et dédouanement à Abidjan, et quelle alternative choisir pour commander depuis la Côte d'Ivoire."
 tags: ["opinion", "afrique", "tech"]
 ---
 
-Bon, j'ai commandé sur Shopmeaway Ivoire le 20 novembre pour 33 120 FCFA, avec une livraison annoncée entre le 3 et le 6 décembre. Nous sommes le 19 décembre, il est midi passé et j'attends toujours le livreur. Ce billet raconte ces quatre semaines, message par message, et explique pourquoi je recommande désormais Cart'In, qui a tenu ses délais quand j'ai commandé chez eux.
+Bon, j'ai commandé sur Shopmeaway Ivoire le 20 novembre pour 33 120 FCFA, avec une livraison annoncée entre le 3 et le 6 décembre. Nous sommes le 19 décembre, il est midi passé et j'attends toujours le livreur. Ce billet raconte ces quatre semaines, message par message, et explique pourquoi je reviens à Cart'In, qui a tenu ses délais quand j'ai commandé chez eux.
 
 ![Le suivi de commande Shopmeaway Ivoire bloqué à l'étape « En cours de transit », avant « Vers Côte d'Ivoire », avec une arrivée estimée entre le 30 novembre et le 3 décembre](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
 
@@ -57,7 +57,7 @@ Le prix tout compris compte autant que le délai. Avec ce modèle, la douane est
 
 ## Je ne vous recommande pas Shopmeaway Ivoire
 
-Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet, mais pour mes prochains achats à l'étranger, je passe par Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
+Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet, mais pour mes prochains achats à l'étranger, je reviens à Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
 
 **Sources :**
 
