@@ -1,13 +1,13 @@
 ---
-title: "Shopmeaway Ivoire review after 13 days of delay (and why I'm switching to Cart'In)"
+title: "Shopmeaway Ivoire review after 13 days of delay (and why I'm going back to Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. I don't recommend it, here's Cart'In."
+description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. I don't recommend it and I'm going back to Cart'In."
 searchIntent: "Is Shopmeaway Ivoire reliable? Real delivery times, order tracking and customs clearance in Abidjan, and which alternative to use to order from Côte d'Ivoire."
 tags: ["opinion", "africa", "tech"]
 ---
 
-Okay, I ordered from Shopmeaway Ivoire on November 20 for 33,120 FCFA (about 50 euros), with delivery announced between December 3 and 6. It's December 19, it's past noon and I'm still waiting for the delivery guy. This post tells those four weeks, message by message, and explains why I now recommend Cart'In, which kept to its delivery times when I ordered from them.
+Okay, I ordered from Shopmeaway Ivoire on November 20 for 33,120 FCFA (about 50 euros), with delivery announced between December 3 and 6. It's December 19, it's past noon and I'm still waiting for the delivery guy. This post tells those four weeks, message by message, and explains why I'm going back to Cart'In, which kept to its delivery times when I ordered from them.
 
 ![Shopmeaway Ivoire order tracking stuck at the "In transit" step, before "To Côte d'Ivoire", with an estimated arrival between November 30 and December 3](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
 
@@ -57,7 +57,7 @@ The all-inclusive price matters as much as the delay. With this model, customs i
 
 ## I don't recommend Shopmeaway Ivoire
 
-So no, I don't recommend using Shopmeaway Ivoire. Once the delivery guy has come, I'll add the arrival time at the bottom of this post, but for my next purchases from abroad, I'm going with Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
+So no, I don't recommend using Shopmeaway Ivoire. Once the delivery guy has come, I'll add the arrival time at the bottom of this post, but for my next purchases from abroad, I'm going back to Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
 
 **Sources:**
 
