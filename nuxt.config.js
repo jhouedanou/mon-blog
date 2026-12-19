@@ -125,11 +125,11 @@ i18n: {
           href: 'https://fonts.gstatic.com',
           crossorigin: ''
         },
-        // Polices du portfolio : Figtree (texte et titres), Caprasimo (le nom
-        // dans l'en-tête), JetBrains Mono (dates, temps de lecture, étiquettes).
+        // Polices du portfolio : Fraunces fin (titres, avec son italique),
+        // Figtree (texte, labels, boutons), JetBrains Mono (code des billets).
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;600&display=swap'
+          href: 'https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=JetBrains+Mono:wght@400&display=swap'
         },
         // Icônes : sous-ensemble de Material Symbols, limité aux glyphes
         // affichés (liste triée par ordre alphabétique, exigé par Google).

@@ -152,18 +152,14 @@ useSeo(() => ({
   display: block;
   margin-bottom: 1.5rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
 }
 
 .theme-archive__eyebrow {
   display: block;
   margin-bottom: 0.8rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--accent-2-text);
 }
 
@@ -189,9 +185,7 @@ useSeo(() => ({
 .theme-archive__meta {
   margin: 0;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 
@@ -214,9 +208,7 @@ useSeo(() => ({
 .theme-archive__tags-link,
 .theme-archive__back {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
 }
 
 .theme-archive__grid {
@@ -230,15 +222,9 @@ useSeo(() => ({
   flex-direction: column;
   overflow: hidden;
   text-decoration: none;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius);
   transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 
   &:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
 
     h3 { color: var(--accent); }
     .theme-card__more { transform: translateX(3px); color: var(--accent); }
@@ -249,7 +235,8 @@ useSeo(() => ({
   position: relative;
   overflow: hidden;
   isolation: isolate;
-  height: 170px;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 3;
   background-position: center;
   background-size: cover;
   filter: saturate(0.9);
@@ -264,7 +251,7 @@ useSeo(() => ({
   flex: 1;
   flex-direction: column;
   gap: 0.65rem;
-  padding: 1.15rem 1.2rem 1.25rem;
+  padding: 1rem 0 0;
 }
 
 .theme-card__meta {
@@ -272,19 +259,17 @@ useSeo(() => ({
   flex-wrap: wrap;
   gap: 0.6rem;
   font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 
 .theme-card h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 600;
+  font-size: 1.45rem;
+  font-weight: 300;
   line-height: 1.2;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
   transition: color 0.2s ease;
 }
@@ -302,9 +287,7 @@ useSeo(() => ({
 .theme-card__more {
   margin-top: auto;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-muted);
   transition: color 0.2s ease, transform 0.2s ease;
 }

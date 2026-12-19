@@ -53,40 +53,33 @@ const items = computed(() =>
 </script>
 
 <style scoped>
-/* Bouton segmenté, angles de 4 px comme sur le portfolio. */
+/* « FR / EN » en texte, comme dans la barre du haut du portfolio. */
 .language-switcher {
     display: inline-flex;
-    align-items: stretch;
-    min-height: 44px;
-    padding: 0;
-    gap: 2px;
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius);
+    align-items: center;
 }
-
 .language-switcher__link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 44px;
+    min-width: 32px;
     min-height: 44px;
-    padding: 0 0.5rem;
-    border-radius: 2px;
-    font-family: var(--font-mono);
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 400;
     color: var(--text-muted);
     text-decoration: none;
-    transition: color 0.2s ease, background-color 0.2s ease;
+    transition: color 0.2s ease;
 }
-
+.language-switcher__link + .language-switcher__link::before {
+    content: '/';
+    margin-right: 0.45rem;
+    color: var(--text-muted);
+}
 .language-switcher__link:hover {
-    color: var(--accent-2-text);
-}
-
-.language-switcher__link.is-active {
     color: var(--text-primary);
-    background: var(--bg-elevated);
+}
+.language-switcher__link.is-active {
+    color: var(--accent);
 }
 </style>

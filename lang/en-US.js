@@ -86,6 +86,15 @@ export default {
   blogName: "Jean-Luc Houédanou, freelance web developer in Abidjan",
   jobTitle: "freelance web developer in Abidjan",
   endOfBlog: "End of the blog",
+  blogLabel: "The blog",
+  latestTitle: "Latest posts,",
+  latestTitleEm: "from Abidjan.",
+  olderArticles: "Older posts",
+  available: "Available",
+  availableLong: " for freelance work",
+  abidjanTime: "Time in Abidjan",
+  footerTitle: "Shall we build something",
+  footerTitleEm: "together?",
 
   // Article
   summary: "Summary",

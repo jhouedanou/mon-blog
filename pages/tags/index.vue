@@ -112,10 +112,8 @@ useSeo(() => ({
 .tags-index__eyebrow {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent-2-text);
   margin-bottom: 1rem;
 }
@@ -133,9 +131,7 @@ useSeo(() => ({
 .tags-index__lede {
   font-family: var(--font-mono);
   font-size: 0.85rem;
-  letter-spacing: 0.08em;
   color: var(--text-muted);
-  text-transform: uppercase;
   margin: 0;
 }
 
@@ -213,10 +209,8 @@ useSeo(() => ({
   color: var(--text-primary);
   text-decoration: none;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-size: 0.9rem;
+  font-weight: 400;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;

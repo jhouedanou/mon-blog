@@ -62,20 +62,17 @@ function formatDate(createdAt) {
 
 .suggested__label {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--accent-2-text);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--text-muted);
   margin-bottom: 0.5rem;
 }
 
 .suggested__heading {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1.85rem;
-  letter-spacing: -0.04em;
+  font-weight: 300;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
   margin: 0 0 1.5rem 0;
 }
@@ -88,20 +85,10 @@ function formatDate(createdAt) {
 
 .suggested__card {
   text-decoration: none;
-  border-radius: 4px;
-  overflow: hidden;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.3s ease,
-              border-color 0.3s ease;
 
   &:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
 
     .suggested__arrow {
       color: var(--accent);
@@ -119,8 +106,8 @@ function formatDate(createdAt) {
   overflow: hidden;
   isolation: isolate;
   width: 100%;
-  height: 140px;
-  overflow: hidden;
+  height: 150px;
+  border-radius: var(--radius-lg);
   background-size: cover;
   background-position: center;
   filter: saturate(0.9);
@@ -131,7 +118,7 @@ function formatDate(createdAt) {
 }
 
 .suggested__info {
-  padding: 1rem;
+  padding: 0.9rem 0 0;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
@@ -139,20 +126,17 @@ function formatDate(createdAt) {
 }
 
 .suggested__date {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 
 .suggested__title {
   font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1.05rem;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
+  font-weight: 300;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   color: var(--text-primary);
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -163,10 +147,8 @@ function formatDate(createdAt) {
 }
 
 .suggested__arrow {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: var(--text-secondary);
   transition: color 0.25s ease, transform 0.25s ease;
   margin-top: 0.25rem;
@@ -186,9 +168,11 @@ function formatDate(createdAt) {
     min-width: 120px;
     height: auto;
     min-height: 100px;
+    border-radius: 12px;
   }
 
   .suggested__info {
+    padding: 0 0 0 1rem;
     justify-content: center;
   }
 }

@@ -131,10 +131,8 @@ useSeo({
   display: block;
   margin-bottom: 1rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent-2-text);
 }
 
@@ -158,9 +156,7 @@ useSeo({
 
 .privacy-page__header time {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 
@@ -211,9 +207,7 @@ useSeo({
 
 .privacy-page__back {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--accent);
   text-decoration: none;
 }
