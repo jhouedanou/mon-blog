@@ -2,7 +2,7 @@
 title: "Shopmeaway Ivoire review after 13 days of delay (and why I'm switching to Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. Why I'm switching to Cart'In."
+description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. I don't recommend it, here's Cart'In."
 searchIntent: "Is Shopmeaway Ivoire reliable? Real delivery times, order tracking and customs clearance in Abidjan, and which alternative to use to order from Côte d'Ivoire."
 tags: ["opinion", "africa", "tech"]
 ---
@@ -29,7 +29,7 @@ The "Payment completed", "Order placed", "Received in France" and "Shipped" step
 
 ## The parcel is in Abidjan, the delivery guy isn't here yet
 
-On December 18 at 5:17 pm, Shopmeaway tells me they've received my order in Abidjan and asks for my address. I send my location a minute later. At 5:20 pm, they reply that delivery will be the next day "given the time". This Saturday at 12:51 pm, I asked what time the delivery guy would come. As I write this, the parcel isn't here.
+On December 18 at 5:17 pm, Shopmeaway tells me they've received my order in Abidjan and asks for my address. I send my location a minute later. At 5:20 pm, they reply that delivery will be the next day "given the time". This Saturday at 12:51 pm, I asked what time the delivery guy would come. The answer came at 1:29 pm, with no time: "Deliveries are under way". As I write this, the parcel isn't here.
 
 That's 29 days since the order and 13 days past the last announced date, and counting.
 
@@ -38,6 +38,12 @@ That's 29 days since the order and 13 days past the last announced date, and cou
 So yes, I know, customs isn't Shopmeaway's fault, and my contact always answered politely, with apologies in nearly every message. I have nothing against him. But when a service displays a delivery date, it's supposed to know customs delays and have included them, otherwise the date tells the customer nothing.
 
 What bothers me most is having to go and get the information myself. The first message about the delay was a reply to my December 5 follow-up, and nobody ever told me the December 6 date had been missed. Between November 20 and today, I wrote five times to find out where my order was, and as is often the case in Abidjan, [everything happens on WhatsApp](/en/20261209-freelance-abidjan-quatre-realites).
+
+And on WhatsApp, the person in charge of answering customers was, in my case, slow to respond. On December 5, I wrote at 9:49 am and the answer came at 2:26 pm. On December 9, I wrote at 6:15 pm and the answer came the next day at 12:24 pm. This Saturday, I waited 38 minutes to learn that deliveries were "under way", without knowing what time.
+
+## A tracking system that isn't used properly
+
+The problem also comes from how Shopmeaway uses its own information system. The site has step-by-step tracking, but during the two weeks my order was at customs in Abidjan according to WhatsApp, it still showed "In transit". This Saturday at 1:31 pm, the tracking jumped straight to "Delivery request confirmed", without ever showing the arrival in Côte d'Ivoire or customs clearance. The steps are updated after the fact, when they're updated at all, and the tool that was supposed to save me from chasing them told me nothing.
 
 ## Why I recommend Cart'In
 
@@ -49,9 +55,9 @@ According to [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-co
 
 The all-inclusive price matters as much as the delay. With this model, customs is Cart'In's problem from the start, since it's already in the price and in the date they announce, and the customer doesn't have to follow their parcel through customs on WhatsApp.
 
-## My choice for my next orders
+## I don't recommend Shopmeaway Ivoire
 
-So there you go, once the delivery guy has come, I'll add the arrival time at the bottom of this post. For my next purchases from abroad, I'm going with Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
+So no, I don't recommend using Shopmeaway Ivoire. Once the delivery guy has come, I'll add the arrival time at the bottom of this post, but for my next purchases from abroad, I'm going with Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
 
 **Sources:**
 
