@@ -4,8 +4,8 @@
              nom du site, car c'est son texte qui compte pour Google, pas sa taille. -->
         <section class="home-intro" aria-labelledby="home-title">
             <div class="home-intro__text">
+                <span class="label">{{ $t('blogLabel') }}</span>
                 <h1 id="home-title" class="home-intro__title">{{ $t('blogName') }}</h1>
-                <p class="home-intro__lede">{{ $t('heroLede') }}</p>
             </div>
             <SearchBar v-model="searchQuery" class="home-intro__search" />
             <nav class="home-intro__themes" :aria-label="$t('themesNavLabel')">
@@ -20,7 +20,7 @@
             </nav>
         </section>
 
-        <!-- Billet à la une : le plus récent, hors recherche -->
+        <!-- Billet à la une : le plus récent, hors recherche, en grande photo. -->
         <NuxtLink
             v-if="featured"
             :to="featured._path"
@@ -32,30 +32,29 @@
                     :src="featured.image"
                     :alt="imgText(featured.title)"
                     :title="imgText(featured.title)"
-                    width="1200"
-                    height="750"
+                    width="1600"
+                    height="1200"
                     fetchpriority="high"
                     decoding="async"
                 />
                 <ArticleThumbFallback v-else class="thumb-fallback-fill" :seed="featured._path" />
             </div>
-            <div class="featured__body">
-                <p class="card-meta">
-                    <span v-if="isNew(featured)" class="card-meta__new">{{ $t('newBadge') }}</span>
+            <p class="card-meta">
+                <span class="card-meta__num">01<template v-if="isNew(featured)"> · {{ $t('newBadge') }}</template><template v-if="firstTag(featured)"> · {{ firstTag(featured) }}</template></span>
+                <span>
                     <time :datetime="featured.createdAt">{{ formatDate(featured.createdAt) }}</time>
-                    <span v-if="featured.readingTime" aria-hidden="true">·</span>
-                    <span v-if="featured.readingTime">{{ featured.readingTime }} {{ $t('readingTime') }}</span>
-                </p>
-                <h2 class="featured__title">{{ frenchSpacing(featured.title, locale) }}</h2>
-                <p v-if="getExcerptText(featured, 200)" class="featured__excerpt">{{ getExcerptText(featured, 200) }}</p>
-                <span class="card-link" aria-hidden="true">{{ $t('readArticle') }} <i class="material-icons">arrow_forward</i></span>
-            </div>
+                    <template v-if="featured.readingTime"> · {{ featured.readingTime }} {{ $t('readingTime') }}</template>
+                </span>
+            </p>
+            <h2 class="featured__title">{{ frenchSpacing(featured.title, locale) }}</h2>
+            <p v-if="getExcerptText(featured, 220)" class="featured__excerpt">{{ getExcerptText(featured, 220) }}</p>
         </NuxtLink>
 
         <section class="home-list" aria-labelledby="home-list-title">
             <div class="home-list__head">
                 <h2 id="home-list-title" class="home-list__title">
-                    {{ isSearching ? $t('searchResults') : $t('latestArticles') }}
+                    <template v-if="isSearching">{{ $t('searchResults') }}</template>
+                    <template v-else>{{ $t('latestTitle') }}<br><em>{{ $t('latestTitleEm') }}</em></template>
                 </h2>
                 <p class="home-list__count" aria-live="polite">
                     <template v-if="isSearching">{{ filteredArticles.length }} / {{ articles ? articles.length : 0 }}</template>
@@ -63,8 +62,8 @@
                 </p>
             </div>
 
-            <ul v-if="listed.length" class="card-grid">
-                <li v-for="article in listed" :key="article._path">
+            <ul v-if="cards.length" class="card-grid">
+                <li v-for="(article, index) in cards" :key="article._path" :class="{ 'is-wide': !isSearching && index < 2 }">
                     <NuxtLink :to="article._path" class="card">
                         <div class="card__media">
                             <img
@@ -72,23 +71,19 @@
                                 :src="article.image"
                                 :alt="imgText(article.title)"
                                 :title="imgText(article.title)"
-                                width="640"
-                                height="400"
+                                width="800"
+                                height="600"
                                 loading="lazy"
                                 decoding="async"
                             />
                             <ArticleThumbFallback v-else class="thumb-fallback-fill" :seed="article._path" />
                         </div>
-                        <div class="card__body">
-                            <p class="card-meta">
-                                <span v-if="isNew(article)" class="card-meta__new">{{ $t('newBadge') }}</span>
-                                <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
-                                <span v-if="article.readingTime" aria-hidden="true">·</span>
-                                <span v-if="article.readingTime">{{ article.readingTime }} {{ $t('readingTime') }}</span>
-                            </p>
-                            <h3 class="card__title">{{ frenchSpacing(article.title, locale) }}</h3>
-                            <p v-if="getExcerptText(article)" class="card__excerpt">{{ getExcerptText(article) }}</p>
-                        </div>
+                        <p class="card-meta">
+                            <span class="card-meta__num">{{ number(index + (featured ? 2 : 1)) }}<template v-if="firstTag(article)"> · {{ firstTag(article) }}</template></span>
+                            <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
+                        </p>
+                        <h3 class="card__title">{{ frenchSpacing(article.title, locale) }}</h3>
+                        <p v-if="getExcerptText(article)" class="card__excerpt">{{ getExcerptText(article) }}</p>
                     </NuxtLink>
                 </li>
             </ul>
@@ -97,6 +92,19 @@
                 <p>{{ $t('noArticles') }}</p>
                 <button type="button" class="btn btn--secondary" @click="searchQuery = ''">{{ $t('clearSearch') }}</button>
             </div>
+
+            <template v-if="rows.length">
+                <h2 class="home-list__older">{{ $t('olderArticles') }}</h2>
+                <ul class="row-list">
+                    <li v-for="article in rows" :key="article._path">
+                        <NuxtLink :to="article._path" class="row">
+                            <time class="row__date" :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
+                            <span class="row__title">{{ frenchSpacing(article.title, locale) }}</span>
+                            <span v-if="firstTag(article)" class="row__tag">{{ firstTag(article) }}</span>
+                        </NuxtLink>
+                    </li>
+                </ul>
+            </template>
 
             <div v-if="!allLoaded" class="home-more">
                 <button type="button" class="btn btn--secondary" @click="loadMore">
@@ -126,8 +134,9 @@ const { locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
 
-// 1 billet à la une + 9 cartes : trois rangées pleines sur ordinateur.
-const ITEMS_PER_PAGE = 10
+// 1 billet à la une, 2 grandes cartes, 3 cartes, puis la liste « Plus anciens ».
+const ITEMS_PER_PAGE = 13
+const CARD_COUNT = 5
 const displayCount = ref(ITEMS_PER_PAGE)
 const searchQuery = ref('')
 
@@ -157,10 +166,24 @@ const listed = computed(() => {
 
 const shownCount = computed(() => listed.value.length + (featured.value ? 1 : 0))
 
+// Hors recherche : les 5 suivants en cartes, le reste en lignes. En recherche :
+// tout en cartes, pour voir les photos des résultats.
+const cards = computed(() => (isSearching.value ? listed.value : listed.value.slice(0, CARD_COUNT)))
+const rows = computed(() => (isSearching.value ? [] : listed.value.slice(CARD_COUNT)))
+
+function number(n) {
+    return String(n).padStart(2, '0')
+}
+
+function firstTag(article) {
+    const tag = Array.isArray(article.tags) ? article.tags[0] : ''
+    return tag ? tag.charAt(0).toUpperCase() + tag.slice(1) : ''
+}
+
 const allLoaded = computed(() => displayCount.value >= filteredArticles.value.length)
 
 function loadMore() {
-    displayCount.value += ITEMS_PER_PAGE - 1
+    displayCount.value += 10
 }
 
 watch(searchQuery, () => {
@@ -246,29 +269,32 @@ function formatDate(createdAt) {
 }
 
 /* ==========================================
-   Ouverture — courte : priorité aux billets
+   Ouverture : courte, priorité aux billets
    ========================================== */
 .home-intro {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(280px, 380px);
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
     align-items: center;
-    gap: 1.25rem 2.5rem;
-    padding: clamp(1.75rem, 3vw, 2.5rem) 0 0;
+    gap: 1rem 2.5rem;
+    padding: clamp(1rem, 2.4vw, 1.75rem) 0 1.5rem;
 }
 
+.home-intro__text {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1.5rem;
+}
+
+/* Le h1 garde le nom du site pour le référencement, en petit, comme celui
+   du portfolio. */
 .home-intro__title {
-    margin: 0 0 0.35rem;
-    font-size: clamp(1.45rem, 2.2vw, 1.85rem);
-    font-weight: 600;
-    line-height: 1.15;
-    letter-spacing: -0.03em;
-}
-
-.home-intro__lede {
-    max-width: 60ch;
     margin: 0;
-    font-size: 1rem;
-    line-height: 1.55;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0;
     color: var(--text-muted);
 }
 
@@ -277,57 +303,31 @@ function formatDate(createdAt) {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45rem;
+    gap: 0.5rem;
 }
 
 .home-intro__themes-title {
-    margin-right: 0.35rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--text-primary);
+    margin-right: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
 }
 
 /* ==========================================
-   Métadonnées partagées par les cartes
+   Métadonnées : numéro et thème en cuivre, date à droite
    ========================================== */
 .card-meta {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 0.45rem;
-    margin: 0 0 0.75rem;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--accent-2-text);
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    margin: 1.1rem 0 0.6rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
 }
 
-.card-meta__new {
-    padding: 0.15rem 0.45rem;
-    border: 1px solid var(--accent-line);
-    border-radius: var(--radius);
-    background: var(--accent-soft);
+.card-meta__num {
     color: var(--accent);
-    font-weight: 600;
-}
-
-.card-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    margin-top: auto;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    color: var(--accent);
-
-    .material-icons {
-        font-size: 1rem;
-        transition: transform 0.25s var(--ease-out);
-    }
 }
 
 .thumb-fallback-fill {
@@ -338,36 +338,24 @@ function formatDate(createdAt) {
 }
 
 /* ==========================================
-   À la une
+   À la une : grande photo, grand titre
    ========================================== */
 .featured {
-    display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-    margin-top: 1.5rem;
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius);
-    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
-    overflow: hidden;
+    display: block;
     text-decoration: none;
     color: inherit;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 
     &:hover {
-        border-color: var(--accent-2-line);
-        box-shadow: var(--card-shadow-hover);
-
-        .featured__media img { transform: scale(1.03); }
+        .featured__media img { transform: scale(1.02); }
         .featured__title { color: var(--accent); }
-        .card-link .material-icons { transform: translateX(3px); }
     }
 }
 
 .featured__media {
     position: relative;
-    min-height: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 3 / 1;
     overflow: hidden;
-    border-right: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
     background: var(--bg-secondary);
 
     img {
@@ -376,28 +364,24 @@ function formatDate(createdAt) {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        transition: transform 0.6s var(--ease-out);
+        transition: transform 0.8s var(--ease-out);
     }
 }
 
-.featured__body {
-    display: flex;
-    flex-direction: column;
-    padding: clamp(1.5rem, 3vw, 2.5rem);
-}
-
 .featured__title {
-    margin: 0 0 1rem;
-    font-size: clamp(1.6rem, 2.6vw, 2.35rem);
-    line-height: 1.08;
-    letter-spacing: -0.04em;
+    max-width: 22ch;
+    margin: 0;
+    font-size: clamp(2.3rem, 5vw, 4.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
     transition: color 0.2s ease;
 }
 
 .featured__excerpt {
-    margin: 0 0 1.75rem;
+    max-width: 62ch;
+    margin: 1rem 0 0;
     color: var(--text-muted);
-    font-size: 1.02rem;
+    font-size: 1.1rem;
     line-height: 1.6;
 }
 
@@ -405,66 +389,65 @@ function formatDate(createdAt) {
    Liste
    ========================================== */
 .home-list {
-    margin-top: clamp(2rem, 4vw, 3rem);
+    margin-top: clamp(4rem, 8vw, 6.5rem);
 }
 
 .home-list__head {
     display: flex;
-    align-items: baseline;
+    align-items: flex-end;
     justify-content: space-between;
     gap: 1rem;
-    margin-bottom: 1.1rem;
+    margin-bottom: 2.25rem;
 }
 
 .home-list__title {
     margin: 0;
-    font-size: clamp(1.3rem, 1.8vw, 1.55rem);
-    line-height: 1.15;
-    letter-spacing: -0.03em;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.025em;
 }
 
 .home-list__count {
     margin: 0;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
+    font-size: 0.875rem;
     color: var(--text-muted);
     font-variant-numeric: tabular-nums;
 }
 
+/* Grille sur 6 colonnes : les 2 premières cartes en prennent 3, les
+   suivantes 2. */
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.125rem;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 3.5rem 2rem;
     margin: 0;
     padding: 0;
     list-style: none;
 
     > li {
         display: flex;
+        grid-column: span 2;
+    }
+
+    > li.is-wide {
+        grid-column: span 3;
+
+        .card__media { aspect-ratio: 4 / 3; }
+        .card__title { font-size: clamp(1.6rem, 2.2vw, 2rem); }
     }
 }
 
-/* Carte projet du portfolio : vignette, filet, métadonnées en mono. */
+/* Carte de la section blog du portfolio : photo arrondie sans bordure,
+   numéro cuivre, date à droite, titre en serif, résumé gris. */
 .card {
     display: flex;
     flex-direction: column;
     width: 100%;
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius);
-    background: linear-gradient(135deg, var(--bg-card), var(--bg-secondary));
-    overflow: hidden;
     text-decoration: none;
     color: inherit;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
 
     &:hover {
-        border-color: var(--accent-2-line);
-        box-shadow: var(--card-shadow-hover);
-        transform: translateY(-2px);
-
-        .card__media img { transform: scale(1.04); }
+        .card__media img { transform: scale(1.03); }
         .card__title { color: var(--accent); }
     }
 }
@@ -473,7 +456,7 @@ function formatDate(createdAt) {
     position: relative;
     aspect-ratio: 16 / 10;
     overflow: hidden;
-    border-bottom: 1px solid var(--border-color);
+    border-radius: 14px;
     background: var(--bg-secondary);
 
     img {
@@ -482,49 +465,86 @@ function formatDate(createdAt) {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        transition: transform 0.6s var(--ease-out);
+        transition: transform 0.8s var(--ease-out);
     }
-}
-
-.card__body {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    padding: 1.25rem 1.35rem 1.5rem;
 }
 
 .card__title {
     margin: 0 0 0.6rem;
-    font-size: 1.22rem;
-    line-height: 1.2;
-    letter-spacing: -0.03em;
+    font-size: 1.45rem;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
     transition: color 0.2s ease;
 }
 
 .card__excerpt {
     margin: 0;
     color: var(--text-muted);
-    font-size: 0.95rem;
-    line-height: 1.55;
+    font-size: 0.97rem;
+    line-height: 1.6;
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
 
+/* Plus anciens : des lignes date, titre, thème. */
+.home-list__older {
+    margin: clamp(4rem, 7vw, 6rem) 0 1rem;
+    font-size: clamp(2rem, 3.4vw, 2.8rem);
+    line-height: 1.05;
+}
+
+.row-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 2rem;
+    padding: 1.15rem 0;
+    border-top: 1px solid var(--border-color);
+    text-decoration: none;
+    color: inherit;
+
+    &:hover .row__title {
+        color: var(--accent);
+    }
+}
+
+.row__date,
+.row__tag {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.row__title {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--text-primary);
+    transition: color 0.2s ease;
+}
+
 .home-more,
 .home-empty {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 1rem;
     padding: 2.5rem 0 0;
 }
 
 .home-empty {
+    align-items: center;
     padding: 3rem 1rem;
-    border: 1px dashed var(--border-strong);
-    border-radius: var(--radius);
     text-align: center;
 
     p {
@@ -535,11 +555,7 @@ function formatDate(createdAt) {
 
 .home-end {
     margin: 2.5rem 0 0;
-    text-align: center;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
     color: var(--text-muted);
 }
 
@@ -553,22 +569,22 @@ function formatDate(createdAt) {
 
     .card-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 
-    .featured {
-        grid-template-columns: 1fr;
+        > li,
+        > li.is-wide {
+            grid-column: span 1;
+        }
     }
 
     .featured__media {
-        border-right: 0;
-        border-bottom: 1px solid var(--border-color);
+        aspect-ratio: 2 / 1;
     }
 }
 
 @media screen and (max-width: 640px) {
     .home-intro {
-        padding-top: 1.25rem;
-        gap: 1rem;
+        gap: 0.9rem;
+        padding-bottom: 1.25rem;
     }
 
     /* Une seule ligne d'étiquettes qui défile, au lieu de trois lignes
@@ -589,12 +605,27 @@ function formatDate(createdAt) {
         }
     }
 
+    .featured__media {
+        aspect-ratio: 4 / 3;
+        border-radius: 14px;
+    }
+
     .card-grid {
         grid-template-columns: 1fr;
+        gap: 2.75rem;
     }
 
     .home-list__head {
         flex-wrap: wrap;
+    }
+
+    .row {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+    }
+
+    .row__tag {
+        display: none;
     }
 }
 </style>

@@ -84,10 +84,8 @@ useSeo({
 .theme-index-card__label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent);
 }
 
@@ -181,9 +179,7 @@ useSeo({
   gap: 0.5rem;
   margin-top: auto;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--accent);
 }
 
@@ -198,9 +194,7 @@ useSeo({
 
 .themes-index__back {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.9rem;
   color: var(--text-secondary);
   text-decoration: none;
 

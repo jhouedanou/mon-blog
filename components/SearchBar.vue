@@ -45,7 +45,7 @@ const query = computed({
 
 .search-bar__icon {
     position: absolute;
-    left: 14px;
+    left: 18px;
     top: 50%;
     transform: translateY(-50%);
     color: var(--text-muted);
@@ -55,11 +55,11 @@ const query = computed({
 
 .search-bar__input {
     width: 100%;
-    min-height: 50px;
-    padding: 0.8rem 1rem 0.8rem 2.85rem;
-    border: 1px solid var(--border-strong);
-    border-radius: var(--radius);
-    background: var(--bg-card);
+    min-height: 48px;
+    padding: 0.75rem 1.2rem 0.75rem 3rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: transparent;
     color: var(--text-primary);
     font-family: var(--font-sans);
     font-size: 0.98rem;
@@ -77,8 +77,8 @@ const query = computed({
 
     &:focus-visible,
     &:focus {
-        border-color: var(--accent-2);
-        box-shadow: 0 0 0 3px var(--accent-2-soft);
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
     }
 }
 </style>

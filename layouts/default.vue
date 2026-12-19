@@ -9,7 +9,7 @@
         <aside v-if="!immersive" class="portfolio-band" :aria-label="$t('cv')">
             <div class="portfolio-band__inner">
                 <div class="portfolio-band__copy">
-                    <p class="portfolio-band__title">{{ $t('footerPanelTitle') }}</p>
+                    <p class="portfolio-band__title">{{ $t('footerTitle') }}<br><em>{{ $t('footerTitleEm') }}</em></p>
                     <p class="portfolio-band__text">{{ $t('footerPanelText') }}</p>
                 </div>
                 <a :href="CV_URL" class="btn btn--primary" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
@@ -29,7 +29,7 @@
                 </div>
 
                 <nav class="footer-col" :aria-label="$t('footerBlog')">
-                    <p class="footer-col__title">{{ $t('footerBlog') }}</p>
+                    <p class="footer-col__title label">{{ $t('footerBlog') }}</p>
                     <NuxtLink :to="localePath('/')">{{ $t('home') }}</NuxtLink>
                     <NuxtLink :to="localePath('/tags')">{{ $t('tags') }}</NuxtLink>
                     <NuxtLink :to="localePath('/themes')">{{ $t('themes') }}</NuxtLink>
@@ -37,14 +37,14 @@
                 </nav>
 
                 <nav class="footer-col" :aria-label="$t('footerAuthor')">
-                    <p class="footer-col__title">{{ $t('footerAuthor') }}</p>
+                    <p class="footer-col__title label">{{ $t('footerAuthor') }}</p>
                     <NuxtLink to="/a-propos">{{ $t('about') }}</NuxtLink>
                     <a :href="CV_URL" target="_blank" rel="noopener">{{ $t('cv') }}</a>
                     <NuxtLink to="/confidentialite">{{ $t('privacy') }}</NuxtLink>
                 </nav>
 
                 <nav class="footer-col" :aria-label="$t('footerElsewhere')">
-                    <p class="footer-col__title">{{ $t('footerElsewhere') }}</p>
+                    <p class="footer-col__title label">{{ $t('footerElsewhere') }}</p>
                     <a v-for="link in SOCIAL_LINKS" :key="link.href" :href="link.href" target="_blank" rel="noopener me">{{ link.label }}</a>
                 </nav>
             </div>
@@ -112,21 +112,24 @@ const SOCIAL_LINKS = [
     align-items: center;
     justify-content: space-between;
     gap: 2rem;
-    padding: clamp(1.75rem, 4vw, 3rem);
-    border: 1px solid var(--accent-line);
-    border-radius: var(--radius);
-    background: var(--accent-soft);
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
+    border-top: 1px solid var(--border-color);
 }
 
 .portfolio-band__title {
     margin: 0 0 0.5rem;
     font-family: var(--font-display);
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
-    font-weight: 600;
-    line-height: 1.1;
-    letter-spacing: -0.04em;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
     color: var(--text-primary);
     text-wrap: balance;
+}
+
+.portfolio-band__title em {
+    font-style: italic;
+    color: var(--accent);
 }
 
 .portfolio-band__text {
@@ -145,9 +148,9 @@ const SOCIAL_LINKS = [
    Footer
    ========================================== */
 .footer {
-    margin-top: 4rem;
+    margin-top: 0;
     border-top: 1px solid var(--border-color);
-    background: var(--bg-glass);
+    background: var(--bg-primary);
 }
 
 .footer-content {
@@ -172,8 +175,7 @@ const SOCIAL_LINKS = [
     height: 34px;
     border-radius: var(--radius);
     display: block;
-    transform: rotate(-3deg);
-    box-shadow: 0 0 0 1px var(--accent-line);
+
 }
 
 .footer-brand__wordmark {
@@ -186,12 +188,9 @@ const SOCIAL_LINKS = [
 }
 
 .footer-brand__kicker {
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent-2-text);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    color: var(--text-muted);
 }
 
 .footer-brand__lede {
@@ -210,12 +209,6 @@ const SOCIAL_LINKS = [
 
 .footer-col__title {
     margin: 0 0 0.5rem;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent-2-text);
 }
 
 .footer-col a {
@@ -246,9 +239,7 @@ const SOCIAL_LINKS = [
 
 .footer-bottom p {
     margin: 0;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    letter-spacing: 0.04em;
+    font-size: 0.85rem;
     color: var(--text-muted);
 }
 

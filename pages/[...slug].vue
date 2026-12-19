@@ -5,10 +5,9 @@
     </ClientOnly>
 
     <section class="article-hero" :class="{ 'article-hero--full': !article.image }">
-      <div v-if="article.image" class="article-hero__media">
-        <img :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" width="1200" height="900" fetchpriority="high" decoding="async" />
-      </div>
       <header class="article-header">
+        <span v-if="articleTags.length" class="label article-header__label">{{ capitalize(articleTags[0]) }}</span>
+        <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <p class="article-header__meta">
           <!-- Signature visible : confirme en HTML l'auteur déclaré en JSON-LD. -->
           <NuxtLink to="/a-propos" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
@@ -19,7 +18,6 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
-        <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -35,6 +33,9 @@
           </NuxtLink>
         </div>
       </header>
+      <div v-if="article.image" class="article-hero__media">
+        <img :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" width="1600" height="1200" fetchpriority="high" decoding="async" />
+      </div>
     </section>
 
     <div class="article-layout">
@@ -304,6 +305,10 @@ function formatDate(createdAt) {
   }
   return t("unknownDate");
 }
+
+function capitalize(text) {
+  return text ? text.charAt(0).toUpperCase() + text.slice(1) : "";
+}
 </script>
 
 <style lang="scss" scoped>
@@ -357,70 +362,56 @@ function formatDate(createdAt) {
 }
 
 /* ==========================================
-   Ouverture — visuel encadré comme le portrait du CV
+   Ouverture : label, grand titre en Fraunces, puis la photo pleine largeur,
+   comme les grandes images du portfolio.
    ========================================== */
 .article-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
-  align-items: center;
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: clamp(2.5rem, 6vh, 4.5rem) var(--gutter) clamp(3rem, 7vh, 5rem);
-
-  /* Sans image : header pleine largeur, aligné sur la colonne de lecture */
-  &--full {
-    grid-template-columns: minmax(0, 860px);
-    justify-content: center;
-  }
+  padding: clamp(2.5rem, 6vh, 4rem) var(--gutter) clamp(3rem, 7vh, 4.5rem);
 }
 
 .article-hero__media {
-  position: relative;
-  min-width: 0;
-  isolation: isolate;
-
-  /* Cadre cuivre décalé, comme derrière le portrait du portfolio. */
-  &::before {
-    content: '';
-    position: absolute;
-    z-index: -1;
-    inset: 7% -4% -5% 6%;
-    border: 1px solid var(--accent-line);
-    border-radius: 12px 44px 12px 44px;
-    background: var(--accent-soft);
-    transform: rotate(-3deg);
-  }
+  margin-top: clamp(2rem, 4vw, 3rem);
 
   img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 21 / 9;
     object-fit: cover;
-    border: 1px solid var(--border-color);
-    border-radius: 12px 44px 12px 44px;
-    box-shadow: var(--card-shadow);
+    border-radius: var(--radius-lg);
   }
 }
 
 /* Article header */
 .article-header {
-  position: relative;
+  max-width: 1040px;
   min-width: 0;
+}
+
+.article-hero--full .article-header {
+  max-width: 860px;
+}
+
+.article-header__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5.6vw, 5rem);
+  font-weight: 300;
+  line-height: 1.02;
+  color: var(--text-primary);
+  margin: 1.25rem 0 1.5rem;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
 }
 
 .article-header__meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 0.55rem;
+  gap: 0 0.55rem;
   margin: 0 0 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent-2-text);
+  font-size: 0.94rem;
+  color: var(--text-muted);
 }
 
 .article-header__author {
@@ -430,17 +421,6 @@ function formatDate(createdAt) {
   &:hover {
     color: var(--accent);
   }
-}
-
-.article-header__title {
-  font-family: var(--font-display);
-  font-size: clamp(2.2rem, 4.2vw, 3.75rem);
-  font-weight: 600;
-  line-height: 1.02;
-  color: var(--text-primary);
-  margin: 0 0 1.75rem 0;
-  letter-spacing: -0.04em;
-  text-wrap: balance;
 }
 
 .article-header__tags,
@@ -457,7 +437,7 @@ function formatDate(createdAt) {
 
 .article-header__themes {
   color: var(--text-muted);
-  font-size: 0.9rem;
+  font-size: 0.875rem;
 }
 
 /* Article body */
@@ -468,30 +448,27 @@ function formatDate(createdAt) {
   padding: 0 0 2rem;
 }
 
-/* Encart « Résumé » : le panneau cuivre « Carnet de bord » du portfolio. */
+/* Résumé : un chapô en Fraunces italique, sans encadré. Le mot « Résumé »
+   reste pour les lecteurs d'écran. */
 .article-summary {
-  margin-bottom: 3rem;
-  padding: 1.5rem 1.75rem;
-  border: 1px solid var(--accent-line);
-  border-radius: var(--radius);
-  background: var(--accent-soft);
+  margin-bottom: 2.75rem;
 }
 
 .article-summary__label {
-  display: block;
-  margin-bottom: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
 }
 
 .article-summary p {
-  font-family: var(--font-body);
-  font-size: 1.06rem;
-  line-height: 1.6;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.65rem;
+  line-height: 1.35;
   color: var(--text-primary);
   margin: 0;
 }
@@ -503,8 +480,8 @@ function formatDate(createdAt) {
 
   /* Échelle modulaire (tierce majeure, ratio 1.25) ancrée sur le corps. */
   --t-body: 1.1875rem;
-  --t-h3: 1.45rem;
-  --t-h2: 1.85rem;
+  --t-h3: 1.6rem;
+  --t-h2: 2.2rem;
   --leading-body: 1.78;
 
   font-kerning: normal;
@@ -514,22 +491,22 @@ function formatDate(createdAt) {
   :deep(h2) {
     font-family: var(--font-display);
     font-size: var(--t-h2);
-    font-weight: 600;
+    font-weight: 300;
     color: var(--text-primary);
     /* Plus d'espace au-dessus qu'en dessous : le titre se rattache au
        texte qu'il annonce. */
     margin-top: 3.25rem;
     margin-bottom: 1rem;
-    line-height: 1.15;
-    letter-spacing: -0.035em;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
     text-wrap: balance;
-    scroll-margin-top: calc(var(--header-h) + 1.5rem);
+    scroll-margin-top: 1.5rem;
   }
 
   :deep(h3) {
     font-family: var(--font-display);
     font-size: var(--t-h3);
-    font-weight: 600;
+    font-weight: 300;
     color: var(--text-primary);
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
@@ -581,19 +558,18 @@ function formatDate(createdAt) {
     }
   }
 
-  /* Citation : panneau lavande du bloc contact du portfolio, bordure
-     complète plutôt qu'un filet sur le côté. */
+  /* Citation : en Fraunces italique, sans encadré, comme les phrases mises
+     en avant du portfolio. */
   :deep(blockquote) {
     margin: 2.5rem 0;
-    padding: 1.5rem 1.75rem;
-    border: 1px solid var(--accent-2-line);
-    border-radius: var(--radius);
-    background: var(--accent-2-soft);
+    padding: 0;
 
     p {
       margin-bottom: 0.75rem;
-      font-size: 1.12rem;
-      font-weight: 500;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.5rem;
+      font-weight: 300;
       line-height: 1.6;
       color: var(--text-primary);
 
@@ -690,11 +666,9 @@ function formatDate(createdAt) {
       th {
         padding: 0.9rem 1.1rem;
         font-family: var(--font-mono);
-        font-size: 0.72rem;
-        font-weight: 600;
+        font-size: 0.85rem;
+        font-weight: 400;
         text-align: left;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
         color: var(--accent-2-text);
         border: none;
         border-bottom: 1px solid var(--border-color);
@@ -748,7 +722,7 @@ function formatDate(createdAt) {
     background: var(--code-bg);
     border: 1px solid var(--border-color);
     padding: 1.15rem 1.35rem;
-    font-family: var(--font-mono);
+    font-family: var(--font-code);
     font-size: 0.88rem;
     line-height: 1.65;
     overflow-x: auto;
@@ -757,11 +731,11 @@ function formatDate(createdAt) {
   :deep(code) {
     background: var(--accent-2-soft);
     padding: 0.12rem 0.4rem;
-    border-radius: 3px;
-    font-family: var(--font-mono);
+    border-radius: 4px;
+    font-family: var(--font-code);
     font-size: 0.86em;
-    color: var(--accent-2-text);
-    border: 1px solid var(--accent-2-line);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
   }
 
   :deep(pre code) {
@@ -886,10 +860,8 @@ function formatDate(createdAt) {
 .social-share__label {
   margin: 0 0 1rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent-2-text);
 }
 
@@ -902,11 +874,6 @@ function formatDate(createdAt) {
 }
 
 @media screen and (max-width: 900px) {
-  .article-hero {
-    grid-template-columns: 1fr;
-    gap: 2.25rem;
-  }
-
   .article-hero__media img {
     aspect-ratio: 16 / 10;
   }
@@ -917,33 +884,30 @@ function formatDate(createdAt) {
     padding: 1.75rem var(--gutter) 2.25rem;
   }
 
-  .article-hero__media {
-    margin-right: 0.5rem;
-
-    &::before {
-      inset: 8% -2.5% -4% 5%;
-    }
+  .article-hero__media img {
+    aspect-ratio: 4 / 3;
+    border-radius: 14px;
   }
 
   .article-header__title {
-    font-size: clamp(2rem, 9vw, 2.6rem);
+    font-size: clamp(2.1rem, 10vw, 2.8rem);
     overflow-wrap: anywhere;
+  }
+
+  .article-summary p {
+    font-size: 1.35rem;
   }
 
   .article-content {
     --t-body: 1.0625rem;
-    --t-h3: 1.3rem;
-    --t-h2: 1.6rem;
+    --t-h3: 1.4rem;
+    --t-h2: 1.85rem;
     --leading-body: 1.72;
 
     :deep(h2),
     :deep(h3) {
       overflow-wrap: anywhere;
     }
-  }
-
-  .article-summary {
-    padding: 1.25rem 1.25rem;
   }
 
   .article-links {

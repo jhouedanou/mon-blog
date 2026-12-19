@@ -4,7 +4,7 @@
             <i class="material-icons">toc</i>
         </button>
         <nav class="toc__nav" :class="{ 'toc__nav--open': isOpen }" :aria-label="$t('tableOfContents')">
-            <p class="toc__heading">{{ $t('tableOfContents') }}</p>
+            <p class="toc__heading label">{{ $t('tableOfContents') }}</p>
             <ul class="toc__list">
                 <li
                     v-for="link in links"
@@ -99,7 +99,7 @@ onUnmounted(() => {
     right: 2rem;
     width: 48px;
     height: 48px;
-    border-radius: var(--radius);
+    border-radius: 50%;
     border: 1px solid var(--border-strong);
     background: var(--bg-card);
     color: var(--text-primary);
@@ -111,8 +111,8 @@ onUnmounted(() => {
     transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 
     &:hover {
-        border-color: var(--accent-2-line);
-        color: var(--accent-2-text);
+        border-color: var(--accent);
+        color: var(--accent);
         transform: translateY(-2px);
     }
 
@@ -125,60 +125,55 @@ onUnmounted(() => {
     position: static;
     max-height: calc(100dvh - 104px);
     overflow-y: auto;
-    padding: 1.1rem 0 0.9rem;
-    background: color-mix(in srgb, var(--bg-card) 82%, transparent);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius);
+    padding: 0;
     scrollbar-width: thin;
     scrollbar-color: var(--border-strong) transparent;
 }
 
+/* Label façon portfolio : point cuivre + mot (classe globale .label). */
 .toc__heading {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--accent-2-text);
-    margin: 0 0 0.6rem 0;
-    padding-left: 1rem;
+    margin: 0 0 1rem 0;
 }
 
 .toc__list {
     list-style: none;
     margin: 0;
     padding: 0;
+    counter-reset: toc;
+    border-top: 1px solid var(--border-color);
 }
 
 .toc__item {
     margin: 0;
+    border-bottom: 1px solid var(--border-color);
 
-    &--depth-3 {
-        .toc__link {
-            padding-left: 2.6rem;
-            font-size: 0.84rem;
+    &--depth-2 {
+        counter-increment: toc;
+    }
+
+    &--depth-3 .toc__link {
+        display: block;
+        padding-left: 2.4rem;
+        font-size: 0.84rem;
+
+        &::before {
+            display: none;
         }
     }
 
-    /* Pastille pleine, comme l'entrée active du menu latéral du CV. */
     &--active > .toc__link {
-        color: var(--accent);
-
-        &::before {
-            background: currentColor;
-            transform: scale(1.35);
-        }
+        color: var(--text-primary);
     }
 }
 
-/* Chaque entrée porte une pastille : le repère du menu latéral du CV. */
+/* Liste numérotée : numéro cuivre, puis le titre en texte simple. */
 .toc__link {
-    position: relative;
-    display: block;
-    padding: 0.45rem 1rem 0.45rem 2rem;
+    display: grid;
+    grid-template-columns: 2.4rem 1fr;
+    padding: 0.6rem 0;
     font-family: var(--font-sans);
     font-size: 0.9rem;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--text-muted);
     text-decoration: none;
     transition: color 0.2s ease;
@@ -186,15 +181,9 @@ onUnmounted(() => {
     text-wrap: pretty;
 
     &::before {
-        content: '';
-        position: absolute;
-        left: 1rem;
-        top: calc(0.45rem + 0.5em);
-        width: 6px;
-        height: 6px;
-        border: 1px solid currentColor;
-        border-radius: 50%;
-        transition: background-color 0.2s ease, transform 0.2s ease;
+        content: counter(toc, decimal-leading-zero);
+        color: var(--accent);
+        font-variant-numeric: tabular-nums;
     }
 
     &:hover {
@@ -222,9 +211,9 @@ onUnmounted(() => {
         max-height: 50vh;
         background: var(--bg-card);
         border: 1px solid var(--border-strong);
-        border-radius: var(--radius);
+        border-radius: var(--radius-lg);
         box-shadow: var(--card-shadow-hover);
-        padding: 1rem 0;
+        padding: 1.1rem 1.2rem;
         z-index: 88;
 
         &--open {

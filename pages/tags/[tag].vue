@@ -158,9 +158,7 @@ useSeo(() => ({
 .tag-archive__crumb {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
+  font-size: 0.9rem;
   color: var(--accent);
   text-decoration: none;
   margin-bottom: 1rem;
@@ -190,9 +188,7 @@ useSeo(() => ({
 
 .tag-archive__meta {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
   color: var(--text-muted);
   margin: 0;
 }
@@ -217,9 +213,6 @@ useSeo(() => ({
 .tag-card {
   display: flex;
   flex-direction: column;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 4px;
   overflow: hidden;
   text-decoration: none;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
@@ -227,9 +220,6 @@ useSeo(() => ({
               box-shadow 0.3s ease;
 
   &:hover {
-    transform: translateY(-3px);
-    border-color: var(--accent);
-    box-shadow: var(--card-shadow-hover);
 
     .tag-card__title {
       color: var(--accent);
@@ -246,8 +236,9 @@ useSeo(() => ({
   position: relative;
   overflow: hidden;
   isolation: isolate;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4 / 3;
   width: 100%;
-  height: 160px;
   background-size: cover;
   background-position: center;
   filter: saturate(0.9);
@@ -258,7 +249,7 @@ useSeo(() => ({
 }
 
 .tag-card__body {
-  padding: 1.1rem 1.2rem 1.25rem;
+  padding: 1rem 0 0;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -267,17 +258,15 @@ useSeo(() => ({
 
 .tag-card__date {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: 0.85rem;
   color: var(--text-muted);
 }
 
 .tag-card__title {
   font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-size: 1.45rem;
+  font-weight: 300;
+  letter-spacing: -0.01em;
   line-height: 1.2;
   color: var(--text-primary);
   margin: 0;
@@ -301,9 +290,7 @@ useSeo(() => ({
 
 .tag-card__more {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-size: 0.85rem;
   color: var(--text-muted);
   margin-top: auto;
   transition: color 0.25s ease, transform 0.25s ease;
@@ -328,10 +315,8 @@ useSeo(() => ({
   color: var(--text-primary);
   text-decoration: none;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-size: 0.9rem;
+  font-weight: 400;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;
