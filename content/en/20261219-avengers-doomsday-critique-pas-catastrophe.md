@@ -13,7 +13,7 @@ Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right a
 
 ## The story, without spoilers
 
-To keep it simple, there's an incursion between three Earths, and the X-Men, the Fantastic Four and the Avengers try to stop it. I can't go further without spoiling, I'll just say that Doom and his henchmen are going to give them a hard time.
+To keep it simple, there's an incursion between three Earths, and the X-Men, the Fantastic Four and what's left of the Avengers try to stop it. I can't go further without spoiling, I'll just say that Doom and his henchmen are going to give them a hard time.
 
 ## What the critics say
 

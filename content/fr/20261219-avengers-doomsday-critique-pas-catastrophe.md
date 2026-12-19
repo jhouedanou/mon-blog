@@ -13,7 +13,7 @@ Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de
 
 ## L'histoire, sans spoiler
 
-Pour faire simple, il y a une incursion entre trois Terres, et les X-Men, les 4 Fantastiques et les Avengers essaient de l'arrêter. Je ne peux pas aller plus loin sans spoiler, je dirai juste que Doom et ses sbires vont leur donner du fil à retordre.
+Pour faire simple, il y a une incursion entre trois Terres, et les X-Men, les 4 Fantastiques et ce qu'il reste des Avengers essaient de l'arrêter. Je ne peux pas aller plus loin sans spoiler, je dirai juste que Doom et ses sbires vont leur donner du fil à retordre.
 
 ## Ce que dit la critique
 
