@@ -73,6 +73,10 @@ Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Pour mes proch
 
 **Mise à jour du 19 décembre 2026 :** j'ai été livré à 15 h 24, heure d'Abidjan.
 
+![Le colis Shopmeaway reçu à Abidjan, une enveloppe Amazon fermée par le scotch rouge « Shop me Away », codes-barres et QR codes floutés](/images/articles/shopmeaway-colis-livre.webp)
+
+_Mon colis à la livraison, codes floutés._
+
 **Sources :**
 
 - [ShopMeAway](https://www.shopmeaway.com/){target="_blank" rel="noopener"} et [sa page sur la réexpédition](https://www.shopmeaway.com/reshipment){target="_blank" rel="noopener"}, consultées le 19 décembre 2026
