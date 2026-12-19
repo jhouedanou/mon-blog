@@ -11,9 +11,19 @@ Bon, j'ai commandé sur Shopmeaway Ivoire le 20 novembre pour 33 120 FCFA, avec 
 
 ![Le suivi de commande Shopmeaway Ivoire bloqué à l'étape « En cours de transit », avant « Vers Côte d'Ivoire », avec une arrivée estimée entre le 30 novembre et le 3 décembre](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
 
+## Ce que proposent Shopmeaway et Cart'In
+
+Shopmeaway Ivoire et Cart'In servent tous les deux à commander sur Amazon depuis la Côte d'Ivoire, à payer en FCFA et à recevoir le colis à Abidjan, sans carte bancaire internationale.
+
+Sur [son site](https://www.shopmeaway.com/){target="_blank" rel="noopener"}, Shopmeaway propose deux services. Le premier est une boutique avec des dizaines de catégories Amazon, payées en FCFA et livrées au Sénégal et en Côte d'Ivoire. Le second est [la réexpédition](https://www.shopmeaway.com/reshipment){target="_blank" rel="noopener"} : vous achetez sur le site de votre choix, le colis arrive à une adresse Shopmeaway en France, aux États-Unis, à Dubaï ou en Chine, puis Shopmeaway vous l'envoie. Si vous n'avez pas de carte bancaire, vous pouvez leur envoyer le lien du produit et les laisser s'occuper de l'achat. Les colis reçus à Paris partent vers la Côte d'Ivoire deux fois par semaine, et vous payez selon le poids et les dimensions du colis. Par contre, le site ne publie ni grille de tarifs ni délai de livraison, et il ne dit pas si les droits de douane sont compris dans le prix.
+
+Cart'In ne travaille qu'avec Amazon.fr. D'après [une dépêche de l'AIP](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, vous choisissez vos articles sur Amazon, vous payez sur Cart'In, et le montant affiché comprend le produit, le transport, les droits de douane, la TVA et la livraison en Côte d'Ivoire. Cart'In s'occupe de l'achat, de l'expédition depuis la France et du dédouanement, puis livre à domicile ou en point relais. Le délai annoncé est d'environ 15 jours en express après la réception du colis en France.
+
+Selon [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, le service passe par une extension pour Chrome ou Safari sur ordinateur, ou par une application Android et iOS, et vous n'avez pas besoin de compte Amazon. Vous payez par mobile money ou par carte bancaire, et un service client local remplace ou rembourse un colis perdu ou abîmé. Si vous voulez comprendre comment le mobile money se branche aux banques, j'en parlais dans [mon billet sur le PI-SPI de la BCEAO](/fr/20261105-pi-spi-bceao-banque-mobile-money-explique).
+
 ## Ma commande Shopmeaway Ivoire et la date promise
 
-Shopmeaway fait venir des commandes de l'étranger jusqu'à Abidjan. Ma commande porte le numéro ECOMM10209. Je l'ai passée le 20 novembre, pour 33 120 FCFA, et la livraison était annoncée entre le 3 et le 6 décembre. Le jour même, mon interlocuteur chez Shopmeaway m'a envoyé sur WhatsApp le lien de suivi vers mon espace client. Jusque-là, rien à redire.
+Ma commande porte le numéro ECOMM10209. Je l'ai passée le 20 novembre, pour 33 120 FCFA, et la livraison était annoncée entre le 3 et le 6 décembre. Le jour même, mon interlocuteur chez Shopmeaway m'a envoyé sur WhatsApp le lien de suivi vers mon espace client. Jusque-là, rien à redire.
 
 ## Le 6 décembre passe sans nouvelles
 
@@ -55,10 +65,6 @@ Le problème vient aussi de l'usage que Shopmeaway fait de son propre système d
 
 J'ai commandé chez Cart'In le 24 février et j'ai reçu mon colis le 17 mars, dans le délai qu'ils avaient annoncé. Trois semaines, c'est long, et je le savais avant de payer. C'est tout ce que je demande à ce genre de service, une date à laquelle je peux croire pour m'organiser.
 
-Cart'In permet d'acheter sur Amazon depuis la Côte d'Ivoire et de payer en FCFA. D'après [une dépêche de l'AIP](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, le montant affiché comprend le produit, le transport, les droits de douane, la TVA et la livraison en Côte d'Ivoire, et Cart'In s'occupe de l'achat, de l'expédition depuis la France et du dédouanement. Le délai annoncé est d'environ 15 jours en express après la réception du colis en France.
-
-Selon [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, le service passe par une extension pour Chrome ou Safari sur ordinateur, ou par une application Android et iOS, et il ne demande pas de carte bancaire internationale puisqu'on peut payer par mobile money. Si vous voulez comprendre comment le mobile money se branche aux banques, j'en parlais dans [mon billet sur le PI-SPI de la BCEAO](/fr/20261105-pi-spi-bceao-banque-mobile-money-explique).
-
 Le prix tout compris compte autant que le délai. Avec ce modèle, la douane est l'affaire de Cart'In dès le départ, puisqu'elle est déjà dans le prix et dans la date qu'ils annoncent, et le client n'a pas à suivre son colis à la douane par WhatsApp.
 
 ## Je ne vous recommande pas Shopmeaway Ivoire
@@ -67,6 +73,7 @@ Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Quand le livre
 
 **Sources :**
 
+- [ShopMeAway](https://www.shopmeaway.com/){target="_blank" rel="noopener"} et [sa page sur la réexpédition](https://www.shopmeaway.com/reshipment){target="_blank" rel="noopener"}, consultées le 19 décembre 2026
 - [Côte d'Ivoire-AIP/ Cart'In simplifie l'accès des consommateurs ivoiriens à Amazon](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, Agence Ivoirienne de Presse, 9 décembre 2026
 - [Acheter sur Amazon depuis la Côte d'Ivoire avec Cart'In](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, Digital Mag, 13 décembre 2026
 
