@@ -35,7 +35,7 @@ In my view, the people who didn't like the film are often the ones who haven't s
 
 ## The Marvel film with the most personality
 
-I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality, and I can't say more without spoiling it. The humor is there, and it's good entertainment.
+I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality, and I can't say more without spoiling it. The humor is there, all the X-Men are there, and it's good entertainment.
 
 As for the complaints about how ugly the sets are, they miss the fact that we're almost in an apocalypse. Ravaged sets, in a film called Doomsday, make sense.
 
