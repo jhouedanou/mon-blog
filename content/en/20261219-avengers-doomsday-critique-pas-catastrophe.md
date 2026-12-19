@@ -39,7 +39,7 @@ In my view, the people who didn't like the film are often the ones who haven't s
 
 ## The Marvel film with the most personality
 
-I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. And for me, the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
 
 As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
 
