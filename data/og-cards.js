@@ -79,6 +79,7 @@ export const OG_CARDS = {
   "/images/articles/really.webp": "/og/really.jpg",
   "/images/articles/reunion.webp": "/og/reunion.jpg",
   "/images/articles/sharp-imac-ecran-secondaire.webp": "/og/sharp-imac-ecran-secondaire.jpg",
+  "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp": "/og/shopmeaway-suivi-en-cours-de-transit.jpg",
   "/images/articles/stopomarchy-dontstopomarchy.webp": "/og/stopomarchy-dontstopomarchy.jpg",
   "/images/articles/tesla-roadster-propulseurs.webp": "/og/tesla-roadster-propulseurs.jpg",
   "/images/articles/theorieduMicro.webp": "/og/theoriedumicro.jpg",
