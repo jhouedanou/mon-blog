@@ -37,11 +37,11 @@ Alors oui, je sais, elle a une limite. Elle lit le texte de la page, donc elle n
 
 Masquer les spoilers ne règle pas le problème de la salle. Si, comme moi, vous préférez finalement regarder les films chez vous, il faut encore savoir où les trouver légalement, et c'était déjà mon seul reproche dans le billet sur Doomsday : le film dépend de Disney+, alors que Disney+ est inaccessible chez nous.
 
-J'ai donc ajouté à Zenitude un onglet « Où regarder ». Vous choisissez votre pays parmi les 54 pays africains, et l'extension affiche les offres légales que [JustWatch](https://www.justwatch.com/ci){target="_blank" rel="noopener"} recense pour Loki, Infinity War, Endgame, Thunderbolts*, Les 4 Fantastiques : Premiers pas et Doomsday.
+J'ai donc ajouté à Zenitude un onglet « Où regarder ». Vous choisissez votre pays parmi les 54 pays africains, et l'extension affiche les offres légales que [JustWatch](https://www.justwatch.com/ci){target="_blank" rel="noopener"} recense pour Loki, Infinity War, Endgame, Shang-Chi, Thunderbolts*, Les 4 Fantastiques : Premiers pas et Doomsday.
 
-![L'onglet « Où regarder » de Zenitude réglé sur la Côte d'Ivoire, avec « Aucune offre recensée » sous chacun des six titres Marvel](/images/articles/zenitude-ou-regarder-cote-divoire.webp)
+![L'onglet « Où regarder » de Zenitude réglé sur la Côte d'Ivoire, avec « Aucune offre recensée » sous chacun des sept titres Marvel](/images/articles/zenitude-ou-regarder-cote-divoire.webp)
 
-Le résultat confirme ce que j'écrivais. J'ai relevé les données le 19 décembre 2026, et pour la Côte d'Ivoire, JustWatch ne recense aucune offre pour ces six titres, alors qu'en Afrique du Sud et en Égypte, Loki est sur Disney+. Pour 25 pays, dont le Bénin et le Togo, JustWatch n'a pas de page du tout.
+Le résultat confirme ce que j'écrivais. J'ai relevé les données le 19 décembre 2026, et pour la Côte d'Ivoire, JustWatch ne recense aucune offre pour ces sept titres, alors qu'en Afrique du Sud et en Égypte, Loki est sur Disney+. Pour 25 pays, dont le Bénin et le Togo, JustWatch n'a pas de page du tout.
 
 Par contre, JustWatch ne voit pas tout. Disney+ a été [lancé au Maroc en juin 2022](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"}, et le relevé n'affiche pourtant aucune offre pour le Maroc. Vérifiez donc aussi auprès des services disponibles dans votre pays.
 
