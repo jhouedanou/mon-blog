@@ -7,7 +7,9 @@ searchIntent: "Avengers: Doomsday est-il vraiment raté ? Ce que lui reproche la
 tags: ["opinion", "cinéma", "marvel", "youtube", "afrique"]
 ---
 
-Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de suite parce qu'à lire certains depuis sa sortie, le 16 décembre en France et le 18 aux États-Unis, on croirait que Marvel a sorti la pire chose de l'histoire du cinéma. Il n'y aura pas de spoilers dans ce billet.
+Bonjour, ici Mickaël J de Fermez la… non, je plaisante.
+
+Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de suite parce qu'à lire certains depuis sa sortie, le 16 décembre en France et le 18 aux États-Unis, on croirait que Marvel a sorti la pire chose de l'histoire du cinéma. Je vous en parle en ancien adolescent qui a lu les Marvel et qui s'y est retrouvé. Il n'y aura pas de spoilers dans ce billet.
 
 ![Un pot de pop-corn posé sur un fauteuil rouge, face à l'écran d'une salle de cinéma](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
@@ -29,17 +31,13 @@ Et puis il y a les titres. Écran Large annonce que le film [« se fait démolir
 
 Il y a aussi ceux qui se sont tellement fait de films avant la sortie qu'en le regardant, le film ne répondait pas à leurs attentes. Ils sont déçus, et ils le critiquent parce qu'ils sont déçus. Entre les rumeurs, les fausses bandes-annonces et les théories sur YouTube, aucun film ne pouvait coller à tout ce que les gens avaient imaginé.
 
-## Des incohérences, comme partout
-
-Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'en a pas ? Aucun. Il faut juste apprécier les bonnes choses, et se dire que si on n'aime pas, bah c'est propre à nous, ça ne fait pas du film une catastrophe.
-
 ## Il faut avoir vu Loki
 
 À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut au minimum avoir vu la série Loki, sur Disney+, et c'est encore mieux si vous avez vu Thunderbolts et Les 4 Fantastiques. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
 
 ## Le Marvel qui a le plus de personnalité
 
-Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Et pour moi, le film est meilleur que L'Ère d'Ultron, mais en dessous d'Infinity War. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
+Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Je m'attendais d'ailleurs à peu près au déroulement du film, parce que Le Lore, l'une de mes chaînes préférées sur YouTube, avait plus ou moins bien expliqué l'histoire que le film adapte, il y a deux ans. Et pour moi, le film est meilleur que L'Ère d'Ultron, mais en dessous d'Infinity War. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
 
 Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris.
 
