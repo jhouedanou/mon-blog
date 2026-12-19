@@ -13,11 +13,11 @@ Okay, I went to see Avengers: Doomsday at the cinema, and I already told you [wh
 
 This time, I had stacked the odds in my favour. I had bought my ticket online to avoid the crowd and the queue for paper tickets, as well as the bad manners and the people who cut the line. And I had picked my seat to avoid neighbours.
 
-That was without counting on the "I'm here to impress my girlfriend, so I'm going to spoil everything in advance". Or on the woman behind me kicking the seat. Or on the guy who comes and sits right next to you when he has four empty rows.
+That was without counting on the "I'm here to impress my girlfriend, so I'm going to spoil everything in advance". Or on the woman behind me kicking the seat. Or on the girl who comes and sits right next to you when she has four empty rows.
 
 ## What an app can do
 
-I know an app can't fix good manners, so against the kicks and the guy glued to my seat, I have nothing. For those, you have to change seats, if you can. However, the spoiler doesn't stay in the cinema. You run into it again online, in a video title or in a comment, and there, I can do something for those who want it.
+I know an app can't fix good manners, so against the kicks and the girl glued to my seat, I have nothing. For those, you have to change seats, if you can. However, the spoiler doesn't stay in the cinema. You run into it again online, in a video title or in a comment, and there, I can do something for those who want it.
 
 So, as a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, I made a Chrome extension, and I called it Zenitude.
 
@@ -49,7 +49,7 @@ However, JustWatch doesn't see everything. Disney+ [launched in Morocco in June 
 
 If you want to try it, Zenitude is not on the Chrome Web Store, so you install it by hand. The code is [on GitHub](https://github.com/jhouedanou/zenitude){target="_blank" rel="noopener"}. You download the folder, you open `chrome://extensions`, you turn on developer mode and you click ["Load unpacked"](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked){target="_blank" rel="noopener"}.
 
-So there you go, for the spoiler, there is now Zenitude. For the woman behind me and the guy with the four empty rows, I'm still looking.
+So there you go, for the spoiler, there is now Zenitude. For the woman behind me and the girl with the four empty rows, I'm still looking.
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
