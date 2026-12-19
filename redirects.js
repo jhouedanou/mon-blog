@@ -124,6 +124,9 @@ export const PATTERN_REDIRECTS = {
   '/rss/**': '/feed.xml',
   '/comments/feed': '/feed.xml',
   '/index.php': '/',
+  // Le français est servi à la racine (/) : /fr n'a pas de page d'accueil.
+  '/fr': '/',
+  '/fr/': '/',
 }
 
 // Cloudflare plafonne `_redirects` à 2000 lignes statiques et 100 lignes avec
