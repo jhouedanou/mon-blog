@@ -1,0 +1,64 @@
+---
+title: "Shopmeaway Ivoire, mon avis après 13 jours de retard (et pourquoi je passe à Cart'In)"
+createdAt: "2026-12-19T13:00:00Z"
+image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
+description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Pourquoi je passe à Cart'In."
+searchIntent: "Shopmeaway Ivoire est-il fiable ? Délais de livraison réels, suivi de commande et dédouanement à Abidjan, et quelle alternative choisir pour commander depuis la Côte d'Ivoire."
+tags: ["opinion", "afrique", "tech"]
+---
+
+Bon, j'ai commandé sur Shopmeaway Ivoire le 20 novembre pour 33 120 FCFA, avec une livraison annoncée entre le 3 et le 6 décembre. Nous sommes le 19 décembre, il est midi passé et j'attends toujours le livreur. Ce billet raconte ces quatre semaines, message par message, et explique pourquoi je recommande désormais Cart'In, qui a tenu ses délais quand j'ai commandé chez eux.
+
+![Le suivi de commande Shopmeaway Ivoire bloqué à l'étape « En cours de transit », avant « Vers Côte d'Ivoire », avec une arrivée estimée entre le 30 novembre et le 3 décembre](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
+
+## Ma commande Shopmeaway Ivoire et la date promise
+
+Shopmeaway fait venir des commandes de l'étranger jusqu'à Abidjan. Ma commande porte le numéro ECOMM10209. Je l'ai passée le 20 novembre, pour 33 120 FCFA, et la livraison était annoncée entre le 3 et le 6 décembre. Le jour même, mon interlocuteur chez Shopmeaway m'a envoyé sur WhatsApp le lien de suivi vers mon espace client. Jusque-là, rien à redire.
+
+## Le 6 décembre passe sans nouvelles
+
+Le 5 décembre, donc en plein dans la période annoncée, j'écris pour avoir des nouvelles. La réponse arrive l'après-midi : les colis sont à Abidjan, en cours de dédouanement, et on me contactera pour la livraison. Le dédouanement, c'est le passage en douane où les droits sont calculés et payés avant que la marchandise puisse sortir. Le 6 décembre passe et personne ne me contacte.
+
+Le 9 décembre, je relance avec le même message et une capture d'écran. Le lendemain, on me répond que le colis est toujours à la douane et que la récupération devrait être possible « en début de semaine prochaine ». Le 16 décembre, c'est Shopmeaway qui écrit en premier, pour dire que le colis est encore en dédouanement et que la livraison se fera le vendredi 18 ou le samedi 19.
+
+## Le suivi en ligne racontait autre chose
+
+Pendant qu'on me parlait de douane à Abidjan sur WhatsApp, l'espace client de Shopmeaway affichait autre chose. Les articles y sont expédiés de France par avion, avec une arrivée estimée « entre le 30 novembre et le 3 décembre », et le suivi s'arrête à l'étape « En cours de transit ».
+
+Les étapes « Paiement complété », « Commande passée », « Reçu France » et « Embarqué » sont cochées, mais pas « Vers Côte d'Ivoire », « Demande de livraison », « Préparation » ni la livraison. Pour l'outil de suivi, le colis n'était donc pas encore parti vers la Côte d'Ivoire, alors qu'on m'assurait qu'il était déjà à la douane d'Abidjan. Le lien de suivi ne correspondait pas à la réalité, et c'est pour ça que je devais tout demander sur WhatsApp.
+
+## Le colis est à Abidjan, le livreur pas encore
+
+Le 18 décembre à 17 h 17, Shopmeaway m'annonce avoir bien reçu ma commande à Abidjan et me demande mon adresse. J'envoie ma localisation une minute plus tard. À 17 h 20, on me répond que la livraison se fera le lendemain « compte tenu de l'heure ». Ce samedi à 12 h 51, j'ai demandé à quelle heure passerait le livreur. Au moment où j'écris, le colis n'est pas là.
+
+Ça fait 29 jours depuis la commande et 13 jours de retard sur la dernière date annoncée, et le compteur tourne encore.
+
+## Ce que je reproche à Shopmeaway Ivoire
+
+Alors oui, je sais, la douane ne dépend pas de Shopmeaway, et mon interlocuteur a toujours répondu poliment, avec des excuses dans presque chaque message. Je n'ai rien contre lui. Mais quand un service affiche une date de livraison, il est censé connaître les délais de douane et les avoir comptés dedans, sinon la date n'apprend rien au client.
+
+Ce qui me dérange le plus, c'est d'avoir dû aller chercher l'information. Le premier message sur le retard est une réponse à ma relance du 5 décembre, et le dépassement du 6 décembre ne m'a jamais été annoncé. Entre le 20 novembre et aujourd'hui, j'ai écrit cinq fois pour savoir où en était ma commande, et comme souvent à Abidjan, [tout se passe sur WhatsApp](/fr/20261209-freelance-abidjan-quatre-realites).
+
+## Pourquoi je recommande Cart'In
+
+J'ai commandé chez Cart'In le 24 février et j'ai reçu mon colis le 17 mars, dans le délai qu'ils avaient annoncé. Trois semaines, c'est long, et je le savais avant de payer. C'est tout ce que je demande à ce genre de service, une date à laquelle je peux croire pour m'organiser.
+
+Cart'In permet d'acheter sur Amazon depuis la Côte d'Ivoire et de payer en FCFA. D'après [une dépêche de l'AIP](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, le montant affiché comprend le produit, le transport, les droits de douane, la TVA et la livraison en Côte d'Ivoire, et Cart'In s'occupe de l'achat, de l'expédition depuis la France et du dédouanement. Le délai annoncé est d'environ 15 jours en express après la réception du colis en France.
+
+Selon [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, le service passe par une extension pour Chrome ou Safari sur ordinateur, ou par une application Android et iOS, et il ne demande pas de carte bancaire internationale puisqu'on peut payer par mobile money. Si vous voulez comprendre comment le mobile money se branche aux banques, j'en parlais dans [mon billet sur le PI-SPI de la BCEAO](/fr/20261105-pi-spi-bceao-banque-mobile-money-explique).
+
+Le prix tout compris compte autant que le délai. Avec ce modèle, la douane est l'affaire de Cart'In dès le départ, puisqu'elle est déjà dans le prix et dans la date qu'ils annoncent, et le client n'a pas à suivre son colis à la douane par WhatsApp.
+
+## Mon choix pour les prochaines commandes
+
+Donc voilà, quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet. Pour mes prochains achats à l'étranger, je passe par Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
+
+**Sources :**
+
+- [Côte d'Ivoire-AIP/ Cart'In simplifie l'accès des consommateurs ivoiriens à Amazon](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, Agence Ivoirienne de Presse, 9 décembre 2026
+- [Acheter sur Amazon depuis la Côte d'Ivoire avec Cart'In](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, Digital Mag, 13 décembre 2026
+
+_Capture de couverture : mon espace client Shopmeaway, numéro de suivi masqué._
+
+---
+*[Jean-Luc Houédanou](https://houedanou.com)*
