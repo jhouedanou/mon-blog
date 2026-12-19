@@ -7,7 +7,9 @@ searchIntent: "Is Avengers: Doomsday really bad? What critics hold against it, w
 tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
 ---
 
-Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right away because, reading some people since its release, on December 16 in France and December 18 in the United States, you'd think Marvel had put out the worst thing in the history of cinema. There are no spoilers in this post.
+Hello, this is Mickaël J from Fermez la… no, just kidding.
+
+Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right away because, reading some people since its release, on December 16 in France and December 18 in the United States, you'd think Marvel had put out the worst thing in the history of cinema. I'm talking about it as a former teenager who read Marvel comics and found himself in them. There are no spoilers in this post.
 
 ![A tub of popcorn on a red seat, facing the screen of a cinema](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
@@ -29,17 +31,13 @@ And then there are the headlines. French site Écran Large announces that the fi
 
 There are also those who built up so much in their heads before the release that, watching it, the film didn't live up to their expectations. They're disappointed, and they criticize it because they're disappointed. Between the rumors, the fake trailers and the theories on YouTube, no film could match everything people had imagined.
 
-## Plot holes, like everywhere
-
-So yes, there may be plot holes. But which film or series doesn't have any? None. You just have to enjoy the good parts, and tell yourself that if you don't like it, well, that's on you, it doesn't make the film a disaster.
-
 ## You need to have seen Loki
 
 In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need at least to have seen the Loki series, on Disney+, and it's even better if you've seen Thunderbolts and The Fantastic Four. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
 
 ## The Marvel film with the most personality
 
-I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. I was actually roughly expecting how the film would play out, because Le Lore, one of my favorite YouTube channels, had more or less explained the story the film adapts two years ago. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
 
 As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
 
