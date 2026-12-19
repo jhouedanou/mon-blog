@@ -11,7 +11,7 @@ Bon, je suis allé voir Avengers: Doomsday au cinéma, et je vous ai déjà dit 
 
 ## J'avais pourtant tout prévu
 
-Cette fois, j'avais mis toutes les chances de mon côté. J'avais acheté mon billet en ligne pour éviter la cohue, et j'avais choisi ma place pour éviter les voisins.
+Cette fois, j'avais mis toutes les chances de mon côté. J'avais acheté mon billet en ligne pour éviter la cohue et la file d'attente de l'achat des tickets physiques, ainsi que l'incivisme et ceux qui coupent la file. Et j'avais choisi ma place pour éviter les voisins.
 
 C'était sans compter sur le combo téléphone et « je suis là pour impressionner ma petite amie, donc je vais tout spoiler à l'avance ». Ou sur la voisine de derrière qui donne des coups de pied dans le siège. Ou sur le mec qui vient s'asseoir à côté de vous alors qu'il a quatre rangées vides.
 
