@@ -11,7 +11,7 @@ Okay, I went to see Avengers: Doomsday at the cinema, and I already told you [wh
 
 ## And yet I had planned everything
 
-This time, I had stacked the odds in my favour. I had bought my ticket online to avoid the crowd, and I had picked my seat to avoid neighbours.
+This time, I had stacked the odds in my favour. I had bought my ticket online to avoid the crowd and the queue for paper tickets, as well as the bad manners and the people who cut the line. And I had picked my seat to avoid neighbours.
 
 That was without counting on the combo of the phone and "I'm here to impress my girlfriend, so I'm going to spoil everything in advance". Or on the woman behind me kicking the seat. Or on the guy who comes and sits right next to you when he has four empty rows.
 
