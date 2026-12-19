@@ -1,5 +1,5 @@
 ---
-title: "Zenitude, my Chrome extension against Avengers spoilers"
+title: "Zenitude, my Chrome extension against spoilers"
 createdAt: "2026-12-19T22:00:00Z"
 image: "/images/articles/zenitude-spoilers-masques.webp"
 description: "After an Avengers: Doomsday screening ruined in Abidjan, I made Zenitude, a Chrome extension that hides Avengers and Secret Wars spoilers and shows where to watch Marvel titles in Africa."
