@@ -31,7 +31,7 @@ In this screenshot, the two articles about Doomsday and Secret Wars are blurred,
 
 Since everything starts from the list, you can change it. You open the settings, you put one keyword per line, and the extension then also works for a series or a match. You can pause it on a site, and it sends no data, your settings stay in your browser.
 
-So yes, I know, it has a limit. It reads the text of the page, so it doesn't see a spoiler written inside an image or said in a video.
+So yes, I know, it has a limit. It reads the text of the page, so it doesn't see a spoiler written inside an image or said in a video. That's why on video sites like YouTube, as soon as it finds a spoiler, it opens a small window that offers to blur the whole page, and it pauses the video if you accept.
 
 ## And for watching Marvel at home
 

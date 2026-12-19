@@ -31,7 +31,7 @@ Sur cette capture, les deux articles qui parlent de Doomsday et de Secret Wars s
 
 Comme tout part de la liste, vous pouvez la changer. Vous ouvrez les réglages, vous mettez un mot-clé par ligne, et l'extension sert alors aussi pour une série ou un match. Vous pouvez la mettre en pause sur un site, et elle n'envoie aucune donnée, vos réglages restent dans votre navigateur.
 
-Alors oui, je sais, elle a une limite. Elle lit le texte de la page, donc elle ne voit pas un spoiler écrit dans une image ou dit dans une vidéo.
+Alors oui, je sais, elle a une limite. Elle lit le texte de la page, donc elle ne voit pas un spoiler écrit dans une image ou dit dans une vidéo. C'est pour ça que sur les sites de vidéo comme YouTube, dès qu'elle détecte un spoiler, elle ouvre une petite fenêtre qui vous propose de flouter toute la page, et elle met la vidéo en pause si vous acceptez.
 
 ## Et pour regarder les Marvel chez soi
 
