@@ -129,10 +129,8 @@ function formatDate(createdAt) {
   gap: 0.45rem;
   margin: 0 0 0.6rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent-2-text);
 }
 

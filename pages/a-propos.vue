@@ -210,10 +210,8 @@ useSeo({
 
 .about-header__subtitle {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.16em;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: var(--accent);
   margin: 0 0 1rem 0;
 }
@@ -224,9 +222,7 @@ useSeo({
   gap: 0.35rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: 0.9rem;
   margin: 0;
 
   .material-icons {
@@ -323,10 +319,8 @@ useSeo({
   color: var(--text-primary);
   text-decoration: none;
   font-family: var(--font-mono);
-  font-weight: 500;
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-weight: 400;
+  font-size: 0.9rem;
   transition: all 0.25s ease;
 
   .material-icons {
@@ -356,9 +350,7 @@ useSeo({
   text-decoration: none;
   font-family: var(--font-mono);
   font-size: 0.8rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-weight: 400;
   padding: 0.85rem 1.25rem;
   border: 1px solid var(--border-color);
   border-radius: 2px;

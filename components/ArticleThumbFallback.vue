@@ -15,7 +15,7 @@
       </linearGradient>
 
       <pattern :id="gridId" width="32" height="32" patternUnits="userSpaceOnUse">
-        <path d="M32 0H0V32" fill="none" stroke="var(--grid-line)" stroke-width="1" />
+        <path d="M32 0H0V32" fill="none" stroke="var(--border-color)" stroke-width="1" />
       </pattern>
     </defs>
 
