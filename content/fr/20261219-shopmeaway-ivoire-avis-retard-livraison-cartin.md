@@ -2,7 +2,7 @@
 title: "Shopmeaway Ivoire, mon avis après 13 jours de retard (et pourquoi je reviens à Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Je ne le recommande pas et je reviens à Cart'In."
+description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, livrée seulement le 19, un suivi bloqué. Je ne le recommande pas et je reviens à Cart'In."
 searchIntent: "Shopmeaway Ivoire est-il fiable ? Délais de livraison réels, suivi de commande et dédouanement à Abidjan, et quelle alternative choisir pour commander depuis la Côte d'Ivoire."
 tags: ["opinion", "afrique", "tech"]
 ---
@@ -47,7 +47,7 @@ Mise à jour : à 13 h 55, la livraison a été annoncée, avec 1 h 45 de livrai
 
 _Capture de l'application de livraison à 13 h 55, coursier et numéro de commande floutés._
 
-Ça fait 29 jours depuis la commande et 13 jours de retard sur la dernière date annoncée, et le compteur tourne encore.
+Au total, il s'est passé 29 jours entre la commande et la livraison, avec 13 jours de retard sur la dernière date annoncée.
 
 ## Ce que je reproche à Shopmeaway Ivoire
 
@@ -69,7 +69,13 @@ Le prix tout compris compte autant que le délai. Avec ce modèle, la douane est
 
 ## Je ne vous recommande pas Shopmeaway Ivoire
 
-Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet, mais pour mes prochains achats à l'étranger, je reviens à Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
+Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Pour mes prochains achats à l'étranger, je reviens à Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
+
+**Mise à jour du 19 décembre 2026 :** j'ai été livré à 15 h 24, heure d'Abidjan.
+
+![Le colis Shopmeaway reçu à Abidjan, une enveloppe Amazon fermée par le scotch rouge « Shop me Away », codes-barres et QR codes floutés](/images/articles/shopmeaway-colis-livre.webp)
+
+_Mon colis à la livraison, codes floutés._
 
 **Sources :**
 
