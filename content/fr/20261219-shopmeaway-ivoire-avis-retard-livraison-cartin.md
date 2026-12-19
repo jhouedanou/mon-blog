@@ -2,7 +2,7 @@
 title: "Shopmeaway Ivoire, mon avis après 13 jours de retard (et pourquoi je passe à Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Pourquoi je passe à Cart'In."
+description: "Mon avis sur Shopmeaway Ivoire : une commande de 33 120 FCFA promise entre le 3 et le 6 décembre, pas livrée le 19, un suivi bloqué. Je ne le recommande pas, voici Cart'In."
 searchIntent: "Shopmeaway Ivoire est-il fiable ? Délais de livraison réels, suivi de commande et dédouanement à Abidjan, et quelle alternative choisir pour commander depuis la Côte d'Ivoire."
 tags: ["opinion", "afrique", "tech"]
 ---
@@ -29,7 +29,7 @@ Les étapes « Paiement complété », « Commande passée », « Reçu France �
 
 ## Le colis est à Abidjan, le livreur pas encore
 
-Le 18 décembre à 17 h 17, Shopmeaway m'annonce avoir bien reçu ma commande à Abidjan et me demande mon adresse. J'envoie ma localisation une minute plus tard. À 17 h 20, on me répond que la livraison se fera le lendemain « compte tenu de l'heure ». Ce samedi à 12 h 51, j'ai demandé à quelle heure passerait le livreur. Au moment où j'écris, le colis n'est pas là.
+Le 18 décembre à 17 h 17, Shopmeaway m'annonce avoir bien reçu ma commande à Abidjan et me demande mon adresse. J'envoie ma localisation une minute plus tard. À 17 h 20, on me répond que la livraison se fera le lendemain « compte tenu de l'heure ». Ce samedi à 12 h 51, j'ai demandé à quelle heure passerait le livreur. La réponse est arrivée à 13 h 29, sans heure : « Les livraisons sont en cours ». Au moment où j'écris, le colis n'est pas là.
 
 Ça fait 29 jours depuis la commande et 13 jours de retard sur la dernière date annoncée, et le compteur tourne encore.
 
@@ -38,6 +38,12 @@ Le 18 décembre à 17 h 17, Shopmeaway m'annonce avoir bien reçu ma commande à
 Alors oui, je sais, la douane ne dépend pas de Shopmeaway, et mon interlocuteur a toujours répondu poliment, avec des excuses dans presque chaque message. Je n'ai rien contre lui. Mais quand un service affiche une date de livraison, il est censé connaître les délais de douane et les avoir comptés dedans, sinon la date n'apprend rien au client.
 
 Ce qui me dérange le plus, c'est d'avoir dû aller chercher l'information. Le premier message sur le retard est une réponse à ma relance du 5 décembre, et le dépassement du 6 décembre ne m'a jamais été annoncé. Entre le 20 novembre et aujourd'hui, j'ai écrit cinq fois pour savoir où en était ma commande, et comme souvent à Abidjan, [tout se passe sur WhatsApp](/fr/20261209-freelance-abidjan-quatre-realites).
+
+Et sur WhatsApp, la personne chargée de répondre aux clients a été, dans mon cas, peu réactive. Le 5 décembre, j'écris à 9 h 49 et la réponse arrive à 14 h 26. Le 9 décembre, j'écris à 18 h 15 et la réponse arrive le lendemain à 12 h 24. Ce samedi, j'ai attendu 38 minutes pour apprendre que les livraisons étaient « en cours », sans savoir à quelle heure.
+
+## Un système de suivi mal utilisé
+
+Le problème vient aussi de l'usage que Shopmeaway fait de son propre système d'information. Le site a un suivi détaillé étape par étape, mais pendant les deux semaines où ma commande était à la douane d'Abidjan selon WhatsApp, il affichait toujours « En cours de transit ». Ce samedi à 13 h 31, le suivi est passé d'un coup à « Demande de livraison confirmée », sans jamais avoir montré l'arrivée en Côte d'Ivoire ni le dédouanement. Les étapes sont mises à jour après coup, quand elles le sont, et l'outil qui devait m'éviter de relancer ne m'a rien appris.
 
 ## Pourquoi je recommande Cart'In
 
@@ -49,9 +55,9 @@ Selon [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divo
 
 Le prix tout compris compte autant que le délai. Avec ce modèle, la douane est l'affaire de Cart'In dès le départ, puisqu'elle est déjà dans le prix et dans la date qu'ils annoncent, et le client n'a pas à suivre son colis à la douane par WhatsApp.
 
-## Mon choix pour les prochaines commandes
+## Je ne vous recommande pas Shopmeaway Ivoire
 
-Donc voilà, quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet. Pour mes prochains achats à l'étranger, je passe par Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
+Donc non, je ne vous recommande pas d'utiliser Shopmeaway Ivoire. Quand le livreur sera passé, j'ajouterai l'heure d'arrivée en bas de ce billet, mais pour mes prochains achats à l'étranger, je passe par Cart'In. Je préfère trois semaines annoncées et tenues à deux semaines promises qui en deviennent quatre.
 
 **Sources :**
 
