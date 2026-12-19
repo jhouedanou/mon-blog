@@ -2,7 +2,7 @@
 title: "Avengers: Doomsday is not the disaster you're being sold"
 createdAt: "2026-12-19T18:00:00Z"
 image: "/images/articles/avengers-doomsday-salle-popcorn.webp"
-description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Infinity War, and I only have one complaint."
+description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Age of Ultron, and I only have one complaint."
 searchIntent: "Is Avengers: Doomsday really bad? What critics hold against it, what a viewer who just saw it thinks, and why the film depends on Disney+."
 tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
 ---
@@ -39,7 +39,7 @@ In my view, the people who didn't like the film are often the ones who haven't s
 
 ## The Marvel film with the most personality
 
-I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. And for me, the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
 
 As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
 

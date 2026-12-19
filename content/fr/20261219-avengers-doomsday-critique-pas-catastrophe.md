@@ -2,7 +2,7 @@
 title: "Avengers: Doomsday n'est pas la catastrophe qu'on vous vend"
 createdAt: "2026-12-19T18:00:00Z"
 image: "/images/articles/avengers-doomsday-salle-popcorn.webp"
-description: "Avengers: Doomsday a la pire note de la saga chez les critiques. Je viens de le voir, je l'ai trouvé meilleur qu'Infinity War, et je n'ai qu'un reproche."
+description: "Avengers: Doomsday a la pire note de la saga chez les critiques. Je viens de le voir, je l'ai trouvé meilleur que L'Ère d'Ultron, et je n'ai qu'un reproche."
 searchIntent: "Avengers: Doomsday est-il vraiment raté ? Ce que lui reproche la critique, ce qu'en pense un spectateur qui vient de le voir, et pourquoi le film dépend de Disney+."
 tags: ["opinion", "cinéma", "marvel", "youtube", "afrique"]
 ---
@@ -39,7 +39,7 @@ Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'
 
 ## Le Marvel qui a le plus de personnalité
 
-Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Et pour moi, le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
+Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Et pour moi, le film est meilleur que L'Ère d'Ultron, mais en dessous d'Infinity War. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
 
 Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris.
 
