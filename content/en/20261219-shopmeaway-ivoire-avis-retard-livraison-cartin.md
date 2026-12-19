@@ -1,0 +1,64 @@
+---
+title: "Shopmeaway Ivoire review after 13 days of delay (and why I'm switching to Cart'In)"
+createdAt: "2026-12-19T13:00:00Z"
+image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
+description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. Why I'm switching to Cart'In."
+searchIntent: "Is Shopmeaway Ivoire reliable? Real delivery times, order tracking and customs clearance in Abidjan, and which alternative to use to order from Côte d'Ivoire."
+tags: ["opinion", "africa", "tech"]
+---
+
+Okay, I ordered from Shopmeaway Ivoire on November 20 for 33,120 FCFA (about 50 euros), with delivery announced between December 3 and 6. It's December 19, it's past noon and I'm still waiting for the delivery guy. This post tells those four weeks, message by message, and explains why I now recommend Cart'In, which kept to its delivery times when I ordered from them.
+
+![Shopmeaway Ivoire order tracking stuck at the "In transit" step, before "To Côte d'Ivoire", with an estimated arrival between November 30 and December 3](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
+
+## My Shopmeaway Ivoire order and the promised date
+
+Shopmeaway ships orders from abroad to Abidjan, Côte d'Ivoire's largest city. My order number is ECOMM10209. I placed it on November 20, for 33,120 FCFA, and delivery was announced between December 3 and 6. The same day, my contact at Shopmeaway sent me the tracking link to my customer account on WhatsApp. Nothing to complain about so far.
+
+## December 6 goes by without news
+
+On December 5, right in the announced window, I write to ask for news. The answer comes in the afternoon: the parcels are in Abidjan, going through customs clearance, and they'll contact me for delivery. Customs clearance is the step where duties are calculated and paid before the goods can leave customs. December 6 goes by and nobody contacts me.
+
+On December 9, I follow up with the same message and a screenshot. The next day, I'm told the parcel is still at customs and that pickup should be possible "early next week". On December 16, Shopmeaway writes first, to say the parcel is still in customs clearance and that delivery will be on Friday the 18th or Saturday the 19th.
+
+## The online tracking said something else
+
+While WhatsApp was telling me about customs in Abidjan, the Shopmeaway customer account showed something else. The items are shipped from France by air, with an estimated arrival "between November 30 and December 3", and the tracking stops at the "In transit" step.
+
+The "Payment completed", "Order placed", "Received in France" and "Shipped" steps are ticked, but not "To Côte d'Ivoire", "Delivery request", "Preparation" or the delivery. According to the tracking tool, the parcel hadn't even left for Côte d'Ivoire yet, while I was being told it was already at customs in Abidjan. The tracking link didn't match reality, which is why I had to ask for everything on WhatsApp.
+
+## The parcel is in Abidjan, the delivery guy isn't here yet
+
+On December 18 at 5:17 pm, Shopmeaway tells me they've received my order in Abidjan and asks for my address. I send my location a minute later. At 5:20 pm, they reply that delivery will be the next day "given the time". This Saturday at 12:51 pm, I asked what time the delivery guy would come. As I write this, the parcel isn't here.
+
+That's 29 days since the order and 13 days past the last announced date, and counting.
+
+## What I hold against Shopmeaway Ivoire
+
+So yes, I know, customs isn't Shopmeaway's fault, and my contact always answered politely, with apologies in nearly every message. I have nothing against him. But when a service displays a delivery date, it's supposed to know customs delays and have included them, otherwise the date tells the customer nothing.
+
+What bothers me most is having to go and get the information myself. The first message about the delay was a reply to my December 5 follow-up, and nobody ever told me the December 6 date had been missed. Between November 20 and today, I wrote five times to find out where my order was, and as is often the case in Abidjan, [everything happens on WhatsApp](/en/20261209-freelance-abidjan-quatre-realites).
+
+## Why I recommend Cart'In
+
+I ordered from Cart'In on February 24 and received my parcel on March 17, within the time they had announced. Three weeks is long, and I knew it before paying. That's all I ask of this kind of service, a date I can believe so I can plan around it.
+
+Cart'In lets you buy on Amazon from Côte d'Ivoire and pay in FCFA, the West African CFA franc. According to [a dispatch from the AIP](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, the Ivorian press agency, the displayed amount includes the product, shipping, customs duties, VAT and delivery in Côte d'Ivoire, and Cart'In handles the purchase, shipping from France and customs clearance. The announced delay is about 15 days by express after the parcel is received in France.
+
+According to [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, the service works through a Chrome or Safari extension on a computer, or an Android and iOS app, and doesn't require an international bank card since you can pay with mobile money. If you want to understand how mobile money connects to banks, I covered it in [my post on the BCEAO's PI-SPI](/en/20261105-pi-spi-bceao-banque-mobile-money-explique).
+
+The all-inclusive price matters as much as the delay. With this model, customs is Cart'In's problem from the start, since it's already in the price and in the date they announce, and the customer doesn't have to follow their parcel through customs on WhatsApp.
+
+## My choice for my next orders
+
+So there you go, once the delivery guy has come, I'll add the arrival time at the bottom of this post. For my next purchases from abroad, I'm going with Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
+
+**Sources:**
+
+- [Côte d'Ivoire-AIP/ Cart'In simplifie l'accès des consommateurs ivoiriens à Amazon](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}, Agence Ivoirienne de Presse, December 9, 2026 (in French)
+- [Acheter sur Amazon depuis la Côte d'Ivoire avec Cart'In](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, Digital Mag, December 13, 2026 (in French)
+
+_Cover screenshot: my Shopmeaway customer account, tracking number hidden._
+
+---
+*[Jean-Luc Houédanou](https://houedanou.com)*
