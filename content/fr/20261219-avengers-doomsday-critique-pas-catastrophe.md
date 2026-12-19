@@ -1,7 +1,7 @@
 ---
 title: "Avengers: Doomsday n'est pas la catastrophe qu'on vous vend"
 createdAt: "2026-12-19T18:00:00Z"
-image: "/images/articles/pexels-salle-cinema-7991318.webp"
+image: "/images/articles/avengers-doomsday-salle-popcorn.webp"
 description: "Avengers: Doomsday a la pire note de la saga chez les critiques. Je viens de le voir, je l'ai trouvé meilleur qu'Infinity War, et je n'ai qu'un reproche."
 searchIntent: "Avengers: Doomsday est-il vraiment raté ? Ce que lui reproche la critique, ce qu'en pense un spectateur qui vient de le voir, et pourquoi le film dépend de Disney+."
 tags: ["opinion", "cinéma", "marvel", "youtube", "afrique"]
@@ -9,7 +9,7 @@ tags: ["opinion", "cinéma", "marvel", "youtube", "afrique"]
 
 Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de suite parce qu'à lire certains depuis sa sortie, le 16 décembre en France et le 18 aux États-Unis, on croirait que Marvel a sorti la pire chose de l'histoire du cinéma. Il n'y aura pas de spoilers dans ce billet.
 
-![Des spectateurs de dos dans une salle de cinéma sombre, face à un grand écran](/images/articles/pexels-salle-cinema-7991318.webp)
+![Un pot de pop-corn posé sur un fauteuil rouge, face à l'écran d'une salle de cinéma](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
 ## Ce que dit la critique
 
@@ -46,8 +46,6 @@ Par contre, j'ai une critique, et c'est la seule. Le film est trop rattaché à 
 ## Allez le voir
 
 Donc voilà, je ne me fie plus aux notes ni aux titres qui annoncent une catastrophe à chaque sortie Marvel. Allez le voir, de préférence après avoir vu Loki si vous y avez accès, et faites-vous votre propre avis.
-
-_Photo de couverture : [Pexels](https://www.pexels.com/photo/7991318/){target="_blank" rel="noopener"}._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*

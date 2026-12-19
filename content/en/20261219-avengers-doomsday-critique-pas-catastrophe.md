@@ -1,7 +1,7 @@
 ---
 title: "Avengers: Doomsday is not the disaster you're being sold"
 createdAt: "2026-12-19T18:00:00Z"
-image: "/images/articles/pexels-salle-cinema-7991318.webp"
+image: "/images/articles/avengers-doomsday-salle-popcorn.webp"
 description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Infinity War, and I only have one complaint."
 searchIntent: "Is Avengers: Doomsday really bad? What critics hold against it, what a viewer who just saw it thinks, and why the film depends on Disney+."
 tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
@@ -9,7 +9,7 @@ tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
 
 Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right away because, reading some people since its release, on December 16 in France and December 18 in the United States, you'd think Marvel had put out the worst thing in the history of cinema. There are no spoilers in this post.
 
-![Viewers seen from behind in a dark cinema, facing a big screen](/images/articles/pexels-salle-cinema-7991318.webp)
+![A tub of popcorn on a red seat, facing the screen of a cinema](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
 ## What the critics say
 
@@ -46,8 +46,6 @@ That said, I do have one criticism, and only one. The film is too tied to the Di
 ## Go see it
 
 So there you go, I no longer trust the scores or the headlines that announce a disaster with every Marvel release. Go see it, preferably after watching Loki if you have access to it, and make up your own mind.
-
-_Cover photo: [Pexels](https://www.pexels.com/photo/7991318/){target="_blank" rel="noopener"}._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
