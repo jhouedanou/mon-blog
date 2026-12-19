@@ -33,13 +33,13 @@ Il y a aussi ceux qui se sont tellement fait de films avant la sortie qu'en le r
 
 ## Il faut avoir vu Loki
 
-À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut au minimum avoir vu la série Loki, sur Disney+, et c'est encore mieux si vous avez vu Thunderbolts et Les 4 Fantastiques. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
+À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut au minimum avoir vu la série Loki, sur Disney+, et c'est encore mieux si vous avez vu Shang-Chi, Thunderbolts et Les 4 Fantastiques. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
 
-## Le Marvel qui a le plus de personnalité
+## Le Marvel le plus ambitieux
 
-Moi, je n'ai pas vu Loki, mais je suis abonné à Eavoss, New Rockstars et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Je m'attendais d'ailleurs à peu près au déroulement du film, parce que Le Lore, l'une de mes chaînes préférées sur YouTube, avait plus ou moins bien expliqué l'histoire que le film adapte, il y a deux ans. Et pour moi, le film est meilleur que L'Ère d'Ultron, mais en dessous d'Infinity War. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
+Moi, je n'ai pas vu Loki, mais je suis abonné à [New Rockstars](https://www.youtube.com/@NewRockstars){target="_blank" rel="noopener"} et Le Lore, donc l'univers Marvel, je le maîtrise plus ou moins. Je m'attendais d'ailleurs à peu près au déroulement du film, parce que Le Lore, l'une de mes chaînes préférées sur YouTube, avait plus ou moins bien expliqué l'histoire que le film adapte, il y a deux ans. Et pour moi, le film est meilleur que L'Ère d'Ultron, mais en dessous d'Infinity War. C'est à mon avis le film Marvel le plus ambitieux. C'est la première fois qu'un film du MCU est aussi nihiliste. Je ne peux pas aller plus loin sans faire de spoiler, et j'ai [une extension](/fr/20261219-zenitude-extension-chrome-anti-spoilers-avengers) qui montre à quel point je déteste les spoilers. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Magneto a toujours autant la classe, Doom est superbement énervant, et c'est un bon divertissement.
 
-Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris.
+Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris. Côté ambiance, ça m'a rappelé le futur de X-Men: Days of Future Past, qui était sombre et en ruine pour la même raison.
 
 ## Mon seul reproche, Disney+
 

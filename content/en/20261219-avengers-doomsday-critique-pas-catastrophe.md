@@ -33,13 +33,13 @@ There are also those who built up so much in their heads before the release that
 
 ## You need to have seen Loki
 
-In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need at least to have seen the Loki series, on Disney+, and it's even better if you've seen Thunderbolts and The Fantastic Four. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
+In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need at least to have seen the Loki series, on Disney+, and it's even better if you've seen Shang-Chi, Thunderbolts and The Fantastic Four. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
 
-## The Marvel film with the most personality
+## The most ambitious Marvel film
 
-I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. I was actually roughly expecting how the film would play out, because Le Lore, one of my favorite YouTube channels, had more or less explained the story the film adapts two years ago. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I haven't seen Loki myself, but I'm subscribed to [New Rockstars](https://www.youtube.com/@NewRockstars){target="_blank" rel="noopener"} and Le Lore on YouTube, so I more or less know my way around the Marvel universe. I was actually roughly expecting how the film would play out, because Le Lore, one of my favorite YouTube channels, had more or less explained the story the film adapts two years ago. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the most ambitious Marvel film. It's the first time an MCU film has been this nihilistic. I can't go any further without spoiling, and I have [an extension](/en/20261219-zenitude-extension-chrome-anti-spoilers-avengers) that shows how much I hate spoilers. There's humor and emotion, all the X-Men are there, Magneto is as classy as ever, Doom is superbly infuriating, and it's good entertainment.
 
-As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
+As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey. In terms of mood, it reminded me of the future in X-Men: Days of Future Past, which was dark and in ruins for the same reason.
 
 ## My only complaint, Disney+
 
