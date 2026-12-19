@@ -13,11 +13,11 @@ Bon, je suis allé voir Avengers: Doomsday au cinéma, et je vous ai déjà dit 
 
 Cette fois, j'avais mis toutes les chances de mon côté. J'avais acheté mon billet en ligne pour éviter la cohue et la file d'attente de l'achat des tickets physiques, ainsi que l'incivisme et ceux qui coupent la file. Et j'avais choisi ma place pour éviter les voisins.
 
-C'était sans compter sur le combo téléphone et « je suis là pour impressionner ma petite amie, donc je vais tout spoiler à l'avance ». Ou sur la voisine de derrière qui donne des coups de pied dans le siège. Ou sur le mec qui vient s'asseoir à côté de vous alors qu'il a quatre rangées vides.
+C'était sans compter sur le « je suis là pour impressionner ma petite amie, donc je vais tout spoiler à l'avance ». Ou sur la voisine de derrière qui donne des coups de pied dans le siège. Ou sur le mec qui vient s'asseoir à côté de vous alors qu'il a quatre rangées vides.
 
 ## Ce qu'une appli peut faire
 
-Je sais qu'une application ne peut pas réparer la bonne éducation, donc contre les coups de pied et le voisin collé, je n'ai rien. Par contre, le spoiler ne reste pas dans la salle. Vous le retrouvez sur Internet, dans un titre de vidéo ou dans un commentaire, et là, je peux faire quelque chose pour ceux qui le souhaitent.
+Je sais qu'une application ne peut pas réparer la bonne éducation, donc contre les coups de pied et le voisin collé, je n'ai rien. Là, il faut changer de place, si c'est possible. Par contre, le spoiler ne reste pas dans la salle. Vous le retrouvez sur Internet, dans un titre de vidéo ou dans un commentaire, et là, je peux faire quelque chose pour ceux qui le souhaitent.
 
 Donc, en tant que [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, j'ai fait une extension Chrome, et je l'ai appelée Zenitude.
 
