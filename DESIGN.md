@@ -211,5 +211,6 @@ lignes de liste et les sections. Pas de quadrillage de fond.
 - Ne pas faire : des cartes à cadre, des pastilles, un quadrillage de fond.
 - Ne pas faire : un deuxième bouton cuivre plein dans la même zone.
 - Ne pas faire : des emoji à la place d'icônes.
-- Reste à faire : les cartes Open Graph (`scripts/build-og-cards.mjs`) utilisent
-  encore Caprasimo ; les pages CV, VR et Blogvision gardent leur propre style.
+- Cartes Open Graph (`npm run og:cards`, `scripts/build-og-cards.mjs`) : mêmes
+  couleurs, label à point cuivre, Fraunces Light (`scripts/fonts`) et Figtree.
+- Les pages CV, VR et Blogvision gardent leur propre style.

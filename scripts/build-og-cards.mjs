@@ -14,10 +14,10 @@ import path from 'node:path'
 
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname)
 
-// Polices du site (Caprasimo pour le nom, Figtree pour le reste), livrées dans
-// scripts/fonts sous licence OFL. sharp rend le SVG avec fontconfig : on lui
-// donne une configuration qui pointe vers ce dossier AVANT de le charger, pour
-// que les cartes aient la même typographie partout, quelle que soit la machine.
+// Polices du site (Fraunces Light pour les titres, Figtree pour le reste),
+// livrées dans scripts/fonts sous licence OFL. sharp rend le SVG avec
+// fontconfig : on lui donne une configuration qui pointe vers ce dossier AVANT
+// de le charger, pour que les cartes aient la même typographie partout.
 const FONTS_DIR = path.join(ROOT, 'scripts', 'fonts')
 const fcDir = mkdtempSync(path.join(os.tmpdir(), 'og-fonts-'))
 const fcFile = path.join(fcDir, 'fonts.conf')
@@ -36,48 +36,44 @@ const WIDTH = 1200
 const HEIGHT = 630
 const JPEG = { quality: 82, mozjpeg: true, chromaSubsampling: '4:2:0' }
 
-// Couleurs du site (DESIGN.md) : bleu nuit, cuivre, lavande.
-const BG = '#111522'
+// Couleurs du site (DESIGN.md) : presque noir, crème et cuivre, comme le portfolio.
+const BG = '#0b0e18'
 const INK = '#f3eee5'
 const MUTED = '#a8adbb'
-const COPPER = '#c27a5b'
-const COPPER_TEXT = '#e0a083'
-const LAVENDER = '#b8beff'
-const GRID = 'rgba(137,148,228,0.07)'
+const COPPER = '#e0a083'
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 
-// Grille de 72 px du site, en fond de la carte par défaut.
-function gridPattern() {
-  return `<defs><pattern id="g" width="72" height="72" patternUnits="userSpaceOnUse">
-    <path d="M72 0H0V72" fill="none" stroke="${GRID}" stroke-width="1"/></pattern></defs>
-  <rect width="100%" height="100%" fill="url(#g)"/>`
+// Label du site : un point cuivre, puis un mot.
+function label(x, y, size, text) {
+  const r = Math.round(size * 0.22)
+  return `<circle cx="${x + r}" cy="${y - size * 0.33}" r="${r}" fill="${COPPER}"/>
+  <text x="${x + r * 2 + size * 0.5}" y="${y}" font-family="Figtree" font-size="${size}" fill="${MUTED}">${esc(text)}</text>`
 }
 
-// Carte par défaut : « Le blog de » en label, le nom en Caprasimo, l'accroche.
+// Carte par défaut : label « Le blog », titre en Fraunces fin avec une
+// deuxième ligne en italique cuivre, adresse du site en pied.
 function defaultCardSvg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}">
   <rect width="100%" height="100%" fill="${BG}"/>
-  ${gridPattern()}
-  <circle cx="1080" cy="40" r="300" fill="none" stroke="rgba(137,148,228,0.22)" stroke-width="2"/>
-  <text x="96" y="190" font-family="Figtree" font-size="30" font-weight="700" letter-spacing="4" fill="${LAVENDER}">LE BLOG DE</text>
-  <text x="92" y="300" font-family="Caprasimo" font-size="96" fill="${INK}">Jean-Luc Houédanou</text>
-  <text x="96" y="380" font-family="Figtree" font-size="34" fill="${MUTED}">Tech, culture numérique et réflexions depuis Abidjan</text>
-  <rect x="96" y="470" width="300" height="72" rx="6" fill="${COPPER}"/>
-  <text x="246" y="517" text-anchor="middle" font-family="Figtree" font-size="30" font-weight="700" fill="#1b1420">houedanou.com</text>
+  ${label(96, 150, 30, 'Le blog')}
+  <text x="92" y="290" font-family="Fraunces" font-weight="300" font-size="88" letter-spacing="-1.5" fill="${INK}">Jean-Luc Houédanou,</text>
+  <text x="92" y="380" font-family="Fraunces" font-style="italic" font-weight="300" font-size="62" letter-spacing="-1" fill="${COPPER}">développeur web freelance à Abidjan.</text>
+  <rect x="96" y="478" width="1008" height="1" fill="rgba(243,238,229,0.16)"/>
+  <text x="96" y="545" font-family="Figtree" font-size="30" fill="${MUTED}">houedanou.com</text>
+  <text x="${WIDTH - 96}" y="545" text-anchor="end" font-family="Figtree" font-size="30" fill="${MUTED}">Tech, web et culture numérique</text>
 </svg>`
 }
 
-// Bandeau de marque en pied de carte d'article : bleu nuit, nom en Caprasimo,
-// filet cuivre, adresse en lavande.
+// Bandeau de marque en pied de carte d'article : presque noir, label à point
+// cuivre, nom en Fraunces fin, adresse en cuivre.
 function brandBandSvg() {
   const h = 88
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${h}">
   <rect width="100%" height="100%" fill="${BG}" fill-opacity="0.95"/>
-  <rect x="0" y="0" width="${WIDTH}" height="4" fill="${COPPER}"/>
-  <text x="48" y="36" font-family="Figtree" font-size="17" font-weight="700" letter-spacing="3" fill="${LAVENDER}">LE BLOG DE</text>
-  <text x="46" y="72" font-family="Caprasimo" font-size="32" fill="${INK}">Jean-Luc Houédanou</text>
-  <text x="${WIDTH - 48}" y="60" text-anchor="end" font-family="Figtree" font-size="28" font-weight="700" fill="${COPPER_TEXT}">houedanou.com</text>
+  ${label(48, 54, 22, 'Le blog')}
+  <text x="190" y="57" font-family="Fraunces" font-weight="300" font-size="34" letter-spacing="-0.5" fill="${INK}">Jean-Luc Houédanou</text>
+  <text x="${WIDTH - 48}" y="56" text-anchor="end" font-family="Figtree" font-size="26" fill="${COPPER}">houedanou.com</text>
 </svg>`
 }
 
