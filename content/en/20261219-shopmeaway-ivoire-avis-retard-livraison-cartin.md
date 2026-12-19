@@ -2,7 +2,7 @@
 title: "Shopmeaway Ivoire review after 13 days of delay (and why I'm going back to Cart'In)"
 createdAt: "2026-12-19T13:00:00Z"
 image: "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"
-description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, still not delivered on the 19th, with stuck tracking. I don't recommend it and I'm going back to Cart'In."
+description: "My Shopmeaway Ivoire review: a 33,120 FCFA order promised for December 3 to 6, only delivered on the 19th, with stuck tracking. I don't recommend it and I'm going back to Cart'In."
 searchIntent: "Is Shopmeaway Ivoire reliable? Real delivery times, order tracking and customs clearance in Abidjan, and which alternative to use to order from Côte d'Ivoire."
 tags: ["opinion", "africa", "tech"]
 ---
@@ -47,7 +47,7 @@ Update: at 1:55 pm, the delivery was announced, with 1 hour 45 minutes of delive
 
 _Screenshot of the delivery app at 1:55 pm, courier and order number blurred._
 
-That's 29 days since the order and 13 days past the last announced date, and counting.
+In total, 29 days went by between the order and the delivery, 13 days past the last announced date.
 
 ## What I hold against Shopmeaway Ivoire
 
@@ -69,7 +69,13 @@ The all-inclusive price matters as much as the delay. With this model, customs i
 
 ## I don't recommend Shopmeaway Ivoire
 
-So no, I don't recommend using Shopmeaway Ivoire. Once the delivery guy has come, I'll add the arrival time at the bottom of this post, but for my next purchases from abroad, I'm going back to Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
+So no, I don't recommend using Shopmeaway Ivoire. For my next purchases from abroad, I'm going back to Cart'In. I'd rather have three weeks announced and kept than two weeks promised that turn into four.
+
+**Update, December 19, 2026:** my parcel was delivered at 3:24 pm, Abidjan time.
+
+![The Shopmeaway parcel received in Abidjan, an Amazon envelope sealed with red "Shop me Away" tape, barcodes and QR codes blurred](/images/articles/shopmeaway-colis-livre.webp)
+
+_My parcel on delivery, codes blurred._
 
 **Sources:**
 
