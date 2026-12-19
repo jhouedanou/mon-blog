@@ -115,10 +115,8 @@ defineProps({
   position: relative;
   z-index: 1;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-size: 0.85rem;
+  font-weight: 400;
   color: #fff;
   background: rgba(0, 0, 0, 0.7);
   backdrop-filter: blur(4px);

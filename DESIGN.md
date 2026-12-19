@@ -1,11 +1,10 @@
 ---
 name: Jean-Luc Houédanou, développeur web freelance à Abidjan
-description: Identité du CV en ligne (portfolio.houedanou.com) appliquée au blog — bleu nuit, cuivre et lavande, Figtree serré, labels de données en monospace, angles de 4 px
+description: Magazine photo dans l'identité du portfolio (portfolio.houedanou.com) — presque noir, crème et cuivre, titres en Fraunces fin, texte en Figtree, labels à point cuivre, boutons en pilule
 colors:
-  bg: "#111522"
-  bg-secondary: "#161d2e"
+  bg: "#0b0e18"
+  bg-secondary: "#111522"
   card: "#192236"
-  elevated: "#202b43"
   ink: "#f3eee5"
   text: "#ccd0da"
   muted: "#a8adbb"
@@ -13,207 +12,170 @@ colors:
   copper-text: "#e0a083"
   copper-fill: "#c27a5b"
   copper-contrast: "#1b1420"
-  lavender: "#8994e4"
-  lavender-text: "#b8beff"
-  light-bg: "#f3f4f8"
-  light-ink: "#111522"
+  light-bg: "#f3eee5"
+  light-ink: "#0b0e18"
+  light-muted: "#555b6b"
   light-copper-text: "#984c28"
-  light-lavender-text: "#3f4aab"
 typography:
-  wordmark:
-    fontFamily: "Caprasimo, Georgia, serif"
-    fontSize: "1.12rem"
-    fontWeight: 400
-  title-home:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "clamp(1.45rem, 2.2vw, 1.85rem)"
-    fontWeight: 600
-    lineHeight: 1.15
-    letterSpacing: "-0.03em"
+  display:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontWeight: 300
+    letterSpacing: "-0.02em"
+  title-featured:
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "clamp(2.3rem, 5vw, 4.6rem)"
+    fontWeight: 300
   title-article:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "clamp(2.2rem, 4.2vw, 3.75rem)"
-    fontWeight: 600
-    lineHeight: 1.02
-    letterSpacing: "-0.04em"
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "clamp(2.5rem, 5.6vw, 5rem)"
+    fontWeight: 300
   h2:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "1.85rem"
-    fontWeight: 600
-    lineHeight: 1.15
-    letterSpacing: "-0.035em"
-  body-article:
-    fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "1.1875rem"
-    fontWeight: 400
-    lineHeight: 1.78
+    fontFamily: "Fraunces, Georgia, serif"
+    fontSize: "2.2rem"
+    fontWeight: 300
   body:
     fontFamily: "Figtree, system-ui, sans-serif"
-    fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.7
-  data-label:
+  label:
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+  code:
     fontFamily: "JetBrains Mono, ui-monospace, monospace"
-    fontSize: "0.72rem"
-    fontWeight: 600
-    letterSpacing: "0.1em"
-    textTransform: "uppercase"
 rounded:
-  base: "4px"
-  hero-image: "12px 44px 12px 44px"
+  base: "8px"
+  large: "18px"
+  pill: "999px"
 spacing:
   gutter: "clamp(1rem, 4vw, 2.5rem)"
-  wrap: "1240px"
-  header: "72px"
+  wrap: "1320px"
   reading-column: "640px"
 components:
   button-primary:
     backgroundColor: "{colors.copper-fill}"
     textColor: "{colors.copper-contrast}"
-    rounded: "{rounded.base}"
-    height: "44px"
+    rounded: "{rounded.pill}"
   button-secondary:
     backgroundColor: "transparent"
     textColor: "{colors.ink}"
-    border: "1px solid rgba(243, 238, 229, 0.28)"
-    rounded: "{rounded.base}"
-    height: "44px"
+    border: "1px solid rgba(243, 238, 229, 0.4)"
+    rounded: "{rounded.pill}"
   chip:
-    fontFamily: "{typography.data-label.fontFamily}"
-    border: "1px solid rgba(243, 238, 229, 0.14)"
-    rounded: "{rounded.base}"
-    height: "32px"
+    border: "1px solid rgba(243, 238, 229, 0.12)"
+    rounded: "{rounded.pill}"
   card:
-    background: "linear-gradient(135deg, {colors.card}, {colors.bg-secondary})"
-    border: "1px solid rgba(243, 238, 229, 0.14)"
-    rounded: "{rounded.base}"
-  panel-copper:
-    backgroundColor: "rgba(194, 122, 91, 0.16)"
-    border: "1px solid rgba(194, 122, 91, 0.42)"
-  panel-lavender:
-    backgroundColor: "rgba(137, 148, 228, 0.14)"
-    border: "1px solid rgba(137, 148, 228, 0.42)"
-  site-header:
-    backgroundColor: "rgba(17, 21, 34, 0.86)"
-    height: "72px"
+    background: "none"
+    image-rounded: "{rounded.large}"
 ---
 
 # Design System : Jean-Luc Houédanou, développeur web freelance à Abidjan
 
 ## Overview
 
-Le blog reprend le monde visuel du CV en ligne,
-[portfolio.houedanou.com](https://portfolio.houedanou.com/).
-Les deux sites se renvoient l'un à l'autre : l'encadré « Carnet de bord » du CV
-mène au blog, le bouton « CV » de l'en-tête et l'encadré du pied de page du blog
-mènent au CV.
+Le blog est un magazine photo dans l'identité du portfolio,
+[portfolio.houedanou.com](https://portfolio.houedanou.com/) : grandes photos,
+grands titres en serif fin, mise en page irrégulière. Les deux sites se
+ressemblent et se renvoient l'un à l'autre (bouton « Portfolio » de l'en-tête,
+bandeau « On construit quelque chose ensemble ? » en bas de page).
 
-- Mode impeccable : **Read** pour les billets (comprendre, lire longtemps),
-  **Persuade** léger pour l'accueil (choisir un billet).
-- Le logo (`/favicon-96x96.png`, monogramme JL) reste celui du blog. Il est
-  incliné de -3°, comme le monogramme « JLH » du CV.
-- Sombre par défaut, comme le CV. Le bouton de l'en-tête passe en clair pour
+- Sombre par défaut. Le bouton rond de l'en-tête passe en clair (crème) pour
   la visite (sessionStorage, clé `theme-override` = `light`).
+- Le logo (`/favicon-96x96.png`, monogramme JL) reste droit.
 
 Sources : `assets/custom.scss` (jetons), `components/SiteHeader.vue`,
-`layouts/default.vue`, `components/ArticleList.vue`, `pages/[...slug].vue`.
+`layouts/default.vue`, `components/ArticleList.vue`, `pages/[...slug].vue`,
+`components/TableOfContents.vue`.
 
 ## Colors
 
-Trois couleurs, comme sur le CV : bleu nuit (fond), cuivre (action et
-emphase), lavande (données et repères). Les photos gardent leurs couleurs.
+Deux couleurs, comme le portfolio : presque noir et crème, avec le cuivre
+pour l'emphase. Les photos gardent leurs couleurs.
 
-### Cuivre
-
-- `--accent` : cuivre pour le texte et les filets (`#e0a083` en sombre, 8,2:1 ;
-  `#984c28` en clair, 5,6:1).
-- `--accent-fill` : aplat des boutons (`#c27a5b`), toujours avec
-  `--accent-contrast` (`#1b1420`) dessus, 5,4:1.
-- Ne jamais poser du texte sombre sur `--accent` : utiliser `--accent-fill`.
-
-### Lavande
-
-- `--accent-2-text` : dates, temps de lecture, labels, survols des étiquettes
-  (`#b8beff` en sombre, 10,3:1 ; `#3f4aab` en clair, 6,9:1).
-- `--accent-2` : pastilles, focus du champ de recherche, barre de défilement.
-
-### Neutres
-
-`--text-primary` (titres), `--text-secondary` (texte des billets, 11,2:1),
-`--text-muted` (résumés, chapôs, 8,0:1). `--text-faded` ne sert jamais au texte.
+- `--accent` : cuivre pour le texte (`#e0a083` en sombre, 8,7:1 ; `#984c28`
+  en clair, 5,3:1). Numéros des cartes, point des labels, deuxième ligne des
+  titres en italique, lien actif.
+- `--accent-fill` (`#c27a5b`) : aplat des boutons, toujours avec
+  `--accent-contrast` (`#1b1420`) dessus, 5,3:1.
+- Neutres : `--text-primary` (titres), `--text-secondary` (texte des billets,
+  12,5:1), `--text-muted` (dates, résumés, 8,6:1 en sombre, 5,9:1 en clair).
+  `--text-faded` ne sert jamais au texte.
+- La lavande a disparu. Les anciens jetons `--accent-2*` existent encore et
+  pointent vers le cuivre ou les neutres, pour les pages pas encore revues.
 
 ### Named Rules
 
-- **Priorité au contenu, pas à l'auteur.** Le nom de l'auteur n'est jamais
-  mis en vedette (pas de nom géant en ouverture). Le titre de l'accueil garde
-  le texte « Le blog de Jean-Luc Houédanou » pour le SEO, en petit : c'est le
-  texte du h1 qui compte, pas sa taille.
-- **Une seule action en cuivre plein par zone.** En-tête : « CV ↗ ». Pied de
-  page : « Voir mon CV ». Le reste est en contour.
-- **La lavande dit « donnée ».** Une date, une durée, un compteur, un label de
-  section sont en mono lavande.
+- **Priorité au contenu, pas à l'auteur.** Le nom de l'auteur n'est jamais en
+  grand. Le h1 de l'accueil garde son texte pour le SEO, en petit et en gris.
+  Le premier billet est visible dès le premier écran.
+- **Un seul bouton plein par zone.** Le reste est en contour ou en texte.
 
 ## Typography
 
-- **Figtree** (400–700) pour tout : titres, texte, boutons.
-- **Caprasimo** uniquement pour le nom « Jean-Luc Houédanou » dans l'en-tête et
-  le pied de page, comme sur le CV.
-- **JetBrains Mono** pour les données : dates, temps de lecture, étiquettes,
-  compteurs, labels de colonnes.
+- **Fraunces**, graisse 300, pour les titres : billets, intertitres, cartes,
+  titres de section. Une deuxième ligne peut passer en *italique cuivre*
+  (`<em>` dans un titre), comme « Les derniers billets, *depuis Abidjan.* ».
+- **Figtree** pour le texte, les labels, les boutons et la navigation.
+- **JetBrains Mono** seulement pour le code des billets (`--font-code`).
+- Pas de capitales, pas d'interlettrage large. `--font-mono` pointe vers
+  Figtree : les anciens labels de données sont maintenant en texte simple.
 
 ### Hierarchy
 
-| Rôle | Taille | Graisse | Interlettrage |
-|---|---|---|---|
-| Titre d'accueil | clamp(1.45rem, 2.2vw, 1.85rem) | 600 | -0.03em |
-| Titre de billet | clamp(2.2rem, 4.2vw, 3.75rem) | 600 | -0.04em |
-| H2 de billet | 1.85rem | 600 | -0.035em |
-| Texte de billet | 1.1875rem / 1.78 | 400 | normal |
-| Label de données | 0.72rem, capitales | 600 | 0.1em |
+| Rôle | Taille | Graisse |
+|---|---|---|
+| Titre de billet | clamp(2.5rem, 5.6vw, 5rem) | 300 |
+| Titre du billet à la une | clamp(2.3rem, 5vw, 4.6rem) | 300 |
+| H2 de billet | 2.2rem (1.85rem sur mobile) | 300 |
+| Chapô (résumé) | 1.65rem, Fraunces italique | 300 |
+| Texte de billet | 1.1875rem / 1.78 | 400 |
+| Label | 0.875rem, point cuivre | 400 |
 
 ### Named Rules
 
-- **Interlettrage plancher : -0.04em.** Le CV descend à -0.06em ; le blog
-  s'arrête à -0.04em pour la lisibilité des longs titres.
-- **Fer à gauche.** Plus de texte justifié dans les billets.
-- **Colonne de lecture : 640 px**, soit 70 à 78 signes par ligne.
+- **Fer à gauche.** Pas de texte justifié.
+- **Colonne de lecture : 640 px.**
 - **Espace fine insécable avant « : ; ! ? »** dans les titres français
-  affichés (`utils/typography.js`). Le texte source n'est pas modifié.
+  affichés (`utils/typography.js`).
 
 ## Layout
 
-- Largeur max : 1240 px (`--wrap`), gouttière `--gutter`.
-- Accueil : ouverture courte (titre du blog en petit, phrase de présentation,
-  recherche, ligne de thèmes), puis billet à la une et grille de cartes (3, 2
-  puis 1 colonne). Le premier billet est visible dès le premier écran. Un bouton « Afficher plus » remplace le
-  défilement infini, pour que le pied de page reste atteignable.
-- Billet : visuel à gauche et titre à droite, puis sommaire à gauche et texte
-  à droite. Sous 1150 px, le sommaire devient un bouton flottant.
+- Largeur max : 1320 px (`--wrap`), gouttière `--gutter`.
+- En-tête : barre du haut « Abidjan, heure GMT · Disponible pour des missions
+  freelance » (l'heure est calculée dans le navigateur), puis logo et nom,
+  liens au centre, liens VR et Blogvision, bouton de thème rond, bouton
+  « Portfolio » en pilule. L'en-tête défile avec la page.
+- Accueil : label « Le blog » et petit h1, recherche, thèmes ; puis le dernier
+  billet en photo pleine largeur (3:1) avec son titre en grand ; deux cartes
+  côte à côte, puis trois ; puis la liste « Plus anciens » en lignes date ·
+  titre · étiquette.
+- Billet : label, titre, auteur et date, étiquettes, puis la photo pleine
+  largeur (21:9). Ensuite le sommaire à gauche et le texte à droite. Sous
+  1150 px, le sommaire devient un bouton rond flottant.
 
 ## Elevation & Depth
 
-Bordures de 1 px plutôt qu'ombres. Une ombre douce seulement au survol des
-cartes et sous le bouton cuivre. Pas de verre décoratif, sauf l'en-tête
-(lisibilité au-dessus du contenu).
+Pas de cadre autour des cartes, pas d'ombre. Des filets de 1 px séparent les
+lignes de liste et les sections. Pas de quadrillage de fond.
 
 ## Shapes
 
-- 4 px partout (`--radius`).
-- Exception : le visuel d'ouverture des billets a les coins asymétriques du
-  portrait du CV (12 / 44 px) et un cadre cuivre décalé derrière lui.
-- Fond : la grille de 72 px du CV, lignes lavande à 6 %.
+- Photos : `--radius-lg` (18 px).
+- Petits éléments : `--radius` (8 px).
+- Boutons, étiquettes, champ de recherche : pilule (999 px). Boutons
+  d'icône : ronds.
 
 ## Components
 
+- **Label** : `.label` (ou `.eyebrow`), un point cuivre de 6 px puis un mot.
 - **Boutons** : `.btn.btn--primary` (aplat cuivre) et `.btn.btn--secondary`
-  (contour), 44 px de haut.
-- **Étiquettes** : `.chip` (neutre, survol lavande) et `.chip--copper`.
-- **Cartes de billet** : vignette 16:10, filet, métadonnées mono, titre,
-  extrait sur 3 lignes.
-- **Encadrés** : cuivre (Résumé, encadré CV du pied de page), lavande
-  (citations). Bordure complète, jamais de filet sur un seul côté.
-- **Sommaire** : pastilles, comme le menu latéral du CV ; la pastille de la
-  section lue est pleine.
+  (contour), en pilule.
+- **Étiquettes** : `.chip`, pilule, survol cuivre.
+- **Cartes de billet** : photo arrondie sans cadre, ligne « 02 · Étiquette »
+  en cuivre avec la date à droite, titre en Fraunces, extrait en gris.
+- **Sommaire** : label « Table des matières », liste numérotée (01, 02…) en cuivre,
+  séparée par des filets.
+- **Résumé** : chapô en Fraunces italique, sans encadré. Citations en
+  Fraunces italique, sans encadré.
 - **Images** : toutes portent un `alt` et un `title` terminés par « - Jean-Luc
   Houédanou, développeur web freelance à Abidjan » (« - Jean-Luc Houédanou,
   freelance web developer in Abidjan » sur les pages `/en`), via
@@ -232,7 +194,7 @@ cartes et sous le bouton cuivre. Pas de verre décoratif, sauf l'en-tête
   et `/blogvision` (tunnel en CSS 3D). Pages plein écran (`definePageMeta({ immersive: true })`),
   sans en-tête ni pied de page, avec leur barre `.mode-bar`. Un clic sur une miniature ouvre
   `ArticleSheet`. Elles sont en `noindex, follow` et hors sitemap : ce sont d'autres vues des
-  mêmes articles. Boutons d'accès en contour lavande dans l'en-tête, avant « CV ».
+  mêmes articles. Accès par des liens texte dans l'en-tête, avant le bouton « Portfolio ».
   Dans le tunnel, chaque miniature avance seule (variable `--cam`) : le calque `.bv-world`
   ne bouge pas et ne reçoit pas les clics, sinon il couvre les miniatures lointaines.
   Miniatures tournées de 30° au plus, opacité plancher 0,45, et une légende à plat
@@ -243,9 +205,11 @@ cartes et sous le bouton cuivre. Pas de verre décoratif, sauf l'en-tête
 
 ## Do's and Don'ts
 
-- Faire : garder les dates et les durées en mono lavande.
+- Faire : titres en Fraunces 300, texte en Figtree.
 - Faire : vérifier le contraste dans les deux thèmes (4,5:1 pour le texte).
-- Ne pas faire : un filet coloré sur un seul côté d'un bloc.
-- Ne pas faire : du texte justifié, des titres en italique.
+- Ne pas faire : des capitales espacées, du monospace hors du code.
+- Ne pas faire : des cartes à cadre, des pastilles, un quadrillage de fond.
 - Ne pas faire : un deuxième bouton cuivre plein dans la même zone.
 - Ne pas faire : des emoji à la place d'icônes.
+- Reste à faire : les cartes Open Graph (`scripts/build-og-cards.mjs`) utilisent
+  encore Caprasimo ; les pages CV, VR et Blogvision gardent leur propre style.

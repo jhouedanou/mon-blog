@@ -62,10 +62,8 @@ function loadDisqus() {
     border-radius: 2px;
     padding: 0.85rem 1.75rem;
     font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
+    font-size: 0.9rem;
+    font-weight: 400;
     color: var(--accent);
     cursor: pointer;
     transition: all 0.25s ease;
