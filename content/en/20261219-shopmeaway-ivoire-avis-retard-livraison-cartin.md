@@ -31,6 +31,12 @@ The "Payment completed", "Order placed", "Received in France" and "Shipped" step
 
 On December 18 at 5:17 pm, Shopmeaway tells me they've received my order in Abidjan and asks for my address. I send my location a minute later. At 5:20 pm, they reply that delivery will be the next day "given the time". This Saturday at 12:51 pm, I asked what time the delivery guy would come. The answer came at 1:29 pm, with no time: "Deliveries are under way". As I write this, the parcel isn't here.
 
+Update: at 1:55 pm, the delivery was announced, with 1 hour 45 minutes of delivery. The courier first had to deliver another order on his route before coming to pick up my parcel.
+
+![The delivery app announces "Pickup in about 1 hr 35 min": the courier first delivers another order on his route, then goes to the sender](/images/articles/shopmeaway-livraison-coursier.webp)
+
+_Screenshot of the delivery app at 1:55 pm, courier and order number blurred._
+
 That's 29 days since the order and 13 days past the last announced date, and counting.
 
 ## What I hold against Shopmeaway Ivoire

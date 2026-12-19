@@ -31,6 +31,12 @@ Les étapes « Paiement complété », « Commande passée », « Reçu France �
 
 Le 18 décembre à 17 h 17, Shopmeaway m'annonce avoir bien reçu ma commande à Abidjan et me demande mon adresse. J'envoie ma localisation une minute plus tard. À 17 h 20, on me répond que la livraison se fera le lendemain « compte tenu de l'heure ». Ce samedi à 12 h 51, j'ai demandé à quelle heure passerait le livreur. La réponse est arrivée à 13 h 29, sans heure : « Les livraisons sont en cours ». Au moment où j'écris, le colis n'est pas là.
 
+Mise à jour : à 13 h 55, la livraison a été annoncée, avec 1 h 45 de livraison. Le coursier devait d'abord livrer une autre commande sur sa route avant de passer prendre mon colis.
+
+![L'application de livraison annonce « Prise en charge dans environ 1 h 35 » : le coursier livre d'abord une autre commande sur sa route, puis rejoint l'expéditeur](/images/articles/shopmeaway-livraison-coursier.webp)
+
+_Capture de l'application de livraison à 13 h 55, coursier et numéro de commande floutés._
+
 Ça fait 29 jours depuis la commande et 13 jours de retard sur la dernière date annoncée, et le compteur tourne encore.
 
 ## Ce que je reproche à Shopmeaway Ivoire
