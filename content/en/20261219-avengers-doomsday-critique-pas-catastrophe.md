@@ -2,7 +2,7 @@
 title: "Avengers: Doomsday is not the disaster you're being sold"
 createdAt: "2026-12-19T18:00:00Z"
 image: "/images/articles/avengers-doomsday-salle-popcorn.webp"
-description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Infinity War, and I only have one complaint."
+description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Age of Ultron, and I only have one complaint."
 searchIntent: "Is Avengers: Doomsday really bad? What critics hold against it, what a viewer who just saw it thinks, and why the film depends on Disney+."
 tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
 ---
@@ -10,6 +10,10 @@ tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
 Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right away because, reading some people since its release, on December 16 in France and December 18 in the United States, you'd think Marvel had put out the worst thing in the history of cinema. There are no spoilers in this post.
 
 ![A tub of popcorn on a red seat, facing the screen of a cinema](/images/articles/avengers-doomsday-salle-popcorn.webp)
+
+## The story, without spoilers
+
+To keep it simple, there's an incursion between three Earths, and the X-Men, the Fantastic Four and what's left of the Avengers try to stop it. I can't go further without spoiling, I'll just say that Doom and his henchmen are going to give them a hard time.
 
 ## What the critics say
 
@@ -31,17 +35,17 @@ So yes, there may be plot holes. But which film or series doesn't have any? None
 
 ## You need to have seen Loki
 
-In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need to know the Loki series and to have seen Thunderbolts, The Fantastic Four and other Marvel films and series. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
+In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need at least to have seen the Loki series, on Disney+, and it's even better if you've seen Thunderbolts and The Fantastic Four. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
 
 ## The Marvel film with the most personality
 
-I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality, and I can't say more without spoiling it. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I haven't seen Loki myself, but I'm subscribed to Eavoss, New Rockstars and Le Lore on YouTube, so I more or less know my way around the Marvel universe. And for me, the film is better than Age of Ultron, but below Infinity War. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
 
-As for the complaints about how ugly the sets are, they miss the fact that we're almost in an apocalypse. Ravaged sets, in a film called Doomsday, make sense.
+As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
 
 ## My only complaint, Disney+
 
-That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have caught up on series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
+That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have seen Loki, a series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
 
 ## Go see it
 
