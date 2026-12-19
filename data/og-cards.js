@@ -11,6 +11,7 @@ export const OG_CARDS = {
   "/images/articles/apple-pay-visa-hack.webp": "/og/apple-pay-visa-hack.jpg",
   "/images/articles/apple.webp": "/og/apple.jpg",
   "/images/articles/artcraft-photocraft.webp": "/og/artcraft-photocraft.jpg",
+  "/images/articles/avengers-doomsday-salle-popcorn.webp": "/og/avengers-doomsday-salle-popcorn.jpg",
   "/images/articles/bescherelle/01.webp": "/og/bescherelle-01.jpg",
   "/images/articles/bigfive-v3-nuxt-content.webp": "/og/bigfive-v3-nuxt-content.jpg",
   "/images/articles/bill-gates-ia-cash.jpeg": "/og/bill-gates-ia-cash.jpg",
