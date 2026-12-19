@@ -1,0 +1,53 @@
+---
+title: "Avengers: Doomsday is not the disaster you're being sold"
+createdAt: "2026-12-19T18:00:00Z"
+image: "/images/articles/pexels-salle-cinema-7991318.webp"
+description: "Avengers: Doomsday has the worst critic scores of the saga. I just saw it, I found it better than Infinity War, and I only have one complaint."
+searchIntent: "Is Avengers: Doomsday really bad? What critics hold against it, what a viewer who just saw it thinks, and why the film depends on Disney+."
+tags: ["opinion", "cinema", "marvel", "youtube", "africa"]
+---
+
+Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right away because, reading some people since its release, on December 16 in France and December 18 in the United States, you'd think Marvel had put out the worst thing in the history of cinema. There are no spoilers in this post.
+
+![Viewers seen from behind in a dark cinema, facing a big screen](/images/articles/pexels-salle-cinema-7991318.webp)
+
+## What the critics say
+
+The numbers first. On December 17, the film had 42% on Rotten Tomatoes and 39 out of 100 on Metacritic, [according to Complex](https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores){target="_blank" rel="noopener"}, the lowest score in the whole Marvel film universe, and the first Avengers film to fall below the 60% line that separates good from bad on Rotten Tomatoes. In France, the press gives it [2.3 out of 5 on AlloCiné](https://www.allocine.fr/film/fichefilm-269068/critiques/presse/){target="_blank" rel="noopener"}.
+
+The complaints come back from one review to the next. Too many characters to care about any single one, fights where you can't tell who is hitting whom, rushed pacing and a lot of fan service. The Times calls it "36 superheroes in search of a decent plot", and Vulture a confession of failure, [as quoted by Konbini](https://www.konbini.com/popculture/la-presse-anglophone-reagit-a-avengers-doomsday-sans-spoilers/){target="_blank" rel="noopener"}. Peter Bradshaw, of The Guardian, writes: "The last Avengers film was called Endgame. This one could be Stalemate," [reports NBC News](https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016){target="_blank" rel="noopener"}.
+
+The compliment that comes up most often goes to Robert Downey Jr. as Doctor Doom, whom Variety finds "compellingly understated" and Le Figaro calls "imperial".
+
+## Headlines made for buzz
+
+And then there are the headlines. French site Écran Large announces that the film [is being torn apart by the American press and becomes the worst film in the MCU](https://www.ecranlarge.com/films/news/avengers-doomsday-detruit-critique-americaine){target="_blank" rel="noopener"}, NBC that Marvel faces "its own doomsday", and to hear some people on YouTube, every new film is a "disaster". These headlines are there to get clicks and to feed views and hate in some people, because a video that says "the film is fine" doesn't get a reaction. I had already called out the same thing with [the controversy over GTA VI supposedly being woke](/en/20261121-polemique-woke-gta-vi-inutile).
+
+There are also those who built up so much in their heads before the release that, watching it, the film didn't live up to their expectations. They're disappointed, and they criticize it because they're disappointed. Between the rumors, the fake trailers and the theories on YouTube, no film could match everything people had imagined.
+
+## Plot holes, like everywhere
+
+So yes, there may be plot holes. But which film or series doesn't have any? None. You just have to enjoy the good parts, and tell yourself that if you don't like it, well, that's on you, it doesn't make the film a disaster.
+
+## You need to have seen Loki
+
+In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need to know the Loki series and to have seen Thunderbolts, The Fantastic Four and other Marvel films and series. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
+
+## The Marvel film with the most personality
+
+I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality, and I can't say more without spoiling it. The humor is there, and it's good entertainment.
+
+As for the complaints about how ugly the sets are, they miss the fact that we're almost in an apocalypse. Ravaged sets, in a film called Doomsday, make sense.
+
+## My only complaint, Disney+
+
+That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have caught up on series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
+
+## Go see it
+
+So there you go, I no longer trust the scores or the headlines that announce a disaster with every Marvel release. Go see it, preferably after watching Loki if you have access to it, and make up your own mind.
+
+_Cover photo: [Pexels](https://www.pexels.com/photo/7991318/){target="_blank" rel="noopener"}._
+
+---
+*[Jean-Luc Houédanou](https://houedanou.com)*

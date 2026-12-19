@@ -1,0 +1,53 @@
+---
+title: "Avengers: Doomsday n'est pas la catastrophe qu'on vous vend"
+createdAt: "2026-12-19T18:00:00Z"
+image: "/images/articles/pexels-salle-cinema-7991318.webp"
+description: "Avengers: Doomsday a la pire note de la saga chez les critiques. Je viens de le voir, je l'ai trouvé meilleur qu'Infinity War, et je n'ai qu'un reproche."
+searchIntent: "Avengers: Doomsday est-il vraiment raté ? Ce que lui reproche la critique, ce qu'en pense un spectateur qui vient de le voir, et pourquoi le film dépend de Disney+."
+tags: ["opinion", "cinéma", "marvel", "youtube", "afrique"]
+---
+
+Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de suite parce qu'à lire certains depuis sa sortie, le 16 décembre en France et le 18 aux États-Unis, on croirait que Marvel a sorti la pire chose de l'histoire du cinéma. Il n'y aura pas de spoilers dans ce billet.
+
+![Des spectateurs de dos dans une salle de cinéma sombre, face à un grand écran](/images/articles/pexels-salle-cinema-7991318.webp)
+
+## Ce que dit la critique
+
+Les chiffres d'abord. Le 17 décembre, le film avait 42 % sur Rotten Tomatoes et 39 sur 100 sur Metacritic, [d'après Complex](https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores){target="_blank" rel="noopener"}, soit la note la plus basse de tout l'univers Marvel au cinéma, et le premier film Avengers à passer sous la barre des 60 % qui sépare les bons des mauvais sur Rotten Tomatoes. En France, la presse lui donne [2,3 sur 5 sur AlloCiné](https://www.allocine.fr/film/fichefilm-269068/critiques/presse/){target="_blank" rel="noopener"}.
+
+Les reproches reviennent d'un article à l'autre. Trop de personnages pour qu'on s'attache à un seul, des combats où on ne sait plus qui tape sur qui, un rythme précipité et beaucoup de clins d'œil aux fans. The Times parle de « 36 super-héros à la recherche d'un scénario correct », et Vulture d'un « aveu d'échec », [cités par Konbini](https://www.konbini.com/popculture/la-presse-anglophone-reagit-a-avengers-doomsday-sans-spoilers/){target="_blank" rel="noopener"}. Peter Bradshaw, du Guardian, écrit que le dernier Avengers s'appelait Endgame et que celui-ci pourrait s'appeler Stalemate, l'impasse, [rapporte NBC News](https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016){target="_blank" rel="noopener"}.
+
+Le compliment qui revient le plus souvent va à Robert Downey Jr. en Docteur Fatalis, que Variety trouve fascinant de retenue et que Le Figaro qualifie d'« impérial ».
+
+## Des titres pour faire du buzz
+
+Et puis il y a les titres. Écran Large annonce que le film [« se fait démolir par la presse américaine et devient le pire film du MCU »](https://www.ecranlarge.com/films/news/avengers-doomsday-detruit-critique-americaine){target="_blank" rel="noopener"}, NBC que Marvel affronte « son propre doomsday », et à entendre certains sur YouTube, chaque nouveau film est « catastrophique ». Ces titres sont là pour faire du clic et pour alimenter les vues et la haine chez certains, parce qu'une vidéo qui dit « le film est correct » ne fait pas réagir. J'avais déjà dénoncé la même chose avec [la polémique sur GTA VI soi-disant woke](/fr/20261121-polemique-woke-gta-vi-inutile).
+
+Il y a aussi ceux qui se sont tellement fait de films avant la sortie qu'en le regardant, le film ne répondait pas à leurs attentes. Ils sont déçus, et ils le critiquent parce qu'ils sont déçus. Entre les rumeurs, les fausses bandes-annonces et les théories sur YouTube, aucun film ne pouvait coller à tout ce que les gens avaient imaginé.
+
+## Des incohérences, comme partout
+
+Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'en a pas ? Aucun. Il faut juste apprécier les bonnes choses, et se dire que si on n'aime pas, bah c'est propre à nous, ça ne fait pas du film une catastrophe.
+
+## Il faut avoir vu Loki
+
+À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut connaître la série Loki, avoir vu Thunderbolts, Les 4 Fantastiques et d'autres films et séries Marvel. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
+
+## Le Marvel qui a le plus de personnalité
+
+Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité, et je ne peux pas en dire plus sans spoiler. L'humour est au rendez-vous, et c'est un bon divertissement.
+
+Quant aux critiques sur la laideur des décors, elles passent à côté du fait qu'on est quasiment dans une apocalypse. Des décors ravagés, dans un film qui s'appelle Doomsday, c'est plutôt cohérent.
+
+## Mon seul reproche, Disney+
+
+Par contre, j'ai une critique, et c'est la seule. Le film est trop rattaché à l'univers Disney+, alors que Disney+ est inaccessible chez nous. Quand le service est arrivé en Afrique en 2022, [Disney l'a lancé](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} en Afrique du Sud, en Égypte et au Maghreb, et la Côte d'Ivoire n'était pas sur la liste. Ici, on n'a toujours pas d'offre officielle. Donc un spectateur ivoirien qui veut comprendre le film doit avoir rattrapé des séries qu'il ne peut pas regarder légalement, et pour un film qui sort en salle dans le monde entier, ça pose problème.
+
+## Allez le voir
+
+Donc voilà, je ne me fie plus aux notes ni aux titres qui annoncent une catastrophe à chaque sortie Marvel. Allez le voir, de préférence après avoir vu Loki si vous y avez accès, et faites-vous votre propre avis.
+
+_Photo de couverture : [Pexels](https://www.pexels.com/photo/7991318/){target="_blank" rel="noopener"}._
+
+---
+*[Jean-Luc Houédanou](https://houedanou.com)*
