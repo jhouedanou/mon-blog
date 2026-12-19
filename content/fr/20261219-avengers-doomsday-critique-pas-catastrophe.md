@@ -35,7 +35,7 @@ Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'
 
 ## Le Marvel qui a le plus de personnalité
 
-Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité, et je ne peux pas en dire plus sans spoiler. L'humour est au rendez-vous, et c'est un bon divertissement.
+Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité, et je ne peux pas en dire plus sans spoiler. L'humour est au rendez-vous, tous les X-Men sont là, et c'est un bon divertissement.
 
 Quant aux critiques sur la laideur des décors, elles passent à côté du fait qu'on est quasiment dans une apocalypse. Des décors ravagés, dans un film qui s'appelle Doomsday, c'est plutôt cohérent.
 
