@@ -41,6 +41,18 @@ Moi, je n'ai pas vu Loki, mais je suis abonné à [New Rockstars](https://www.yo
 
 Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris. Côté ambiance, ça m'a rappelé le futur de X-Men: Days of Future Past, qui était sombre et en ruine pour la même raison.
 
+## L'esprit Marvel est respecté
+
+L'esprit Marvel est respecté. Par exemple, toutes les manifestations de pouvoir de Doom sont accompagnées de Kirby Krackle.
+
+Le Kirby Krackle, ce sont les amas de points noirs que les comics dessinent au milieu d'une énergie, d'une explosion ou d'un rayon. Le nom vient de Jack Kirby, le dessinateur qui a créé Doom avec Stan Lee dans le numéro 5 des 4 Fantastiques, en 1962. Kirby dessinait l'énergie cosmique de cette façon, et la technique a pris sa forme définitive dans Les 4 Fantastiques et Thor en 1965 et 1966, [d'après Wikipédia](https://en.wikipedia.org/wiki/Kirby_Krackle){target="_blank" rel="noopener"}.
+
+![Illustration à la manière de Jack Kirby : une décharge d'énergie verte remplie de points noirs de toutes les tailles, sur fond nuit](/images/articles/avengers-doomsday-kirby-krackle.webp)
+
+*Illustration faite pour ce billet, à la manière de Kirby. Les images du film sont protégées.*
+
+Marvel a ajouté ces points tard. Dans un extrait diffusé en août, Doom lançait un simple rayon vert depuis ses gantelets, et c'est dans une bande-annonce de fin septembre que le Kirby Krackle est apparu sur la même scène, [a remarqué /Film](https://www.slashfilm.com/2271554/avengers-doomsday-jack-kirby-inspired-visual-upgrade-doctor-doom/){target="_blank" rel="noopener"}. Pour l'ancien lecteur des Marvel que je suis, voir les points de Kirby autour du personnage qu'il a dessiné le premier, ça fait plaisir.
+
 ## Mon seul reproche, Disney+
 
 Par contre, j'ai une critique, et c'est la seule. Le film est trop rattaché à l'univers Disney+, alors que Disney+ est inaccessible chez nous. Quand le service est arrivé en Afrique en 2022, [Disney l'a lancé](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} en Afrique du Sud, en Égypte et au Maghreb, et la Côte d'Ivoire n'était pas sur la liste. Ici, on n'a toujours pas d'offre officielle. Donc un spectateur ivoirien qui veut comprendre le film doit avoir vu Loki, une série qu'il ne peut pas regarder légalement, et pour un film qui sort en salle dans le monde entier, ça pose problème.

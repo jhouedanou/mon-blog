@@ -41,6 +41,18 @@ I haven't seen Loki myself, but I'm subscribed to [New Rockstars](https://www.yo
 
 As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey. In terms of mood, it reminded me of the future in X-Men: Days of Future Past, which was dark and in ruins for the same reason.
 
+## The Marvel spirit is respected
+
+The Marvel spirit is respected. For example, every display of Doom's power comes with Kirby Krackle.
+
+Kirby Krackle is the clusters of black dots that comics draw inside energy, an explosion or a beam. The name comes from Jack Kirby, the artist who created Doom with Stan Lee in Fantastic Four #5, in 1962. Kirby drew cosmic energy this way, and the technique took its mature form in Fantastic Four and Thor in 1965 and 1966, [according to Wikipedia](https://en.wikipedia.org/wiki/Kirby_Krackle){target="_blank" rel="noopener"}.
+
+![Illustration in the style of Jack Kirby: a burst of green energy filled with black dots of every size, on a night background](/images/articles/avengers-doomsday-kirby-krackle.webp)
+
+*Illustration made for this post, in Kirby's style. Images from the film are copyrighted.*
+
+Marvel added the dots late. In footage shown in August, Doom fired a plain green blast from his gauntlets, and it was in a trailer at the end of September that the Kirby Krackle appeared in the same scene, [as /Film noticed](https://www.slashfilm.com/2271554/avengers-doomsday-jack-kirby-inspired-visual-upgrade-doctor-doom/){target="_blank" rel="noopener"}. As a former Marvel reader, seeing Kirby's dots around the character he drew first makes me happy.
+
 ## My only complaint, Disney+
 
 That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have seen Loki, a series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
