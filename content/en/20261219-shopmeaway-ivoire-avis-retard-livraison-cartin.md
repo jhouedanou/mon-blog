@@ -73,6 +73,10 @@ So no, I don't recommend using Shopmeaway Ivoire. For my next purchases from abr
 
 **Update, December 19, 2026:** my parcel was delivered at 3:24 pm, Abidjan time.
 
+![The Shopmeaway parcel received in Abidjan, an Amazon envelope sealed with red "Shop me Away" tape, barcodes and QR codes blurred](/images/articles/shopmeaway-colis-livre.webp)
+
+_My parcel on delivery, codes blurred._
+
 **Sources:**
 
 - [ShopMeAway](https://www.shopmeaway.com/){target="_blank" rel="noopener"} and [its package forwarding page](https://www.shopmeaway.com/reshipment){target="_blank" rel="noopener"}, viewed on December 19, 2026
