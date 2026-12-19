@@ -11,6 +11,10 @@ Okay, I just saw Avengers: Doomsday, and the film is good. I'm saying it right a
 
 ![A tub of popcorn on a red seat, facing the screen of a cinema](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
+## The story, without spoilers
+
+To keep it simple, there's an incursion between three Earths, and the X-Men, the Fantastic Four and the Avengers try to stop it. I can't go further without spoiling, I'll just say that Doom and his henchmen are going to give them a hard time.
+
 ## What the critics say
 
 The numbers first. On December 17, the film had 42% on Rotten Tomatoes and 39 out of 100 on Metacritic, [according to Complex](https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores){target="_blank" rel="noopener"}, the lowest score in the whole Marvel film universe, and the first Avengers film to fall below the 60% line that separates good from bad on Rotten Tomatoes. In France, the press gives it [2.3 out of 5 on AlloCiné](https://www.allocine.fr/film/fichefilm-269068/critiques/presse/){target="_blank" rel="noopener"}.
@@ -31,17 +35,17 @@ So yes, there may be plot holes. But which film or series doesn't have any? None
 
 ## You need to have seen Loki
 
-In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need to know the Loki series and to have seen Thunderbolts, The Fantastic Four and other Marvel films and series. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
+In my view, the people who didn't like the film are often the ones who haven't seen what came before. To follow it, you need at least to have seen the Loki series, on Disney+, and it's even better if you've seen Thunderbolts and The Fantastic Four. The screenplay is co-written by Michael Waldron, [the creator of the Loki series](https://deadline.com/2023/11/loki-michael-waldron-marvel-studios-avengers-kang-dynasty-1235638887/){target="_blank" rel="noopener"}, whom Marvel picked after the show's success, and Tom Hiddleston is in the cast. If you go in without having seen what came before, you'll watch characters parade by without knowing where they come from, and I understand that this is annoying.
 
 ## The Marvel film with the most personality
 
-I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality, and I can't say more without spoiling it. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
+I had seen them, and for me the film is better than Infinity War, than Age of Ultron and than plenty of other Marvel films. In my opinion it's the Marvel film with the most personality. There's humor and emotion, all the X-Men are there, Doom is superbly infuriating, and it's good entertainment.
 
-As for the complaints about how ugly the sets are, they miss the fact that we're almost in an apocalypse. Ravaged sets, in a film called Doomsday, make sense.
+As for the supposedly ugly sets, we're in a pre-apocalyptic era, so it's normal for things to look a bit grey.
 
 ## My only complaint, Disney+
 
-That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have caught up on series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
+That said, I do have one criticism, and only one. The film is too tied to the Disney+ universe, while Disney+ isn't available where I live. When the service arrived in Africa in 2022, [Disney launched it](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} in South Africa, Egypt and North Africa, and Côte d'Ivoire wasn't on the list. Here, there is still no official offer. So an Ivorian viewer who wants to understand the film has to have seen Loki, a series they can't watch legally, and for a film that comes out in cinemas all over the world, that's a problem.
 
 ## Go see it
 

@@ -11,13 +11,17 @@ Bon, je viens de voir Avengers: Doomsday, et le film est bien. Je le dis tout de
 
 ![Un pot de pop-corn posé sur un fauteuil rouge, face à l'écran d'une salle de cinéma](/images/articles/avengers-doomsday-salle-popcorn.webp)
 
+## L'histoire, sans spoiler
+
+Pour faire simple, il y a une incursion entre trois Terres, et les X-Men, les 4 Fantastiques et les Avengers essaient de l'arrêter. Je ne peux pas aller plus loin sans spoiler, je dirai juste que Doom et ses sbires vont leur donner du fil à retordre.
+
 ## Ce que dit la critique
 
 Les chiffres d'abord. Le 17 décembre, le film avait 42 % sur Rotten Tomatoes et 39 sur 100 sur Metacritic, [d'après Complex](https://www.complex.com/pop-culture/a/markelibert/avengers-doomsday-rotten-tomatoes-metacritic-scores){target="_blank" rel="noopener"}, soit la note la plus basse de tout l'univers Marvel au cinéma, et le premier film Avengers à passer sous la barre des 60 % qui sépare les bons des mauvais sur Rotten Tomatoes. En France, la presse lui donne [2,3 sur 5 sur AlloCiné](https://www.allocine.fr/film/fichefilm-269068/critiques/presse/){target="_blank" rel="noopener"}.
 
 Les reproches reviennent d'un article à l'autre. Trop de personnages pour qu'on s'attache à un seul, des combats où on ne sait plus qui tape sur qui, un rythme précipité et beaucoup de clins d'œil aux fans. The Times parle de « 36 super-héros à la recherche d'un scénario correct », et Vulture d'un « aveu d'échec », [cités par Konbini](https://www.konbini.com/popculture/la-presse-anglophone-reagit-a-avengers-doomsday-sans-spoilers/){target="_blank" rel="noopener"}. Peter Bradshaw, du Guardian, écrit que le dernier Avengers s'appelait Endgame et que celui-ci pourrait s'appeler Stalemate, l'impasse, [rapporte NBC News](https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016){target="_blank" rel="noopener"}.
 
-Le compliment qui revient le plus souvent va à Robert Downey Jr. en Docteur Fatalis, que Variety trouve fascinant de retenue et que Le Figaro qualifie d'« impérial ».
+Le compliment qui revient le plus souvent va à Robert Downey Jr. en Docteur Fatalis, Doom en version originale, que Variety trouve fascinant de retenue et que Le Figaro qualifie d'« impérial ».
 
 ## Des titres pour faire du buzz
 
@@ -31,17 +35,17 @@ Alors oui, il peut y avoir des incohérences. Mais quel film ou quelle série n'
 
 ## Il faut avoir vu Loki
 
-À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut connaître la série Loki, avoir vu Thunderbolts, Les 4 Fantastiques et d'autres films et séries Marvel. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
+À mon sens, ceux qui n'ont pas aimé le film sont souvent ceux qui n'ont pas vu ce qui vient avant. Pour suivre, il faut au minimum avoir vu la série Loki, sur Disney+, et c'est encore mieux si vous avez vu Thunderbolts et Les 4 Fantastiques. Le scénario est co-écrit par Michael Waldron, [le créateur de la série Loki](https://fr.wikipedia.org/wiki/Avengers:_Doomsday){target="_blank" rel="noopener"}, que Marvel a choisi après le succès de la série, et Tom Hiddleston est au casting. Si vous arrivez sans avoir vu ce qui s'est passé avant, vous allez voir défiler des personnages sans savoir d'où ils sortent, et je comprends que ça agace.
 
 ## Le Marvel qui a le plus de personnalité
 
-Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité, et je ne peux pas en dire plus sans spoiler. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
+Moi, je les avais vus, et pour moi le film est meilleur qu'Infinity War, que L'Ère d'Ultron et que bien d'autres films Marvel. C'est à mon avis le film Marvel qui a le plus de personnalité. Il y a de l'humour et de l'émotion, tous les X-Men sont là, Doom est superbement énervant, et c'est un bon divertissement.
 
-Quant aux critiques sur la laideur des décors, elles passent à côté du fait qu'on est quasiment dans une apocalypse. Des décors ravagés, dans un film qui s'appelle Doomsday, c'est plutôt cohérent.
+Quant à la soi-disant laideur des décors, on est dans une ère pré-apocalyptique, donc c'est normal que ce soit un peu gris.
 
 ## Mon seul reproche, Disney+
 
-Par contre, j'ai une critique, et c'est la seule. Le film est trop rattaché à l'univers Disney+, alors que Disney+ est inaccessible chez nous. Quand le service est arrivé en Afrique en 2022, [Disney l'a lancé](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} en Afrique du Sud, en Égypte et au Maghreb, et la Côte d'Ivoire n'était pas sur la liste. Ici, on n'a toujours pas d'offre officielle. Donc un spectateur ivoirien qui veut comprendre le film doit avoir rattrapé des séries qu'il ne peut pas regarder légalement, et pour un film qui sort en salle dans le monde entier, ça pose problème.
+Par contre, j'ai une critique, et c'est la seule. Le film est trop rattaché à l'univers Disney+, alors que Disney+ est inaccessible chez nous. Quand le service est arrivé en Afrique en 2022, [Disney l'a lancé](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"} en Afrique du Sud, en Égypte et au Maghreb, et la Côte d'Ivoire n'était pas sur la liste. Ici, on n'a toujours pas d'offre officielle. Donc un spectateur ivoirien qui veut comprendre le film doit avoir vu Loki, une série qu'il ne peut pas regarder légalement, et pour un film qui sort en salle dans le monde entier, ça pose problème.
 
 ## Allez le voir
 
