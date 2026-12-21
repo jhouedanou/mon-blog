@@ -67,6 +67,8 @@ The line is being built by the STAR consortium, which brings together Bouygues T
 
 ## Until 2029
 
+To try the simulation, it is here: [metro.traaf.app](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}. You need a recent browser, Chrome, Edge or Safari.
+
 So there you go, until January 2029, I'll ride from Anyama to the airport in my browser, with no traffic jams.
 
 ---
