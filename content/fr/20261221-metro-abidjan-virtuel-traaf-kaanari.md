@@ -67,6 +67,8 @@ La ligne est construite par le consortium STAR, qui réunit Bouygues Travaux Pub
 
 ## En attendant 2029
 
+Pour tester la simulation, c'est ici : [metro.traaf.app](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}. Il faut un navigateur récent, Chrome, Edge ou Safari.
+
 Donc voilà, en attendant janvier 2029, je ferai le trajet Anyama–Aéroport dans mon navigateur, sans bouchon.
 
 ---
