@@ -1,17 +1,13 @@
 ---
 title: "Le métro d'Abidjan en 3D, deux ans avant son ouverture"
 createdAt: "2026-12-21T10:00:00Z"
-image: "/images/articles/metro-abidjan-traaf-rame.webp"
+image: "/images/articles/metro-abidjan-traaf-viaduc-plateau.webp"
 description: "Traaf, une plateforme de l'agence abidjanaise Kaanari, a mis en ligne une simulation 3D de la ligne 1 du métro d'Abidjan, avec ses 18 stations d'Anyama à l'aéroport. Le vrai métro, lui, est annoncé pour janvier 2029."
 searchIntent: "Comment visiter le métro d'Abidjan en 3D avant son ouverture ? Qui a fait la simulation Traaf de la ligne 1, ce qu'elle montre, ce qu'il faut pour la lancer, et où en sont les travaux du vrai métro."
 tags: ["afrique", "tech", "société"]
 ---
 
 Je rêve du jour où je n'aurai plus à supporter les embouteillages d'Abidjan, et ce jour-là sera probablement rendu possible par le métro. En attendant, une agence abidjanaise a mis en ligne [une simulation de la ligne 1 en 3D](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}, et on peut déjà faire le trajet d'Anyama à l'aéroport depuis son navigateur.
-
-![La rame beige et orange du métro d'Abidjan, vue de trois quarts, avec la girouette « Plateau Centre » et le texte « Métro d'Abidjan, Ligne 1 »](/images/articles/metro-abidjan-traaf-rame.webp)
-
-_Image : Traaf, par Kaanari._
 
 ## Une simulation de la ligne 1 en 3D
 
@@ -20,6 +16,36 @@ La simulation reprend la ligne 1 telle qu'elle est prévue, de la station Anyama
 Le plan de ligne donne la liste des stations avec leur distance depuis Anyama. On passe par Abobo, Adjamé, le Plateau, Treichville, Marcory et Port-Bouët. Deux stations, Abobo Intermédiaire et Akwaba, sont marquées d'un astérisque, parce que leur position est estimée, et le site précise que les distances sont simulées.
 
 ![Le plan de la ligne 1 dans la simulation Traaf, d'Anyama Centre à Aéroport, avec la liste des 18 stations et leur distance en kilomètres](/images/articles/metro-abidjan-traaf-plan-ligne.webp)
+
+## La 3D en images
+
+Pendant le chargement de la 3D, le site fait défiler huit vues de la simulation. La photo en haut de ce billet en fait partie, avec le viaduc sur la lagune en direction du Plateau. En voici six autres.
+
+![Des voyageurs attendent sur un quai couvert, à côté d'une rame beige à bandes vertes](/images/articles/metro-abidjan-traaf-quai.webp)
+
+_Le quai, avec des voyageurs assis et debout à côté de la rame._
+
+![Vue du ciel d'une gare en hauteur, avec ses escaliers, ses quais et une passerelle au-dessus des voies](/images/articles/metro-abidjan-traaf-gare.webp)
+
+_Une gare vue du ciel._
+
+![Une rame orange et beige arrive sur la voie, avec la girouette « Aéroport »](/images/articles/metro-abidjan-traaf-arrivee.webp)
+
+_Une rame en direction de l'aéroport._
+
+![La rame roule sur un pont au-dessus de la lagune, à côté d'une route avec des voitures](/images/articles/metro-abidjan-traaf-pont-lagune.webp)
+
+_La rame sur le pont, au-dessus de la lagune._
+
+![L'entrée de la station Treichville, avec le panneau « Métro » et une voiture blanche devant](/images/articles/metro-abidjan-traaf-entree-treichville.webp)
+
+_L'entrée de la station Treichville._
+
+![Une route avec des taxis orange et des voitures, des palmiers et des immeubles au fond](/images/articles/metro-abidjan-traaf-rue.webp)
+
+_Une route avec des taxis orange._
+
+_Images : Traaf, par Kaanari._
 
 ## Kaanari, l'agence derrière Traaf
 

@@ -1,17 +1,13 @@
 ---
 title: "The Abidjan metro in 3D, two years before it opens"
 createdAt: "2026-12-21T10:00:00Z"
-image: "/images/articles/metro-abidjan-traaf-rame.webp"
+image: "/images/articles/metro-abidjan-traaf-viaduc-plateau.webp"
 description: "Traaf, a platform by the Abidjan agency Kaanari, has put online a 3D simulation of line 1 of the Abidjan metro, with its 18 stations from Anyama to the airport. The real metro is now announced for January 2029."
 searchIntent: "How to visit the Abidjan metro in 3D before it opens? Who made the Traaf simulation of line 1, what it shows, what you need to run it, and where the construction of the real metro stands."
 tags: ["afrique", "tech", "société"]
 ---
 
 I dream of the day I won't have to put up with Abidjan's traffic jams anymore, and that day will probably be made possible by the metro. In the meantime, an Abidjan agency has put online [a 3D simulation of line 1](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}, and you can already ride from Anyama to the airport in your browser.
-
-![The beige and orange Abidjan metro train, seen from three quarters, with the "Plateau Centre" destination sign and the text "Métro d'Abidjan, Ligne 1"](/images/articles/metro-abidjan-traaf-rame.webp)
-
-_Image: Traaf, by Kaanari._
 
 ## A 3D simulation of line 1
 
@@ -20,6 +16,36 @@ The simulation follows line 1 as it is planned, from Anyama Centre station to A�
 The line map lists the stations with their distance from Anyama. The line goes through Abobo, Adjamé, the Plateau, Treichville, Marcory and Port-Bouët. Two stations, Abobo Intermédiaire and Akwaba, are marked with an asterisk because their position is estimated, and the site says the distances are simulated.
 
 ![The line 1 map in the Traaf simulation, from Anyama Centre to Aéroport, with the list of the 18 stations and their distance in kilometers](/images/articles/metro-abidjan-traaf-plan-ligne.webp)
+
+## The 3D in pictures
+
+While the 3D loads, the site shows eight views of the simulation. The photo at the top of this post is one of them, with the viaduct over the lagoon towards the Plateau. Here are six more.
+
+![Passengers wait on a covered platform next to a beige train with green stripes](/images/articles/metro-abidjan-traaf-quai.webp)
+
+_The platform, with passengers sitting and standing next to the train._
+
+![Aerial view of an elevated station, with its stairs, platforms and a footbridge over the tracks](/images/articles/metro-abidjan-traaf-gare.webp)
+
+_A station seen from above._
+
+![An orange and beige train arrives on the track, with the "Aéroport" destination sign](/images/articles/metro-abidjan-traaf-arrivee.webp)
+
+_A train heading for the airport._
+
+![The train runs on a bridge over the lagoon, next to a road with cars](/images/articles/metro-abidjan-traaf-pont-lagune.webp)
+
+_The train on the bridge, over the lagoon._
+
+![The entrance of Treichville station, with the "Métro" sign and a white car in front](/images/articles/metro-abidjan-traaf-entree-treichville.webp)
+
+_The entrance of Treichville station._
+
+![A road with orange taxis and cars, palm trees and buildings in the background](/images/articles/metro-abidjan-traaf-rue.webp)
+
+_A road with orange taxis._
+
+_Images: Traaf, by Kaanari._
 
 ## Kaanari, the agency behind Traaf
 
