@@ -7,6 +7,7 @@ export const OG_CARDS = {
   "/images/articles/adobe-xd-2026.webp": "/og/adobe-xd-2026.jpg",
   "/images/articles/adobe.webp": "/og/adobe.jpg",
   "/images/articles/affinity.webp": "/og/affinity.jpg",
+  "/images/articles/akai-mpk-mini-mk3-bureau.webp": "/og/akai-mpk-mini-mk3-bureau.jpg",
   "/images/articles/anne.webp": "/og/anne.jpg",
   "/images/articles/apple-pay-visa-hack.webp": "/og/apple-pay-visa-hack.jpg",
   "/images/articles/apple.webp": "/og/apple.jpg",
