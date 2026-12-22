@@ -7,44 +7,39 @@ searchIntent: "How do you adjust the key velocity on the Akai MPK Mini MK3, and 
 tags: ["tutoriel", "musique", "outils"]
 ---
 
-On the Akai MPK Mini MK3, key velocity is set in a hidden mode. You hold the **Full Level** button for about five seconds, turn knobs K1 to K4 to change the values `v1` to `v4` and K5 for `Black bal`, then hold **Full Level** for another five seconds to save. The values I recommend are `v1` 20.6, `v2` 20.4, `v3` 11.4, `v4` 07.0 and `Black bal` 0.9x, and they make almost every note come out loud, at the cost of nuance.
+It all started during my time off, when I wanted to go on [Vue Mastery](https://www.vuemastery.com/){target="_blank" rel="noopener"} to get further in my Vue.js courses. Nothing worked. Every page said "Site Not Found", and the site [I was still recommending last month](/en/20261126-black-friday-vue-mastery-2026-claude-co-auteur) was gone.
 
-Here's the method, with the factory values so you can go back.
+Okay, no courses, so I turned to music, and that took me from a free plug-in to a hidden mode on my Akai MPK Mini MK3. If you only came for the velocity settings, [they're here](#the-values-i-recommend).
 
-## Keys that play too softly
+## Blink, free until December 25
 
-Velocity is the MIDI number, from 1 to 127, that tells your software how hard you hit the key, and so how loud to play the sound. Out of the box, the MPK Mini MK3 sends low velocities. [A user who logged his notes](https://incenp.org/notes/2022/akai-mpk-mini3-velocity.html){target="_blank" rel="noopener"} explains that most presses come out below 64, sometimes as low as 8, and that a firm hit rarely goes above 100.
+The plug-in is called [Blink](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, it's made by Mercurial Tones, and it turns audio into MIDI, meaning notes your software or your keyboard can play back. You give it a synth riff or a piano take in **Single** mode, or a full track in **Multi** mode, and in that case it splits vocals, music and bass onto three lanes. [This video](https://www.youtube.com/watch?v=KnhimCCFM_c){target="_blank" rel="noopener"} shows it in action.
 
-The **Full Level** button fixes this on the pads by forcing velocity to 127, but it doesn't touch the keys.
+It's free until December 25, then it goes to €49, and the maker says the copy you grab during the offer is yours to keep. It runs on macOS 11 and later, and on 64-bit Windows 10 and later, as VST3, AAX or a standalone app, plus AU on Mac.
 
-Akai doesn't mention this mode in its documentation, and [the Japanese author who describes it](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"} says you change these values at your own risk. Okay, in practice you won't break anything, since you can always type the factory values back in by hand.
+Once you have the notes of a track, you want to play them yourself, and that's where the MPK Mini gets in the way.
 
-## Before you start
+## The keyboard plays too softly
 
-- An MPK Mini MK3 plugged into your computer over USB.
-- Software that plays a sound when you press a key, so you can hear the effect while you adjust. I use [MPC Beats, Akai's free software](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}, but any music software will do.
-- The factory values written down somewhere (they're further down), because the keyboard has no button to restore them.
+Each key sends your software a number from 1 to 127, the velocity, which tells it how hard you hit, and so how loud to play the sound. Out of the box, the MPK Mini MK3 sends low numbers. [A user who logged his notes](https://incenp.org/notes/2022/akai-mpk-mini3-velocity.html){target="_blank" rel="noopener"} explains that most presses come out below 64, sometimes as low as 8, and that a firm hit rarely goes above 100.
 
-## 1. Enter the velocity adjustment mode
+The **Full Level** button forces velocity to 127, but only on the pads. For the keys, you have to go through a mode Akai doesn't mention in its documentation, which I found on [a Japanese author's page](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"}. The author says you change these values at your own risk, but you can always put the factory ones back by hand.
 
-Hold **Full Level** for about five seconds. The keyboard switches to velocity curve adjustment mode, and knobs K1 to K5 take on new jobs.
+## The hidden Full Level mode
 
-## 2. Adjust the velocity curve
+Plug the keyboard in over USB and open software that plays a sound, so you can hear what you're doing. Then there are three steps.
 
-- **K1 to K4** change `v1` to `v4`, from 1.0 to 40.0. They are the four points of the curve that turns the force of your press into velocity. The higher a value, the higher the velocity a press produces.
-- **K5** changes `Black bal`, from 0.5x to 2.0x. It's the sensitivity of the black keys compared to the white ones. At 1.0x, a black key responds like a white one.
+1. Hold **Full Level** for about five seconds. Knobs K1 to K5 take on new jobs.
+2. Turn **K1 to K4** to change `v1` to `v4`, from 1.0 to 40.0. The higher a value, the higher the velocity a press produces. **K5** changes `Black bal`, from 0.5x to 2.0x, the sensitivity of the black keys compared to the white ones.
+3. Hold **Full Level** again for about five seconds to save.
 
-The four values must always go down, `v1` above `v2`, `v2` above `v3`, `v3` above `v4`. Play while you turn the knobs, and you'll hear the change right away.
+The four values must always go down, from `v1` to `v4`. Play while you turn, and you'll hear the change right away.
 
-## 3. Save
+## The values I recommend
 
-Hold **Full Level** again for about five seconds. The keyboard saves the curve and goes back to normal.
+Settings A and B come from a YouTube comment, which credits them to [a first video](https://www.youtube.com/watch?v=WFDqQWKLc-U){target="_blank" rel="noopener"} and [a second one](https://www.youtube.com/watch?v=nhXld7YFEEw){target="_blank" rel="noopener"}. Write down the factory values too, because the keyboard has no button to restore them.
 
-## The velocity settings I recommend
-
-I found two sets of values in a YouTube comment, which credits them to [a first video](https://www.youtube.com/watch?v=WFDqQWKLc-U){target="_blank" rel="noopener"} and [a second one](https://www.youtube.com/watch?v=nhXld7YFEEw){target="_blank" rel="noopener"}. The same comment lists the factory values, which are also [the ones the Japanese author recorded](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"}.
-
-| Value | Factory | Setting A (my pick) | Setting B |
+| Value | Factory | Setting A (mine) | Setting B |
 |---|---|---|---|
 | `v1` | 24.0 | 20.6 | 24.0 |
 | `v2` | 06.0 | 20.4 | 15.2 |
@@ -52,33 +47,19 @@ I found two sets of values in a YouTube comment, which credits them to [a first 
 | `v4` | 02.4 | 07.0 | 02.4 |
 | `Black bal` | 0.7x | 0.9x | 0.7x |
 
-Setting A takes `v2` from 6.0 to 20.4 and `v4` from 2.4 to 7.0, so a medium press comes out almost as loud as a firm hit, and even a light press stays audible. With `Black bal` at 0.9x, the black keys need barely more force than the white ones.
+With setting A, a medium press comes out almost as loud as a firm hit, a light press stays audible, and the black keys need barely more force than the white ones. Setting B only raises the middle of the curve, for people who want a less mushy keyboard without flattening everything.
 
-Setting B keeps the factory `v1` and `v4` and only raises the middle of the curve. It's a compromise for people who want less mushy keys without flattening everything.
+## What it costs
 
-## What you lose in nuance
+So yes, I know, with setting A the keyboard barely tells a brushed key from a struck one. A piano, a Rhodes or strings need that difference, and a ballad played this way comes out flat. For that kind of music, keep the factory values or go with setting B.
 
-So yes, I know. With setting A, the keyboard barely tells a brushed key from a struck one, and that difference is exactly what gives expression to a piano, a Rhodes or strings. A ballad played with these values comes out flat, every note at the same level.
+In electronic music, though, a kick, a bass or a synth chord needs to come out loud and at a steady level, and the differences get handled in the mix. You no longer have to fix recorded notes that came out too quiet with the mouse.
 
-If you play that kind of music, stay on the factory values or go with setting B.
+## I'm back on hardware
 
-## Made for electronic music
+So there you go, I wanted to study Vue.js and I ended up adjusting a keyboard. Mine stays on setting A, with [MPC Beats, Akai's free software](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"} (post in French), and [Koala Sampler on Mac](/en/20260822-koala-sampler-gratuit-mac-boom-bap). I'm back on hardware because the *feeling* is better, and I'd rather touch up a note now and then than push as hard as I can just to hear my chords.
 
-On the other hand, if you make electronic music, nuance often matters less than loudness, how loud a track sounds to the ear. A kick, a bass, a synth chord or a drum sample needs to come out loud and at a steady level, and volume differences get handled later in the mix.
-
-In that case, keys that send high velocities on every hit save you time, because you no longer have to fix recorded notes that came out too quiet with the mouse.
-
-## Blink, a free plug-in until December 25
-
-[Blink, by Mercurial Tones](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, turns audio into MIDI, meaning notes your keyboard or your software can play back. You give it a synth riff, a piano take or even a full track, and in **Multi** mode it splits vocals, music and bass onto three MIDI lanes. For a single instrument, you pick **Single** mode. The plug-in is shown in [this video](https://www.youtube.com/watch?v=KnhimCCFM_c){target="_blank" rel="noopener"}.
-
-It's free until December 25, then it goes to €49, and the maker's page says the copy you grab during the offer is yours to keep. It runs on macOS 11 and later (VST3, AU, AAX and standalone) and on 64-bit Windows 10 and later (VST3, AAX and standalone). Once you have the MIDI, you can play the part back on your MPK Mini with whichever velocity setting you like.
-
-## My choice
-
-So there you go, I'm back on [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"} (post in French), I'm keeping [Koala Sampler on Mac](/en/20260822-koala-sampler-gratuit-mac-boom-bap), and above all I'm back on hardware, because the *feeling* is better. My MPK Mini stays on setting A, and I'd rather touch up a note now and then than push every key as hard as I can just to hear my chords.
-
-On the other hand, don't count on me for FL Studio clones, like [the one in this video](https://www.youtube.com/watch?v=ZWYMtii1AdE){target="_blank" rel="noopener"}. I won't spend my precious time trying them. If you want FL Studio, get FL Studio.
+As for FL Studio clones, like [the one in this video](https://www.youtube.com/watch?v=ZWYMtii1AdE){target="_blank" rel="noopener"}, don't count on me to try them, even on vacation. If you want FL Studio, get FL Studio.
 
 _Cover photo: my Akai MPK Mini MK3, on my desk._
 

@@ -80,6 +80,8 @@ export const OG_CARDS = {
   "/images/articles/puremac.webp": "/og/puremac.jpg",
   "/images/articles/quest3s-republique.webp": "/og/quest3s-republique.jpg",
   "/images/articles/really.webp": "/og/really.jpg",
+  "/images/articles/retrospective-2026-couverture-en.webp": "/og/retrospective-2026-couverture-en.jpg",
+  "/images/articles/retrospective-2026-couverture.webp": "/og/retrospective-2026-couverture.jpg",
   "/images/articles/reunion.webp": "/og/reunion.jpg",
   "/images/articles/sharp-imac-ecran-secondaire.webp": "/og/sharp-imac-ecran-secondaire.jpg",
   "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp": "/og/shopmeaway-suivi-en-cours-de-transit.jpg",
