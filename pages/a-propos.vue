@@ -6,7 +6,7 @@
           <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
         </div>
         <h1 class="about-header__title">Jean-Luc Houédanou</h1>
-        <p class="about-header__subtitle">Développeur web full-stack & Administrateur systèmes</p>
+        <p class="about-header__subtitle">{{ AUTHOR_JOB_TITLE.fr }}</p>
         <p class="about-header__location">
           <i class="material-icons">location_on</i> Abidjan, Côte d'Ivoire
         </p>
@@ -16,10 +16,10 @@
         <section class="about-section">
           <h2>Qui suis-je ?</h2>
           <p>
-            Jean-Luc Houédanou est développeur web full-stack et administrateur systèmes basé à Abidjan, Côte d'Ivoire. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
+            Jean-Luc Houédanou est <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener">développeur web freelance à Abidjan</a>, en Côte d'Ivoire, et administrateur systèmes. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
           </p>
           <p>
-            Blogueur tech sur houedanou.com, il y partage ses chroniques sur l'innovation numérique, la transformation digitale en Afrique et ses pérégrinations technologiques.
+            Blogueur tech sur houedanou.com, il y partage ses chroniques sur l'innovation numérique, la transformation digitale en Afrique et ses pérégrinations technologiques. Il y raconte aussi <NuxtLink to="/fr/20261209-freelance-abidjan-quatre-realites">le métier de freelance à Abidjan</NuxtLink>.
           </p>
           <p>
             Passionné de photographie 360 degrés et de visite virtuelle à ses heures perdues, il capture des panoramas immersifs depuis les bords de la lagune Ébrié.
@@ -121,12 +121,12 @@ import { useImageText } from '~/composables/useImageText.js'
 const imgText = useImageText()
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
-import { canonicalUrl, PERSON_ID } from '~/utils/site.js'
+import { canonicalUrl, PERSON_ID, AUTHOR_JOB_TITLE } from '~/utils/site.js'
 
 const pageUrl = canonicalUrl('/a-propos')
-const aboutTitle = 'À propos de Jean-Luc Houédanou'
+const aboutTitle = 'À propos de Jean-Luc Houédanou, développeur freelance à Abidjan'
 const aboutDescription =
-  "Jean-Luc Houédanou - Développeur web full-stack et administrateur systèmes basé à Abidjan, Côte d'Ivoire."
+  "Jean-Luc Houédanou, développeur web freelance à Abidjan, en Côte d'Ivoire. Développement full-stack avec Vue et Nuxt, et administration de serveurs Linux."
 
 useSeo({
   title: aboutTitle,
@@ -229,6 +229,10 @@ useSeo({
     font-size: 1rem;
     color: var(--accent);
   }
+}
+
+.about-section p a {
+  color: var(--accent);
 }
 
 .about-section {
