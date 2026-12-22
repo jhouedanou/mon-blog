@@ -68,6 +68,12 @@ On the other hand, if you make electronic music, nuance often matters less than 
 
 In that case, keys that send high velocities on every hit save you time, because you no longer have to fix recorded notes that came out too quiet with the mouse.
 
+## Blink, a free plug-in until December 25
+
+[Blink, by Mercurial Tones](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, turns audio into MIDI, meaning notes your keyboard or your software can play back. You give it a synth riff, a piano take or even a full track, and in **Multi** mode it splits vocals, music and bass onto three MIDI lanes. For a single instrument, you pick **Single** mode. The plug-in is shown in [this video](https://www.youtube.com/watch?v=KnhimCCFM_c){target="_blank" rel="noopener"}.
+
+It's free until December 25, then it goes to €49, and the maker's page says the copy you grab during the offer is yours to keep. It runs on macOS 11 and later (VST3, AU, AAX and standalone) and on 64-bit Windows 10 and later (VST3, AAX and standalone). Once you have the MIDI, you can play the part back on your MPK Mini with whichever velocity setting you like.
+
 ## My choice
 
 So there you go, I'm back on [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"} (post in French), I'm keeping [Koala Sampler on Mac](/en/20260822-koala-sampler-gratuit-mac-boom-bap), and above all I'm back on hardware, because the *feeling* is better. My MPK Mini stays on setting A, and I'd rather touch up a note now and then than push every key as hard as I can just to hear my chords.
@@ -80,6 +86,7 @@ _Cover photo: my Akai MPK Mini MK3, on my desk._
 
 - [Workarounds for velocity issues on a AKAI MPK mini3](https://incenp.org/notes/2022/akai-mpk-mini3-velocity.html){target="_blank" rel="noopener"}, incenp.org, 2022
 - [Hardware: MPK mini MK3 (Velocity Curve Settings)](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"}, ツキシロ, note.com
+- [Blink](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, Mercurial Tones
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
