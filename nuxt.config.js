@@ -129,7 +129,7 @@ i18n: {
         // Figtree (texte, labels, boutons), JetBrains Mono (code des billets).
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=JetBrains+Mono:wght@400&display=swap'
+          href: 'https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..900;1,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=JetBrains+Mono:wght@400&display=swap'
         },
         // Icônes : sous-ensemble de Material Symbols, limité aux glyphes
         // affichés (liste triée par ordre alphabétique, exigé par Google).
