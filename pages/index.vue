@@ -17,8 +17,8 @@ const isEnglish = locale.value === 'en'
 
 const homeUrl = canonicalUrl(localePath('/'))
 const homeDescription = isEnglish
-  ? 'Jean-Luc Houédanou\'s personal blog. Articles on technology, digital culture, creative tools and thoughts on everyday life.'
-  : 'Blog personnel de Jean-Luc Houédanou. Articles sur la technologie, la culture numérique, les outils créatifs et des réflexions sur le quotidien.'
+  ? 'The blog of Jean-Luc Houédanou, freelance web developer in Abidjan, Côte d\'Ivoire. Posts on the web, servers, AI, tools and everyday life.'
+  : 'Blog de Jean-Luc Houédanou, développeur web freelance à Abidjan, en Côte d\'Ivoire. Billets sur le web, les serveurs, l\'IA, les outils et le quotidien.'
 
 useSeo({
   // Titre complet : la home ne prend pas le suffixe du titleTemplate global.

@@ -49,6 +49,7 @@ export const OG_CARDS = {
   "/images/articles/pexels-5380664.webp": "/og/pexels-5380664.jpg",
   "/images/articles/pexels-abidjan-tour-16940721.webp": "/og/pexels-abidjan-tour-16940721.jpg",
   "/images/articles/pexels-brett-sayles-2881229.webp": "/og/pexels-brett-sayles-2881229.jpg",
+  "/images/articles/pexels-carnet-taches-5717412.webp": "/og/pexels-carnet-taches-5717412.jpg",
   "/images/articles/pexels-cottonbro-4631077.webp": "/og/pexels-cottonbro-4631077.jpg",
   "/images/articles/pexels-darlene-alderson-7970821.webp": "/og/pexels-darlene-alderson-7970821.jpg",
   "/images/articles/pexels-eglise-tableau-annonces-2641998.webp": "/og/pexels-eglise-tableau-annonces-2641998.jpg",
