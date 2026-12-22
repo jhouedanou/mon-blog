@@ -1,6 +1,7 @@
 ---
 title: "Claude Duet: I found someone more obsessive and better organized than me"
 createdAt: "2026-12-21T15:15:00Z"
+image: "/images/articles/pexels-carnet-taches-5717412.webp"
 description: "Claude Duet in practice: morning brief, tasks, follow-ups you approve. A developer in Abidjan on an assistant that is better organized than he is."
 searchIntent: "How to use Claude Duet to stay organized day to day?"
 tags: ["ia", "outils", "productivité"]
@@ -67,6 +68,8 @@ Some things always stay mine, like paying, signing, accepting terms and conditio
 ## What I keep for myself
 
 So there you go, I found someone more obsessive and better organized than me, and I put it to work. I keep the decisions, the code and the relationship with clients. The follow-up, the dates and the reminders, I leave to it, and the next post will come out on the planned date. In theory.
+
+_Cover photo: [Pexels](https://www.pexels.com/photo/5717412/){target="_blank" rel="noopener"}._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*

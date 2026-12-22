@@ -1,6 +1,7 @@
 ---
 title: "Claude Duet : j'ai trouvé plus maniaque et mieux organisé que moi"
 createdAt: "2026-12-21T15:15:00Z"
+image: "/images/articles/pexels-carnet-taches-5717412.webp"
 description: "Claude Duet en pratique : brief du matin, tâches, relances à valider. Le retour d'un développeur à Abidjan sur un assistant plus organisé que lui."
 searchIntent: "Comment utiliser Claude Duet pour s'organiser au quotidien ?"
 tags: ["ia", "outils", "productivité"]
@@ -67,6 +68,8 @@ Certaines choses restent toujours les miennes, comme payer, signer, accepter des
 ## Ce que je garde pour moi
 
 Donc voilà, j'ai trouvé plus maniaque et mieux organisé que moi, et je l'ai mis au travail. Je garde les décisions, le code et la relation avec les clients. Le suivi, les dates et les relances, je les lui laisse, et le prochain billet sortira à la date prévue. Normalement.
+
+_Photo de couverture : [Pexels](https://www.pexels.com/photo/5717412/){target="_blank" rel="noopener"}._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
