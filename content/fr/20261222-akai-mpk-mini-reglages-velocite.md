@@ -68,6 +68,12 @@ Par contre, si vous faites de la musique électronique, la nuance compte souvent
 
 Dans ce cas, des touches qui envoient des vélocités hautes à chaque frappe vous font gagner du temps, parce que vous n'avez plus à corriger à la souris des notes enregistrées trop faibles.
 
+## Blink, un plug-in gratuit jusqu'au 25 décembre
+
+[Blink, de Mercurial Tones](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, transforme de l'audio en MIDI, c'est-à-dire en notes que votre clavier ou votre logiciel peut rejouer. Vous lui donnez un riff de synthé, une prise de piano ou même un morceau entier, et en mode **Multi** il sépare la voix, la musique et la basse sur trois pistes MIDI. Pour un seul instrument, vous choisissez le mode **Single**. Le plug-in est présenté dans [cette vidéo](https://www.youtube.com/watch?v=KnhimCCFM_c){target="_blank" rel="noopener"}.
+
+Il est gratuit jusqu'au 25 décembre, puis il passe à 49 €, et la page de l'éditeur précise que la copie récupérée pendant l'offre vous reste. Il tourne sur macOS 11 et plus (VST3, AU, AAX et en application autonome) et sur Windows 10 et plus en 64 bits (VST3, AAX et application autonome). Une fois le MIDI sorti, vous pouvez rejouer la partie sur votre MPK Mini avec le réglage de vélocité de votre choix.
+
 ## Mon choix
 
 Donc voilà, je suis revenu à [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}, je garde [Koala Sampler sur Mac](/fr/20260822-koala-sampler-gratuit-mac-boom-bap), et surtout je suis revenu au matériel, parce que le *feeling* est meilleur. Mon MPK Mini reste sur le réglage A, et je préfère retoucher une note de temps en temps plutôt que d'appuyer de toutes mes forces sur chaque touche pour entendre mes accords.
@@ -80,6 +86,7 @@ _Photo de couverture : mon Akai MPK Mini MK3, sur mon bureau._
 
 - [Workarounds for velocity issues on a AKAI MPK mini3](https://incenp.org/notes/2022/akai-mpk-mini3-velocity.html){target="_blank" rel="noopener"}, incenp.org, 2022
 - [Hardware: MPK mini MK3 (Velocity Curve Settings)](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"}, ツキシロ, note.com
+- [Blink](https://shop.mercurialtones.com/products/blink){target="_blank" rel="noopener"}, Mercurial Tones
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
