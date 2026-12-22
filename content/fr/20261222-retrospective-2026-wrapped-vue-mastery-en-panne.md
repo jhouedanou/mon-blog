@@ -1,8 +1,8 @@
 ---
-title: "Mon année 2026 façon Spotify Wrapped, en 71 billets"
+title: "Mon année 2026 en 71 billets"
 createdAt: "2026-12-22T20:00:00Z"
 image: "/images/articles/retrospective-2026-couverture.webp"
-description: "Vue Mastery est en panne, moins d'un mois après mon billet sur sa promotion. J'en profite pour faire le bilan 2026 du blog, façon Spotify Wrapped, avec 71 billets et un retournement de veste."
+description: "Vue Mastery est en panne, moins d'un mois après mon billet sur sa promotion. J'en profite pour faire le bilan 2026 du blog, avec 71 billets et un retournement de veste."
 searchIntent: "Vue Mastery est-il en panne en décembre 2026 ? Et que contient la rétrospective 2026 du blog de Jean-Luc Houédanou, développeur web freelance à Abidjan ?"
 tags: ["opinion", "dev", "vue", "afrique"]
 ---
@@ -11,7 +11,7 @@ Bon, ce mardi 22 décembre, [vuemastery.com](https://www.vuemastery.com/){target
 
 Le problème, c'est que le 26 novembre, je vous conseillais [l'abonnement annuel de Vue Mastery à 70 % de réduction](/fr/20261126-black-friday-vue-mastery-2026-claude-co-auteur). Si vous l'avez pris ce jour-là, les 14 jours pour demander un remboursement sont déjà passés, donc il ne reste qu'à espérer que le site revienne.
 
-Puisque ce billet a mal vieilli, je ressors aussi les autres, à la façon de Spotify Wrapped. J'ai compté les billets publiés en français jusqu'à aujourd'hui, sans celui-ci.
+Puisque ce billet a mal vieilli, je ressors aussi les autres. J'ai compté les billets publiés en français jusqu'à aujourd'hui, sans celui-ci.
 
 ## 71 billets, et rien avant mars
 

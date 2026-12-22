@@ -1,8 +1,8 @@
 ---
-title: "My 2026, Spotify Wrapped style, in 71 posts"
+title: "My 2026 in 71 posts"
 createdAt: "2026-12-22T20:00:00Z"
 image: "/images/articles/retrospective-2026-couverture-en.webp"
-description: "Vue Mastery is down, less than a month after my post about its sale. So I'm looking back at the blog's 2026, Spotify Wrapped style, with 71 posts and one big change of mind."
+description: "Vue Mastery is down, less than a month after my post about its sale. So I'm looking back at the blog's 2026, with 71 posts and one big change of mind."
 searchIntent: "Is Vue Mastery down in December 2026? And what is in the 2026 year in review of the blog of Jean-Luc Houédanou, freelance web developer in Abidjan?"
 tags: ["opinion", "dev", "vue", "afrique"]
 ---
@@ -11,7 +11,7 @@ Okay, on this Tuesday, December 22, [vuemastery.com](https://www.vuemastery.com/
 
 The problem is that on November 26, I was recommending [the yearly Vue Mastery subscription at 70% off](/en/20261126-black-friday-vue-mastery-2026-claude-co-auteur). If you bought it that day, the 14 days to ask for a refund are already over, so all you can do is hope the site comes back.
 
-Since that post aged badly, I'm digging up the others too, Spotify Wrapped style. I counted the posts published in French up to today, without this one.
+Since that post aged badly, I'm digging up the others too. I counted the posts published in French up to today, without this one.
 
 ## 71 posts, and nothing before March
 
