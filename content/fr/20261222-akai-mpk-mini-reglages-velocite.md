@@ -70,7 +70,9 @@ Dans ce cas, des touches qui envoient des vélocités hautes à chaque frappe vo
 
 ## Mon choix
 
-Donc voilà, mon MPK Mini reste sur le réglage A, et je préfère retoucher une note de temps en temps plutôt que d'appuyer de toutes mes forces sur chaque touche pour entendre mes accords. Si vous débutez avec un logiciel gratuit, j'ai parlé de [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}, de [Koala Sampler sur Mac](/fr/20260822-koala-sampler-gratuit-mac-boom-bap) et de [Lemon Studio, le clone de FL Studio](/fr/20261026-lemon-studio-clone-fl-studio).
+Donc voilà, je suis revenu à [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}, je garde [Koala Sampler sur Mac](/fr/20260822-koala-sampler-gratuit-mac-boom-bap), et surtout je suis revenu au matériel, parce que le *feeling* est meilleur. Mon MPK Mini reste sur le réglage A, et je préfère retoucher une note de temps en temps plutôt que d'appuyer de toutes mes forces sur chaque touche pour entendre mes accords.
+
+Par contre, ne comptez pas sur moi pour les clones de FL Studio, comme [celui de cette vidéo](https://www.youtube.com/watch?v=ZWYMtii1AdE){target="_blank" rel="noopener"}. Je ne passerai pas mon temps précieux à les essayer. Si vous voulez FL Studio, prenez FL Studio.
 
 _Photo de couverture : mon Akai MPK Mini MK3, sur mon bureau._
 
