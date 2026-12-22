@@ -58,7 +58,7 @@ const siteGraph = {
       // (même @id) : voir AUTHOR_JOB_TITLE dans utils/site.js.
       jobTitle: AUTHOR_JOB_TITLE.fr,
       description:
-        "Développeur web full-stack et administrateur systèmes basé à Abidjan, Côte d'Ivoire. Blogueur tech sur houedanou.com.",
+        "Développeur web freelance à Abidjan, Côte d'Ivoire, et administrateur systèmes. Blogueur tech sur houedanou.com.",
       worksFor: {
         '@type': 'Organization',
         name: 'Big Five Solutions',
@@ -75,6 +75,7 @@ const siteGraph = {
       },
       knowsAbout: [
         'Développement web',
+        'Création de site web',
         'Vue.js',
         'Nuxt',
         'Administration système Linux',

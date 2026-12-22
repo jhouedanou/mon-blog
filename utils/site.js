@@ -16,8 +16,8 @@ export const AUTHOR_NAME = 'Jean-Luc Houédanou'
 // Une seule source : app.vue et /cv déclarent la même Person (même @id),
 // deux intitulés différents se cumuleraient.
 export const AUTHOR_JOB_TITLE = {
-  fr: 'Développeur web full-stack & Administrateur systèmes',
-  en: 'Full-stack web developer & Systems administrator',
+  fr: 'Développeur web freelance & Administrateur systèmes',
+  en: 'Freelance web developer & Systems administrator',
 }
 
 // Le CV en ligne (portfolio), dont le blog reprend l'identité visuelle. Il renvoie
