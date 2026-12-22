@@ -245,8 +245,8 @@ function print() {
 const cvUrl = canonicalUrl('/cv')
 const cvTitle = computed(() => (lang.value === 'fr' ? 'CV de Jean-Luc Houédanou' : 'Résumé of Jean-Luc Houédanou'))
 const cvDescription = computed(() => lang.value === 'fr'
-  ? 'Curriculum vitæ de Jean-Luc Houédanou, développeur web full-stack et directeur solutions digitales basé à Abidjan.'
-  : 'Résumé of Jean-Luc Houédanou, full-stack web developer and digital solutions director based in Abidjan.')
+  ? 'Curriculum vitæ de Jean-Luc Houédanou, développeur web freelance full-stack et directeur solutions digitales, basé à Abidjan.'
+  : 'Résumé of Jean-Luc Houédanou, freelance full-stack web developer and digital solutions director based in Abidjan.')
 
 useSeo(() => ({
   title: cvTitle.value,
