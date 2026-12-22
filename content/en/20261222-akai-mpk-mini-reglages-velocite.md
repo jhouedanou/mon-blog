@@ -70,7 +70,9 @@ In that case, keys that send high velocities on every hit save you time, because
 
 ## My choice
 
-So there you go, my MPK Mini stays on setting A, and I'd rather touch up a note now and then than push every key as hard as I can just to hear my chords. If you're starting out with free software, I've written about [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"} (in French), [Koala Sampler on Mac](/en/20260822-koala-sampler-gratuit-mac-boom-bap) and [Lemon Studio, the FL Studio clone](/en/20261026-lemon-studio-clone-fl-studio).
+So there you go, I'm back on [MPC Beats](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"} (post in French), I'm keeping [Koala Sampler on Mac](/en/20260822-koala-sampler-gratuit-mac-boom-bap), and above all I'm back on hardware, because the *feeling* is better. My MPK Mini stays on setting A, and I'd rather touch up a note now and then than push every key as hard as I can just to hear my chords.
+
+On the other hand, don't count on me for FL Studio clones, like [the one in this video](https://www.youtube.com/watch?v=ZWYMtii1AdE){target="_blank" rel="noopener"}. I won't spend my precious time trying them. If you want FL Studio, get FL Studio.
 
 _Cover photo: my Akai MPK Mini MK3, on my desk._
 
