@@ -89,6 +89,7 @@ export const OG_CARDS = {
   "/images/articles/tesla-roadster-propulseurs.webp": "/og/tesla-roadster-propulseurs.jpg",
   "/images/articles/theorieduMicro.webp": "/og/theoriedumicro.jpg",
   "/images/articles/tim-cook-temu.png": "/og/tim-cook-temu.jpg",
+  "/images/articles/veste-cuir-poteau-jensen-huang.webp": "/og/veste-cuir-poteau-jensen-huang.jpg",
   "/images/articles/welcomeToTheNBA.webp": "/og/welcometothenba.jpg",
   "/images/articles/windows11-bypass.webp": "/og/windows11-bypass.jpg",
   "/images/articles/worker-cpu-depassements-septembre-2026.webp": "/og/worker-cpu-depassements-septembre-2026.jpg",
