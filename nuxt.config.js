@@ -1,11 +1,20 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import { SITE_URL, SITE_NAME } from './utils/site.js'
 import { buildRedirectRouteRules } from './redirects.js'
+import { readdirSync } from 'node:fs'
+import { CHINESE_LOCALES } from './utils/i18n.js'
+
+// Billets traduits en chinois. scripts/check-og-cards.mjs vérifie que chacun
+// existe dans les trois variantes : la liste d'un seul dossier suffit donc.
+const chineseSlugs = readdirSync(new URL('./content/zh-cn', import.meta.url))
+  .filter((name) => name.endsWith('.md'))
+  .map((name) => name.replace(/\.md$/, ''))
 
 export default defineNuxtConfig({
   target: 'static',
 
   devtools: { enabled: false },
+  appConfig: { chineseSlugs },
   modules: [
     '@nuxt/content', 
     '@nuxt/image',
@@ -16,6 +25,10 @@ i18n: {
   locales: [
     { code: 'fr', name: 'Français', language: 'fr-FR', file: 'fr-FR.js' },
     { code: 'en', name: 'English', language: 'en-US', file: 'en-US.js' },
+    // Mandarin simplifié, mandarin traditionnel, cantonais écrit.
+    { code: 'zh-cn', name: '简体中文', language: 'zh-CN', file: 'zh-CN.js' },
+    { code: 'zh-tw', name: '繁體中文', language: 'zh-TW', file: 'zh-TW.js' },
+    { code: 'zh-hk', name: '粵語', language: 'zh-HK', file: 'zh-HK.js' },
   ],
   defaultLocale: 'fr',
   lazy: true,
@@ -32,7 +45,8 @@ i18n: {
     // la source document-driven les ajouterait une seconde fois sans date.
     excludeAppSources: ['@nuxt/content:document-driven'],
     // /vr et /blogvision : vues alternatives des mêmes articles, en noindex.
-    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/blogvision', '/en/vr', '/en/blogvision'],
+    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/blogvision', '/en/vr', '/en/blogvision',
+      ...CHINESE_LOCALES.flatMap((code) => ['tags', 'themes', 'vr', 'blogvision', 'cv', 'a-propos', 'confidentialite'].flatMap((page) => [`/${code}/${page}`, `/${code}/${page}/**`]))],
     xsl: false,
     credits: false,
   },
@@ -50,6 +64,9 @@ i18n: {
     prerender: {
       crawlLinks: true,
       failOnError: false,
+      // En chinois, seuls l'accueil et les billets traduits existent. i18n crée
+      // aussi les autres routes, avec des textes non traduits : on les écarte.
+      ignore: [/^\/zh-(cn|tw|hk)\/(?!\d{8}-|_payload)/],
       routes: [
         '/',
         '/tags',
@@ -67,6 +84,7 @@ i18n: {
         '/en/blogvision',
         '/confidentialite',
         '/en',
+        ...CHINESE_LOCALES.map((code) => `/${code}`),
         '/en/tags',
         '/en/themes',
         '/en/themes/tutoriels',
@@ -187,6 +205,7 @@ i18n: {
     // Symétrique de /fr/** : fige les articles anglais même si les liens entre
     // articles changent.
     '/en/**': { prerender: true },
+    ...Object.fromEntries(CHINESE_LOCALES.map((code) => [`/${code}/**`, { prerender: true }])),
     '/tags/**': { prerender: true },
     '/themes/**': { prerender: true },
     '/a-propos': { prerender: true },

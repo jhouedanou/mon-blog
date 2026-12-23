@@ -10,6 +10,7 @@ export const SITE_LANG = 'fr'
 export const OG_LOCALE = 'fr_FR'
 // og:locale par langue de page : les billets EN ne doivent pas se déclarer en français.
 export const OG_LOCALES = { fr: 'fr_FR', en: 'en_US' }
+export const OG_LOCALES_ZH = { 'zh-cn': 'zh_CN', 'zh-tw': 'zh_TW', 'zh-hk': 'zh_HK' }
 export const TWITTER = '@afrowebdesigner'
 export const AUTHOR_NAME = 'Jean-Luc Houédanou'
 // Intitulé du schéma Person, identique au sous-titre visible de /a-propos.
