@@ -1,7 +1,7 @@
 <template>
     <div class="disqus-wrapper">
         <div v-if="!loaded" class="disqus-placeholder">
-            <button class="disqus-load-btn" @click="loadDisqus" aria-label="Afficher les commentaires Disqus">
+            <button class="disqus-load-btn" @click="loadDisqus" :aria-label="$t('showComments')">
                 <i class="material-icons">comment</i>
                 {{ $t('showComments') }}
             </button>

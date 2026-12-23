@@ -15,7 +15,7 @@
                 <span class="months__bar"></span>
                 <span class="months__count">{{ n }}</span>
               </span>
-              <span class="months__letter">{{ t.monthNames[i][0] }}</span>
+              <span class="months__letter">{{ t.monthLetters?.[i] || t.monthNames[i][0] }}</span>
             </div>
           </div>
         </template>
@@ -43,7 +43,7 @@
           <div class="words__digits">
             <template v-for="(d, i) in digits" :key="i">
               <span class="words__digit"><span class="words__reel" :ref="(el) => (reels[i] = el)" :style="{ transform: `translateY(${-d}em)` }"><span v-for="n in 11" :key="n">{{ (n - 1) % 10 }}</span></span></span>
-              <span v-if="i === 1" class="words__sep">{{ lang === 'en' ? ',' : '' }}</span>
+              <span v-if="i === 1" class="words__sep">{{ lang === 'fr' ? '' : ',' }}</span>
             </template>
           </div>
           <div class="words__label">{{ t.words }}</div>
@@ -72,7 +72,7 @@ const props = defineProps({
 })
 
 const { locale } = useI18n()
-const lang = computed(() => (locale.value.startsWith('en') ? 'en' : 'fr'))
+const lang = computed(() => (WRAPPED_TEXT[locale.value] ? locale.value : 'fr'))
 const t = computed(() => WRAPPED_TEXT[lang.value])
 
 const max = Math.max(...data.months)

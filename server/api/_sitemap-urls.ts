@@ -16,10 +16,11 @@ export default defineSitemapEventHandler(async (e) => {
   // même page, on ne l'annonce qu'une fois.
   const tagSlugs = new Set<string>()
   const tagSlugsEn = new Set<string>()
+  // Les trois variantes chinoises ont les mêmes slugs de tags.
+  const tagSlugsZh = new Set<string>()
   for (const article of articles) {
-    // Pas de pages de tags en chinois.
-    if (String(article._path || '').startsWith('/zh-')) continue
-    const target = String(article._path || '').startsWith('/en/') ? tagSlugsEn : tagSlugs
+    const path = String(article._path || '')
+    const target = path.startsWith('/zh-') ? tagSlugsZh : path.startsWith('/en/') ? tagSlugsEn : tagSlugs
     for (const tag of getArticleTags(article)) target.add(slugifyTag(tag))
   }
 
@@ -35,13 +36,15 @@ export default defineSitemapEventHandler(async (e) => {
     // Version anglaise : mêmes pages sous /en (les articles /en/<slug> viennent
     // déjà de contentList, comme les français).
     '/en',
-    '/zh-cn',
-    '/zh-tw',
-    '/zh-hk',
     '/en/tags',
     '/en/themes',
     ...THEME_DEFINITIONS.map((theme: { slug: string }) => `/en/themes/${theme.slug}`),
     ...[...tagSlugsEn].sort().map((slug) => `/en/tags/${slug}`),
+    ...['/zh-cn', '/zh-tw', '/zh-hk'].flatMap((base) => [
+      ...['', '/tags', '/themes', '/a-propos', '/cv', '/confidentialite'].map((page) => base + page),
+      ...THEME_DEFINITIONS.map((theme: { slug: string }) => `${base}/themes/${theme.slug}`),
+      ...[...tagSlugsZh].sort().map((slug) => `${base}/tags/${slug}`),
+    ]),
   ]
 
   const staticUrls = staticPaths.map((loc) => asSitemapUrl({ loc }))

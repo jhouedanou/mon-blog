@@ -36,10 +36,10 @@ export function webPageLd({ url, name, description, image, breadcrumb = true, ty
 }
 
 /** items : [{ path, name }] — les 30 premiers suffisent, au-delà c'est du poids mort. */
-export function collectionPageLd({ url, name, description, items = [], trail }) {
+export function collectionPageLd({ url, name, description, items = [], trail, lang = SITE_LANG }) {
   return [
     {
-      ...webPageLd({ url, name, description, type: 'CollectionPage' }),
+      ...webPageLd({ url, name, description, type: 'CollectionPage', lang }),
       mainEntity: {
         '@type': 'ItemList',
         numberOfItems: items.length,
@@ -64,7 +64,7 @@ export function articleGraph({ article, url, image, description, tags, themes, s
   const trail = [isChineseLocale(lang)
     ? { name: lang === 'zh-cn' ? '首页' : '首頁', path: `/${lang}` }
     : { name: lang === 'en' ? 'Home' : 'Accueil', path: lang === 'en' ? '/en' : '/' }]
-  if (themes?.[0]) trail.push({ name: themes[0].title, path: `/themes/${themes[0].slug}` })
+  if (themes?.[0]) trail.push({ name: themes[0].title, path: `${lang === 'fr' ? '' : `/${lang}`}/themes/${themes[0].slug}` })
   trail.push({ name: article?.title, path: url.replace(SITE_URL, '') })
 
   return [

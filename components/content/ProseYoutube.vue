@@ -1,16 +1,16 @@
 <template>
     <div class="youtube-container">
-        <div class="youtube-thumbnail" @click="openModal" role="button" tabindex="0" @keydown.enter="openModal" aria-label="Lire la vidéo YouTube">
+        <div class="youtube-thumbnail" @click="openModal" role="button" tabindex="0" @keydown.enter="openModal" :aria-label="$t('playVideo')">
             <img :src="`https://img.youtube.com/vi/${id}/maxresdefault.jpg`" :alt="imgText($t('youtubeThumbAlt'))" :title="imgText($t('youtubeThumbAlt'))">
             <div class="play-button"></div>
         </div>
-        <div v-if="isModalOpen" class="youtube-modal" role="dialog" aria-modal="true" aria-label="Lecteur vidéo YouTube" @keydown.escape="closeModal">
+        <div v-if="isModalOpen" class="youtube-modal" role="dialog" aria-modal="true" :aria-label="$t('videoPlayer')" @keydown.escape="closeModal">
             <div class="modal-overlay" @click="closeModal"></div>
             <div class="modal-content">
-                <button class="close-button" @click="closeModal" aria-label="Fermer la vidéo" ref="closeBtn">×</button>
+                <button class="close-button" @click="closeModal" :aria-label="$t('closeVideo')" ref="closeBtn">×</button>
                 <iframe :src="`https://www.youtube.com/embed/${id}?autoplay=1`" frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen title="Vidéo YouTube"></iframe>
+                    allowfullscreen :title="$t('videoPlayer')"></iframe>
             </div>
         </div>
     </div>

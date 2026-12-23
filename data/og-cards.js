@@ -93,6 +93,7 @@ export const OG_CARDS = {
   "/images/articles/welcomeToTheNBA.webp": "/og/welcometothenba.jpg",
   "/images/articles/windows11-bypass.webp": "/og/windows11-bypass.jpg",
   "/images/articles/worker-cpu-depassements-septembre-2026.webp": "/og/worker-cpu-depassements-septembre-2026.jpg",
+  "/images/articles/xkcd-internet-friends-debut.webp": "/og/xkcd-internet-friends-debut.jpg",
   "/images/articles/yeah.webp": "/og/yeah.jpg",
   "/images/articles/zenitude-spoilers-masques.webp": "/og/zenitude-spoilers-masques.jpg",
   "/images/articles/zoho.webp": "/og/zoho.jpg",

@@ -5,7 +5,7 @@
                 v-if="!isLoaded"
                 type="button"
                 class="carousel__poster"
-                :aria-label="`Lire ${current.title}`"
+                :aria-label="`${$t('playItem')} ${current.title}`"
                 @click="load"
             >
                 <img v-if="current.poster" class="thumb-img" :src="current.poster" :alt="imgText(current.title)" :title="imgText(current.title)" decoding="async" />
@@ -33,12 +33,12 @@
 
         <!-- `div` et non `ol` : les styles de liste de l'article injectent un
              compteur en ::before qui doublerait la numérotation. -->
-        <div class="carousel__bar" role="group" :aria-label="label">
+        <div class="carousel__bar" role="group" :aria-label="label || $t('trackPicker')">
             <button
                 type="button"
                 class="carousel__arrow"
                 :disabled="activeIndex === 0"
-                aria-label="Morceau précédent"
+                :aria-label="$t('previousTrack')"
                 @click="step(-1)"
             >←</button>
 
@@ -62,7 +62,7 @@
                 type="button"
                 class="carousel__arrow"
                 :disabled="activeIndex === items.length - 1"
-                aria-label="Morceau suivant"
+                :aria-label="$t('nextTrack')"
                 @click="step(1)"
             >→</button>
         </div>
@@ -78,7 +78,7 @@ const imgText = useArticleImageText()
 const props = defineProps({
     /** [{ src, title, poster? }] */
     items: { type: Array, required: true },
-    label: { type: String, default: 'Sélecteur de morceaux' },
+    label: { type: String, default: '' },
     /** Hauteur fixe en pixels. Sinon, ratio 16/9. */
     height: { type: [String, Number], default: null },
 })

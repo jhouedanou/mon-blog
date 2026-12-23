@@ -6,7 +6,7 @@
                 type="button"
                 class="embed__poster"
                 :class="{ 'embed__poster--image': poster }"
-                :aria-label="`Lire ${title || 'le média'}`"
+                :aria-label="`${$t('playItem')} ${title || ''}`.trim()"
                 @click="activate"
             >
                 <img v-if="poster" class="thumb-img" :src="poster" :alt="imgText(title)" :title="imgText(title)" loading="lazy" decoding="async" />
