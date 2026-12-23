@@ -20,7 +20,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useSwitchLocalePath } from '#i18n'
-import { translatedArticlePath, rememberLanguage, isChineseLocale, HREFLANG } from '~/utils/i18n.js'
+import { translatedArticlePath, rememberLanguage, isChineseLocale, isTranslatedToChinese, HREFLANG } from '~/utils/i18n.js'
 
 const route = useRoute()
 const { locale, locales, t } = useI18n()
@@ -41,12 +41,12 @@ function otherLocalePath(code) {
 }
 
 // Le chinois n'apparaît que là où il existe : un billet traduit, ou l'accueil.
-const { chineseSlugs } = useAppConfig()
+const { untranslatedSlugs } = useAppConfig()
 const SHORT = { 'zh-cn': '简', 'zh-tw': '繁', 'zh-hk': '粵' }
 const HOME_PAGE = /^\/(en|zh-cn|zh-tw|zh-hk)?\/?$/
 
 const hasChinese = computed(() =>
-    HOME_PAGE.test(route.path) || chineseSlugs.includes(route.path.split('/')[2])
+    HOME_PAGE.test(route.path) || isTranslatedToChinese(route.path, untranslatedSlugs)
 )
 
 const items = computed(() =>

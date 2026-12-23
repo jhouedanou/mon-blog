@@ -31,7 +31,7 @@
             class="chip"
           >#{{ tag }}</NuxtLink>
         </div>
-        <div v-if="articleThemes.length" class="article-header__themes">
+        <div v-if="articleThemes.length && !isChinese" class="article-header__themes">
           <span>{{ $t('explore') }}</span>
           <NuxtLink v-for="themeItem in articleThemes" :key="themeItem.slug" :to="localePath(`/themes/${themeItem.slug}`)" class="chip chip--copper">
             {{ localizeTheme(themeItem, locale).label }}
@@ -97,7 +97,7 @@ import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick } from "vue";
-import { dateLocale, translatedArticlePath, isChineseLocale, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
+import { dateLocale, translatedArticlePath, isChineseLocale, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -126,9 +126,9 @@ const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useArticleImageText();
 const isChinese = isChineseLocale(locale.value);
-const { chineseSlugs } = useAppConfig();
+const { untranslatedSlugs } = useAppConfig();
 // Langues où ce billet existe : le chinois seulement s'il est traduit.
-const articleLocales = chineseSlugs.includes(route.path.split("/")[2])
+const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)
   ? [...LOCALE_CODES, ...CHINESE_LOCALES]
   : LOCALE_CODES;
 
@@ -278,7 +278,7 @@ useSeo(() => ({
     image: ogImage.value,
     description: metaDescription.value,
     tags: articleTags.value,
-    themes: articleThemes.value,
+    themes: isChinese ? [] : articleThemes.value,
     stats: readingStats.value,
     lang: locale.value,
   }),

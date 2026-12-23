@@ -4,17 +4,20 @@ import { buildRedirectRouteRules } from './redirects.js'
 import { readdirSync } from 'node:fs'
 import { CHINESE_LOCALES } from './utils/i18n.js'
 
-// Billets traduits en chinois. scripts/check-og-cards.mjs vérifie que chacun
-// existe dans les trois variantes : la liste d'un seul dossier suffit donc.
-const chineseSlugs = readdirSync(new URL('./content/zh-cn', import.meta.url))
+// Billets pas encore traduits en chinois, sous la forme de leur URL.
+// scripts/check-og-cards.mjs vérifie qu'un billet traduit existe dans les trois
+// variantes : comparer avec un seul dossier suffit donc.
+const slugsOf = (lang) => readdirSync(new URL(`./content/${lang}`, import.meta.url))
   .filter((name) => name.endsWith('.md'))
-  .map((name) => name.replace(/\.md$/, ''))
+  .map((name) => name.replace(/\.md$/, '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, '-'))
+const chineseSlugs = new Set(slugsOf('zh-cn'))
+const untranslatedSlugs = slugsOf('fr').filter((slug) => !chineseSlugs.has(slug))
 
 export default defineNuxtConfig({
   target: 'static',
 
   devtools: { enabled: false },
-  appConfig: { chineseSlugs },
+  appConfig: { untranslatedSlugs },
   modules: [
     '@nuxt/content', 
     '@nuxt/image',

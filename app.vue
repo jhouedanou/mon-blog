@@ -28,7 +28,7 @@ import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
 const { locale } = useI18n()
 const route = useRoute()
-const { chineseSlugs } = useAppConfig()
+const { untranslatedSlugs } = useAppConfig()
 const immersive = computed(() => Boolean(route.meta.immersive))
 
 import { safeJsonLd } from '~/composables/useSeo.js'
@@ -145,7 +145,7 @@ useHead(() => ({
       // (voir utils/i18n.js).
       id: 'lang-init',
       tagPosition: 'head',
-      innerHTML: languageRedirectScript(chineseSlugs),
+      innerHTML: languageRedirectScript(untranslatedSlugs),
     },
     {
       // Exécuté avant le premier rendu : pose le thème (sombre, ou clair si le

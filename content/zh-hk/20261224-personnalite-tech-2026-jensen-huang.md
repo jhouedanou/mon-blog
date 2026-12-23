@@ -31,7 +31,7 @@ Dario Amodei上封面係應該嘅。但係Claude有一部分就係行緊英偉�
 
 ## Omarchy教識我嘅嘢
 
-10月，我宣佈[杯葛Omarchy](/en/20261008-omarchy-dhh-homme-dotfiles)（英文），即係DHH整嘅Linux發行版，因為佢寫嗰啲關於移民嘅文章。兩日之後，我就將佢裝咗落我部2017年嘅MacBook Pro度，然後[轉咗軚](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017)（英文），承認自己將兩個問題撈埋咗一齊，一個係呢件工具好唔好用，另一個係我點睇佢嘅作者。
+10月，我宣佈[杯葛Omarchy](/zh-hk/20261008-omarchy-dhh-homme-dotfiles)，即係DHH整嘅Linux發行版，因為佢寫嗰啲關於移民嘅文章。兩日之後，我就將佢裝咗落我部2017年嘅MacBook Pro度，然後[轉咗軚](/zh-hk/20261013-retournement-de-veste-omarchy-macbook-pro-2017)，承認自己將兩個問題撈埋咗一齊，一個係呢件工具好唔好用，另一個係我點睇佢嘅作者。
 
 我記住咗嘅係，我應該少啲講八卦，多啲整嘢。呢啲人根本唔知有我呢個人。我係[阿比讓嘅自由身網頁開發者](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}，有自己嘅項目同自己嘅煩惱，佢哋有佢哋嘅，而佢哋整出嚟嘅嘢日日都幫緊我。
 
