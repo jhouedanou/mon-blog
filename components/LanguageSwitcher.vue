@@ -9,9 +9,9 @@
             :aria-current="item.code === locale ? 'true' : null"
             :aria-label="item.label"
             :title="item.label"
-            :hreflang="item.code"
+            :hreflang="HREFLANG[item.code] || item.code"
             @click="rememberLanguage(item.code)"
-        >{{ item.code.toUpperCase() }}</NuxtLink>
+        >{{ item.short }}</NuxtLink>
     </nav>
 </template>
 
@@ -20,7 +20,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useSwitchLocalePath } from '#i18n'
-import { translatedArticlePath, rememberLanguage } from '~/utils/i18n.js'
+import { translatedArticlePath, rememberLanguage, isChineseLocale, HREFLANG } from '~/utils/i18n.js'
 
 const route = useRoute()
 const { locale, locales, t } = useI18n()
@@ -40,13 +40,23 @@ function otherLocalePath(code) {
     return switchLocalePath(code)
 }
 
+// Le chinois n'apparaît que là où il existe : un billet traduit, ou l'accueil.
+const { chineseSlugs } = useAppConfig()
+const SHORT = { 'zh-cn': '简', 'zh-tw': '繁', 'zh-hk': '粵' }
+const HOME_PAGE = /^\/(en|zh-cn|zh-tw|zh-hk)?\/?$/
+
+const hasChinese = computed(() =>
+    HOME_PAGE.test(route.path) || chineseSlugs.includes(route.path.split('/')[2])
+)
+
 const items = computed(() =>
-    locales.value.map((entry) => {
-        const code = typeof entry === 'string' ? entry : entry.code
+    locales.value.filter((entry) => hasChinese.value || !isChineseLocale(entry.code)).map((entry) => {
+        const code = entry.code
         return {
             code,
+            short: SHORT[code] || code.toUpperCase(),
             to: translatedArticlePath(route.path, code) || otherLocalePath(code),
-            label: code === 'en' ? t('switchToEnglish') : t('switchToFrench'),
+            label: isChineseLocale(code) ? entry.name : code === 'en' ? t('switchToEnglish') : t('switchToFrench'),
         }
     })
 )

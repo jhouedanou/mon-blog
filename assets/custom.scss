@@ -522,3 +522,20 @@ html {
   white-space: nowrap;
   border: 0;
 }
+
+/* Chinois : Fraunces et Figtree n'ont pas de sinogrammes, on prend les polices
+   du système (rien à télécharger). L'italique synthétique et l'interlettrage
+   négatif abîment les caractères. */
+html:lang(zh),
+html:lang(yue) {
+  --font-display: 'Fraunces', 'Songti SC', 'Songti TC', 'Noto Serif CJK SC', 'Noto Serif SC', SimSun, PMingLiU, serif;
+  --font-sans: 'Figtree', 'PingFang SC', 'PingFang TC', 'PingFang HK', 'Microsoft YaHei', 'Microsoft JhengHei', 'Noto Sans CJK SC', sans-serif;
+  --font-body: var(--font-sans);
+  --font-brand: var(--font-sans);
+  --font-mono: var(--font-sans);
+
+  h1, h2, h3, em, .article-summary p {
+    font-style: normal !important;
+    letter-spacing: 0 !important;
+  }
+}

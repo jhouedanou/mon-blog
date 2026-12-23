@@ -9,11 +9,17 @@ import { SITE_NAME } from './site.js'
 export const IMAGE_BRAND = {
   fr: SITE_NAME,
   en: 'Jean-Luc Houédanou, freelance web developer in Abidjan',
+  'zh-cn': 'Jean-Luc Houédanou，阿比让自由网页开发者',
+  'zh-tw': 'Jean-Luc Houédanou，阿必尚接案網頁開發者',
+  'zh-hk': 'Jean-Luc Houédanou，阿比讓自由身網頁開發者',
 }
 
 export const IMAGE_KEYWORD = {
   fr: 'développeur web freelance à Abidjan',
   en: 'freelance web developer in Abidjan',
+  'zh-cn': '阿比让自由网页开发者',
+  'zh-tw': '阿必尚接案網頁開發者',
+  'zh-hk': '阿比讓自由身網頁開發者',
 }
 
 /**

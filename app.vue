@@ -13,7 +13,7 @@
 
     <ClientOnly v-if="!immersive">
       <ScrollToTop />
-      <BlogvisionSheet />
+      <BlogvisionSheet v-if="!isChineseLocale(locale)" />
     </ClientOnly>
   </NuxtLayout>
 </template>
@@ -28,10 +28,11 @@ import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
 const { locale } = useI18n()
 const route = useRoute()
+const { chineseSlugs } = useAppConfig()
 const immersive = computed(() => Boolean(route.meta.immersive))
 
 import { safeJsonLd } from '~/composables/useSeo.js'
-import { LANGUAGE_REDIRECT_SCRIPT } from '~/utils/i18n.js'
+import { languageRedirectScript, isChineseLocale, htmlLang } from '~/utils/i18n.js'
 
 const HOME_TITLE = SITE_NAME
 
@@ -90,8 +91,8 @@ const siteGraph = {
       // `name` est le nom de site que Google affiche au-dessus du résultat.
       name: SITE_NAME,
       alternateName: [AUTHOR_NAME, 'houedanou.com'],
-      // Site bilingue : les billets existent en /fr et en /en.
-      inLanguage: ['fr', 'en'],
+      // Les billets existent en /fr et en /en, certains aussi en chinois.
+      inLanguage: ['fr', 'en', 'zh-Hans', 'zh-Hant', 'yue-Hant-HK'],
       author: { '@id': PERSON_ID },
       publisher: { '@id': PERSON_ID },
       copyrightHolder: { '@id': PERSON_ID },
@@ -115,8 +116,8 @@ const siteGraph = {
       name: SITE_NAME,
       description:
         "Retours d'expérience, outils web, administration système et culture numérique depuis Abidjan.",
-      // Site bilingue : les billets existent en /fr et en /en.
-      inLanguage: ['fr', 'en'],
+      // Les billets existent en /fr et en /en, certains aussi en chinois.
+      inLanguage: ['fr', 'en', 'zh-Hans', 'zh-Hant', 'yue-Hant-HK'],
       isPartOf: { '@id': WEBSITE_ID },
       author: { '@id': PERSON_ID },
       publisher: { '@id': PERSON_ID },
@@ -144,7 +145,7 @@ useHead(() => ({
       // (voir utils/i18n.js).
       id: 'lang-init',
       tagPosition: 'head',
-      innerHTML: LANGUAGE_REDIRECT_SCRIPT,
+      innerHTML: languageRedirectScript(chineseSlugs),
     },
     {
       // Exécuté avant le premier rendu : pose le thème (sombre, ou clair si le
@@ -160,7 +161,7 @@ useHead(() => ({
   // JavaScript, `html:not([data-theme])` reçoit les couleurs du thème sombre.
   htmlAttrs: {
     // Requis pour que `hyphens: auto` charge le bon dictionnaire de césure.
-    lang: locale.value,
+    lang: htmlLang(locale.value),
   },
   meta: [
     // Couleur de la barre du navigateur, alignée sur --bg-primary du thème sombre (le défaut).
