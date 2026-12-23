@@ -68,18 +68,19 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
   }
   function spacing(ctx, px) { if ('letterSpacing' in ctx) ctx.letterSpacing = `${px}px` }
   function wrap(ctx, text, maxW, maxLines) {
-    const words = String(text || '').split(/\s+/).filter(Boolean)
+    // Chinois : pas d'espaces entre les mots, on peut couper à chaque sinogramme.
+    const words = String(text || '').match(/[\p{Script=Han}][，。：；？！、」』）》”]*|[^\s\p{Script=Han}]+|\s+/gu) || []
     const lines = []
     let line = ''
     for (let i = 0; i < words.length; i++) {
-      const test = line ? `${line} ${words[i]}` : words[i]
+      const test = line + words[i]
       if (ctx.measureText(test).width <= maxW || !line) { line = test; continue }
-      lines.push(line); line = words[i]
+      lines.push(line.trim()); line = words[i].trim()
       if (lines.length === maxLines) break
     }
-    if (lines.length < maxLines && line) lines.push(line)
-    const used = lines.join(' ').split(/\s+/).length
-    if (used < words.length && lines.length) {
+    if (lines.length < maxLines && line) lines.push(line.trim())
+    const size = (value) => value.replace(/\s+/g, '').length
+    if (size(lines.join('')) < size(words.join('')) && lines.length) {
       let last = lines[lines.length - 1]
       while (last && ctx.measureText(`${last}…`).width > maxW) last = last.slice(0, -1)
       lines[lines.length - 1] = `${last.replace(/[\s,;:·-]+$/, '')}…`

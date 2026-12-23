@@ -6,15 +6,19 @@
           <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" width="120" height="120" />
         </div>
         <h1 class="about-header__title">Jean-Luc Houédanou</h1>
-        <p class="about-header__subtitle">{{ AUTHOR_JOB_TITLE.fr }}</p>
+        <p class="about-header__subtitle">{{ zh ? zh.job : AUTHOR_JOB_TITLE.fr }}</p>
         <p class="about-header__location">
-          <i class="material-icons">location_on</i> Abidjan, Côte d'Ivoire
+          <i class="material-icons">location_on</i> {{ zh ? zh.place : "Abidjan, Côte d'Ivoire" }}
         </p>
       </header>
 
       <div class="about-content">
         <section class="about-section">
-          <h2>Qui suis-je ?</h2>
+          <h2>{{ zh ? zh.who : 'Qui suis-je ?' }}</h2>
+          <template v-if="zh">
+            <p v-for="(text, i) in zh.paragraphs" :key="i" v-html="text"></p>
+          </template>
+          <template v-else>
           <p>
             Jean-Luc Houédanou est <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener">développeur web freelance à Abidjan</a>, en Côte d'Ivoire, et administrateur systèmes. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
           </p>
@@ -24,11 +28,19 @@
           <p>
             Passionné de photographie 360 degrés et de visite virtuelle à ses heures perdues, il capture des panoramas immersifs depuis les bords de la lagune Ébrié.
           </p>
+          </template>
         </section>
 
         <section class="about-section about-skills">
-          <h2>Compétences</h2>
-          <div class="about-skills__grid">
+          <h2>{{ zh ? zh.skills : 'Compétences' }}</h2>
+          <div v-if="zh" class="about-skills__grid">
+            <div v-for="[icon, title, text] in zh.cards" :key="icon" class="about-skill">
+              <i class="material-icons">{{ icon }}</i>
+              <h3>{{ title }}</h3>
+              <p>{{ text }}</p>
+            </div>
+          </div>
+          <div v-else class="about-skills__grid">
             <div class="about-skill">
               <i class="material-icons">code</i>
               <h3>Développement web</h3>
@@ -53,7 +65,7 @@
         </section>
 
         <section class="about-section about-contact">
-          <h2>Me retrouver</h2>
+          <h2>{{ zh ? zh.find : 'Me retrouver' }}</h2>
           <div class="about-contact__links">
             <a href="https://houedanou.com" target="_blank" rel="noopener noreferrer" class="about-contact__link">
               <i class="material-icons">language</i>
@@ -62,11 +74,11 @@
             <!-- Le portfolio, avec le texte de la recherche qu'il vise. -->
             <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener" class="about-contact__link">
               <i class="material-icons">north_east</i>
-              Développeur web freelance à Abidjan
+              {{ zh ? zh.portfolio : 'Développeur web freelance à Abidjan' }}
             </a>
             <a href="/feed.xml" target="_blank" class="about-contact__link">
               <i class="material-icons">rss_feed</i>
-              Flux RSS
+              {{ zh ? zh.rss : 'Flux RSS' }}
             </a>
             <!-- Liens sortants volontairement suivables (pas de nofollow) : ils
                  confirment en HTML les profils déclarés dans sameAs. -->
@@ -107,7 +119,7 @@
       </div>
 
       <footer class="about-footer">
-        <NuxtLink to="/" class="back-to-articles">
+        <NuxtLink :to="servicePath('/', locale)" class="back-to-articles">
           <span class="back-arrow">&larr;</span> {{ $t("backToArticles") }}
         </NuxtLink>
       </footer>
@@ -119,13 +131,18 @@
 import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
+import { useI18n } from 'vue-i18n'
+import { ABOUT_ZH } from '~/data/pages-zh.js'
+import { servicePath } from '~/utils/i18n.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl, PERSON_ID, AUTHOR_JOB_TITLE } from '~/utils/site.js'
 
-const pageUrl = canonicalUrl('/a-propos')
-const aboutTitle = 'À propos de Jean-Luc Houédanou, développeur freelance à Abidjan'
-const aboutDescription =
+const { locale, t } = useI18n()
+const zh = ABOUT_ZH[locale.value]
+const pageUrl = canonicalUrl(servicePath('/a-propos', locale.value))
+const aboutTitle = zh?.title || 'À propos de Jean-Luc Houédanou, développeur freelance à Abidjan'
+const aboutDescription = zh?.description ||
   "Jean-Luc Houédanou, développeur web freelance à Abidjan, en Côte d'Ivoire. Développement full-stack avec Vue et Nuxt, et administration de serveurs Linux."
 
 useSeo({
@@ -134,16 +151,16 @@ useSeo({
   canonical: pageUrl,
   type: 'profile',
   image: '/images/1837389.jpeg',
-  imageAlt: 'Portrait de Jean-Luc Houédanou',
+  imageAlt: zh?.portrait || 'Portrait de Jean-Luc Houédanou',
   jsonLd: [
     {
       // La page canonique de l'entité : elle pointe vers le nœud Person défini
       // dans le @graph global (app.vue).
-      ...webPageLd({ url: pageUrl, name: aboutTitle, description: aboutDescription, image: '/images/1837389.jpeg', type: 'ProfilePage' }),
+      ...webPageLd({ url: pageUrl, name: aboutTitle, description: aboutDescription, image: '/images/1837389.jpeg', type: 'ProfilePage', lang: zh ? locale.value : 'fr' }),
       mainEntity: { '@id': PERSON_ID },
       about: { '@id': PERSON_ID },
     },
-    breadcrumbLd([{ name: 'Accueil', path: '/' }, { name: 'À propos', path: '/a-propos' }], pageUrl),
+    breadcrumbLd([{ name: zh ? t('home') : 'Accueil', path: servicePath('/', locale.value) }, { name: zh?.short || 'À propos', path: servicePath('/a-propos', locale.value) }], pageUrl),
   ],
 })
 </script>

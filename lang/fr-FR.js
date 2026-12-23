@@ -136,4 +136,12 @@ export default {
   backToTags: "Retour aux étiquettes",
   tagActive: "Filtre actif",
   tagInactive: "Filtre inactif",
+  playItem: "Lire",
+  trackPicker: "Sélecteur de morceaux",
+  previousTrack: "Morceau précédent",
+  nextTrack: "Morceau suivant",
+  playVideo: "Lire la vidéo YouTube",
+  videoPlayer: "Lecteur vidéo YouTube",
+  closeVideo: "Fermer la vidéo",
+  errorGone: "Page supprimée",
 }

@@ -70,9 +70,14 @@ const tagEntries = computed(() => {
 })
 
 const pageUrl = canonicalUrl(localePath('/tags'))
-const pageDescription = locale.value === 'en'
+const CHINESE_DESCRIPTIONS = {
+  'zh-cn': '博客里讲过的所有话题：科技、设计、观点、效率等等。',
+  'zh-tw': '部落格裡講過的所有話題：科技、設計、觀點、生產力等等。',
+  'zh-hk': '網誌講過嘅所有話題：科技、設計、觀點、生產力等等。',
+}
+const pageDescription = CHINESE_DESCRIPTIONS[locale.value] || (locale.value === 'en'
   ? 'Every subject covered on the blog: tech, design, opinions, productivity and more.'
-  : 'Tous les sujets abordés sur le blog : tech, design, opinions, productivité, et plus.'
+  : 'Tous les sujets abordés sur le blog : tech, design, opinions, productivité, et plus.')
 
 useSeo(() => ({
   title: t('tagsTitle'),
@@ -81,6 +86,7 @@ useSeo(() => ({
   imageIsCard: true,
   jsonLd: tagEntries.value.length
     ? collectionPageLd({
+    lang: locale.value,
         url: pageUrl,
         name: t('tagsTitle'),
         description: pageDescription,

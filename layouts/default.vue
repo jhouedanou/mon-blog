@@ -31,16 +31,16 @@
                 <nav class="footer-col" :aria-label="$t('footerBlog')">
                     <p class="footer-col__title label">{{ $t('footerBlog') }}</p>
                     <NuxtLink :to="localePath('/')">{{ $t('home') }}</NuxtLink>
-                    <NuxtLink v-if="!isChineseLocale($i18n.locale)" :to="localePath('/tags')">{{ $t('tags') }}</NuxtLink>
-                    <NuxtLink v-if="!isChineseLocale($i18n.locale)" :to="localePath('/themes')">{{ $t('themes') }}</NuxtLink>
+                    <NuxtLink :to="localePath('/tags')">{{ $t('tags') }}</NuxtLink>
+                    <NuxtLink :to="localePath('/themes')">{{ $t('themes') }}</NuxtLink>
                     <a href="/feed.xml">{{ $t('rssFeed') }}</a>
                 </nav>
 
                 <nav class="footer-col" :aria-label="$t('footerAuthor')">
                     <p class="footer-col__title label">{{ $t('footerAuthor') }}</p>
-                    <NuxtLink to="/a-propos">{{ $t('about') }}</NuxtLink>
+                    <NuxtLink :to="servicePath('/a-propos', $i18n.locale)">{{ $t('about') }}</NuxtLink>
                     <a :href="CV_URL" target="_blank" rel="noopener">{{ $t('cv') }}</a>
-                    <NuxtLink to="/confidentialite">{{ $t('privacy') }}</NuxtLink>
+                    <NuxtLink :to="servicePath('/confidentialite', $i18n.locale)">{{ $t('privacy') }}</NuxtLink>
                 </nav>
 
                 <nav class="footer-col" :aria-label="$t('footerElsewhere')">
@@ -63,7 +63,7 @@ import { useImageText } from '~/composables/useImageText.js'
 const imgText = useImageText()
 import { useLocalePath } from '#i18n'
 import { CV_URL } from '~/utils/site.js'
-import { isChineseLocale } from '~/utils/i18n.js'
+import { servicePath } from '~/utils/i18n.js'
 
 const localePath = useLocalePath()
 // Les modes immersifs (/vr, /blogvision) occupent tout l'écran, sans pied de page.

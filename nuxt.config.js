@@ -2,19 +2,22 @@
 import { SITE_URL, SITE_NAME } from './utils/site.js'
 import { buildRedirectRouteRules } from './redirects.js'
 import { readdirSync } from 'node:fs'
-import { CHINESE_LOCALES } from './utils/i18n.js'
+import { CHINESE_LOCALES, ENTRY_REFERRER_KEY } from './utils/i18n.js'
 
-// Billets traduits en chinois. scripts/check-og-cards.mjs vérifie que chacun
-// existe dans les trois variantes : la liste d'un seul dossier suffit donc.
-const chineseSlugs = readdirSync(new URL('./content/zh-cn', import.meta.url))
+// Billets pas encore traduits en chinois, sous la forme de leur URL.
+// scripts/check-og-cards.mjs vérifie qu'un billet traduit existe dans les trois
+// variantes : comparer avec un seul dossier suffit donc.
+const slugsOf = (lang) => readdirSync(new URL(`./content/${lang}`, import.meta.url))
   .filter((name) => name.endsWith('.md'))
-  .map((name) => name.replace(/\.md$/, ''))
+  .map((name) => name.replace(/\.md$/, '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, '-'))
+const chineseSlugs = new Set(slugsOf('zh-cn'))
+const untranslatedSlugs = slugsOf('fr').filter((slug) => !chineseSlugs.has(slug))
 
 export default defineNuxtConfig({
   target: 'static',
 
   devtools: { enabled: false },
-  appConfig: { chineseSlugs },
+  appConfig: { untranslatedSlugs },
   modules: [
     '@nuxt/content', 
     '@nuxt/image',
@@ -46,7 +49,7 @@ i18n: {
     excludeAppSources: ['@nuxt/content:document-driven'],
     // /vr et /blogvision : vues alternatives des mêmes articles, en noindex.
     exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/blogvision', '/en/vr', '/en/blogvision',
-      ...CHINESE_LOCALES.flatMap((code) => ['tags', 'themes', 'vr', 'blogvision', 'cv', 'a-propos', 'confidentialite'].flatMap((page) => [`/${code}/${page}`, `/${code}/${page}/**`]))],
+      ...CHINESE_LOCALES.flatMap((code) => [`/${code}/vr`, `/${code}/blogvision`])],
     xsl: false,
     credits: false,
   },
@@ -64,9 +67,6 @@ i18n: {
     prerender: {
       crawlLinks: true,
       failOnError: false,
-      // En chinois, seuls l'accueil et les billets traduits existent. i18n crée
-      // aussi les autres routes, avec des textes non traduits : on les écarte.
-      ignore: [/^\/zh-(cn|tw|hk)\/(?!\d{8}-|_payload)/],
       routes: [
         '/',
         '/tags',
@@ -84,7 +84,8 @@ i18n: {
         '/en/blogvision',
         '/confidentialite',
         '/en',
-        ...CHINESE_LOCALES.map((code) => `/${code}`),
+        // Toutes les pages existent en chinois, y compris celles sans lien interne.
+        ...CHINESE_LOCALES.flatMap((code) => ['', '/tags', '/themes', '/themes/tutoriels', '/themes/apple', '/themes/developpement', '/themes/afrique-numerique', '/themes/opinions', '/a-propos', '/cv', '/confidentialite', '/vr', '/blogvision'].map((page) => `/${code}${page}`)),
         '/en/tags',
         '/en/themes',
         '/en/themes/tutoriels',
@@ -122,7 +123,16 @@ i18n: {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-5DSHDPMFNP');
+            (function(){
+              // Page quittée tout de suite pour une autre langue : rien à mesurer.
+              if (window.__langRedirect) return;
+              var options = {};
+              try {
+                var referrer = sessionStorage.getItem('${ENTRY_REFERRER_KEY}');
+                if (referrer) { options.page_referrer = referrer; sessionStorage.removeItem('${ENTRY_REFERRER_KEY}'); }
+              } catch (e) {}
+              gtag('config', 'G-5DSHDPMFNP', options);
+            })();
           `
         },
         {

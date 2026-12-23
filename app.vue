@@ -13,7 +13,7 @@
 
     <ClientOnly v-if="!immersive">
       <ScrollToTop />
-      <BlogvisionSheet v-if="!isChineseLocale(locale)" />
+      <BlogvisionSheet />
     </ClientOnly>
   </NuxtLayout>
 </template>
@@ -28,11 +28,11 @@ import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
 const { locale } = useI18n()
 const route = useRoute()
-const { chineseSlugs } = useAppConfig()
+const { untranslatedSlugs } = useAppConfig()
 const immersive = computed(() => Boolean(route.meta.immersive))
 
 import { safeJsonLd } from '~/composables/useSeo.js'
-import { languageRedirectScript, isChineseLocale, htmlLang } from '~/utils/i18n.js'
+import { languageRedirectScript, htmlLang } from '~/utils/i18n.js'
 
 const HOME_TITLE = SITE_NAME
 
@@ -145,7 +145,7 @@ useHead(() => ({
       // (voir utils/i18n.js).
       id: 'lang-init',
       tagPosition: 'head',
-      innerHTML: languageRedirectScript(chineseSlugs),
+      innerHTML: languageRedirectScript(untranslatedSlugs),
     },
     {
       // Exécuté avant le premier rendu : pose le thème (sombre, ou clair si le

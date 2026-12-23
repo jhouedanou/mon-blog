@@ -31,7 +31,7 @@ tags: ["觀點", "科技", "人工智慧", "非洲"]
 
 ## Omarchy教會我的事
 
-10月，我宣布[抵制Omarchy](/en/20261008-omarchy-dhh-homme-dotfiles)（英文），這是DHH做的Linux發行版，原因是他寫的那些關於移民的文章。兩天以後，我就把它裝到我的2017年款MacBook Pro上，然後[改了主意](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017)（英文），承認自己把兩個問題混在一起，一個是這個工具好不好用，另一個是我怎麼看它的作者。
+10月，我宣布[抵制Omarchy](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，這是DHH做的Linux發行版，原因是他寫的那些關於移民的文章。兩天以後，我就把它裝到我的2017年款MacBook Pro上，然後[改了主意](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)，承認自己把兩個問題混在一起，一個是這個工具好不好用，另一個是我怎麼看它的作者。
 
 我從中記住的是，我該少聊八卦，多做東西。這些人不知道有我這個人。我是[阿必尚的接案網頁開發者](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}，有自己的專案和自己的麻煩，他們有他們的，而他們做出來的東西每天都在幫我。
 

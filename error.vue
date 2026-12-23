@@ -10,7 +10,7 @@
         <h1 class="error-page__title">{{ $t('errorTitle') }}</h1>
         <p class="error-page__message">{{ $t('errorMessage') }}</p>
 
-        <NuxtLink to="/" class="btn btn--primary">
+        <NuxtLink :to="localePath('/')" class="btn btn--primary">
           <i class="material-icons">home</i>
           {{ $t('backToHome') }}
         </NuxtLink>
@@ -48,11 +48,13 @@ const imgText = useArticleImageText()
 import { useError } from '#app'
 import SiteHeader from '~/components/SiteHeader.vue'
 import { useI18n } from 'vue-i18n'
+import { useLocalePath } from '#i18n'
 import { useSeo } from '~/composables/useSeo.js'
 import { ARTICLE_LIST_FIELDS } from '~/utils/content-fields.js'
 
 const error = useError()
-const { locale } = useI18n()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
 const { data: recentArticles } = await useAsyncData('recent-articles-error', () =>
   queryContent(locale.value)
@@ -65,8 +67,8 @@ const { data: recentArticles } = await useAsyncData('recent-articles-error', () 
 // `follow` et non `nofollow` : la page liste 3 articles récents, autant que
 // le jus circule. Pas de canonical : une page d'erreur n'a pas d'URL de référence.
 useSeo(() => ({
-  title: error.value?.statusCode === 410 ? 'Page supprimée' : 'Page introuvable',
-  description: 'Cette page n’existe pas ou plus sur le blog de Jean-Luc Houédanou.',
+  title: error.value?.statusCode === 410 ? t('errorGone') : t('errorTitle'),
+  description: t('errorMessage'),
   robots: 'noindex, follow',
   canonical: false,
   imageIsCard: true,

@@ -8,7 +8,7 @@
                 <h1 id="home-title" class="home-intro__title">{{ $t('blogName') }}</h1>
             </div>
             <SearchBar v-model="searchQuery" class="home-intro__search" />
-            <nav v-if="!isChineseLocale(locale)" class="home-intro__themes" :aria-label="$t('themesNavLabel')">
+            <nav class="home-intro__themes" :aria-label="$t('themesNavLabel')">
                 <span class="home-intro__themes-title">{{ $t('browseThemes') }}</span>
                 <NuxtLink
                     v-for="theme in themes"
@@ -124,7 +124,7 @@ import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
 import SearchBar from '~/components/SearchBar.vue'
 import { getArticleSearchIntent, getArticleSearchText, THEME_DEFINITIONS, localizeTheme } from '~/data/editorial.js'
-import { dateLocale, isChineseLocale } from '~/utils/i18n.js'
+import { dateLocale } from '~/utils/i18n.js'
 import { frenchSpacing } from '~/utils/typography.js'
 import { useArticleImageText } from '~/composables/useImageText.js'
 

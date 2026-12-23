@@ -20,7 +20,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useSwitchLocalePath } from '#i18n'
-import { translatedArticlePath, rememberLanguage, isChineseLocale, HREFLANG } from '~/utils/i18n.js'
+import { translatedArticlePath, articleLocaleFromPath, rememberLanguage, isChineseLocale, isTranslatedToChinese, HREFLANG } from '~/utils/i18n.js'
 
 const route = useRoute()
 const { locale, locales, t } = useI18n()
@@ -33,20 +33,20 @@ const switchLocalePath = useSwitchLocalePath()
 // Exception : un tag n'a pas le même slug d'une langue à l'autre (afrique,
 // africa). Depuis une page de tag, l'autre langue renvoie vers son index des
 // tags ; la langue courante reste sur la page.
-const TAG_PAGE = /^(\/en)?\/tags\/[^/]+\/?$/
+const TAG_PAGE = /^(\/(en|zh-cn|zh-tw|zh-hk))?\/tags\/[^/]+\/?$/
 
 function otherLocalePath(code) {
-    if (TAG_PAGE.test(route.path) && code !== locale.value) return code === 'en' ? '/en/tags' : '/tags'
+    const sameSlugs = isChineseLocale(code) && isChineseLocale(locale.value)
+    if (TAG_PAGE.test(route.path) && code !== locale.value && !sameSlugs) return code === 'fr' ? '/tags' : `/${code}/tags`
     return switchLocalePath(code)
 }
 
-// Le chinois n'apparaît que là où il existe : un billet traduit, ou l'accueil.
-const { chineseSlugs } = useAppConfig()
+// Le chinois n'apparaît pas sur un billet qui n'est pas encore traduit.
+const { untranslatedSlugs } = useAppConfig()
 const SHORT = { 'zh-cn': '简', 'zh-tw': '繁', 'zh-hk': '粵' }
-const HOME_PAGE = /^\/(en|zh-cn|zh-tw|zh-hk)?\/?$/
 
 const hasChinese = computed(() =>
-    HOME_PAGE.test(route.path) || chineseSlugs.includes(route.path.split('/')[2])
+    !articleLocaleFromPath(route.path) || isTranslatedToChinese(route.path, untranslatedSlugs)
 )
 
 const items = computed(() =>

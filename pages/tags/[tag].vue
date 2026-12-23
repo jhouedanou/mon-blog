@@ -108,10 +108,15 @@ function truncate(text, n) {
 
 const pageUrl = computed(() => canonicalUrl(route.path))
 const pageTitle = computed(() => `#${displayTag.value}`)
+const CHINESE_DESCRIPTIONS = {
+  'zh-cn': (tag) => `Jean-Luc Houédanou博客里带有#${tag}标签的文章。`,
+  'zh-tw': (tag) => `Jean-Luc Houédanou部落格裡帶有#${tag}標籤的文章。`,
+  'zh-hk': (tag) => `Jean-Luc Houédanou網誌入面有#${tag}標籤嘅文章。`,
+}
 const pageDescription = computed(() =>
-  locale.value === 'en'
+  CHINESE_DESCRIPTIONS[locale.value]?.(displayTag.value) || (locale.value === 'en'
     ? `Articles tagged #${displayTag.value} on Jean-Luc Houédanou's blog.`
-    : `Articles tagués #${displayTag.value} sur le blog de Jean-Luc Houédanou.`,
+    : `Articles tagués #${displayTag.value} sur le blog de Jean-Luc Houédanou.`),
 )
 
 useSeo(() => ({
@@ -123,6 +128,7 @@ useSeo(() => ({
   robots: filtered.value.length ? 'index, follow' : 'noindex, follow',
   jsonLd: filtered.value.length
     ? collectionPageLd({
+    lang: locale.value,
         url: pageUrl.value,
         name: pageTitle.value,
         description: pageDescription.value,
