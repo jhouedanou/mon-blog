@@ -27,7 +27,7 @@ writeFileSync(fcFile, `<?xml version="1.0"?>
 process.env.FONTCONFIG_FILE = fcFile
 const { default: sharp } = await import('sharp')
 
-const CONTENT_DIRS = ['fr', 'en'].map((lang) => path.join(ROOT, 'content', lang))
+const CONTENT_DIRS = ['fr', 'en', 'zh-cn', 'zh-tw', 'zh-hk'].map((lang) => path.join(ROOT, 'content', lang))
 const PUBLIC_DIR = path.join(ROOT, 'public')
 const OUT_DIR = path.join(PUBLIC_DIR, 'og')
 const MANIFEST = path.join(ROOT, 'data', 'og-cards.js')

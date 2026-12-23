@@ -19,7 +19,12 @@
           </template>
         </p>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
+          <!-- Pas de pages de tags en chinois : les étiquettes sont du texte. -->
+          <template v-if="isChinese">
+            <span v-for="tag in articleTags" :key="tag" class="chip chip--static">#{{ tag }}</span>
+          </template>
           <NuxtLink
+            v-else
             v-for="tag in articleTags"
             :key="tag"
             :to="localePath(`/tags/${slugifyTag(tag)}`)"
@@ -92,7 +97,7 @@ import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick } from "vue";
-import { dateLocale, translatedArticlePath, LOCALE_CODES } from "~/utils/i18n.js";
+import { dateLocale, translatedArticlePath, isChineseLocale, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -120,6 +125,12 @@ const route = useRoute();
 const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useArticleImageText();
+const isChinese = isChineseLocale(locale.value);
+const { chineseSlugs } = useAppConfig();
+// Langues où ce billet existe : le chinois seulement s'il est traduit.
+const articleLocales = chineseSlugs.includes(route.path.split("/")[2])
+  ? [...LOCALE_CODES, ...CHINESE_LOCALES]
+  : LOCALE_CODES;
 
 // Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
 // requête sur la page suivante et affichait « Article introuvable ». La clé de
@@ -232,9 +243,9 @@ const metaDescription = computed(() =>
 // à Google avec des <link rel="alternate" hreflang>, en plus de la canonique.
 useHead(() => ({
   link: [
-    ...LOCALE_CODES.map((code) => ({
+    ...articleLocales.map((code) => ({
       rel: "alternate",
-      hreflang: code,
+      hreflang: HREFLANG[code] || code,
       href: canonicalUrl(translatedArticlePath(route.path, code) || route.path),
     })),
     {

@@ -1,15 +1,32 @@
-// Aides de routage bilingue.
+// Aides de routage multilingue.
 //
 // Les articles sont rangés par langue dans content/<locale>/<slug>.md et leur
 // `_path` Nuxt Content (/fr/<slug>, /en/<slug>) est aussi leur URL publique.
-// Le même slug désigne le même billet dans les deux langues.
+// Le même slug désigne le même billet dans toutes les langues.
+//
+// Le chinois est partiel : seuls certains billets sont traduits (liste
+// `chineseSlugs` d'appConfig), et il n'y a ni tags ni thématiques.
 
 export const LOCALE_CODES = ['fr', 'en']
+export const CHINESE_LOCALES = ['zh-cn', 'zh-tw', 'zh-hk']
+
+export function isChineseLocale(locale) {
+  return CHINESE_LOCALES.includes(locale)
+}
+
+// Attribut `lang` : zh-hk est du cantonais écrit (yue).
+const HTML_LANG = { 'zh-cn': 'zh-Hans', 'zh-tw': 'zh-Hant', 'zh-hk': 'yue-Hant-HK' }
+export function htmlLang(locale) {
+  return HTML_LANG[locale] || locale
+}
+
+// hreflang : Google ne lit que les codes ISO 639-1, donc pas `yue`.
+export const HREFLANG = { 'zh-cn': 'zh-Hans', 'zh-tw': 'zh-Hant', 'zh-hk': 'zh-HK' }
 
 // Un billet commence toujours par sa date (AAAAMMJJ-slug). Sans cette
 // contrainte, /en/themes ou /en/tags passaient pour des billets et le
 // sélecteur de langue menait vers /fr/themes, /fr/tags… qui n'existent pas.
-const ARTICLE_PATH = /^\/(fr|en)\/(\d{8}-[^/]+)\/?$/
+const ARTICLE_PATH = /^\/(fr|en|zh-cn|zh-tw|zh-hk)\/(\d{8}-[^/]+)\/?$/
 
 /** Locale portée par un chemin d'article, ou null si ce n'est pas un article. */
 export function articleLocaleFromPath(path) {
@@ -20,12 +37,13 @@ export function articleLocaleFromPath(path) {
 /** Chemin du même article dans une autre langue, ou null si `path` n'est pas un article. */
 export function translatedArticlePath(path, targetLocale) {
   const match = ARTICLE_PATH.exec(path || '')
-  if (!match || !LOCALE_CODES.includes(targetLocale)) return null
+  if (!match || ![...LOCALE_CODES, ...CHINESE_LOCALES].includes(targetLocale)) return null
   return `/${targetLocale}/${match[2]}`
 }
 
-// Langue du visiteur : français si son navigateur est en français, anglais
-// sinon. Un clic sur FR / EN dans le sélecteur est mémorisé et l'emporte.
+// Langue du visiteur : français si son navigateur est en français, chinois si
+// son navigateur est en chinois et que le billet est traduit, anglais sinon.
+// Un clic dans le sélecteur est mémorisé et l'emporte.
 export const LANG_CHOICE_KEY = 'lang-choice'
 
 /** Mémorise la langue choisie dans le sélecteur (sans effet si le stockage est bloqué). */
@@ -43,21 +61,25 @@ export function rememberLanguage(code) {
 // nom, dont Google-InspectionTool (le test en direct de la Search Console).
 // Les slugs d'articles commencent par une date (AAAAMMJJ) ;
 // c'est ce qui distingue /en/<slug> d'une page comme /en/tags.
-export const LANGUAGE_REDIRECT_SCRIPT = String.raw`(function(){try{
+// Une page chinoise n'est jamais quittée : on y arrive par un lien choisi.
+export const languageRedirectScript = (chineseSlugs = []) => String.raw`(function(){try{
 if(/bot|crawl|spider|slurp|google|mediapartners|lighthouse|headless|preview|facebookexternalhit|embedly|whatsapp|telegram|discord|slack|linkedin|twitter|skype|yandex|baidu|duckduck|semrush|ahrefs/i.test(navigator.userAgent))return;
 var s=window.sessionStorage;if(s.getItem('lang-checked'))return;s.setItem('lang-checked','1');
 var c=null;try{c=localStorage.getItem('${LANG_CHOICE_KEY}')}catch(e){}
 var n=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();
-var w=(c==='fr'||c==='en')?c:(n.indexOf('fr')===0?'fr':'en');
 var p=location.pathname.replace(/\/+$/,'')||'/';
+if(/^\/zh-(cn|tw|hk)(\/|$)/.test(p))return;
+var z=/^zh-(cn|tw|hk)$/.test(c||'')?c:(c?null:(/^yue|^zh.*-(hk|mo)/.test(n)?'zh-hk':(/^zh.*(-tw|hant)/.test(n)?'zh-tw':(/^zh/.test(n)?'zh-cn':null))));
+var w=(c==='fr'||c==='en')?c:(n.indexOf('fr')===0?'fr':'en');
 var cur=(p==='/en'||p.indexOf('/en/')===0)?'en':'fr';
-if(cur===w)return;
 var m=/^\/(fr|en)\/(\d{8}[^\/]*)$/.exec(p),t;
+if(z&&m&&${JSON.stringify(chineseSlugs)}.indexOf(m[2])>-1){location.replace('/'+z+'/'+m[2]+location.search+location.hash);return}
+if(cur===w)return;
 if(m)t='/'+w+'/'+m[2];else if(w==='en')t='/en'+(p==='/'?'':p);else t=p.slice(3)||'/';
 location.replace(t+location.search+location.hash);
 }catch(e){}})();`
 
 /** Étiquette Intl pour formater les dates dans la langue courante. */
 export function dateLocale(locale) {
-  return locale === 'en' ? 'en-GB' : 'fr-FR'
+  return { en: 'en-GB', 'zh-cn': 'zh-CN', 'zh-tw': 'zh-TW', 'zh-hk': 'zh-HK' }[locale] || 'fr-FR'
 }
