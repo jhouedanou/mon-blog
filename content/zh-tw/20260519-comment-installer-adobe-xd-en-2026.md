@@ -56,7 +56,7 @@ XD裝好並能執行之後：
 根據[Adobe XD常見問題](https://helpx.adobe.com/xd/desktop/introduction/faq.html){target="_blank" rel="noopener"}：
 
 * **XD沒有出現在Creative Cloud應用裡**：如果是全新的帳戶，可能要等24到48小時。過了這個時間，就聯絡Adobe客服。
-* **畫板上出現大塊錯位的畫素**：XD需要較新的GPU和最新的驅動。先更新驅動，再怪你的檔案。
+* **畫板上出現大塊錯位的像素**：XD需要較新的GPU和最新的驅動。先更新驅動，再怪你的檔案。
 
 ---
 

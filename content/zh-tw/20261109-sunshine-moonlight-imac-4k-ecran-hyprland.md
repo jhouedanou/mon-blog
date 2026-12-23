@@ -89,7 +89,7 @@ hyprctl output create headless imac
 iMac的面板是4096 × 2304，為什麼用3840 × 2160？
 
 - **3840 × 2160**是標準4K。縮放為`2`時，桌面是1920 × 1080點，文字依然清晰。iMac會把畫面放大約7%來填滿面板：文字比原生解析度稍微差一點點。
-- **4096 × 2304**正好對上面板，但這個尺寸超出了HEVC的常規限制（5.x級別：每幀最多8,912,896畫素，這裡是9,437,184）。看你用的是什麼晶片，壓縮或播放可能會失敗（[HEVC級別](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_tiers_and_levels){target="_blank" rel="noopener"}）。想試就試，記得在Moonlight裡用同樣的解析度。
+- **4096 × 2304**正好對上面板，但這個尺寸超出了HEVC的常規限制（5.x級別：每幀最多8,912,896像素，這裡是9,437,184）。看你用的是什麼晶片，壓縮或播放可能會失敗（[HEVC級別](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding_tiers_and_levels){target="_blank" rel="noopener"}）。想試就試，記得在Moonlight裡用同樣的解析度。
 - **如果畫面卡頓**，就改成`mode = "1920x1080@60"`和`scale = 1`。這樣更輕，但沒那麼清晰。
 
 ## 第3步：MacBook上的Sunshine

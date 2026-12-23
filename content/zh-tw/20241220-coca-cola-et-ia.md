@@ -26,4 +26,4 @@ summary: "可口可樂第一支AI生成的聖誕廣告引發了爭議。畫面�
 *2026年10月8日更正：這篇文章的第一版說，這支廣告由一個基於DALL-E的模型生成。根據PetaPixel的報道，它其實是用Leonardo、Luma、Runway和Kling製作的。*
 
 ---
-*[Jean-Luc Houédanou](https://houedanou.com)，喝畫素的人*
+*[Jean-Luc Houédanou](https://houedanou.com)，喝像素的人*

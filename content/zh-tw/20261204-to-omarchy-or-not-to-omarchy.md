@@ -31,7 +31,7 @@ tags: ["觀點", "linux", "omarchy", "開源", "社會"]
 
 ![上面是stopomarchy.org的頁尾橫幅：「DHH是法西斯。解放巴勒斯坦。跨性別者權利，就現在。」下面是dontstopomarchy.org的：「Baba Booey，Howard Stern的陰*」](/images/articles/stopomarchy-dontstopomarchy-pieds-de-page.webp)
 
-stopomarchy.org的頁尾寫明，這個頁面不號召暴力或違法行為，屬於公有領域，而且複製、混搭甚至「偷走」它，都是「允許並鼓勵的」。緊接著下面，是一條彩虹色畫素字的橫幅，寫著「DHH是法西斯。解放巴勒斯坦。跨性別者權利，就現在。」
+stopomarchy.org的頁尾寫明，這個頁面不號召暴力或違法行為，屬於公有領域，而且複製、混搭甚至「偷走」它，都是「允許並鼓勵的」。緊接著下面，是一條彩虹色像素字的橫幅，寫著「DHH是法西斯。解放巴勒斯坦。跨性別者權利，就現在。」
 
 dontstopomarchy.org把這份邀請當真了。它抄了風格，頁尾也以同樣的彩虹橫幅收尾，只不過這次寫的是「BABA BOOEY, HOWARD STERN'S, P*NIS」。Baba Booey是[Gary Dell'Abate](https://en.wikipedia.org/wiki/Gary_Dell%27Abate){target="_blank" rel="noopener"}的外號，他是Howard Stern電台節目的製作人，從1990年代起，Stern的粉絲一有機會在別的節目裡開口，就會喊這個名字。而就在那個陰莖的正上方，網站寫著「批評論點。不要騷擾別人。」
 
