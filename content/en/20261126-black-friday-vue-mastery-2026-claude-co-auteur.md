@@ -7,6 +7,8 @@ searchIntent: "What is the Vue Mastery Black Friday 2026 deal, what does the sub
 tags: ["dev", "vue", "black friday", "Claude Code", "ai"]
 ---
 
+*Update, December 22, 2026: vuemastery.com is down. Every page I tried says "Site Not Found", and I found no official explanation. So I no longer recommend paying for a year upfront, and the Vue Mastery links in this post don't work for now.*
+
 It's Black Friday, and among all the deals there's one that concerns me. Vue Mastery, the platform I use to get better at Vue.js, is showing [70% off a year of subscription](https://www.vuemastery.com/black-friday), which is 210 dollars less according to the button on the page.
 
 I'm writing about it because this blog runs on Nuxt, so on Vue, and because I'm not a vibe coder. I also talk about Claude further down, since it made itself co-author of my commits without asking my opinion.

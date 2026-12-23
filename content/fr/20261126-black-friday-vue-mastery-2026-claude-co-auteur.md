@@ -7,6 +7,8 @@ searchIntent: "Quelle est l'offre Black Friday 2026 de Vue Mastery, que contient
 tags: ["dev", "vue", "black friday", "Claude Code", "ia"]
 ---
 
+*Mise à jour du 22 décembre 2026 : vuemastery.com ne fonctionne plus. Toutes les pages que j'ai essayées affichent « Site Not Found », et je n'ai trouvé aucune explication officielle. Je ne vous conseille donc plus de payer un an d'avance, et les liens vers Vue Mastery dans ce billet ne marchent pas pour le moment.*
+
 C'est le Black Friday, et dans le lot il y a une promotion qui me concerne. Vue Mastery, la plateforme que j'utilise pour perfectionner mon Vue.js, affiche [70 % de réduction sur un an d'abonnement](https://www.vuemastery.com/black-friday), soit 210 dollars de moins d'après le bouton de la page.
 
 J'en parle parce que ce blog tourne sous Nuxt, donc sous Vue, et parce que je ne suis pas un vibe codeur. Je parle aussi de Claude plus bas, puisqu'il s'est mis co-auteur de mes commits sans me demander mon avis.
