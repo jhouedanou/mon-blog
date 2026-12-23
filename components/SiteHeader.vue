@@ -19,20 +19,20 @@
 
       <nav id="nav-menu" class="site-header__nav" :class="{ 'is-open': mobileMenuOpen }" :aria-label="$t('mainNav')">
         <NuxtLink :to="localePath('/')" class="site-header__nav-link" :class="{ 'is-current': isHome }" @click="closeMenu">{{ $t('home') }}</NuxtLink>
-        <NuxtLink :to="localePath('/tags')" class="site-header__nav-link" @click="closeMenu">{{ $t('tags') }}</NuxtLink>
-        <NuxtLink :to="localePath('/themes')" class="site-header__nav-link" @click="closeMenu">{{ $t('themes') }}</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/tags')" class="site-header__nav-link" @click="closeMenu">{{ $t('tags') }}</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/themes')" class="site-header__nav-link" @click="closeMenu">{{ $t('themes') }}</NuxtLink>
         <NuxtLink to="/a-propos" class="site-header__nav-link" @click="closeMenu">{{ $t('about') }}</NuxtLink>
         <!-- Liens présents seulement dans le menu mobile : sur ordinateur,
              ils vivent dans les actions de l'en-tête et le pied de page. -->
         <a href="/feed.xml" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('rssFeed') }}</a>
-        <NuxtLink :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
-        <NuxtLink :to="localePath('/blogvision')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">Blogvision</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/blogvision')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">Blogvision</NuxtLink>
         <a :href="CV_URL" class="site-header__nav-link site-header__nav-link--mobile site-header__nav-link--external" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="closeMenu">{{ $t('cv') }}</a>
       </nav>
 
       <div class="site-header__actions">
-        <NuxtLink :to="localePath('/vr')" class="site-header__mode" :aria-label="$t('vrModeLabel')">{{ $t('vrMode') }}</NuxtLink>
-        <NuxtLink :to="localePath('/blogvision')" class="site-header__mode" :aria-label="$t('blogvisionLabel')">Blogvision</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/vr')" class="site-header__mode" :aria-label="$t('vrModeLabel')">{{ $t('vrMode') }}</NuxtLink>
+        <NuxtLink v-if="!isChinese" :to="localePath('/blogvision')" class="site-header__mode" :aria-label="$t('blogvisionLabel')">Blogvision</NuxtLink>
         <button
           type="button"
           class="site-header__icon-btn"
@@ -74,13 +74,17 @@ const imgText = useImageText()
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { useLocalePath } from '#i18n'
+import { isChineseLocale } from '~/utils/i18n.js'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
 import { CV_URL } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
 const localePath = useLocalePath()
+// Pas de tags, de thématiques ni de modes immersifs en chinois.
+const { locale } = useI18n()
+const isChinese = computed(() => isChineseLocale(locale.value))
 const route = useRoute()
-const isHome = computed(() => /^\/(en\/?)?$/.test(route.path))
+const isHome = computed(() => /^\/((en|zh-cn|zh-tw|zh-hk)\/?)?$/.test(route.path))
 
 const isDark = ref(true)
 const mobileMenuOpen = ref(false)
@@ -406,6 +410,12 @@ onUnmounted(() => clearInterval(clockTimer))
 
   .site-header__status {
     gap: 1rem;
+    white-space: nowrap;
+  }
+
+  /* Avec les versions chinoises, cinq langues : le statut n'a plus la place. */
+  .site-header__top-inner:has(.language-switcher__link:nth-child(3)) .site-header__available {
+    display: none;
   }
 }
 </style>

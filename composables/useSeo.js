@@ -1,7 +1,7 @@
 import { computed, unref } from 'vue'
 import { useRoute } from 'vue-router'
 import {
-  SITE_NAME, OG_LOCALE, OG_LOCALES, TWITTER, AUTHOR_NAME, DEFAULT_OG_IMAGE,
+  SITE_NAME, OG_LOCALE, OG_LOCALES, OG_LOCALES_ZH, TWITTER, AUTHOR_NAME, DEFAULT_OG_IMAGE,
   absoluteUrl, canonicalUrl,
 } from '~/utils/site.js'
 import { brandImageText } from '~/utils/image-text.js'
@@ -39,7 +39,7 @@ export function useSeo(input) {
     const lang = s.lang || (/^\/en(\/|$)/.test(route.path) ? 'en' : 'fr')
     // Texte de l'image de partage, avec la mention du blog (utils/image-text.js).
     const alt = brandImageText(s.imageAlt || s.title, lang)
-    const ogLocale = OG_LOCALES[lang] || OG_LOCALE
+    const ogLocale = OG_LOCALES[lang] || OG_LOCALES_ZH[lang] || OG_LOCALE
 
     const head = {
       link: url ? [{ rel: 'canonical', href: url }] : [],

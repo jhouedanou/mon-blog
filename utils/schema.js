@@ -1,6 +1,7 @@
 // Constructeurs JSON-LD purs (aucune dépendance Vue). Consommés via
 // `useSeo({ jsonLd })`, qui les enveloppe dans un unique @graph par page.
 // Un constructeur par TYPE de page, jamais une copie par page.
+import { htmlLang, isChineseLocale } from './i18n.js'
 import {
   SITE_URL, SITE_NAME, PERSON_ID, PERSON_URL, WEBSITE_ID, BLOG_ID,
   SITE_LANG, AUTHOR_NAME, SAME_AS, canonicalUrl, absoluteUrl,
@@ -27,7 +28,7 @@ export function webPageLd({ url, name, description, image, breadcrumb = true, ty
     url,
     name,
     ...(description ? { description } : {}),
-    inLanguage: lang,
+    inLanguage: htmlLang(lang),
     isPartOf: { '@id': WEBSITE_ID },
     ...(image ? { primaryImageOfPage: { '@type': 'ImageObject', url: absoluteUrl(image) } } : {}),
     ...(breadcrumb ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
@@ -60,7 +61,9 @@ export function collectionPageLd({ url, name, description, items = [], trail }) 
  * blog au site. C'est cette chaîne qui rend le graphe d'entité lisible.
  */
 export function articleGraph({ article, url, image, description, tags, themes, stats, lang = SITE_LANG }) {
-  const trail = [{ name: lang === 'en' ? 'Home' : 'Accueil', path: lang === 'en' ? '/en' : '/' }]
+  const trail = [isChineseLocale(lang)
+    ? { name: lang === 'zh-cn' ? '首页' : '首頁', path: `/${lang}` }
+    : { name: lang === 'en' ? 'Home' : 'Accueil', path: lang === 'en' ? '/en' : '/' }]
   if (themes?.[0]) trail.push({ name: themes[0].title, path: `/themes/${themes[0].slug}` })
   trail.push({ name: article?.title, path: url.replace(SITE_URL, '') })
 
@@ -87,7 +90,7 @@ export function articleGraph({ article, url, image, description, tags, themes, s
       publisher: { '@id': PERSON_ID },
       isPartOf: { '@id': BLOG_ID },
       mainEntityOfPage: { '@id': `${url}#webpage` },
-      inLanguage: lang,
+      inLanguage: htmlLang(lang),
       ...(tags?.length ? { keywords: tags.join(', ') } : {}),
       ...(themes?.length ? { articleSection: themes.map((t) => t.title) } : {}),
       ...(stats?.words ? { wordCount: stats.words } : {}),

@@ -31,8 +31,8 @@
                 <nav class="footer-col" :aria-label="$t('footerBlog')">
                     <p class="footer-col__title label">{{ $t('footerBlog') }}</p>
                     <NuxtLink :to="localePath('/')">{{ $t('home') }}</NuxtLink>
-                    <NuxtLink :to="localePath('/tags')">{{ $t('tags') }}</NuxtLink>
-                    <NuxtLink :to="localePath('/themes')">{{ $t('themes') }}</NuxtLink>
+                    <NuxtLink v-if="!isChineseLocale($i18n.locale)" :to="localePath('/tags')">{{ $t('tags') }}</NuxtLink>
+                    <NuxtLink v-if="!isChineseLocale($i18n.locale)" :to="localePath('/themes')">{{ $t('themes') }}</NuxtLink>
                     <a href="/feed.xml">{{ $t('rssFeed') }}</a>
                 </nav>
 
@@ -63,6 +63,7 @@ import { useImageText } from '~/composables/useImageText.js'
 const imgText = useImageText()
 import { useLocalePath } from '#i18n'
 import { CV_URL } from '~/utils/site.js'
+import { isChineseLocale } from '~/utils/i18n.js'
 
 const localePath = useLocalePath()
 // Les modes immersifs (/vr, /blogvision) occupent tout l'écran, sans pied de page.
