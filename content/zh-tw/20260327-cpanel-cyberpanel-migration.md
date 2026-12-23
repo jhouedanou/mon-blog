@@ -12,7 +12,7 @@ tags: ["教學", "開發", "非洲"]
 
 ## 用了十多年cPanel，價格一路上漲
 
-我跟cPanel/WHM打交道已經十多年了。跟西非的很多系統管理員一樣，我是用著這個介面在職業上成長起來的。開帳戶、配置域名、管理資料庫，什麼都通過WHM。它舒服、熟悉，而且很長時間裡價格都還合理。
+我跟cPanel/WHM打交道已經十多年了。跟西非的很多系統管理員一樣，我是用著這個介面在職業上成長起來的。開帳戶、配置域名、管理資料庫，什麼都透過WHM。它舒服、熟悉，而且很長時間裡價格都還合理。
 
 然後在2019年，cPanel放棄了固定價格的許可證模式，改成按帳戶數收費，從那以後價格年年漲。按合作伙伴價（cPanel賣給託管公司和許可證經銷商的價格），Solo許可證2025年是每月16美元，2026年是18美元。Pro許可證（最多30個帳戶）從27.25美元跳到32美元，一年漲了17%（[2025-2026年合作伙伴價目表，VPSBG有詳細介紹](https://www.vpsbg.eu/blog/cpanel-price-increase-2026){target="_blank" rel="noopener"}）。公開價更糟，Solo是29.99美元，Pro是53.99美元（[cPanel官方價格](https://cpanel.net/pricing/){target="_blank" rel="noopener"}），而2025年分別是26.99美元和46.99美元。當你管理著幾十個網站時，這筆帳單就很難說得過去了。
 
@@ -62,7 +62,7 @@ VPS本來就在Hostinger上，一台很強的伺服器，8個vCPU、32 GB記憶�
 
 也就是說TTFB減少了將近80%。這不全是OpenLiteSpeed的功勞，提升來自幾個因素的組合：
 
-- **OpenLiteSpeed**通過LSAPI處理PHP，比Apache後面的PHP-FPM高效得多
+- **OpenLiteSpeed**透過LSAPI處理PHP，比Apache後面的PHP-FPM高效得多
 - **LiteSpeed Cache**（WordPress外掛）原生利用伺服器的能力，這跟通用的快取外掛不一樣
 - **OPcache**配置得當（512 MB記憶體，20,000個加速檔案）
 - **Redis**用於WordPress物件快取，每次載入省掉幾百個MySQL查詢（前提是給它設上限，不然[Redis最後會佔滿WordPress VPS的記憶體](/zh-cn/20261031-redis-plein-vps-wordpress-vider-limiter)）
@@ -138,7 +138,7 @@ CyberPanel和OpenLiteSpeed並不完美，但它們免費、快，而且**沒有�
 
 但是今天，TTFB降到了五分之一，許可證費用為零，還重新擺脫了對國際支付系統的依賴，我一點都不後悔。
 
-結果這事跟「唐納德大叔」沒有關係，但這場危機讓我明白，**在非洲，數字主權從選擇自己的工具開始。**
+結果這事跟「唐納德大叔」沒有關係，但這場危機讓我明白，**在非洲，數位主權從選擇自己的工具開始。**
 
 *2026年10月8日更新：ionCube現在已經發布了PHP 8.4和8.5的載入器（[官方載入器頁面](https://www.ioncube.com/loaders.php)）。在降級到 `lsphp82` 之前，先檢查裝好的載入器版本是否跟你的PHP版本一致。不要在PHP 8.2上久留還有一個原因：2026年12月31日之後，它就不再收到安全修復了（[PHP官方時間表](https://www.php.net/supported-versions.php)）。同日更正：這篇文章的第一版把支付受阻歸咎於川普政府2026年1月的一項措施。實際上它來自GIM-UEMOA的第31號決定（見上文）。2025年和2026年的價格現在標明為cPanel合作伙伴價，並附上公開價；原來寫的2024年15.99美元這個數字，跟cPanel的任何價目表都對不上，已經刪掉。*
 

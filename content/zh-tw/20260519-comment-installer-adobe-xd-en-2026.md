@@ -10,7 +10,7 @@ tags: ["教學", "設計", "adobe", "figma"]
 
 2026年了，你還得把別人發來的一份Adobe XD設計稿做成頁面。對，我懂。
 
-好訊息是，2026年依然可以安裝Adobe XD。你得通過Creative Cloud應用來裝，而且要有Creative Cloud Pro方案（以前叫「All Apps」），或者用它的免費試用。
+好訊息是，2026年依然可以安裝Adobe XD。你得透過Creative Cloud應用來裝，而且要有Creative Cloud Pro方案（以前叫「All Apps」），或者用它的免費試用。
 
 網上的標準建議往往是「用Figma吧」，或者「用[editor.figpea.com](https://editor.figpea.com/){target="_blank" rel="noopener"}開啟」，那是一個免費的XD和PSD檔案檢視器。聽上去很美好，可是當客戶在等你交付，又有一堆複雜的圖層要檢查的時候，就沒那麼順利了。
 
@@ -28,7 +28,7 @@ XD仍然在[Creative Cloud Pro方案](https://www.adobe.com/creativecloud/whats-
 
 ## 2026年一步步安裝Adobe XD
 
-### 1. 通過Creative Cloud應用安裝（必須）
+### 1. 透過Creative Cloud應用安裝（必須）
 別費勁找獨立安裝包了，Adobe已經把入口鎖死。你必須安裝**Adobe Creative Cloud**桌面應用。
 
 如果你已經訂閱了Creative Cloud Pro（以前的「All Apps」），Adobe XD藏得比較深，但還在。到Creative Cloud介面的應用標籤頁裡就能找到它。

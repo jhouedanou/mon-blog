@@ -1,8 +1,8 @@
 <template>
   <div class="cv-wrapper">
     <div class="cv-container">
-      <div class="cv-toolbar" role="toolbar" :aria-label="lang === 'fr' ? 'Outils du CV' : 'CV tools'">
-        <div class="cv-toolbar__lang" role="group" :aria-label="lang === 'fr' ? 'Langue' : 'Language'">
+      <div class="cv-toolbar" role="toolbar" :aria-label="isChinese ? l.title : lang === 'fr' ? 'Outils du CV' : 'CV tools'">
+        <div v-if="!isChinese" class="cv-toolbar__lang" role="group" :aria-label="lang === 'fr' ? 'Langue' : 'Language'">
           <button
             class="cv-toolbar__lang-btn"
             :class="{ 'is-active': lang === 'fr' }"
@@ -19,7 +19,7 @@
 
         <div class="cv-toolbar__actions">
           <a
-            :href="sourceFiles[lang]"
+            :href="sourceFiles[lang] || sourceFiles.en"
             target="_blank"
             rel="noopener"
             class="cv-toolbar__action"
@@ -45,7 +45,7 @@
           <p class="cv-header__subtitle">{{ l.subtitle }}</p>
           <p class="cv-header__location">
             <i class="material-icons" aria-hidden="true">place</i>
-            {{ l.based }} {{ identity.location }}
+            {{ l.based }} {{ locationIn(lang) }}
           </p>
         </div>
       </header>
@@ -68,7 +68,7 @@
                   <div>
                     <h3 class="cv-experience__role">{{ job.role[lang] }}</h3>
                     <p class="cv-experience__company">
-                      <strong>{{ job.company }}</strong> · {{ job.location }}
+                      <strong>{{ job.company }}</strong> · {{ job.location === identity.location ? locationIn(lang) : job.location }}
                     </p>
                   </div>
                 </div>
@@ -145,7 +145,7 @@
           </section>
         </div>
 
-        <aside class="cv-side" :aria-label="lang === 'fr' ? 'Coordonnées' : 'Contact details'">
+        <aside class="cv-side" :aria-label="isChinese ? l.contact : lang === 'fr' ? 'Coordonnées' : 'Contact details'">
           <section class="cv-side__section">
             <h2 class="cv-side__title">{{ l.contact }}</h2>
             <ul class="cv-contact" role="list">
@@ -185,7 +185,7 @@
       </div>
 
       <footer class="cv-footer">
-        <NuxtLink to="/" class="cv-back">
+        <NuxtLink :to="servicePath('/', locale)" class="cv-back">
           <span class="cv-back__arrow">←</span>
           <span>{{ $t('backToArticles') }}</span>
         </NuxtLink>
@@ -199,15 +199,20 @@ import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
 import { ref, computed, onMounted } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { servicePath, isChineseLocale, htmlLang } from '~/utils/i18n.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl, PERSON_ID, PERSON_URL, AUTHOR_JOB_TITLE } from '~/utils/site.js'
 import {
   identity, profile, experience, previousRoles, education,
-  skills, projects, languages, levelLabels, labels, sourceFiles,
+  skills, projects, languages, levelLabels, labels, sourceFiles, locationIn,
 } from '~/data/cv.js'
 
-const lang = ref('fr')
+const { locale, t } = useI18n()
+// En chinois, la page suit la langue du site ; ailleurs, elle bascule fr/en sur place.
+const isChinese = isChineseLocale(locale.value)
+const lang = ref(isChinese ? locale.value : 'fr')
 
 function setLang(v) {
   lang.value = v
@@ -218,6 +223,7 @@ function setLang(v) {
 }
 
 onMounted(() => {
+  if (isChinese) return
   const params = new URLSearchParams(window.location.search)
   const fromUrl = params.get('lang')
   const saved = localStorage.getItem('cv-lang')
@@ -242,11 +248,17 @@ function print() {
   window.print()
 }
 
-const cvUrl = canonicalUrl('/cv')
-const cvTitle = computed(() => (lang.value === 'fr' ? 'CV de Jean-Luc Houédanou' : 'Résumé of Jean-Luc Houédanou'))
-const cvDescription = computed(() => lang.value === 'fr'
+const cvUrl = canonicalUrl(servicePath('/cv', locale.value))
+const CHINESE_SEO = {
+  'zh-cn': ['Jean-Luc Houédanou的个人简历', 'Jean-Luc Houédanou的个人简历：全栈自由网页开发者、数字解决方案总监，常驻阿比让。', 'Jean-Luc Houédanou的照片'],
+  'zh-tw': ['Jean-Luc Houédanou的個人履歷', 'Jean-Luc Houédanou的個人履歷：全端接案網頁開發者、數位解決方案總監，常駐阿必尚。', 'Jean-Luc Houédanou的照片'],
+  'zh-hk': ['Jean-Luc Houédanou嘅個人履歷', 'Jean-Luc Houédanou嘅個人履歷：全端自由身網頁開發者、數碼方案總監，長駐阿比讓。', 'Jean-Luc Houédanou嘅相'],
+}
+const zhSeo = CHINESE_SEO[locale.value]
+const cvTitle = computed(() => zhSeo?.[0] || (lang.value === 'fr' ? 'CV de Jean-Luc Houédanou' : 'Résumé of Jean-Luc Houédanou'))
+const cvDescription = computed(() => zhSeo?.[1] || (lang.value === 'fr'
   ? 'Curriculum vitæ de Jean-Luc Houédanou, développeur web freelance full-stack et directeur solutions digitales, basé à Abidjan.'
-  : 'Résumé of Jean-Luc Houédanou, freelance full-stack web developer and digital solutions director based in Abidjan.')
+  : 'Résumé of Jean-Luc Houédanou, freelance full-stack web developer and digital solutions director based in Abidjan.'))
 
 useSeo(() => ({
   title: cvTitle.value,
@@ -254,7 +266,7 @@ useSeo(() => ({
   canonical: cvUrl,
   type: 'profile',
   image: '/images/1837389.jpeg',
-  imageAlt: 'Portrait de Jean-Luc Houédanou',
+  imageAlt: zhSeo?.[2] || 'Portrait de Jean-Luc Houédanou',
   jsonLd: [
     {
       // Même @id que le Person du @graph global (app.vue) : les deux nœuds
@@ -273,17 +285,17 @@ useSeo(() => ({
       jobTitle: AUTHOR_JOB_TITLE[lang.value] || AUTHOR_JOB_TITLE.fr,
     },
     {
-      ...webPageLd({ url: cvUrl, name: cvTitle.value, description: cvDescription.value, image: '/images/1837389.jpeg', type: 'ProfilePage' }),
+      ...webPageLd({ url: cvUrl, name: cvTitle.value, description: cvDescription.value, image: '/images/1837389.jpeg', type: 'ProfilePage', lang: lang.value }),
       mainEntity: { '@id': PERSON_ID },
       about: { '@id': PERSON_ID },
     },
-    breadcrumbLd([{ name: 'Accueil', path: '/' }, { name: 'CV', path: '/cv' }], cvUrl),
+    breadcrumbLd([{ name: isChinese ? t('home') : 'Accueil', path: servicePath('/', locale.value) }, { name: isChinese ? l.value.title : 'CV', path: servicePath('/cv', locale.value) }], cvUrl),
   ],
 }))
 
 // Seul cas où `htmlAttrs.lang` suit l'état de la page : le CV bascule fr/en côté client.
 useHead(() => ({
-  htmlAttrs: { lang: lang.value },
+  htmlAttrs: { lang: htmlLang(lang.value) },
 }))
 </script>
 

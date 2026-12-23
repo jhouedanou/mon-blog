@@ -7,7 +7,7 @@ searchIntent: "怎樣修復PHP2Shell（CVE-2026-109618、CVE-2026-109619），�
 tags: ["教學", "資安", "php", "linux", "開發"]
 ---
 
-PHP有兩個漏洞，外號叫PHP2Shell，攻擊者只要發一個請求，不用密碼，就能控制一台網頁伺服器。補丁在10月21日星期三釋出，包含在PHP 8.5.12、8.4.27、8.3.36和8.2.35裡，而漏洞已經有人在利用了。在Laravel Forge伺服器上，自動更新不會動PHP，所以你得自己更新。既然Forge今晚沒有響應，下面就是透過SSH來做的方法，還有我在自己伺服器上跑的那條命令。
+PHP有兩個漏洞，外號叫PHP2Shell，攻擊者只要發一個請求，不用密碼，就能控制一台網頁伺服器。補丁在10月21日星期三發布，包含在PHP 8.5.12、8.4.27、8.3.36和8.2.35裡，而漏洞已經有人在利用了。在Laravel Forge伺服器上，自動更新不會動PHP，所以你得自己更新。既然Forge今晚沒有響應，下面就是透過SSH來做的方法，還有我在自己伺服器上跑的那條命令。
 
 ## PHP2Shell是什麼
 
@@ -28,13 +28,13 @@ PHP有兩個漏洞，外號叫PHP2Shell，攻擊者只要發一個請求，不�
 | PHP 8.2 | 8.2.35 |
 | PHP 8.1及更早 | 沒有官方版本：已停止支援 |
 
-對於PHP 8.1及更早的版本，PHP專案釋出了需要自己編譯的原始碼補丁，有些發行版會提供打好補丁的包。但真正的解決辦法還是換到受支援的版本。另外，PHP 8.2的安全支援到2026年12月31日就結束了。
+對於PHP 8.1及更早的版本，PHP專案發布了需要自己編譯的原始碼補丁，有些發行版會提供打好補丁的包。但真正的解決辦法還是換到受支援的版本。另外，PHP 8.2的安全支援到2026年12月31日就結束了。
 
 ## 為什麼你的Forge伺服器沒有更新
 
 一台開了Ubuntu自動更新的伺服器，並不會因此就安全，因為Forge安裝的PHP來自Ondřej Surý的軟體包，不是Ubuntu的，而`unattended-upgrades`只安裝Ubuntu自己的安全更新。[Forge的公告](https://laravel.com/forge/docs/knowledge-base/php-security-release-october-2026){target="_blank" rel="noopener"}說得很清楚：你必須自己更新PHP，一台一台伺服器、一個一個版本地來。
 
-Forge建議通過它的控制面板來做：PHP標籤頁，「Update PHP」按鈕。好處是它會順便修好軟體包源。只是今晚Forge沒有響應，那就只剩SSH了。
+Forge建議透過它的控制面板來做：PHP標籤頁，「Update PHP」按鈕。好處是它會順便修好軟體包源。只是今晚Forge沒有響應，那就只剩SSH了。
 
 ## 透過SSH給PHP打補丁的命令
 
@@ -107,7 +107,7 @@ PHP-FPM重啟的時候，每個PHP版本會中斷幾秒鐘。如果時間可以�
 
 ### 用Forge API盤點
 
-你需要一個token：在Forge裡，個人選單，**API**，然後點*Create token*。盤點只需要讀取許可權。如果要通過API觸發更新，還需要伺服器管理許可權。新的API按組織劃分（`https://forge.laravel.com/api/orgs/{org}/…`）。有用的端點如下，依據是[它的OpenAPI規範](https://forge.laravel.com/api/docs.openapi){target="_blank" rel="noopener"}：
+你需要一個token：在Forge裡，個人選單，**API**，然後點*Create token*。盤點只需要讀取許可權。如果要透過API觸發更新，還需要伺服器管理許可權。新的API按組織劃分（`https://forge.laravel.com/api/orgs/{org}/…`）。有用的端點如下，依據是[它的OpenAPI規範](https://forge.laravel.com/api/docs.openapi){target="_blank" rel="noopener"}：
 
 | 請求 | 返回什麼 |
 |---|---|

@@ -15,7 +15,7 @@ _所以我們可以心平氣和地談這件事，而不去消費受害者的慌�
 
 我很少用社交網路。我主要用YouTube，一邊做事一邊當背景音聽，另外還有幾個帳號，用來轉發我部落格的內容。
 
-不過，社交網路X（原來的Twitter）還是讓我很好奇。那個數字世界好像按自己的規則運轉，什麼都允許，什麼都可能發生。
+不過，社交網路X（原來的Twitter）還是讓我很好奇。那個數位世界好像按自己的規則運轉，什麼都允許，什麼都可能發生。
 
 最近有個例子完美地說明了它有多過火：Anne事件。一個女人被一個冒充Brad Pitt的網路騙子（brouteur）盯上，一年半裡被騙走了[83萬歐元](https://www.parismatch.be/actualites/people/2025/01/13/anne-pensait-avoir-une-relation-avec-brad-pitt-elle-divorce-et-se-fait-escroquer-de-830-000-euros-4PRKTEXB4JAZFG36JEFN7BWDTI/){target="_blank" rel="noopener"}的鉅款。[一篇電視報道](https://www.ozap.com/actu/pour-la-protection-des-victimes-sept-a-huit-decide-de-retirer-le-replay-du-reportage-sur-le-faux-brad-pitt-qui-a-extorque-830000-euros-a-une-francaise/648321){target="_blank" rel="noopener"}講了她的故事之後，Twitter很快就被嘲笑淹沒了。短短幾個小時，本該是私事的事情變成了公開的熱鬧。
 

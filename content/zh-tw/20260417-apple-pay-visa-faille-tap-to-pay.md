@@ -106,7 +106,7 @@ Visa回應說，這類欺詐[**在現實世界中很難大規模實施**](https:
 
 *2026年10月8日更正：這篇文章的第一版把這項研究說成是最近的。它其實是伯明翰大學和薩里大學在2021年9月發表的；日期和來源已加在文章開頭。標題原本還寫著「10,000美元」：演示的付款金額是1000英鎊（[薩里大學](https://www.surrey.ac.uk/news/visa-and-apple-pay-vulnerabilities-leaves-iphone-users-open-payment-fraud){target="_blank" rel="noopener"}）。*
 
-*2026年11月8日更正：攻擊用的不是兩台Proxmark，而是一台面對iPhone的Proxmark和一部面對終端的安卓手機，兩者通過一台筆記型電腦連線；第三幕裡篡改的，是表示持卡人已在手機上驗證的標誌位，不是「小額」或「大額」標記；而且對任意金額都有效（[研究人員的頁面](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}）。新增內容：快捷模式預設開啟（[蘋果支援](https://support.apple.com/en-us/105123){target="_blank" rel="noopener"}），以及手機丟失或被盜時研究人員給出的建議。*
+*2026年11月8日更正：攻擊用的不是兩台Proxmark，而是一台面對iPhone的Proxmark和一部面對終端的安卓手機，兩者透過一台筆記型電腦連線；第三幕裡篡改的，是表示持卡人已在手機上驗證的標誌位，不是「小額」或「大額」標記；而且對任意金額都有效（[研究人員的頁面](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}）。新增內容：快捷模式預設開啟（[蘋果支援](https://support.apple.com/en-us/105123){target="_blank" rel="noopener"}），以及手機丟失或被盜時研究人員給出的建議。*
 
 ---
 _[Jean-Luc Houédanou](https://houedanou.com)，慶幸自己用的是安卓手機。_

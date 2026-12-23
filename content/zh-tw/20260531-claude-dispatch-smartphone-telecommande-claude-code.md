@@ -20,7 +20,7 @@ tags: ["claude-code", "工具", "生產力", "開發"]
 
 ## Claude Code Remote Control能做什麼
 
-你的程式碼留在你的電腦上，Claude Code也在那裡執行。手機通過加密連線顯示你的終端：你能看到Claude在做什麼，可以給它寫訊息，可以批准或拒絕它的操作。你的電腦不會開啟任何入站埠，它通過HTTPS連線Anthropic的API，訊息也走這條路，用TLS加密。會話記錄（你的訊息、Claude的回覆、它的操作）儲存在Anthropic的伺服器上，這樣才能在你的各個裝置之間保持同步；執行過程和檔案都留在你的電腦上（[Remote Control文件](https://code.claude.com/docs/en/remote-control#connection-and-security){target="_blank" rel="noopener"}）。
+你的程式碼留在你的電腦上，Claude Code也在那裡執行。手機透過加密連線顯示你的終端：你能看到Claude在做什麼，可以給它寫訊息，可以批准或拒絕它的操作。你的電腦不會開啟任何入站埠，它透過HTTPS連線Anthropic的API，訊息也走這條路，用TLS加密。會話記錄（你的訊息、Claude的回覆、它的操作）儲存在Anthropic的伺服器上，這樣才能在你的各個裝置之間保持同步；執行過程和檔案都留在你的電腦上（[Remote Control文件](https://code.claude.com/docs/en/remote-control#connection-and-security){target="_blank" rel="noopener"}）。
 
 ## Remote Control和Dispatch怎麼選
 
@@ -65,7 +65,7 @@ Claude Code會生成一個安全連結和一個QR Code。第一次使用時，�
 
 - **你的電腦必須開著。** Remote Control不會重新啟動已停止的會話：`claude`程序必須一直執行。如果你的Mac睡眠了或者斷網了，會話會暫停，等機器恢復後，Claude Code會自己重新連線。有一個例外：在伺服器模式（`claude remote-control`）下，如果機器醒著但沒有網路，大約十分鐘後Claude Code就會放棄，你得重新執行命令。
 - **它不是自主代理。** 改動由你批准：在預設許可權模式下，Claude Code在大多數檔案修改、shell命令和網路訪問之前都會詢問，請求會出現在你的手機上。如果會話執行在更寬鬆的模式（比如`acceptEdits`），它會直接操作，不再詢問（[許可權模式](https://code.claude.com/docs/en/permission-modes){target="_blank" rel="noopener"}）。
-- **需要訂閱。** 這個功能在Pro、Max、Ultra、Team和Enterprise套餐裡可用（Team和Enterprise要先由管理員開啟）。不支援API金鑰，也不支援通過Amazon Bedrock、Google Cloud或Microsoft Foundry使用的Claude。
+- **需要訂閱。** 這個功能在Pro、Max、Ultra、Team和Enterprise套餐裡可用（Team和Enterprise要先由管理員開啟）。不支援API金鑰，也不支援透過Amazon Bedrock、Google Cloud或Microsoft Foundry使用的Claude。
 - **通知。** 在`/config`裡開啟**Push when actions required**：許可權請求和Claude的提問會以通知的形式發到你的手機上（[文件](https://code.claude.com/docs/en/remote-control#mobile-push-notifications){target="_blank" rel="noopener"}）。
 - **小螢幕上看短回答。** [Claude Code的caveman模式](/zh-cn/20260515-claude-code-caveman-mode)會讓代理用電報式的短句回答，在手機上更容易跟。
 

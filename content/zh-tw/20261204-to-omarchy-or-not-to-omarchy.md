@@ -13,11 +13,11 @@ tags: ["觀點", "linux", "omarchy", "開源", "社會"]
 
 ## stopomarchy.org說了什麼
 
-第一個網站署名Brennan Kenneth Brown。它從第一行就說，「Omarchy是一場偽裝成Linux發行版的政治運動」，資金大約2400萬美元，來自「有權有勢的人和公司」。它的依據是DHH寫的移民文章，也就是我10月談過的那些，是Omarchy網站上釋出的「信條」（doctrine），它稱之為法西斯信條，還有Omacom Foundation的錢。
+第一個網站署名Brennan Kenneth Brown。它從第一行就說，「Omarchy是一場偽裝成Linux發行版的政治運動」，資金大約2400萬美元，來自「有權有勢的人和公司」。它的依據是DHH寫的移民文章，也就是我10月談過的那些，是Omarchy網站上發布的「信條」（doctrine），它稱之為法西斯信條，還有Omacom Foundation的錢。
 
 接下來是一份要抵制的公司名單，從1Password到OpenAI，中間有DigitalOcean、Alibaba Cloud，還有製造Grok的SpaceX子公司SpaceXSI，然後是一份以個人名義出錢的高管名單，其中有Shopify、Stripe、Dell、Dropbox和Cloudflare的老闆。在這一點上，網站說得對，[Omarchy的贊助人頁面](https://omarchy.org/patrons/){target="_blank" rel="noopener"}確實把這些高管列在「Founding Patrons」（創始贊助人）裡，每人一百萬美元。
 
-它還加上了兩條技術方面的批評，一是預設配置讓任何程式都能通過Docker套接字拿到root許可權，二是安裝映象超過6.4 GB，是Arch Linux的五倍。剩下的就是一串對贊助人的要求，他們必須撤回資金，並公開宣告「譴責DHH和法西斯的Omarchy信條」。
+它還加上了兩條技術方面的批評，一是預設配置讓任何程式都能透過Docker套接字拿到root許可權，二是安裝映象超過6.4 GB，是Arch Linux的五倍。剩下的就是一串對贊助人的要求，他們必須撤回資金，並公開宣告「譴責DHH和法西斯的Omarchy信條」。
 
 網站還要求開源專案的維護者不要接受「在Omarchy系統上出現的錯誤報告」，而這條指示打到的是遇到錯誤的使用者，也就是我和我的2017款MacBook。
 
@@ -43,7 +43,7 @@ dontstopomarchy.org把這份邀請當真了。它抄了風格，頁尾也以同�
 
 同一天，9月30日，Vercel[宣佈了3億美元的融資](https://www.businesswire.com/news/home/20250930898216/en/Vercel-Closes-Series-F-at-$9.3B-Valuation-to-Scale-the-AI-Cloud){target="_blank" rel="noopener"}，公司估值93億美元。
 
-Omarchy這邊的劇情也一樣。一個老闆的觀點成了離開他的工具的理由，大家在Twitter上吵，有人釋出一份替代品名單，而工具照樣運轉。其實當時這個部落格就託管在Vercel上。六個月以後，我[把它搬到了Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)，原因是頻寬限制和帳單，跟Netanyahu毫無關係。
+Omarchy這邊的劇情也一樣。一個老闆的觀點成了離開他的工具的理由，大家在Twitter上吵，有人發布一份替代品名單，而工具照樣運轉。其實當時這個部落格就託管在Vercel上。六個月以後，我[把它搬到了Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)，原因是頻寬限制和帳單，跟Netanyahu毫無關係。
 
 ## 如果兩邊的抵制我都照做
 

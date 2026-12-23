@@ -86,7 +86,7 @@ export const EXACT_REDIRECTS = {
 
 有兩個坑：
 
-- **301程式碼必須明確寫出來**。預設情況下，Nuxt（通過Nitro）用307程式碼重定向，意思是「臨時」。如果是臨時重定向，[Google會在結果裡保留舊網址](https://developers.google.com/search/docs/crawling-indexing/301-redirects){target="_blank" rel="noopener"}。用301，它才會顯示新的。
+- **301程式碼必須明確寫出來**。預設情況下，Nuxt（透過Nitro）用307程式碼重定向，意思是「臨時」。如果是臨時重定向，[Google會在結果裡保留舊網址](https://developers.google.com/search/docs/crawling-indexing/301-redirects){target="_blank" rel="noopener"}。用301，它才會顯示新的。
 - **網址不一定等於檔名**。Nuxt Content會去掉重音符號，並全部轉成小寫：`chersCommerciaux.md`的網址是`/fr/cherscommerciaux`，`on-fait-un-peu-le-ménage.md`的網址是`/fr/on-fait-un-peu-le-menage`。重定向到檔名，就會得到404。
 
 ### 把`www`重定向到不帶`www`的域名
@@ -105,7 +105,7 @@ export const EXACT_REDIRECTS = {
 
 ### 準確的站點地圖
 
-現在站點地圖裡每篇文章只列一次，帶著真實的釋出或更新日期。今天我還從裡面刪掉了53個空的標籤頁：語言切換按鈕會從`/en/tags/africa`跳到`/tags/africa`，那是個一篇文章都沒有的頁面，網站卻照樣生成，還告訴了Google。
+現在站點地圖裡每篇文章只列一次，帶著真實的發布或更新日期。今天我還從裡面刪掉了53個空的標籤頁：語言切換按鈕會從`/en/tags/africa`跳到`/tags/africa`，那是個一篇文章都沒有的頁面，網站卻照樣生成，還告訴了Google。
 
 ### HTML標籤，一個一個來
 

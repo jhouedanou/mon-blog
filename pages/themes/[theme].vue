@@ -111,6 +111,7 @@ useSeo(() => ({
   robots: filteredArticles.value.length ? 'index, follow' : 'noindex, follow',
   jsonLd: filteredArticles.value.length
     ? collectionPageLd({
+    lang: locale.value,
         url: pageUrl,
         name: theme.title,
         description: theme.description,

@@ -39,7 +39,7 @@ tags: []
 
 ## 識別假冒Zoho郵件的六個訊號
 
-1. 美國電話號碼。沒有哪家正經的軟體廠商會在帳單郵件裡放一個讓你回撥的號碼。在Zoho、Adobe或微軟，客服都要通過你的客戶後台聯絡，絕不會通過一封不請自來的郵件裡的號碼。光憑這一個訊號就夠了。
+1. 美國電話號碼。沒有哪家正經的軟體廠商會在帳單郵件裡放一個讓你回撥的號碼。在Zoho、Adobe或微軟，客服都要透過你的客戶後台聯絡，絕不會透過一封不請自來的郵件裡的號碼。光憑這一個訊號就夠了。
 
 2. 精確的金額。358.25美元，不是350也不是400，因為帶零頭的金額看著像真的。這個數字是精心設計的，足以讓你擔心，又足夠合理，不會讓你馬上想到「這不可能」。
 
@@ -62,7 +62,7 @@ Zoho會被輪到，是因為中小企業大量使用這套軟體，我們這裡�
 ## 收到這封郵件該怎麼辦
 
 - 別打電話，永遠別打。
-- 直接通過銀行的應用或網站檢視銀行流水。如果沒有扣款，事情到此為止。
+- 直接透過銀行的應用或網站檢視銀行流水。如果沒有扣款，事情到此為止。
 - 如果你真的有Zoho帳戶，自己在位址列裡輸入`zoho.com`，從帳戶裡檢視發票。絕不要從郵件裡進去。
 - 把郵件舉報到`abuse@zohocorp.com`，這是[Zoho提供的釣魚舉報地址](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users)，然後刪掉它。
 - 提醒你的團隊，因為這些郵件也會發到你的會計、你的助理、拿著公司銀行卡的同事那裡，而他們不一定有這種警覺。
@@ -83,7 +83,7 @@ Zoho會被輪到，是因為中小企業大量使用這套軟體，我們這裡�
 
 對你和你的同事來說，一封郵件永遠證明不了有扣款，只有你的銀行能證明。
 
-*2026年10月8日更新：說明了Zoho合法的發件域名並不限於`zohocorp.com`（`zoho.com`、`zoho.eu`、`zoho.in`……），依據是[Zoho釋出的釣魚警告](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users)。*
+*2026年10月8日更新：說明了Zoho合法的發件域名並不限於`zohocorp.com`（`zoho.com`、`zoho.eu`、`zoho.in`……），依據是[Zoho發布的釣魚警告](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users)。*
 
 ---
 [Jean-Luc Houédanou](https://houedanou.com) · Zoho Backstage的「客服」到現在還沒給我回電話 🙂

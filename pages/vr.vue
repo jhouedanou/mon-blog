@@ -233,6 +233,13 @@ onUnmounted(() => {
   /* Bouton « entrer en VR » d'A-Frame : sous la barre, pour ne pas couvrir les filtres. */
   :deep(.a-enter-vr) {
     top: 76px;
+    right: 0;
+    bottom: auto;
+  }
+
+  /* A-Frame place le bouton au-dessus de son conteneur : il recouvrait « Blog ». */
+  :deep(.a-enter-vr-button) {
+    top: 0;
     right: var(--gutter);
     bottom: auto;
   }

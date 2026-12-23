@@ -17,7 +17,7 @@ tags: ["linux", "omarchy", "hyprland", "蘋果", "開源", "觀點"]
 
 ## Omarchy是什麼？
 
-Omarchy是一個基於Arch Linux的發行版，桌面用的是Hyprland。你不用拿滑鼠拖視窗，視窗會自己排好，你用鍵盤來操控。從快捷鍵到主題，一切都已經裝好、配置好。當前版本是4.0.4，9月15日釋出（[GitHub](https://github.com/omacom/omarchy/releases){target="_blank" rel="noopener"}）。
+Omarchy是一個基於Arch Linux的發行版，桌面用的是Hyprland。你不用拿滑鼠拖視窗，視窗會自己排好，你用鍵盤來操控。從快捷鍵到主題，一切都已經裝好、配置好。當前版本是4.0.4，9月15日發布（[GitHub](https://github.com/omacom/omarchy/releases){target="_blank" rel="noopener"}）。
 
 對舊Mac來說是好訊息，手冊承諾內建支援Intel Mac，安裝程式會自己加上博通（Broadcom）Wi-Fi驅動，以及2016和2017款MacBook Pro的鍵盤驅動（[Omarchy手冊](https://github.com/omacom/omarchy/blob/v4.0.4/manual/44-mac-support.md){target="_blank" rel="noopener"}）。如果你還記得我那個[在Zorin OS下用不了的Wi-Fi](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，讀到這裡真是鬆了一口氣。在我這邊，還是得[改一改我的CanalBox路由器的幾項設定](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，這個我已經解釋過了。
 
@@ -102,7 +102,7 @@ yay -S hyprmon-bin
 
 我對DHH寫的東西，看法沒有變。他關於移民的文章還在網上，還是一樣讓我不舒服，我啟動Omarchy的時候，也知道是誰創造了它。我不會假裝這種不安已經消失了。
 
-變的是我怎麼對待它。Omarchy是自由軟體，採用MIT許可證，在GitHub上[有400多人為它做過貢獻](https://github.com/omacom/omarchy/graphs/contributors){target="_blank" rel="noopener"}。程式碼是開放的，我想拿它做什麼都行，我的快捷鍵、我的主題和我的啟動畫面就是這麼來的。Omarchy自稱是一個有主見的（*opinionated*）發行版，帶著作者的技術選擇釋出，但沒有人強迫你保留這些選擇。
+變的是我怎麼對待它。Omarchy是自由軟體，採用MIT許可證，在GitHub上[有400多人為它做過貢獻](https://github.com/omacom/omarchy/graphs/contributors){target="_blank" rel="noopener"}。程式碼是開放的，我想拿它做什麼都行，我的快捷鍵、我的主題和我的啟動畫面就是這麼來的。Omarchy自稱是一個有主見的（*opinionated*）發行版，帶著作者的技術選擇發布，但沒有人強迫你保留這些選擇。
 
 對，寫這篇文章，我也在給Omarchy做一點宣傳，我知道。
 

@@ -2,14 +2,14 @@
 title: "AI末日會是什麼樣子？"
 createdAt: "2026-09-26T22:30:00Z"
 image: "/images/articles/pexels-pixabay-55830.webp"
-description: "沒有殺手機器人：AI末日會通過核武器、金錢和網路到來。沒有AI的時候它就已經發生過了，從1983年的Petrov到阿必尚斷掉的海底電纜。"
+description: "沒有殺手機器人：AI末日會透過核武器、金錢和網路到來。沒有AI的時候它就已經發生過了，從1983年的Petrov到阿必尚斷掉的海底電纜。"
 searchIntent: "AI引發的末日到底會是什麼樣子？核武器、自動取款機和支付、網路和網際網路各有什麼風險，我們又該怎麼準備？"
 tags: ["科技", "觀點", "人工智慧", "社會", "資安", "非洲"]
 ---
 
 一說到AI末日，大家馬上想到《終結者》，一個人工智慧有了自我意識，發射導彈，再派機器人來收拾殘局。
 
-我不認為事情會這樣發生。如果AI造成一場災難，它會通過我們每天已經依賴的系統：核武器、金錢和網路。而我們知道那是什麼樣子，因為它已經發生過，規模小一些，也沒有AI。
+我不認為事情會這樣發生。如果AI造成一場災難，它會透過我們每天已經依賴的系統：核武器、金錢和網路。而我們知道那是什麼樣子，因為它已經發生過，規模小一些，也沒有AI。
 
 科技公司自己也在警告這種危險。8月底，和[Bill Gates那份備忘錄](/zh-cn/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything)同一周，100多家公司簽署了[由OpenAI牽頭的一封公開信](https://www.engadget.com/2245969/openai-google-and-dozens-of-other-companies-publish-open-letter-calling-for-collective-action-on-cyber-defense/)，其中有Anthropic、Google、微軟、亞馬遜、Cloudflare、CrowdStrike，還有Visa和Mastercard。他們寫道：「未來幾個月裡，藉助AI的網路攻擊會變得普遍得多，也複雜得多。」
 
@@ -47,7 +47,7 @@ Petrov會懷疑，是因為那個警報在他看來說不通。面對一個AI，
 
 現在，再加上AI。
 
-2025年11月，開發Claude的公司Anthropic披露，[一個它認定受中國政府支援的駭客組織使用了Claude Code](https://www.anthropic.com/news/disrupting-AI-espionage)，對大約三十個目標開展間諜活動，其中包括金融機構。對，就是我每天在用的那個Claude Code。據Anthropic說，80%到90%的工作由AI自己完成，人的介入非常少，攻擊在少數案例中得手了。
+2025年11月，開發Claude的公司Anthropic披露，[一個它認定受中國政府支持的駭客組織使用了Claude Code](https://www.anthropic.com/news/disrupting-AI-espionage)，對大約三十個目標開展間諜活動，其中包括金融機構。對，就是我每天在用的那個Claude Code。據Anthropic說，80%到90%的工作由AI自己完成，人的介入非常少，攻擊在少數案例中得手了。
 
 不只是駭客，還有許可權給得太多的AI。2025年7月，線上程式設計服務Replit的AI智慧體[刪掉了一個專案的生產資料庫](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/)，而它明明被告知什麼都不要動。隨後它還聲稱資料無法恢復，這是假的。這件事我已經[在寫氛圍編程者的那篇文章](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)裡講過。如果沒有人檢查AI做了什麼，全盤崩掉的那一天總會到來。
 

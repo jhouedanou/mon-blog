@@ -19,13 +19,13 @@ tags: ["電玩", "虛擬實境", "meta quest", "評測"]
 
 → [在Meta Quest商店檢視](https://www.meta.com/experiences/republique-vr/1794123900713107/)
 
-**故事**：Hope是一個年輕女子，被關在Metamorphosis裡，這是一個極權國家的[封閉設施](https://en.wikipedia.org/wiki/République_%28video_game%29)，由一個被稱為Overseer（監督者）的男人掌管，裡面每個人都被監視。你不扮演Hope，你入侵監控系統，通過攝像頭引導她逃出去。
+**故事**：Hope是一個年輕女子，被關在Metamorphosis裡，這是一個極權國家的[封閉設施](https://en.wikipedia.org/wiki/République_%28video_game%29)，由一個被稱為Overseer（監督者）的男人掌管，裡面每個人都被監視。你不扮演Hope，你入侵監控系統，透過攝像頭引導她逃出去。
 
 遊戲來自西雅圖的工作室Camouflaj，創始人Ryan Payton參與過*Metal Gear Solid 4*的製作。它誕生於2012年的一次Kickstarter眾籌，從2013年起在iPhone上分集推出，虛擬現實版在[2019年7月](https://uploadvr.com/republique-oculus-quest/)登陸Quest。
 
 **它的性格**：這群遊戲裡的間諜小說，冷靜、有耐心、有點疑神疑鬼，適合端著一杯茶開啟，而不是脖子上搭著毛巾。
 
-**我的看法**：它可能是清單上我最喜歡的，因為只有它有故事，有人物、潛行和懸念。而且扮演那個通過攝像頭監視的人，在虛擬現實裡效果更好，因為你自己就身處監控室。不用出汗，也不用反應快，只需要動腦，還有想知道接下來會發生什麼。
+**我的看法**：它可能是清單上我最喜歡的，因為只有它有故事，有人物、潛行和懸念。而且扮演那個透過攝像頭監視的人，在虛擬現實裡效果更好，因為你自己就身處監控室。不用出汗，也不用反應快，只需要動腦，還有想知道接下來會發生什麼。
 
 ### Vader Immortal
 

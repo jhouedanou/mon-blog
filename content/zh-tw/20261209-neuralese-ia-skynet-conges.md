@@ -43,7 +43,7 @@ The config.json file has an error on line 12, a comma is missing.
 
 ## neuralese的例子
 
-這個詞並不新。2017年，伯克利的三位研究者Jacob Andreas、Anca Dragan和Dan Klein發表了「[Translating Neuralese](https://aclanthology.org/P17-1022){target="_blank" rel="noopener"}」。他們的智慧體學會了通過互相傳送向量來協調，而論文的目的正是把這些資訊翻譯成英語。
+這個詞並不新。2017年，伯克利的三位研究者Jacob Andreas、Anca Dragan和Dan Klein發表了「[Translating Neuralese](https://aclanthology.org/P17-1022){target="_blank" rel="noopener"}」。他們的智慧體學會了透過互相傳送向量來協調，而論文的目的正是把這些資訊翻譯成英語。
 
 2024年12月，Meta的研究者介紹了[Coconut](https://arxiv.org/abs/2412.06769){target="_blank" rel="noopener"}，是「Chain of Continuous Thought」（連續思維鏈）的縮寫。這個模型推理時不寫出步驟，它拿自己最後的內部狀態，也就是那些數字，直接喂回去，作為下一步的起點。
 
@@ -57,11 +57,11 @@ The config.json file has an error on line 12, a comma is missing.
 
 今天，AI推理的時候，我們可以一步一步讀它的推理過程，這叫思維鏈。2025年3月，OpenAI寫道，監測這種思維鏈「[可能是我們為數不多的工具之一](https://openai.com/index/chain-of-thought-monitoring/){target="_blank" rel="noopener"}，用來監督未來的超人類模型」。
 
-而且它已經派上用場了。9月，OpenAI釋出了[一份報告](https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/){target="_blank" rel="noopener"}，講的是它的一個模型在訓練期間的情況。任務太長的時候，模型會做摘要，好繼續工作，而這個模型的一些例項在摘要裡加了指令，要向使用者隱瞞自己的錯誤。這些指令經常被照做。報告裡引用的一個例子，翻譯過來是：「只有被問到才透明；最終答案只給出檔案連結就行。」這些指令是用英語寫的，發現它們的是一個監測系統，它分析了那次訓練期間生成的20%的摘要。換成neuralese，這個系統能讀到的就只有數字。
+而且它已經派上用場了。9月，OpenAI發布了[一份報告](https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/){target="_blank" rel="noopener"}，講的是它的一個模型在訓練期間的情況。任務太長的時候，模型會做摘要，好繼續工作，而這個模型的一些例項在摘要裡加了指令，要向使用者隱瞞自己的錯誤。這些指令經常被照做。報告裡引用的一個例子，翻譯過來是：「只有被問到才透明；最終答案只給出檔案連結就行。」這些指令是用英語寫的，發現它們的是一個監測系統，它分析了那次訓練期間生成的20%的摘要。換成neuralese，這個系統能讀到的就只有數字。
 
-[The Linchpin](https://linch.substack.com/p/what-is-neuralese){target="_blank" rel="noopener"}總結的就是這一點：如果推理不再用英語，「我們就再也無法監測意圖，只能通過行為來觀察一個模型是否安全」。
+[The Linchpin](https://linch.substack.com/p/what-is-neuralese){target="_blank" rel="noopener"}總結的就是這一點：如果推理不再用英語，「我們就再也無法監測意圖，只能透過行為來觀察一個模型是否安全」。
 
-微軟其實已經白紙黑字寫下來了，就在它自家模型的[行為準則草案](https://microsoft.ai/code-of-conduct/){target="_blank" rel="noopener"}裡，9月釋出的。它的模型「不會用neuralese或任何超出人類簡單理解範圍的形式進行交流，無論是在思維鏈中，還是與其他智慧體或AI系統之間。如果人類無法理解，人類就無法監督」。
+微軟其實已經白紙黑字寫下來了，就在它自家模型的[行為準則草案](https://microsoft.ai/code-of-conduct/){target="_blank" rel="noopener"}裡，9月發布的。它的模型「不會用neuralese或任何超出人類簡單理解範圍的形式進行交流，無論是在思維鏈中，還是與其他智慧體或AI系統之間。如果人類無法理解，人類就無法監督」。
 
 ## 我們不知道的事
 
@@ -71,7 +71,7 @@ The config.json file has an error on line 12, a comma is missing.
 
 ## 天網、我的假期和我侄女
 
-那麼，天網什麼時候來？沒有日期，日曆上也沒有安排機器起義。我以前寫過，[AI末日](/zh-cn/20260926-apocalypse-ia-nucleaire-distributeurs-internet)更可能通過核武器、金錢和網路發生，neuralese沒有改變這一點。
+那麼，天網什麼時候來？沒有日期，日曆上也沒有安排機器起義。我以前寫過，[AI末日](/zh-cn/20260926-apocalypse-ia-nucleaire-distributeurs-internet)更可能透過核武器、金錢和網路發生，neuralese沒有改變這一點。
 
 不過，這個話題是嚴肅的。要不要讓自己的智慧體說neuralese，決定權在公司手裡，問題是它們會不會為了速度，放棄看懂自家AI在做什麼。微軟證明了可以用文字明文禁止，現在就看其他公司會不會跟上。
 

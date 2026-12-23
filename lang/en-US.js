@@ -136,4 +136,12 @@ export default {
   backToTags: "Back to tags",
   tagActive: "Active filter",
   tagInactive: "Inactive filter",
+  playItem: "Play",
+  trackPicker: "Track picker",
+  previousTrack: "Previous track",
+  nextTrack: "Next track",
+  playVideo: "Play the YouTube video",
+  videoPlayer: "YouTube video player",
+  closeVideo: "Close the video",
+  errorGone: "Page removed",
 }

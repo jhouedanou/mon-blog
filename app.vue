@@ -13,7 +13,7 @@
 
     <ClientOnly v-if="!immersive">
       <ScrollToTop />
-      <BlogvisionSheet v-if="!isChineseLocale(locale)" />
+      <BlogvisionSheet />
     </ClientOnly>
   </NuxtLayout>
 </template>
@@ -32,7 +32,7 @@ const { untranslatedSlugs } = useAppConfig()
 const immersive = computed(() => Boolean(route.meta.immersive))
 
 import { safeJsonLd } from '~/composables/useSeo.js'
-import { languageRedirectScript, isChineseLocale, htmlLang } from '~/utils/i18n.js'
+import { languageRedirectScript, htmlLang } from '~/utils/i18n.js'
 
 const HOME_TITLE = SITE_NAME
 

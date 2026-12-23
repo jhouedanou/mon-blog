@@ -49,7 +49,7 @@ _圖片：Traaf，由Kaanari製作。_
 
 ## Kaanari，Traaf背後的公司
 
-這個模擬署名Traaf，「par Kaanari」（由Kaanari製作）。[Kaanari](https://kaanari.com){target="_blank" rel="noopener"}介紹自己是一家科技工作室，為企業和機構設計數字產品、軟體、AI和品牌形象。他們的辦公室在阿必尚，在一棟他們叫作「Le Dôme」（穹頂）的別墅裡，你也可以在他們的網站上用3D參觀。
+這個模擬署名Traaf，「par Kaanari」（由Kaanari製作）。[Kaanari](https://kaanari.com){target="_blank" rel="noopener"}介紹自己是一家科技工作室，為企業和機構設計數位產品、軟體、AI和品牌形象。他們的辦公室在阿必尚，在一棟他們叫作「Le Dôme」（穹頂）的別墅裡，你也可以在他們的網站上用3D參觀。
 
 [Traaf](https://traaf.app){target="_blank" rel="noopener"}是他們面向非洲城市的出行平台，阿必尚是試點城市。它的想法是讓資料在所有交通參與者之間流動：SOTRA的公交車、水上巴士、gbaka和woro-woro（阿必尚的合乘小巴和合乘計程車）、網約車應用，以及不久之後的地鐵和BRT。網站把科托努、達喀爾、洛美、阿克拉和拉各斯列為接下來的城市。
 

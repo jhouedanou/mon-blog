@@ -82,7 +82,7 @@ cd opendisplay/linux/packaging/arch/opendisplay-sender
 
 它還會安裝編譯工具（Rust、clang，在Intel或AMD電腦上還有nasm）。所以它會要你的密碼。編譯要幾分鐘，小機器上更久。
 
-**在其他發行版上**（Ubuntu 24.04、Debian 13、Fedora 39或更新的版本），從[釋出頁面](https://github.com/peetzweg/opendisplay/releases/latest){target="_blank" rel="noopener"}下載現成的壓縮包，然後：
+**在其他發行版上**（Ubuntu 24.04、Debian 13、Fedora 39或更新的版本），從[發布頁面](https://github.com/peetzweg/opendisplay/releases/latest){target="_blank" rel="noopener"}下載現成的壓縮包，然後：
 
 ```bash
 tar xf od-sender-$(uname -m)-unknown-linux-gnu.tar.gz && cd od-sender-$(uname -m)-unknown-linux-gnu

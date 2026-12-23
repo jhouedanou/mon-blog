@@ -27,7 +27,7 @@ Apple TV就是以前的Apple TV+，蘋果在[2025年10月去掉了「+」](https
 
 下手之前你該知道的事，來自[蘋果的公告](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/)：
 
-- 如果你之前已經單獨付費訂閱Apple TV或Apple Arcade，蘋果會取消那些訂閱。服務不會中斷，以後就通過iCloud+來用。
+- 如果你之前已經單獨付費訂閱Apple TV或Apple Arcade，蘋果會取消那些訂閱。服務不會中斷，以後就透過iCloud+來用。
 - 完整版Apple Music還是要另外付錢：iCloud+使用者每月2.79美元（家庭版4.49美元）。
 - 看Apple TV不需要蘋果裝置，因為這個應用在智慧電視和遊戲機上也能跑。Apple Arcade就不一樣了，仍然只限iPhone、[iPad](/zh-cn/20250615-ipados26)、Mac和Apple TV 4K。
 - 這個優惠覆蓋100多個國家，包括塞內加爾、馬利、摩洛哥和奈及利亞，[這是Appleosophy的說法](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/)。這樣一來，Apple TV在170個國家都能用了。

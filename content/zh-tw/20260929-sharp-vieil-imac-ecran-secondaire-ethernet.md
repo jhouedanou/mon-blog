@@ -3,7 +3,7 @@ title: "用網線把舊iMac變成第二台顯示器"
 createdAt: "2026-09-29T20:30:00Z"
 updatedAt: "2026-10-08T12:00:00Z"
 image: "/images/articles/sharp-imac-ecran-secondaire.webp"
-description: "不用目標顯示器模式，把舊iMac當成新款Mac（包括Apple晶片機型）的第二台顯示器：Sharp，免費，通過乙太網路工作。安裝方法和局限。"
+description: "不用目標顯示器模式，把舊iMac當成新款Mac（包括Apple晶片機型）的第二台顯示器：Sharp，免費，透過乙太網路工作。安裝方法和局限。"
 searchIntent: "不用目標顯示器模式，也不買昂貴的線材或轉接器，怎麼把舊iMac當成MacBook或Apple晶片Mac的第二台顯示器？"
 tags: ["教學", "蘋果", "macos", "mac", "開源", "硬體", "生產力"]
 ---
@@ -12,7 +12,7 @@ tags: ["教學", "蘋果", "macos", "mac", "開源", "硬體", "生產力"]
 
 思路就是把舊iMac當成新款Mac的第二台顯示器，包括Apple晶片的Mac。實際操作一直很麻煩，直到有了**Sharp**，這是我在[Reddit（r/iMac）](https://www.reddit.com/r/iMac/comments/1wsm7f8/use_your_imac_as_a_highresolution_display_over/)上看到的一款免費開源應用，一根網線就能搞定。
 
-![MacBook和iMac通過Sharp的映象模式顯示同一畫面](/images/articles/sharp-imac-ecran-secondaire.webp)
+![MacBook和iMac透過Sharp的映象模式顯示同一畫面](/images/articles/sharp-imac-ecran-secondaire.webp)
 
 ## 為什麼目標顯示器模式不夠用
 
@@ -28,10 +28,10 @@ tags: ["教學", "蘋果", "macos", "mac", "開源", "硬體", "生產力"]
 
 ## Sharp能做什麼
 
-Sharp由開發者Amine Rostane製作。第一個版本Sharp 1.0 Beta 1在2026年9月24日釋出，目前還是測試版。它有這些功能：
+Sharp由開發者Amine Rostane製作。第一個版本Sharp 1.0 Beta 1在2026年9月24日發布，目前還是測試版。它有這些功能：
 
 - **兩台Mac用一根網線相連**，可以直連（不需要光貓或路由器），也可以都用網線接到同一台交換機；
-- 從beta 2開始，**雷靂線**也可以用（通過macOS的雷靂網橋），而且Sharp會優先選它，其次才是乙太網路；
+- 從beta 2開始，**雷靂線**也可以用（透過macOS的雷靂網橋），而且Sharp會優先選它，其次才是乙太網路；
 - 兩種模式：**Mirror**（兩塊螢幕顯示同一個桌面）和**Extend**（iMac變成一塊額外的螢幕）；
 - **聲音**可以從iMac的揚聲器播放；
 - **免費開源**（GPLv3許可證），[程式碼在GitHub上](https://github.com/amineross/sharp)；
@@ -76,9 +76,9 @@ Sharp由開發者Amine Rostane製作。第一個版本Sharp 1.0 Beta 1在2026年
 
 ### 1. 在兩台Mac上下載Sharp
 
-在**每台Mac**上開啟[aminerostane.com/sharp](https://aminerostane.com/sharp)，下載安裝程式。也可以在[GitHub的釋出頁](https://github.com/amineross/sharp/releases)找到。
+在**每台Mac**上開啟[aminerostane.com/sharp](https://aminerostane.com/sharp)，下載安裝程式。也可以在[GitHub的發布頁](https://github.com/amineross/sharp/releases)找到。
 
-如果你的iMac卡在macOS 10.13.6（High Sierra），就改裝**Sharp-Receiver-High-Sierra**，這是一個只能當顯示器用的接收端，在GitHub釋出頁裡有。
+如果你的iMac卡在macOS 10.13.6（High Sierra），就改裝**Sharp-Receiver-High-Sierra**，這是一個只能當顯示器用的接收端，在GitHub發布頁裡有。
 
 ### 2. 放進「應用程式」
 
@@ -159,7 +159,7 @@ Sharp很有前途，但要記住這幾點：
 - [Discussion on Reddit (r/iMac)](https://www.reddit.com/r/iMac/comments/1wsm7f8/use_your_imac_as_a_highresolution_display_over/)
 - [Sharp release notes on GitHub](https://github.com/amineross/sharp/releases)
 
-*2026年10月8日更新：Sharp仍是測試版（1.0 Beta 2.2）。從beta 2開始，它也支援雷靂線，併為執行macOS 10.13.6的英特爾Mac提供接收端；現在它還會請求訪問本地網路。來源：[釋出說明](https://github.com/amineross/sharp/releases)和[README](https://github.com/amineross/sharp)。*
+*2026年10月8日更新：Sharp仍是測試版（1.0 Beta 2.2）。從beta 2開始，它也支援雷靂線，併為執行macOS 10.13.6的英特爾Mac提供接收端；現在它還會請求訪問本地網路。來源：[發布說明](https://github.com/amineross/sharp/releases)和[README](https://github.com/amineross/sharp)。*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*

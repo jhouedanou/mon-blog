@@ -36,7 +36,7 @@ export function useSeo(input) {
     const img = absoluteUrl(s.image || DEFAULT_OG_IMAGE)
     const type = s.type || 'website'
     const isArticle = type === 'article'
-    const lang = s.lang || (/^\/en(\/|$)/.test(route.path) ? 'en' : 'fr')
+    const lang = s.lang || (/^\/(en|zh-cn|zh-tw|zh-hk)(\/|$)/.exec(route.path)?.[1] || 'fr')
     // Texte de l'image de partage, avec la mention du blog (utils/image-text.js).
     const alt = brandImageText(s.imageAlt || s.title, lang)
     const ogLocale = OG_LOCALES[lang] || OG_LOCALES_ZH[lang] || OG_LOCALE

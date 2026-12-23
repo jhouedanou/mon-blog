@@ -46,7 +46,7 @@ Apple Intelligence是市面上最差的AI，答非所問，影像生成落後，
 
 ## 蘋果不再讓人做夢，但它能交貨
 
-蘋果不再像以前那樣讓我們做夢了。再也沒有把整個行業掀翻的「*one more thing*」，也再沒有重新定義整個品類的釋出會。今天的蘋果做的，是非常精準地鞏固、整合、變現。
+蘋果不再像以前那樣讓我們做夢了。再也沒有把整個行業掀翻的「*one more thing*」，也再沒有重新定義整個品類的發布會。今天的蘋果做的，是非常精準地鞏固、整合、變現。
 
 數字說明了這一點。過去十二個月，蘋果的收入超過4350億美元，足以跟[一箇中等規模歐洲國家的GDP](https://www.imf.org/external/datamapper/NGDPD@WEO/CZE/DNK){target="_blank" rel="noopener"}相提並論。單是iPhone就佔了總收入的一半以上（僅年末假日季度就有853億美元，創下紀錄），而服務業務（iCloud、App Store、訂閱）一年增長了14%（[蘋果季度業績](https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/){target="_blank" rel="noopener"}）。所以蘋果首先靠iPhone過日子，而訂閱是正在增長的那部分。
 

@@ -2,13 +2,23 @@
   <div class="privacy-page">
     <article class="privacy-page__container">
       <header class="privacy-page__header">
-        <span class="privacy-page__eyebrow">Transparence</span>
-        <h1>Politique de confidentialité</h1>
-        <p>Cette page explique quelles données peuvent être collectées lorsque vous consultez le blog de Jean-Luc Houédanou.</p>
-        <time datetime="2026-07-18">Dernière mise à jour : 18 juillet 2026</time>
+        <span class="privacy-page__eyebrow">{{ zh ? zh.eyebrow : 'Transparence' }}</span>
+        <h1>{{ pageTitle }}</h1>
+        <p>{{ zh ? zh.lede : 'Cette page explique quelles données peuvent être collectées lorsque vous consultez le blog de Jean-Luc Houédanou.' }}</p>
+        <time datetime="2026-12-23">{{ zh ? zh.updated : 'Dernière mise à jour : 23 décembre 2026' }}</time>
       </header>
 
-      <div class="privacy-page__content">
+      <div v-if="zh" class="privacy-page__content">
+        <section v-for="section in zh.sections" :key="section.h">
+          <h2>{{ section.h }}</h2>
+          <ul v-if="section.list">
+            <li v-for="(item, i) in section.list" :key="i" v-html="item"></li>
+          </ul>
+          <p v-for="(text, i) in section.p" :key="i" v-html="text"></p>
+        </section>
+      </div>
+
+      <div v-else class="privacy-page__content">
         <section>
           <h2>Responsable du site</h2>
           <p>
@@ -46,7 +56,10 @@
         <section>
           <h2>Cookies et stockage local</h2>
           <p>
-            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre. Cette préférence reste sur votre appareil et n’est pas envoyée à Jean-Luc Houédanou.
+            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre et la langue que vous avez choisie. Ces préférences restent sur votre appareil et ne sont pas envoyées à Jean-Luc Houédanou.
+          </p>
+          <p>
+            Pour afficher directement la bonne langue, le site lit la langue et le fuseau horaire de votre navigateur, sur votre appareil. Ces informations ne sont ni envoyées ni enregistrées pour cela. Si vous changez de page à ce moment-là, l’adresse du site d’où vous venez est gardée quelques instants dans votre navigateur, puis transmise à Google Analytics pour mesurer l’audience.
           </p>
           <p>
             Les services d’analyse, de publicité et de partage peuvent utiliser leurs propres cookies. Vous pouvez les limiter depuis les réglages de votre navigateur ou les outils de contrôle proposés par ces services.
@@ -83,21 +96,26 @@
       </div>
 
       <footer class="privacy-page__footer">
-        <NuxtLink to="/" class="privacy-page__back">← Retour aux articles</NuxtLink>
-        <NuxtLink to="/a-propos" class="privacy-page__back">À propos de Jean-Luc →</NuxtLink>
+        <NuxtLink :to="servicePath('/', locale)" class="privacy-page__back">{{ zh ? zh.back : '← Retour aux articles' }}</NuxtLink>
+        <NuxtLink :to="servicePath('/a-propos', locale)" class="privacy-page__back">{{ zh ? zh.about : 'À propos de Jean-Luc →' }}</NuxtLink>
       </footer>
     </article>
   </div>
 </template>
 
 <script setup>
+import { useI18n } from 'vue-i18n'
+import { PRIVACY_ZH } from '~/data/pages-zh.js'
+import { servicePath } from '~/utils/i18n.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl } from '~/utils/site.js'
 
-const pageUrl = canonicalUrl('/confidentialite')
-const pageTitle = 'Politique de confidentialité'
-const pageDescription =
+const { locale, t } = useI18n()
+const zh = PRIVACY_ZH[locale.value]
+const pageUrl = canonicalUrl(servicePath('/confidentialite', locale.value))
+const pageTitle = zh?.title || 'Politique de confidentialité'
+const pageDescription = zh?.description ||
   'Politique de confidentialité du blog de Jean-Luc Houédanou : données collectées, cookies, services tiers et droits des visiteurs.'
 
 useSeo({
@@ -106,8 +124,8 @@ useSeo({
   canonical: pageUrl,
   imageIsCard: true,
   jsonLd: [
-    webPageLd({ url: pageUrl, name: pageTitle, description: pageDescription }),
-    breadcrumbLd([{ name: 'Accueil', path: '/' }, { name: pageTitle, path: '/confidentialite' }], pageUrl),
+    webPageLd({ url: pageUrl, name: pageTitle, description: pageDescription, lang: zh ? locale.value : 'fr' }),
+    breadcrumbLd([{ name: zh ? t('home') : 'Accueil', path: servicePath('/', locale.value) }, { name: pageTitle, path: servicePath('/confidentialite', locale.value) }], pageUrl),
   ],
 })
 </script>

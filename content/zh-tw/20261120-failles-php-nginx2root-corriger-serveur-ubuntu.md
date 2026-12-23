@@ -26,10 +26,10 @@ tags: ["教學", "資安", "php", "nginx", "linux"]
 
 兩個都影響會話，也就是用來記住訪客已經登入的機制。兩個的評分都是9.2分（滿分10分），在某些條件下，攻擊者可以在伺服器上執行程式碼。
 
-- **[CVE-2026-115560](https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx){target="_blank" rel="noopener"}**：PHP可以用三種格式寫入會話。如果會話用一種格式寫入、用另一種格式讀回，攻擊者就能往裡面塞進精心構造的資料。入口是`session.upload_progress`，也就是跟蹤檔案上傳進度的選項。有問題的程式碼可以追溯到2012年釋出的PHP 5.4。
-- **[CVE-2026-126714](https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp){target="_blank" rel="noopener"}**：如果會話檔案的寫入在不湊巧的時刻被打斷，檔案裡就混著兩個會話的內容，而PHP讀回來時會當它是有效的。這段程式碼可以追溯到2001年釋出的PHP 4.1。
+- **[CVE-2026-115560](https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx){target="_blank" rel="noopener"}**：PHP可以用三種格式寫入會話。如果會話用一種格式寫入、用另一種格式讀回，攻擊者就能往裡面塞進精心構造的資料。入口是`session.upload_progress`，也就是跟蹤檔案上傳進度的選項。有問題的程式碼可以追溯到2012年發布的PHP 5.4。
+- **[CVE-2026-126714](https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp){target="_blank" rel="noopener"}**：如果會話檔案的寫入在不湊巧的時刻被打斷，檔案裡就混著兩個會話的內容，而PHP讀回來時會當它是有效的。這段程式碼可以追溯到2001年發布的PHP 4.1。
 
-這些漏洞比PHP2Shell更難利用。[PHP專案](https://www.php.net/archive/2026.php#2026-11-18-1){target="_blank" rel="noopener"}說，這次釋出中的嚴重漏洞需要特定或不常見的配置，而且應用裡還得有攻擊者能夠重用的程式碼。目前沒有人報告攻擊。
+這些漏洞比PHP2Shell更難利用。[PHP專案](https://www.php.net/archive/2026.php#2026-11-18-1){target="_blank" rel="noopener"}說，這次發布中的嚴重漏洞需要特定或不常見的配置，而且應用裡還得有攻擊者能夠重用的程式碼。目前沒有人報告攻擊。
 
 「兩個漏洞」也是一種客氣的數法，因為根據[PHP更新日誌](https://www.php.net/ChangeLog-8.php){target="_blank" rel="noopener"}，11月19日的版本一共修復了18個漏洞。我給你看的是最嚴重的兩個，其餘十六個跟著同一次更新一起來，所以你不用去認識它們。
 
@@ -91,7 +91,7 @@ dpkg-query -W -f='${Version}  ${Maintainer}\n' nginx
 我找過專門針對DigitalOcean的操作步驟，沒有找到任何相關文件。關鍵在於nginx是誰裝的，跟哪家主機商無關。有三種情況：
 
 - **2026年4月底以前由Laravel Forge建立的伺服器**，在DigitalOcean或任何別的地方都一樣：nginx來自Ondřej Surý的倉庫。你得移除這個源，因為這個倉庫已經被刪掉，永遠不會提供修復後的版本。注意，只移除源就行，不需要解除安裝nginx軟體包，[Forge的操作步驟](https://laravel.com/forge/docs/knowledge-base/nginx-to-root){target="_blank" rel="noopener"}也沒有這樣要求。另外，平時用的命令`add-apt-repository --remove`會失敗，因為倉庫已經不存在了，所以第1段是手動刪除那個檔案。較新的Forge伺服器已經在用nginx.org了。
-- **沒有用Forge配置的DigitalOcean Droplet**：nginx來自Ubuntu的軟體包，DigitalOcean通過[自己的映象](https://docs.digitalocean.com/products/droplets/details/mirrors/){target="_blank" rel="noopener"}提供。`apt-get update`的時候看到`mirrors.digitalocean.com`而不是`archive.ubuntu.com`，別驚訝。跳過第1段。
+- **沒有用Forge配置的DigitalOcean Droplet**：nginx來自Ubuntu的軟體包，DigitalOcean透過[自己的映象](https://docs.digitalocean.com/products/droplets/details/mirrors/){target="_blank" rel="noopener"}提供。`apt-get update`的時候看到`mirrors.digitalocean.com`而不是`archive.ubuntu.com`，別驚訝。跳過第1段。
 - **別處，沒有用Forge**：nginx通常來自Ubuntu的軟體包。跳過第1段。
 
 拿不準的時候，上一節的`dpkg-query`命令會給你答案。
@@ -194,7 +194,7 @@ systemctl list-units --type=service 'php*-fpm*' --no-legend
 
 ### 我還在用PHP 8.1或更舊的版本，該怎麼辦？
 
-PHP專案不再為這些分支釋出新版本。Ubuntu仍然會修復Ubuntu 22.04上自帶的PHP 8.1，但真正的解決辦法是換到受支援的版本。在此之前，關閉`session.upload_progress`：第2段的`sed`那一行在所有版本上都有效。
+PHP專案不再為這些分支發布新版本。Ubuntu仍然會修復Ubuntu 22.04上自帶的PHP 8.1，但真正的解決辦法是換到受支援的版本。在此之前，關閉`session.upload_progress`：第2段的`sed`那一行在所有版本上都有效。
 
 ### 不更新nginx，能防住nginx2root嗎？
 

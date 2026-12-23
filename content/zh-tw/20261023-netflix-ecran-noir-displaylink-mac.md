@@ -8,7 +8,7 @@ searchIntent: "Mac接了DisplayLink擴充套件塢，影片黑屏但有聲音，
 tags: ["教學", "蘋果", "macos", "硬體", "科技"]
 ---
 
-在Mac上，只要有一塊螢幕通過DisplayLink連線，Netflix就會黑屏，但有聲音。三種解決辦法：在Chrome或Edge裡關掉硬體加速；看電影期間換個瀏覽器或斷開DisplayLink螢幕；或者把螢幕插到原生影片輸出上。在綠聯CM555擴充套件塢上，原生輸出是**HDMI 2**介面。
+在Mac上，只要有一塊螢幕透過DisplayLink連線，Netflix就會黑屏，但有聲音。三種解決辦法：在Chrome或Edge裡關掉硬體加速；看電影期間換個瀏覽器或斷開DisplayLink螢幕；或者把螢幕插到原生影片輸出上。在綠聯CM555擴充套件塢上，原生輸出是**HDMI 2**介面。
 
 ## 我的裝置
 
