@@ -51,7 +51,7 @@ omarchy plugin add https://github.com/r4lphio/omarchy-equal-tiling --enable --ye
 
 第二個，[Lens](https://plugins.omarchy.org/plugin.html?id=io.github.dumpsteredition.omarchy-lens){target="_blank" rel="noopener"}，12月6日進入目錄。它解決的是平鋪才有的問題：應用被擠在太窄的格子裡，按鈕都掉到邊緣外面去了。作者Dumpster Edition在[README](https://github.com/dumpsteredition/omarchy-lens){target="_blank" rel="noopener"}第一行就解釋了：「有沒有試過為了夠到一個按鈕而拖動分隔線，點一下，然後馬上又把分隔線拖回去？Lens就是為此而生的。」
 
-Lens會縮小窄格子裡的應用，既不移動分隔線，也不改變顯示器的縮放比例。一個581 × 625畫素的格子會縮到大約90%，最窄的縮到75%，空間足夠的格子則保持100%。當然，文字和按鈕也會跟著變小。浮動視窗不受影響，全屏的應用保持100%。
+Lens會縮小窄格子裡的應用，既不移動分隔線，也不改變顯示器的縮放比例。一個581 × 625像素的格子會縮到大約90%，最窄的縮到75%，空間足夠的格子則保持100%。當然，文字和按鈕也會跟著變小。浮動視窗不受影響，全屏的應用保持100%。
 
 你可以從選單安裝，在**Setup → Plugins → Add Plugin**裡貼上倉庫地址，也可以在終端裡用這條命令，它會問你地址：
 
