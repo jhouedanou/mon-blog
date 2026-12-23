@@ -30,13 +30,13 @@ iMac的雷靂3介面可以把畫面輸出到外接顯示器（[蘋果技術規�
 
 ## Sunshine和Moonlight簡介
 
-- **Sunshine**是一個開源的串流伺服器。它捕獲一塊螢幕，以影片的形式通過網路傳送出去。它是為遊戲做的，但也能串流整個桌面。
+- **Sunshine**是一個開源的串流伺服器。它捕獲一塊螢幕，以影片的形式透過網路傳送出去。它是為遊戲做的，但也能串流整個桌面。
 - **Moonlight**是客戶端。在iMac上，它接收影片並全屏顯示。
 - **Hyprland**是Omarchy的視窗管理器，它會建立一塊**虛擬螢幕**。MacBook把它當成一塊真正的外接顯示器。Sunshine捕獲這塊虛擬螢幕，iMac負責顯示。
 - **雷靂線**把兩台機器直接連起來，不經過路由器，也不用Wi-Fi。
 - **聲音**跟著影片一起到iMac上。反過來，iMac的鍵盤和滑鼠可以控制MacBook。聲音、鍵盤和滑鼠預設都是開啟的（[Sunshine配置](https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2configuration.html){target="_blank" rel="noopener"}）。
 
-![示意圖：Hyprland在MacBook上建立一塊虛擬螢幕，Sunshine把它壓縮後通過雷靂線傳送（10.0.0.1到10.0.0.2），Moonlight在iMac上顯示畫面並播放聲音。iMac的鍵盤和滑鼠控制MacBook。虛擬螢幕必須在Sunshine啟動之前就存在。](/images/articles/sunshine-moonlight-schema-en.svg)
+![示意圖：Hyprland在MacBook上建立一塊虛擬螢幕，Sunshine把它壓縮後透過雷靂線傳送（10.0.0.1到10.0.0.2），Moonlight在iMac上顯示畫面並播放聲音。iMac的鍵盤和滑鼠控制MacBook。虛擬螢幕必須在Sunshine啟動之前就存在。](/images/articles/sunshine-moonlight-schema-en.svg)
 
 ## 你需要什麼
 
@@ -115,7 +115,7 @@ capture = wlr
 output_name = imac
 ```
 
-- `capture = wlr`通過wlr-screencopy協議捕獲螢幕（[Sunshine配置](https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2configuration.html){target="_blank" rel="noopener"}）。[sunshine-hyprland-virtual-display](https://github.com/jhonsnake/sunshine-hyprland-virtual-display){target="_blank" rel="noopener"}這個專案就是用這種方法配合Hyprland的。
+- `capture = wlr`透過wlr-screencopy協議捕獲螢幕（[Sunshine配置](https://docs.lizardbyte.dev/projects/sunshine/latest/md_docs_2configuration.html){target="_blank" rel="noopener"}）。[sunshine-hyprland-virtual-display](https://github.com/jhonsnake/sunshine-hyprland-virtual-display){target="_blank" rel="noopener"}這個專案就是用這種方法配合Hyprland的。
 - `output_name`填的是螢幕的名稱。Sunshine的文件甚至建議用名稱代替編號，因為名稱更穩定。
 - 聲音預設發到iMac。如果你更想在MacBook上聽，就加上`stream_audio = disabled`。
 
@@ -178,7 +178,7 @@ hyprctl output remove imac
 
 我已經[在這台執行Omarchy的MacBook上測試過OpenDisplay](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)，它能用：iMac確實顯示了擴充套件桌面。但在Linux上，OpenDisplay只靠處理器壓縮畫面。在我的MacBook上，它的日誌顯示，壓縮一幀大約要24毫秒，從捕獲到傳送要60到100毫秒。每秒60幀的話，每16.7毫秒就需要一幀新畫面，處理器跟不上這個節奏。
 
-Sunshine則可以用圖形晶片來壓縮，在英特爾和AMD晶片上通過VA-API實現（[Sunshine README](https://github.com/LizardByte/Sunshine){target="_blank" rel="noopener"}）。要跑4K，Sunshine建議至少用Intel HD Graphics 510。2017款MacBook Pro用的是第7代英特爾晶片（Kaby Lake），比它更新。想確認它能不能壓縮HEVC，就執行`vainfo`（軟體包`libva-utils`），找一行`VAProfileHEVCMain`，後面跟著`VAEntrypointEncSlice`。
+Sunshine則可以用圖形晶片來壓縮，在英特爾和AMD晶片上透過VA-API實現（[Sunshine README](https://github.com/LizardByte/Sunshine){target="_blank" rel="noopener"}）。要跑4K，Sunshine建議至少用Intel HD Graphics 510。2017款MacBook Pro用的是第7代英特爾晶片（Kaby Lake），比它更新。想確認它能不能壓縮HEVC，就執行`vainfo`（軟體包`libva-utils`），找一行`VAProfileHEVCMain`，後面跟著`VAEntrypointEncSlice`。
 
 兩種方法做的是同一件事：捕獲一塊虛擬螢幕，壓縮成影片，在iMac上顯示。區別如下：
 

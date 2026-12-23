@@ -67,10 +67,10 @@ tags: ["教學", "蘋果", "macos", "mac", "硬體", "ssd"]
 | --- | --- | --- |
 | **macOS Ventura 13** | 官方方式，直接從蘋果獲取 | 簡單又穩妥的選擇 |
 | **macOS Sequoia 15** | 用OpenCore Legacy Patcher（非官方） | 想要更新系統的人 |
-| **macOS Tahoe 26** | OpenCore Legacy Patcher的預釋出版 | 實驗性質，日常用的機器別裝 |
+| **macOS Tahoe 26** | OpenCore Legacy Patcher的預發布版 | 實驗性質，日常用的機器別裝 |
 | **macOS 27 Golden Gate** | 不可能 | 只支援Apple晶片的Mac |
 
-對2017款iMac，蘋果的支援到**Ventura**為止（[Ventura相容性](https://support.apple.com/en-us/102861){target="_blank" rel="noopener"}）。Sonoma已經不支援它了。最新的版本是**Ventura 13.7.8**，2025年8月20日釋出（[蘋果](https://support.apple.com/en-us/124929){target="_blank" rel="noopener"}）。從那以後就沒有更新了。蘋果沒有正式說過，但Ventura很可能已經不再維護。
+對2017款iMac，蘋果的支援到**Ventura**為止（[Ventura相容性](https://support.apple.com/en-us/102861){target="_blank" rel="noopener"}）。Sonoma已經不支援它了。最新的版本是**Ventura 13.7.8**，2025年8月20日發布（[蘋果](https://support.apple.com/en-us/124929){target="_blank" rel="noopener"}）。從那以後就沒有更新了。蘋果沒有正式說過，但Ventura很可能已經不再維護。
 
 我裝的就是Ventura，用的是蘋果的官方方法，我先詳細講它，Sequoia放在後面講。
 
@@ -152,7 +152,7 @@ iMac會重啟好幾次。**安裝過程中，千萬不要拔掉SSD。** 最後�
 截至2026年10月14日，這個工具的情況是這樣的：
 
 - 穩定版**OCLP 2.5.1**（2026年9月19日）支援**Sequoia**（[GitHub](https://github.com/dortania/OpenCore-Legacy-Patcher/releases){target="_blank" rel="noopener"}）。
-- **Tahoe**只有預釋出版**3.0.0-rc.3**（2026年10月8日）支援。GitHub上提醒你，可能會不穩定，也可能丟失資料（[釋出說明](https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/3.0.0-rc.3){target="_blank" rel="noopener"}）。
+- **Tahoe**只有預發布版**3.0.0-rc.3**（2026年10月8日）支援。GitHub上提醒你，可能會不穩定，也可能丟失資料（[發布說明](https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/3.0.0-rc.3){target="_blank" rel="noopener"}）。
 - **macOS 27 Golden Gate**只能在Apple晶片的Mac上執行。沒有任何工具能把它裝到Intel的iMac上（[MacRumors](https://www.macrumors.com/2026/06/08/macs-compatible-macos-golden-gate/){target="_blank" rel="noopener"}）。
 
 我自己沒有試過，我一直用Ventura。配合外接SSD的做法是這樣的：
@@ -160,7 +160,7 @@ iMac會重啟好幾次。**安裝過程中，千萬不要拔掉SSD。** 最後�
 1. 啟動進入Ventura（在SSD上），安裝OCLP。
 2. 在OCLP裡點按**Build and Install OpenCore**。工具會列出可以安裝OpenCore的硬碟：選擇**Lexar SSD**。內建硬碟不會被動到。
 3. 重啟時按住**Option**，然後選擇**EFI Boot**，就是帶OpenCore圖示的那一項。點按它的時候按住**Control**，就能把它設為預設項（[啟動指南](https://dortania.github.io/OpenCore-Legacy-Patcher/BOOT.html){target="_blank" rel="noopener"}）。
-4. 通過**EFI Boot**啟動之後，開啟**系統設定 → 通用 → 軟體更新**：Sequoia會出現在那裡，像普通更新一樣裝到SSD上。不然，OCLP也可以製作安裝器（**Create macOS Installer**，見[Dortania的指南](https://dortania.github.io/OpenCore-Legacy-Patcher/INSTALLER.html){target="_blank" rel="noopener"}）；這種情況下，要像上面第4步那樣，用**顯示所有磁碟**來選擇SSD。Sequoia的一些特殊情況，在[Dortania的Sequoia頁面](https://dortania.github.io/OpenCore-Legacy-Patcher/SEQUOIA-DROP.html){target="_blank" rel="noopener"}上有說明。
+4. 透過**EFI Boot**啟動之後，開啟**系統設定 → 通用 → 軟體更新**：Sequoia會出現在那裡，像普通更新一樣裝到SSD上。不然，OCLP也可以製作安裝器（**Create macOS Installer**，見[Dortania的指南](https://dortania.github.io/OpenCore-Legacy-Patcher/INSTALLER.html){target="_blank" rel="noopener"}）；這種情況下，要像上面第4步那樣，用**顯示所有磁碟**來選擇SSD。Sequoia的一些特殊情況，在[Dortania的Sequoia頁面](https://dortania.github.io/OpenCore-Legacy-Patcher/SEQUOIA-DROP.html){target="_blank" rel="noopener"}上有說明。
 5. 進入Sequoia之後，OCLP會提供**系統補丁**（*Post-Install Root Patch*），主要是給Wi-Fi用的。先用網線把iMac連上網：沒有網路的話，OCLP第一次可能只會安裝Wi-Fi驅動（[安裝後的步驟](https://dortania.github.io/OpenCore-Legacy-Patcher/POST-INSTALL.html){target="_blank" rel="noopener"}）。
 
 有三件事要知道：

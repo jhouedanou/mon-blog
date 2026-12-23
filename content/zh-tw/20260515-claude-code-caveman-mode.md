@@ -12,7 +12,7 @@ tags: ["教學", "開發", "人工智慧"]
 
 Claude Code穴居人模式的出發點是：你用Claude是按token付錢的，而Claude話很多。它解釋，它換個說法再講一遍，它誇你，它先準備一段漂亮的開場白，然後才寫下兩行有用的程式碼。
 
-Julius Brussee受夠了，於是釋出了[Caveman](https://github.com/JuliusBrussee/caveman)，一個給Claude Code（以及30多種其他AI智慧體）用的外掛，強迫智慧體像穴居人一樣說話。**腦子還是大。嘴巴變小。**
+Julius Brussee受夠了，於是發布了[Caveman](https://github.com/JuliusBrussee/caveman)，一個給Claude Code（以及30多種其他AI智慧體）用的外掛，強迫智慧體像穴居人一樣說話。**腦子還是大。嘴巴變小。**
 
 專案的README在2026年5月宣稱，在10個真實提示詞上，平均能**減少65%的輸出token**，長篇解釋最多減少87%，技術準確性保持100%。更近的測量結果就低調多了（見下文）。
 
@@ -44,7 +44,7 @@ Caveman往智慧體裡放一個*skill*檔案。這個skill告訴它：不要廢�
 
 ## 在Claude Code裡安裝穴居人模式
 
-一行命令就夠了。指令碼會檢測出所有已安裝的智慧體，並給每一個放好skill。它需要Node.js 22.13+，重複執行也沒問題。下面的命令固定在4.1.0版，這一版釋出於2026年11月8日，也是本次更新時[官方安裝頁](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md)上的版本。最新版本號請到那裡檢視。
+一行命令就夠了。指令碼會檢測出所有已安裝的智慧體，並給每一個放好skill。它需要Node.js 22.13+，重複執行也沒問題。下面的命令固定在4.1.0版，這一版發布於2026年11月8日，也是本次更新時[官方安裝頁](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md)上的版本。最新版本號請到那裡檢視。
 
 ### macOS、Linux、WSL、Git Bash
 
@@ -127,7 +127,7 @@ Claude Code還會在狀態列顯示當前模式的徽標：`[CAVEMAN]`、`[ULTRA
 
 ## 穴居人模式能省多少token？
 
-2026年5月README裡的測量結果，是通過Claude API統計的真實token，共10個提示詞：輸出平均**減少65%**。
+2026年5月README裡的測量結果，是透過Claude API統計的真實token，共10個提示詞：輸出平均**減少65%**。
 
 | 任務 | 普通 | Caveman | 節省 |
 | --- | ---: | ---: | ---: |

@@ -47,7 +47,7 @@ s.connect(("28:D4:1E:XX:XX:XX", 1))
 
 ### 繞道低功耗藍牙
 
-既然序列埠沒有結果，下一條線索就是BLE，因為手機用的說不定就是它。Linux的藍牙協議棧BlueZ總是走經典藍牙去連線，因為這台印表機兩種都支援。不過從3.14版開始，Python可以直接通過低功耗開啟一條ATT通道（[Python文件](https://docs.python.org/3/library/socket.html){target="_blank" rel="noopener"}）：
+既然序列埠沒有結果，下一條線索就是BLE，因為手機用的說不定就是它。Linux的藍牙協議棧BlueZ總是走經典藍牙去連線，因為這台印表機兩種都支援。不過從3.14版開始，Python可以直接透過低功耗開啟一條ATT通道（[Python文件](https://docs.python.org/3/library/socket.html){target="_blank" rel="noopener"}）：
 
 ```python
 s = socket.socket(socket.AF_BLUETOOTH, socket.SOCK_SEQPACKET, socket.BTPROTO_L2CAP)

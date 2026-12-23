@@ -1,4 +1,5 @@
 // Étiquettes : slug, normalisation et extraction, utilisés par tout le site.
+import { TAG_SLUGS_ZH } from './tag-slugs-zh.js'
 
 const STOPWORDS = new Set([
   'le', 'la', 'les', 'un', 'une', 'des', 'de', 'du', 'au', 'aux',
@@ -8,6 +9,8 @@ const STOPWORDS = new Set([
 
 export function slugifyTag(input) {
   if (!input) return ''
+  const chinese = TAG_SLUGS_ZH[String(input).trim()]
+  if (chinese) return chinese
   return String(input)
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')

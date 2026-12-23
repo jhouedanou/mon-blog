@@ -34,7 +34,7 @@ Bronny目前常規賽場均[2.9分、0.5個籃板和1.2次助攻](https://www.ba
 
 ## 我用Claude Code做什麼（以及不做什麼）
 
-我寫程式碼十多年了。我一路學過來，靠的是Udemy、OpenClassrooms（那時候它還叫Site du Zéro）、Grafikart的PHP教程，還有沒有Stack Overflow、對著段錯誤熬過的那些不眠之夜。我在每月3歐元的OVH共享主機上手動傳過FTP。我把專案從jQuery遷移到Vue，從Vue 2遷移到Vue 3，從Nuxt 2遷移到Nuxt 3。我在星期天凌晨2點處理過合併衝突。 
+我寫程式碼十多年了。我一路學過來，靠的是Udemy、OpenClassrooms（那時候它還叫Site du Zéro）、Grafikart的PHP教學，還有沒有Stack Overflow、對著段錯誤熬過的那些不眠之夜。我在每月3歐元的OVH共享主機上手動傳過FTP。我把專案從jQuery遷移到Vue，從Vue 2遷移到Vue 3，從Nuxt 2遷移到Nuxt 3。我在星期天凌晨2點處理過合併衝突。 
 
 **總之，氛圍編程出現之前，我就學會寫程式碼了。**
 
@@ -74,7 +74,7 @@ Bronny目前常規賽場均[2.9分、0.5個籃板和1.2次助攻](https://www.ba
 
 **先是降智，然後是Opus 4.7的慘敗。** 
 
-Opus 4.6被悄悄降級了好幾個星期，回答變短，不好好聽指令，連正當的請求也拒絕。AMD的一位高階總監[寫道](https://github.com/anthropics/claude-code/issues/42796){target="_blank" rel="noopener"}：「Claude已經退步到了不能再信任它做複雜工程的地步」。4月16日釋出的Opus 4.7本來是要補救的，結果讓事情更糟：一個讓消耗最多增加35%的[新分詞器](https://www.anthropic.com/news/claude-opus-4-7){target="_blank" rel="noopener"}，一堆API的bug，還有推理得更少的「自適應推理」。Pro訂閱使用者問3個問題就到上限了。
+Opus 4.6被悄悄降級了好幾個星期，回答變短，不好好聽指令，連正當的請求也拒絕。AMD的一位高階總監[寫道](https://github.com/anthropics/claude-code/issues/42796){target="_blank" rel="noopener"}：「Claude已經退步到了不能再信任它做複雜工程的地步」。4月16日發布的Opus 4.7本來是要補救的，結果讓事情更糟：一個讓消耗最多增加35%的[新分詞器](https://www.anthropic.com/news/claude-opus-4-7){target="_blank" rel="noopener"}，一堆API的bug，還有推理得更少的「自適應推理」。Pro訂閱使用者問3個問題就到上限了。
 
 **把Claude Code從Pro套餐裡拿掉。**
 

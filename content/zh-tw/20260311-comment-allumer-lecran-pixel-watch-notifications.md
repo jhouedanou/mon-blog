@@ -45,13 +45,13 @@ summary: "怎樣不用抬手腕，就讓通知自動顯示在你的Pixel Watch�
 4. 選擇哪些應用的通知可以點亮手錶螢幕。
 5. 如果你願意，可以給每個應用單獨設定提醒：特定的振動、自定義聲音，甚至把通知標題讀出來。
 
-開發者釋出了一個[影片教程，演示通知一到就顯示在Pixel Watch上](https://www.youtube.com/watch?v=CH0tF4hLB-w)。
+開發者發布了一個[影片教學，演示通知一到就顯示在Pixel Watch上](https://www.youtube.com/watch?v=CH0tF4hLB-w)。
 
 這樣一來，手錶的表現就和其他智慧手錶接近多了。
 
 ## 關於開發者和他的應用
 
-Wear Notification Helper由Malcolm Bryant開發，他是一位獨立開發者，也是[Freepoc](https://www.freepoc.org/)網站的建立者，多年來一直在釋出安卓和Wear OS的實用工具。
+Wear Notification Helper由Malcolm Bryant開發，他是一位獨立開發者，也是[Freepoc](https://www.freepoc.org/)網站的建立者，多年來一直在發布安卓和Wear OS的實用工具。
 
 他的應用通常是填補Wear OS的空白，或者給智慧手錶增加進階功能。
 

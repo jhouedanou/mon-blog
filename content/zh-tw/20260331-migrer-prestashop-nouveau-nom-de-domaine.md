@@ -16,7 +16,7 @@ tags: ["教學", "開發"]
 
 - 伺服器的SSH許可權（最起碼要有phpMyAdmin + FTP）
 - 一份完整備份：檔案 + 資料庫
-- 新域名的DNS已經配置好（A記錄和CNAME記錄指向伺服器）。如果走Cloudflare，就通過Cloudflare的域名伺服器把域名交給它管，跟[我從Vercel遷移到Cloudflare Pages](/zh-cn/20260402-vercel-cloudflare-pages-migration)那篇文章裡的方案A一樣
+- 新域名的DNS已經配置好（A記錄和CNAME記錄指向伺服器）。如果走Cloudflare，就透過Cloudflare的域名伺服器把域名交給它管，跟[我從Vercel遷移到Cloudflare Pages](/zh-cn/20260402-vercel-cloudflare-pages-migration)那篇文章裡的方案A一樣
 - 一張準備好部署到新域名上的SSL證書
 
 > **黃金法則**：永遠不要在高峰時段做這件事。選一個流量低的時段。
@@ -122,7 +122,7 @@ server {
 }
 ```
 
-如果你用OpenLiteSpeed，就在vhost裡或者通過CyberPanel加一條重寫規則。
+如果你用OpenLiteSpeed，就在vhost裡或者透過CyberPanel加一條重寫規則。
 
 > **這些重定向至少保留一年**。Google處理域名變更需要時間，它建議重定向「儘可能長時間地保留，一般至少1年」（[Google Search Central](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes){target="_blank" rel="noopener"}）。
 
@@ -141,7 +141,7 @@ server {
 
 在宣佈遷移完成之前，確認以下幾點：
 
-- ✅ 首頁能通過HTTPS正常開啟
+- ✅ 首頁能透過HTTPS正常開啟
 - ✅ 用新域名能進後台
 - ✅ 下單流程從頭到尾都能走通（加入購物車 → 付款 → 確認）
 - ✅ 交易郵件裡顯示的是正確的域名
@@ -165,7 +165,7 @@ server {
 
 所以是的，後台介面還是2010年代的樣子，文件很容易讓人迷路，有些模組我們寧願它免費，而不是在市場裡賣80歐元，還有那個模板系統，上手一點都不容易。
 
-但是在2026年，數字主權已經成了每天都要面對的需求，手裡有一個從頭到尾都歸你控制的電商工具，這個優勢是很多現代方案給不了的。
+但是在2026年，數位主權已經成了每天都要面對的需求，手裡有一個從頭到尾都歸你控制的電商工具，這個優勢是很多現代方案給不了的。
 
 PrestaShop很低調，但它還在用。
 

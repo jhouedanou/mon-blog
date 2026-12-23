@@ -509,6 +509,11 @@ html {
   .mode-bar__brand span {
     display: none;
   }
+
+  /* Cinq langues dans la barre : le nom du mode laisse la place. */
+  .mode-bar__name {
+    display: none;
+  }
 }
 
 .visually-hidden {

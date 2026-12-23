@@ -17,7 +17,7 @@ tags: ["觀點", "蘋果", "macos", "linux", "開源"]
 
 ### 開啟就能用
 
-在搭載Apple晶片的Mac上，你掀開蓋子就能幹活。蘋果早在2020年M1晶片釋出時就承諾過：Mac能瞬間從睡眠中喚醒，「就像iPhone一樣」（[蘋果](https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/){target="_blank" rel="noopener"}）。我沒有秒錶可以給你看，但我每天的體驗就是這樣。
+在搭載Apple晶片的Mac上，你掀開蓋子就能幹活。蘋果早在2020年M1晶片發布時就承諾過：Mac能瞬間從睡眠中喚醒，「就像iPhone一樣」（[蘋果](https://www.apple.com/newsroom/2020/11/introducing-the-next-generation-of-mac/){target="_blank" rel="noopener"}）。我沒有秒錶可以給你看，但我每天的體驗就是這樣。
 
 ### 沒有突然襲擊的更新
 
@@ -49,7 +49,7 @@ macOS出廠就自帶保護，什麼都不用你管：
 
 ### Zorin OS，長得像你熟悉的系統的Linux
 
-如果要給從來沒碰過Linux的人只推薦一個發行版，那就是[Zorin OS](https://zorin.com/os/){target="_blank" rel="noopener"}。18版在2025年10月14日釋出，正好是Windows 10停止支援的那一天，六個月裡下載量超過330萬次（[Zorin](https://blog.zorin.com/2026/04/15/zorin-os-18.1-is-released/){target="_blank" rel="noopener"}）。
+如果要給從來沒碰過Linux的人只推薦一個發行版，那就是[Zorin OS](https://zorin.com/os/){target="_blank" rel="noopener"}。18版在2025年10月14日發布，正好是Windows 10停止支援的那一天，六個月裡下載量超過330萬次（[Zorin](https://blog.zorin.com/2026/04/15/zorin-os-18.1-is-released/){target="_blank" rel="noopener"}）。
 
 具體來說：
 
@@ -67,7 +67,7 @@ macOS出廠就自帶保護，什麼都不用你管：
 
 ### 如果有一天你想寫程式碼……
 
-……那Linux就是為這個而生的。在作業系統已知的網站裡，62.7%跑在Linux上（[W3Techs](https://w3techs.com/technologies/details/os-linux){target="_blank" rel="noopener"}），而且從2017年起，全球最強的500台超級電腦全都用Linux（[TOP500](https://www.top500.org/statistics/details/osfam/1/){target="_blank" rel="noopener"}）。連微軟最後都通過WSL把一個真正的Linux裝進了Windows，並在2025年把它開源（[微軟](https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/){target="_blank" rel="noopener"}），昨天的敵人都來用了，說明這個工具一定不錯。
+……那Linux就是為這個而生的。在作業系統已知的網站裡，62.7%跑在Linux上（[W3Techs](https://w3techs.com/technologies/details/os-linux){target="_blank" rel="noopener"}），而且從2017年起，全球最強的500台超級電腦全都用Linux（[TOP500](https://www.top500.org/statistics/details/osfam/1/){target="_blank" rel="noopener"}）。連微軟最後都透過WSL把一個真正的Linux裝進了Windows，並在2025年把它開源（[微軟](https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/){target="_blank" rel="noopener"}），昨天的敵人都來用了，說明這個工具一定不錯。
 
 在日常用的電腦上學Linux，就等於在學網際網路很大一部分所執行的環境。如果你想把個性化玩得更深，還有[Omarchy，我抵制過它](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，最後卻把它裝到了我的舊MacBook上。
 
@@ -77,7 +77,7 @@ macOS出廠就自帶保護，什麼都不用你管：
 
 ### Mac很貴
 
-這是頭號抱怨，也是它應得的。最便宜的Mac是MacBook Neo，2026年3月上市，售價599美元（[蘋果](https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/){target="_blank" rel="noopener"}）。三個月後，蘋果漲價100美元，理由是記憶體價格上漲（[MacRumors](https://www.macrumors.com/2026/06/25/apple-just-raised-macbook-neo-prices/){target="_blank" rel="noopener"}）。在法國，它現在799歐元起（[Consomac](https://consomac.fr/bonplan-24426-le-macbook-neo-a-partir-de-699-100.html){target="_blank" rel="noopener"}），大約524,000非洲法郎，還沒算關稅和經銷商的利潤。在阿必尚，蘋果連價格都不標，你得通過經銷商買。
+這是頭號抱怨，也是它應得的。最便宜的Mac是MacBook Neo，2026年3月上市，售價599美元（[蘋果](https://www.apple.com/newsroom/2026/03/say-hello-to-macbook-neo/){target="_blank" rel="noopener"}）。三個月後，蘋果漲價100美元，理由是記憶體價格上漲（[MacRumors](https://www.macrumors.com/2026/06/25/apple-just-raised-macbook-neo-prices/){target="_blank" rel="noopener"}）。在法國，它現在799歐元起（[Consomac](https://consomac.fr/bonplan-24426-le-macbook-neo-a-partir-de-699-100.html){target="_blank" rel="noopener"}），大約524,000非洲法郎，還沒算關稅和經銷商的利潤。在阿必尚，蘋果連價格都不標，你得透過經銷商買。
 
 ### 支援有限，有時是人為的
 
@@ -87,13 +87,13 @@ Mac很耐用，用得比蘋果願意支援它的時間還長。
 
 OpenCore Legacy Patcher背後的志願者證明了，這些Mac可以執行更新的版本：他們的工具讓人們能在83款被蘋果拋下的機型上安裝Sonoma（[GitHub](https://github.com/dortania/OpenCore-Legacy-Patcher/releases/tag/1.0.0){target="_blank" rel="noopener"}）。第3版還在測試階段，面向macOS Tahoe，開發者自己也提醒說會有崩潰（[GitHub](https://github.com/dortania/OpenCore-Legacy-Patcher/releases){target="_blank" rel="noopener"}）。我正在我的2017款上測試它，風險我清楚。
 
-說句公道話，技術上的限制也是真的有。macOS 27在2026年9月14日釋出，只能在搭載Apple晶片的Mac上執行（[蘋果](https://support.apple.com/en-us/127255){target="_blank" rel="noopener"}），什麼破解手段都繞不過去。Tahoe是Intel Mac的最後一個大版本。
+說句公道話，技術上的限制也是真的有。macOS 27在2026年9月14日發布，只能在搭載Apple晶片的Mac上執行（[蘋果](https://support.apple.com/en-us/127255){target="_blank" rel="noopener"}），什麼破解手段都繞不過去。Tahoe是Intel Mac的最後一個大版本。
 
 ### 更新也可能帶來問題
 
 還在支援範圍內，也不保證一切順利。我家裡有一台M1的MacBook，自從裝了macOS 27「Golden Gate」，我總覺得它變慢了。還有些小麻煩：軌跡球我得重新設定，顯示器的音量控制現在也變成灰色，用不了了。
 
-沒什麼大不了的，但這提醒我們，在Mac上，大更新也需要做點準備。既然什麼時候安裝由你決定，就沒有什麼逼你在釋出當天就裝。
+沒什麼大不了的，但這提醒我們，在Mac上，大更新也需要做點準備。既然什麼時候安裝由你決定，就沒有什麼逼你在發布當天就裝。
 
 ### Linux的硬體支援，馬馬虎虎
 

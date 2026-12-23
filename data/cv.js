@@ -1,6 +1,8 @@
 // Bilingual CV data — sourced from public/cv_HOUEDANOU.md (FR) and public/cv_HOUEDANOUen.md (EN).
 // Update one place to update both locales.
 
+import { CV_ZH } from './cv-zh.js'
+
 const identity = {
   name: 'Jean-Luc Houédanou',
   photo: '/images/1837389.webp',
@@ -328,7 +330,24 @@ const sourceFiles = {
   en: '/cv_HOUEDANOUen.md',
 }
 
+// Ajoute les trois variantes chinoises à chaque texte { fr, en }. Un texte
+// absent de cv-zh.js reste en anglais.
+const ZH = ['zh-cn', 'zh-tw', 'zh-hk']
+const toChinese = (value, i) => {
+  if (Array.isArray(value)) return value.map((item) => toChinese(item, i))
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, toChinese(v, i)]))
+  return CV_ZH[value]?.[i] ?? value
+}
+function addChinese(node) {
+  if (!node || typeof node !== 'object') return
+  if (node.fr && node.en) ZH.forEach((code, i) => { node[code] = toChinese(node.en, i) })
+  else Object.values(node).forEach(addChinese)
+}
+[skills, experience, previousRoles, education, projects, profile, languages, levelLabels, labels].forEach(addChinese)
+const locationIn = (lang) => CV_ZH[identity.location]?.[ZH.indexOf(lang)] ?? identity.location
+
 export {
+  locationIn,
   identity,
   profile,
   experience,

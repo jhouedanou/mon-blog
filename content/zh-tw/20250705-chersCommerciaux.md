@@ -13,7 +13,7 @@ summary: "工作用的iPhone，或者公司車裡的一個AirTag，都能告訴�
 
 ## iPhone、MacBook、公司車……你的工作工具在看著你
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Is335kg_bjs?si=p8y19nzm0SQzkjRi" title="iOS工作工具：你數字生活的沉默證人（YouTube影片）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Is335kg_bjs?si=p8y19nzm0SQzkjRi" title="iOS工作工具：你數位生活的沉默證人（YouTube影片）" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 大家好。我有一陣子沒更新部落格了。不是因為懶，這幾週我的工作很多。
 

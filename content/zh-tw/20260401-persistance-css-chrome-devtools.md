@@ -2,7 +2,7 @@
 title: "Chrome DevTools：重新整理後保留CSS修改"
 createdAt: "2026-04-01"
 image: "/images/articles/dev/01.webp"
-description: "一重新整理，你改的CSS就沒了？用Chrome DevTools的Local Overrides和Workspaces，重新整理後也能保留CSS修改。一步一步的設定教程。"
+description: "一重新整理，你改的CSS就沒了？用Chrome DevTools的Local Overrides和Workspaces，重新整理後也能保留CSS修改。一步一步的設定教學。"
 updatedAt: "2026-10-08T12:00:00Z"
 searchIntent: "如何用Local Overrides和Workspaces讓Chrome DevTools裡的CSS修改持久保留。"
 tags: ["教學", "開發"]

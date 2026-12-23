@@ -11,7 +11,7 @@ tags: ["linux", "omarchy", "hyprland", "開源", "生產力"]
 
 ## 為什麼我要告別Dock
 
-在macOS和Windows上，視窗互相重疊，你用滑鼠拖來拖去，再通過Dock或工作列把它們找回來。我更想跳出這個模式，認真試一試Omarchy的響應式平鋪，每個新視窗都會自己找到位置、自動分割螢幕。
+在macOS和Windows上，視窗互相重疊，你用滑鼠拖來拖去，再透過Dock或工作列把它們找回來。我更想跳出這個模式，認真試一試Omarchy的響應式平鋪，每個新視窗都會自己找到位置、自動分割螢幕。
 
 Omarchy手冊自己也這麼說，就在寫給[從Mac或Windows過來的人](https://github.com/omacom/omarchy/blob/v4.6.0/manual/03-coming-from-mac-or-windows.md){target="_blank" rel="noopener"}的那一章裡：「你不用拖動視窗，也不用把它們吸附到半邊螢幕」。再往下一點，「先給平鋪一次真正的機會」。
 
@@ -157,7 +157,7 @@ cd omacale
 
 對，我知道，在一台2017年的MacBook上安裝跑在Hyprland和Omarchy shell內部的外掛，是要冒風險的。目錄裡提醒說，外掛執行時沒有沙盒，它的自動檢查也不算安全審計。Fathom和Theme Shelf的當前版本它檢查過，但Equal Tiling、Lens、omac和Omacale，它只檢查過較舊的版本。
 
-Equal Tiling和Lens會編譯在Hyprland內部執行的程式碼，目錄把這兩個都標為手動安裝，Equal Tiling的README也親口叫你在啟用之前先讀一讀程式碼。Hyprland更新之後，你要登出再重新登入，Equal Tiling才會重新編譯，而Lens在相容版本釋出之前根本不會載入。另外，omac會把`Super + arrows`、`Super + Shift + arrows`和`Super + L`這幾個快捷鍵移到`Ctrl + Alt`，而Equal Tiling用的正是它們，所以如果你兩個都裝，要檢查一下到底是哪些在起作用。
+Equal Tiling和Lens會編譯在Hyprland內部執行的程式碼，目錄把這兩個都標為手動安裝，Equal Tiling的README也親口叫你在啟用之前先讀一讀程式碼。Hyprland更新之後，你要登出再重新登入，Equal Tiling才會重新編譯，而Lens在相容版本發布之前根本不會載入。另外，omac會把`Super + arrows`、`Super + Shift + arrows`和`Super + L`這幾個快捷鍵移到`Ctrl + Alt`，而Equal Tiling用的正是它們，所以如果你兩個都裝，要檢查一下到底是哪些在起作用。
 
 另一方面，它們大多數一條命令就能關掉，而且Omarchy每次更新都會[給系統做一個快照](https://github.com/omacom/omarchy/blob/v4.6.0/manual/47-system-snapshots.md){target="_blank" rel="noopener"}。至於Fathom，關掉之後要用`hyprctl reload`重新載入Hyprland，才能找回Omarchy自己的`Alt + Tab`。
 

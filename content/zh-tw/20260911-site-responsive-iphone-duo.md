@@ -8,13 +8,13 @@ searchIntent: "怎麼測試網站在iPhone Duo上是否響應式，摺疊和展�
 tags: ["開發", "響應式設計", "工具", "蘋果", "資安"]
 ---
 
-蘋果這週釋出了它的第一款摺疊iPhone，iPhone Duo。我完全沒打算買（[我的iPad mini](/zh-cn/20250615-ipados26)還能用），但跟所有做網站的人一樣，我很快就想到一個問題：我的網站在它上面是什麼樣子？
+蘋果這週發布了它的第一款摺疊iPhone，iPhone Duo。我完全沒打算買（[我的iPad mini](/zh-cn/20250615-ipados26)還能用），但跟所有做網站的人一樣，我很快就想到一個問題：我的網站在它上面是什麼樣子？
 
-有個開發者剛釋出了一個小工具，用來測試網站在iPhone Duo上是不是響應式的。我拿houedanou.com試了試，結果跟我想的不一樣。
+有個開發者剛發布了一個小工具，用來測試網站在iPhone Duo上是不是響應式的。我拿houedanou.com試了試，結果跟我想的不一樣。
 
 ## iPhone Duo摺疊和展開時的螢幕尺寸
 
-這是第一款摺疊iPhone，走的是三星Galaxy Fold的路子（順帶一提，三星在整場釋出會期間都在[嘲笑iPhone Duo](/zh-cn/20260911-samsung-tacle-iphone-duo-visibilite)）。摺疊時它跟護照一樣大，外屏5.4英寸（1398 × 2034畫素）。展開後是一台橫向的小平板，內屏7.6英寸（1878 × 2670畫素），機身6.48 × 4.64英寸。
+這是第一款摺疊iPhone，走的是三星Galaxy Fold的路子（順帶一提，三星在整場發布會期間都在[嘲笑iPhone Duo](/zh-cn/20260911-samsung-tacle-iphone-duo-visibilite)）。摺疊時它跟護照一樣大，外屏5.4英寸（1398 × 2034畫素）。展開後是一台橫向的小平板，內屏7.6英寸（1878 × 2670畫素），機身6.48 × 4.64英寸。
 
 對做網站的人來說，這意味著一台裝置上要應付兩種螢幕尺寸，訪客還可能看到一半就展開手機，從一種切到另一種。下面是[蘋果的技術規格](https://www.apple.com/iphone-duo/specs/){target="_blank" rel="noopener"}裡的數字，CSS畫素是我自己換算的：
 
@@ -63,7 +63,7 @@ curl -sI https://houedanou.com/ | grep -iE 'x-frame-options|content-security-pol
 
 但最重要的是，這次小調查讓我知道，我的網站對點選劫持毫無防護，而我差點就憑一條報錯資訊，以為情況正好相反，關掉標籤頁走人了。
 
-所以在釋出這篇文章之前，我加上了缺少的那個頭：
+所以在發布這篇文章之前，我加上了缺少的那個頭：
 
 ```
 Content-Security-Policy: frame-ancestors 'self';

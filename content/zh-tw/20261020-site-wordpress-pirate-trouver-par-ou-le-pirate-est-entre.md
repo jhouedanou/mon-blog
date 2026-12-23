@@ -2,7 +2,7 @@
 title: "WordPress網站被黑：他們是怎麼進來的？"
 createdAt: "2026-10-20T09:00:00Z"
 image: "/images/articles/pexels-pixabay-276452.webp"
-description: "WordPress網站被黑了？清理之前，先從伺服器日誌裡找出入口：被猜中的管理員密碼、通過wp-admin上傳的外掛。附全部命令。"
+description: "WordPress網站被黑了？清理之前，先從伺服器日誌裡找出入口：被猜中的管理員密碼、透過wp-admin上傳的外掛。附全部命令。"
 updatedAt: "2026-11-08"
 searchIntent: "我的WordPress網站被黑了：首先該做什麼，又怎麼從伺服器日誌裡查出攻擊者是怎麼進來的（管理員密碼、外掛、FTP）？"
 tags: ["教學", "wordpress", "資安", "開發"]
@@ -88,7 +88,7 @@ zgrep -h 'POST /wp-login.php HTTP' ~/investigation/logs/* | awk '$9 == 302'
 
 `wp-login.php HTTP`這個模式會排除「忘記密碼」頁面（`wp-login.php?action=lostpassword`），因為它們也返回`302`。如果網站用了雙因素認證，正確的密碼會先返回`200`（要求輸入驗證碼的頁面），這時就要靠下一條線索和會話記錄。
 
-別隻看`wp-login.php`。機器人也會走`xmlrpc.php`，這是舊的遠端釋出介面。它也接受使用者名稱和密碼，但總是返回`200`，不管嘗試成不成功。`POST /xmlrpc.php`的數量不正常，就是一個警告訊號，哪怕看不到任何`302`：
+別隻看`wp-login.php`。機器人也會走`xmlrpc.php`，這是舊的遠端發布介面。它也接受使用者名稱和密碼，但總是返回`200`，不管嘗試成不成功。`POST /xmlrpc.php`的數量不正常，就是一個警告訊號，哪怕看不到任何`302`：
 
 ```bash
 zgrep -h 'POST /xmlrpc.php' ~/investigation/logs/* \
@@ -106,10 +106,10 @@ wp user session list <username> --fields=login_time,ip,ua
 **怎麼讀結果：**
 
 - **同一個IP多次失敗，然後成功一次**：密碼被猜中了。它太短，或者太常見。
-- **`xmlrpc.php`上一連串請求，然後`wp-login.php`上只有一個`302`**：同樣的情況。密碼是通過`xmlrpc.php`找到的，然後用在登入頁上，所以登入頁沒有失敗記錄。
+- **`xmlrpc.php`上一連串請求，然後`wp-login.php`上只有一個`302`**：同樣的情況。密碼是透過`xmlrpc.php`找到的，然後用在登入頁上，所以登入頁沒有失敗記錄。
 - **一次成功的登入，哪裡都沒有失敗記錄，來自陌生的IP**：攻擊者本來就有密碼，可能是在別處重複使用的密碼、釣魚郵件，或者編輯電腦上的間諜軟體。這就是[假冒Zoho續費郵件](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)的套路，攻擊者直接向你要密碼，根本不用猜。
 
-## 線索2：通過wp-admin上傳的惡意外掛
+## 線索2：透過wp-admin上傳的惡意外掛
 
 一旦成了管理員，攻擊者就不需要漏洞了，因為WordPress給了他一個按鈕，**外掛 > 安裝新外掛 > 上傳外掛**。他傳一個ZIP檔案，WordPress裝上它，攻擊者的程式碼就在伺服器上執行了。這次上傳會經過一個特定的地址，而隨後的啟用會暴露外掛資料夾的名字：
 
@@ -186,7 +186,7 @@ wp plugin verify-checksums --all
 
 ## 把門關上
 
-找到入口，卻讓它繼續敞著，那就白找了。針對密碼被猜中和通過wp-admin上傳外掛的情況，最低限度要做到：
+找到入口，卻讓它繼續敞著，那就白找了。針對密碼被猜中和透過wp-admin上傳外掛的情況，最低限度要做到：
 
 - **每個管理員帳號都用又長又唯一的密碼**，再加上雙因素認證。
 - **減少管理員。** 編輯發文章不需要管理員角色。

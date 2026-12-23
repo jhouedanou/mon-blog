@@ -10,7 +10,7 @@
         <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <p class="article-header__meta">
           <!-- Signature visible : confirme en HTML l'auteur déclaré en JSON-LD. -->
-          <NuxtLink to="/a-propos" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
+          <NuxtLink :to="servicePath('/a-propos', locale)" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
           <span aria-hidden="true">·</span>
           <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
           <template v-if="readingTime">
@@ -19,19 +19,14 @@
           </template>
         </p>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
-          <!-- Pas de pages de tags en chinois : les étiquettes sont du texte. -->
-          <template v-if="isChinese">
-            <span v-for="tag in articleTags" :key="tag" class="chip chip--static">#{{ tag }}</span>
-          </template>
           <NuxtLink
-            v-else
             v-for="tag in articleTags"
             :key="tag"
             :to="localePath(`/tags/${slugifyTag(tag)}`)"
             class="chip"
           >#{{ tag }}</NuxtLink>
         </div>
-        <div v-if="articleThemes.length && !isChinese" class="article-header__themes">
+        <div v-if="articleThemes.length" class="article-header__themes">
           <span>{{ $t('explore') }}</span>
           <NuxtLink v-for="themeItem in articleThemes" :key="themeItem.slug" :to="localePath(`/themes/${themeItem.slug}`)" class="chip chip--copper">
             {{ localizeTheme(themeItem, locale).label }}
@@ -97,7 +92,7 @@ import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick } from "vue";
-import { dateLocale, translatedArticlePath, isChineseLocale, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
+import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -125,7 +120,6 @@ const route = useRoute();
 const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useArticleImageText();
-const isChinese = isChineseLocale(locale.value);
 const { untranslatedSlugs } = useAppConfig();
 // Langues où ce billet existe : le chinois seulement s'il est traduit.
 const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)
@@ -278,7 +272,7 @@ useSeo(() => ({
     image: ogImage.value,
     description: metaDescription.value,
     tags: articleTags.value,
-    themes: isChinese ? [] : articleThemes.value,
+    themes: articleThemes.value,
     stats: readingStats.value,
     lang: locale.value,
   }),

@@ -7,7 +7,7 @@ searchIntent: "Catho+，阿必尚天主教徒的應用，好用嗎？它在捐�
 tags: ["觀點", "非洲", "社會", "科技"]
 ---
 
-好吧，我要來聊聊Catho+，不褻瀆神明，也不想得罪天主教會。Catho+是[阿必尚總教區信眾的官方應用](https://play.google.com/store/apps/details?id=com.cathoplus.mobile&hl=fr){target="_blank" rel="noopener"}，阿必尚是象牙海岸最大的城市，應用由教區財務處釋出。它於2026年9月25日在Google Play上架，下載量超過一萬次，我的手機裡也裝了。
+好吧，我要來聊聊Catho+，不褻瀆神明，也不想得罪天主教會。Catho+是[阿必尚總教區信眾的官方應用](https://play.google.com/store/apps/details?id=com.cathoplus.mobile&hl=fr){target="_blank" rel="noopener"}，阿必尚是象牙海岸最大的城市，應用由教區財務處發布。它於2026年9月25日在Google Play上架，下載量超過一萬次，我的手機裡也裝了。
 
 ![教堂走廊，藍色拱頂上佈滿星星，盡頭是一塊貼滿告示的公告欄和一個捐款箱](/images/articles/pexels-eglise-tableau-annonces-2641998.webp)
 

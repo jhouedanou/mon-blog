@@ -108,7 +108,7 @@ Nuxt配置裡只需要改這一處。
 
 放在專案的根目錄。**注意**：配置取決於你的專案在Cloudflare上是怎麼建立的。
 
-**如果你的專案是Pages專案**（通過Cloudflare Pages建立）：
+**如果你的專案是Pages專案**（透過Cloudflare Pages建立）：
 
 ```toml
 name = "mon-blog"
@@ -136,7 +136,7 @@ directory = "./dist"
 3. 選擇你的GitHub倉庫
 4. 構建命令：`yarn run build`（或`npm run build`）
 5. 部署命令：`npx wrangler deploy`（如果是Workers專案，由Cloudflare強制規定）
-6. 構建輸出目錄：通過`wrangler.toml`自動檢查
+6. 構建輸出目錄：透過`wrangler.toml`自動檢查
 
 **注意**：Cloudflare控制台裡的「Build configuration」表單有時候會鬧脾氣。我想改部署命令的時候，碰到過`An internal error prevented the form from submitting`這樣的錯誤。如果你也碰到，別硬來，改你的`wrangler.toml`就好。
 
