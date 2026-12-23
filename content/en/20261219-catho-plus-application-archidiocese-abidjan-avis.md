@@ -29,7 +29,7 @@ This would be better centralized in Catho+, with each parish's confession days a
 
 ## No notifications
 
-Notifications, nothing. No daily prayer, no saint of the day, no reading of the day. The daily readings are in the app, and in November the team [replied](https://play.google.com/store/apps/details?id=com.cathoplus.mobile&hl=fr){target="_blank" rel="noopener"} to a review saying the Gospel of the day had stopped updating, but you have to open the app to go and get them. A morning notification with the reading of the day would be enough to get me to open Catho+ every day.
+Notifications, nothing. No daily prayer, no saint of the day, no reading of the day. The daily readings are in the app, and in November the team [replied](https://play.google.com/store/apps/details?id=com.cathoplus.mobile&hl=fr){target="_blank" rel="noopener"} to a user review complaining that the Gospel of the day had stopped updating, but you have to open the app to go and get them. A morning notification with the reading of the day would be enough to get me to open Catho+ every day.
 
 ## The app for Catholics who are doing fine
 

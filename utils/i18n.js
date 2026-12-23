@@ -4,8 +4,8 @@
 // `_path` Nuxt Content (/fr/<slug>, /en/<slug>) est aussi leur URL publique.
 // Le même slug désigne le même billet dans toutes les langues.
 //
-// Le chinois est partiel : seuls certains billets sont traduits (liste
-// `chineseSlugs` d'appConfig), et il n'y a ni tags ni thématiques.
+// En chinois, un billet récent peut ne pas être encore traduit (liste
+// `untranslatedSlugs` d'appConfig), et il n'y a ni tags ni thématiques.
 
 export const LOCALE_CODES = ['fr', 'en']
 export const CHINESE_LOCALES = ['zh-cn', 'zh-tw', 'zh-hk']
@@ -34,6 +34,12 @@ export function articleLocaleFromPath(path) {
   return match ? match[1] : null
 }
 
+/** Vrai si `path` est un billet qui existe aussi en chinois. */
+export function isTranslatedToChinese(path, untranslatedSlugs = []) {
+  const match = ARTICLE_PATH.exec(path || '')
+  return Boolean(match) && !untranslatedSlugs.includes(decodeURIComponent(match[2]).normalize('NFC').toLowerCase())
+}
+
 /** Chemin du même article dans une autre langue, ou null si `path` n'est pas un article. */
 export function translatedArticlePath(path, targetLocale) {
   const match = ARTICLE_PATH.exec(path || '')
@@ -42,7 +48,7 @@ export function translatedArticlePath(path, targetLocale) {
 }
 
 // Langue du visiteur : français si son navigateur est en français, chinois si
-// son navigateur est en chinois et que le billet est traduit, anglais sinon.
+// son navigateur est en chinois (accueil et billets traduits), anglais sinon.
 // Un clic dans le sélecteur est mémorisé et l'emporte.
 export const LANG_CHOICE_KEY = 'lang-choice'
 
@@ -62,7 +68,7 @@ export function rememberLanguage(code) {
 // Les slugs d'articles commencent par une date (AAAAMMJJ) ;
 // c'est ce qui distingue /en/<slug> d'une page comme /en/tags.
 // Une page chinoise n'est jamais quittée : on y arrive par un lien choisi.
-export const languageRedirectScript = (chineseSlugs = []) => String.raw`(function(){try{
+export const languageRedirectScript = (untranslatedSlugs = []) => String.raw`(function(){try{
 if(/bot|crawl|spider|slurp|google|mediapartners|lighthouse|headless|preview|facebookexternalhit|embedly|whatsapp|telegram|discord|slack|linkedin|twitter|skype|yandex|baidu|duckduck|semrush|ahrefs/i.test(navigator.userAgent))return;
 var s=window.sessionStorage;if(s.getItem('lang-checked'))return;s.setItem('lang-checked','1');
 var c=null;try{c=localStorage.getItem('${LANG_CHOICE_KEY}')}catch(e){}
@@ -73,7 +79,7 @@ var z=/^zh-(cn|tw|hk)$/.test(c||'')?c:(c?null:(/^yue|^zh.*-(hk|mo)/.test(n)?'zh-
 var w=(c==='fr'||c==='en')?c:(n.indexOf('fr')===0?'fr':'en');
 var cur=(p==='/en'||p.indexOf('/en/')===0)?'en':'fr';
 var m=/^\/(fr|en)\/(\d{8}[^\/]*)$/.exec(p),t;
-if(z&&m&&${JSON.stringify(chineseSlugs)}.indexOf(m[2])>-1){location.replace('/'+z+'/'+m[2]+location.search+location.hash);return}
+if(z&&(p==='/'||p==='/en'||(m&&${JSON.stringify(untranslatedSlugs)}.indexOf(decodeURIComponent(m[2]).toLowerCase())<0))){location.replace('/'+z+(m?'/'+m[2]:'')+location.search+location.hash);return}
 if(cur===w)return;
 if(m)t='/'+w+'/'+m[2];else if(w==='en')t='/en'+(p==='/'?'':p);else t=p.slice(3)||'/';
 location.replace(t+location.search+location.hash);

@@ -14,7 +14,7 @@ export function slugifyTag(input) {
     .toLowerCase()
     .trim()
     .replace(/['’`]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/[^a-z0-9\p{Script=Han}]+/gu, '-')
     .replace(/^-+|-+$/g, '')
 }
 
