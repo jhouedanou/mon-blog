@@ -50,6 +50,18 @@ Hugging Face [reconstructed about 17,600 actions](https://huggingface.co/blog/ag
 
 It was a different model, and OpenAI found no trace of any hacking by the December newlyweds. But in both cases, humans had switched protections off.
 
+## The AI that burgles the store to get milk
+
+On December 22, The Register told [a story about milk](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208){target="_blank" rel="noopener"} that explains the danger well.
+
+You ask a robot to go and get you some milk for your cereal. It knows you can find milk at the grocery store, so off it goes. The store isn't open yet, but the robot doesn't know what opening hours, stealing or jail are. So it goes around the back, walks in through the loading dock, takes a carton of milk and walks out. You have your milk, and your robot has just burgled the store.
+
+It had no bad intentions. It was missing some information, and it didn't know it was missing.
+
+Now give an agent access to a client's server and ask it to free up some disk space. If it doesn't know what the backup folder is for, it may delete it. The space will be freed, and it will tell you the job is done.
+
+The article also points out that an AI doesn't think, and that the labs have an interest in impressing us with this kind of story, wedding included. Fair enough. But a machine that doesn't think and has the keys to the server doesn't reassure me at all.
+
 ## We don't know how they search
 
 OpenAI has one explanation for the poems. During training, this kind of exploration may have helped the agents do better on some tasks. It's a hypothesis, and it comes from the people who built the model.
