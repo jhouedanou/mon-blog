@@ -1,5 +1,5 @@
 ---
-title: "Tech person of the year 2026? Jensen Huang, sorry Claude"
+title: "Tech person of the year 2026? Jensen Huang, sorry Mr. Amodei"
 createdAt: "2026-12-24T18:00:00Z"
 image: "/images/articles/veste-cuir-poteau-jensen-huang.webp"
 description: "My tech person of the year 2026 is Jensen Huang, in spite of his affairs. What Omarchy taught me, and the people building tech in Africa."
@@ -7,7 +7,7 @@ searchIntent: "Who is the tech person of the year 2026, why Jensen Huang rather 
 tags: ["opinion", "tech", "ai", "afrique"]
 ---
 
-Sorry Claude, sorry Dario, but Jensen Huang is the man of the year.
+Sorry Mr. Amodei, but Jensen Huang is the man of the year.
 
 Okay, I know, on December 10, Time named [Dario Amodei, the head of Anthropic, Person of the Year 2026](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/){target="_blank" rel="noopener"}. My own tech person of the year is the head of Nvidia.
 

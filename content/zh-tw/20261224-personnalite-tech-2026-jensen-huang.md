@@ -1,5 +1,5 @@
 ---
-title: "2026年度科技人物？黃仁勳，抱歉了Claude"
+title: "2026年度科技人物？黃仁勳，抱歉了阿莫戴伊先生"
 createdAt: "2026-12-24T18:00:00Z"
 image: "/images/articles/veste-cuir-poteau-jensen-huang.webp"
 description: "我心中的2026年度科技人物是黃仁勳，儘管他今年緋聞纏身。我也聊聊Omarchy教會我的事，還有那些在非洲做科技的人。"
@@ -7,7 +7,7 @@ searchIntent: "2026年度科技人物是誰？為什麼選黃仁勳而不選達�
 tags: ["觀點", "科技", "人工智慧", "非洲"]
 ---
 
-抱歉了Claude，抱歉了達里奧，黃仁勳才是年度人物。
+抱歉了阿莫戴伊先生，黃仁勳才是年度人物。
 
 好吧，我知道，12月10日，《時代》雜誌把[2026年度人物給了Anthropic的老闆達里奧·阿莫戴伊](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/){target="_blank" rel="noopener"}。而我自己選的年度科技人物，是輝達的老闆。
 
