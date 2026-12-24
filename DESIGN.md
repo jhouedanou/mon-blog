@@ -199,6 +199,17 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   ne bouge pas et ne reçoit pas les clics, sinon il couvre les miniatures lointaines.
   Miniatures tournées de 30° au plus, opacité plancher 0,45, et une légende à plat
   (date, titre, « Ouvrir la fiche ») pour l'article en face de soi.
+- **« Voir en animé »** : bouton en haut de chaque billet, qui ouvre `AnimaticPlayer`
+  en plein écran, à la même adresse. Le lecteur et les dessins sont téléchargés au clic,
+  et le texte du billet reste la page. Cinq billets sont dessinés à la main
+  (`components/animatics/`). Les autres sont composés dans `data/animatics/plans.js` :
+  pour chaque intertitre retenu, un dessin de `components/animatics/drawings/`. Les
+  phrases viennent du texte, choisies par `utils/auto-scenes.js`, et ce qu'un dessin
+  écrit doit se trouver dans le billet. Un nouveau billet sans plan reçoit des scènes
+  selon son contenu ; lui en écrire un.
+  Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
+  `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
+  utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.
 - **Icônes** : Material Symbols, sous-ensemble chargé par `icon_names` dans
   `nuxt.config.js`. Ajouter toute nouvelle icône à cette liste triée ;
   `scripts/check-icons.mjs` bloque le build sinon.

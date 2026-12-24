@@ -110,6 +110,8 @@ export default {
   seeAllTags: "查看所有标签",
   themeArticlesHeading: "这个主题的文章",
   exploreTags: "浏览标签",
+  animaticOpen: "看动画版",
+  animaticHint: "向下滚动播放动画",
   readArticle: "阅读文章",
   inThisSelection: "（本主题）",
   noArticlesForTheme: "这个主题还没有文章。",

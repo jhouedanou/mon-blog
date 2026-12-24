@@ -110,6 +110,8 @@ export default {
   seeAllTags: "檢視所有標籤",
   themeArticlesHeading: "這個主題的文章",
   exploreTags: "瀏覽標籤",
+  animaticOpen: "看動畫版",
+  animaticHint: "向下捲動播放動畫",
   readArticle: "閱讀文章",
   inThisSelection: "（本主題）",
   noArticlesForTheme: "這個主題還沒有文章。",

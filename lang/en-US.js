@@ -114,6 +114,8 @@ export default {
   seeAllTags: "See all tags",
   themeArticlesHeading: "Articles in this theme",
   exploreTags: "Browse tags",
+  animaticOpen: "Watch the animated version",
+  animaticHint: "Scroll to play the animation",
   readArticle: "Read the article",
   inThisSelection: "in this selection",
   noArticlesForTheme: "No article is attached to this theme yet.",

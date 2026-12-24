@@ -114,6 +114,8 @@ export default {
   seeAllTags: "Voir toutes les étiquettes",
   themeArticlesHeading: "Les articles du thème",
   exploreTags: "Explorer les étiquettes",
+  animaticOpen: "Voir en animé",
+  animaticHint: "Faites défiler pour lancer l'animation",
   readArticle: "Lire l'article",
   inThisSelection: "dans cette sélection",
   noArticlesForTheme: "Aucun article n'est encore rattaché à cette thématique.",

@@ -18,6 +18,7 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
+        <AnimaticButton :article="article" class="article-header__animatic" />
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -93,6 +94,7 @@ import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick } from "vue";
 import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
+import AnimaticButton from "~/components/AnimaticButton.vue";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -434,6 +436,10 @@ function capitalize(text) {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.45rem;
+}
+
+.article-header__animatic {
+  margin-bottom: 1.25rem;
 }
 
 .article-header__tags {
