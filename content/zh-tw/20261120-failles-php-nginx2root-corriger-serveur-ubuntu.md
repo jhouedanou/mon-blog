@@ -7,9 +7,9 @@ searchIntent: "怎麼透過SSH在Ubuntu伺服器上修復PHP會話漏洞（CVE-2
 tags: ["教學", "資安", "php", "nginx", "linux"]
 ---
 
-7月我寫過，[開發者真正的工作就是撞牆](/zh-cn/20260707-je-suis-encore-vivant)。我現在還是這麼想，不過這牆是越來越多了。
+7月我寫過，[開發者真正的工作就是撞牆](/zh-tw/20260707-je-suis-encore-vivant)。我現在還是這麼想，不過這牆是越來越多了。
 
-一個月前，我花了一個晚上給[PHP2Shell](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)打補丁。我以為能清靜到聖誕節，結果只撐了三十天。幸好我有信仰，還有喀麥隆的網路喜劇人（Takam、Les Baos、Eric le Retour、Neil Cruz……），讓這些孤獨的時刻好過一點。這期間，我在2017款iMac上裝了Omarchy，之前已經裝過[同一年的MacBook Pro](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。
+一個月前，我花了一個晚上給[PHP2Shell](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)打補丁。我以為能清靜到聖誕節，結果只撐了三十天。幸好我有信仰，還有喀麥隆的網路喜劇人（Takam、Les Baos、Eric le Retour、Neil Cruz……），讓這些孤獨的時刻好過一點。這期間，我在2017款iMac上裝了Omarchy，之前已經裝過[同一年的MacBook Pro](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。
 
 這個星期，PHP又有兩個新的嚴重漏洞，nginx有一個，還有一個Linux核心要保持更新。你需要把nginx升到1.31.9（或者安裝Ubuntu修補過的軟體包），把PHP升到8.2.36、8.3.37、8.4.28或8.5.13，關閉`session.upload_progress`，然後重啟伺服器。一共三段命令，透過SSH貼上進去，每台伺服器十分鐘。
 
@@ -80,7 +80,7 @@ dpkg-query -W -f='${Version}  ${Maintainer}\n' nginx
 | `nginx-packaging@f5.com` | nginx.org官方倉庫 | 第1段（它只會做更新） |
 | `Ubuntu` | Ubuntu的軟體包 | 跳過第1段 |
 
-如果你管理好幾台伺服器，PHP2Shell那篇文章裡[在整批伺服器上執行同一條命令](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)的方法，這裡也能用。
+如果你管理好幾台伺服器，PHP2Shell那篇文章裡[在整批伺服器上執行同一條命令](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)的方法，這裡也能用。
 
 ## 第1段：更新nginx
 
@@ -208,7 +208,7 @@ PHP專案不再為這些分支發布新版本。Ubuntu仍然會修復Ubuntu 22.0
 
 這些漏洞從2001年和2012年起就在PHP裡，從2015年起就在nginx裡，這份工作越來越像是在某個星期五發現，你十年前裝的東西從一開始就是壞的。如果烤麵包、做木工或者養山羊對你有吸引力，現在就走吧，趁你的伺服器還是最新的。
 
-我呢，我留下，因為總得有人來貼上這三段命令。還有，如果你有哪個網站已經來過不速之客，我在這裡解釋了[怎麼找出駭客是從哪裡進來的](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)。
+我呢，我留下，因為總得有人來貼上這三段命令。還有，如果你有哪個網站已經來過不速之客，我在這裡解釋了[怎麼找出駭客是從哪裡進來的](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)。
 
 我就說到這裡……下一個漏洞見，就說一個月後吧。
 

@@ -7,7 +7,7 @@ searchIntent: "怎麼調整Akai MPK Mini MK3的琴鍵力度，做電子音樂該
 tags: ["教學", "音樂", "工具"]
 ---
 
-事情是從我休假時開始的，我想上[Vue Mastery](https://www.vuemastery.com/){target="_blank" rel="noopener"}繼續學我的Vue.js課程。什麼都打不開。每個頁面都顯示「Site Not Found」，[我上個月還在推薦](/zh-cn/20261126-black-friday-vue-mastery-2026-claude-co-auteur)的網站沒了。
+事情是從我休假時開始的，我想上[Vue Mastery](https://www.vuemastery.com/){target="_blank" rel="noopener"}繼續學我的Vue.js課程。什麼都打不開。每個頁面都顯示「Site Not Found」，[我上個月還在推薦](/zh-tw/20261126-black-friday-vue-mastery-2026-claude-co-auteur)的網站沒了。
 
 好吧，課上不了，我就轉去做音樂，結果從一個免費外掛一路折騰到了我那台Akai MPK Mini MK3的隱藏模式。如果你只是為了力度設定來的，[在這裡](#我推薦的數值)。
 
@@ -57,7 +57,7 @@ tags: ["教學", "音樂", "工具"]
 
 ## 我又用回硬體了
 
-所以就這樣吧，我本想學Vue.js，結果調了一台鍵盤。我那台就留在設定A，配上[MPC Beats，Akai的免費軟體](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}（法語文章），還有[Mac上的Koala Sampler](/zh-cn/20260822-koala-sampler-gratuit-mac-boom-bap)。我用回硬體，是因為*手感*更好，而且我寧願偶爾修一個音符，也不想使出全身力氣才聽得見自己的和絃。
+所以就這樣吧，我本想學Vue.js，結果調了一台鍵盤。我那台就留在設定A，配上[MPC Beats，Akai的免費軟體](https://jeanluchouedanou.blogspot.com/2021/09/mpc-beats-un-logiciel-de-creation.html){target="_blank" rel="noopener"}（法語文章），還有[Mac上的Koala Sampler](/zh-tw/20260822-koala-sampler-gratuit-mac-boom-bap)。我用回硬體，是因為*手感*更好，而且我寧願偶爾修一個音符，也不想使出全身力氣才聽得見自己的和絃。
 
 至於FL Studio的山寨版，比如[這個影片裡的那個](https://www.youtube.com/watch?v=ZWYMtii1AdE){target="_blank" rel="noopener"}，別指望我去試，放假也不試。想要FL Studio，就用FL Studio。
 

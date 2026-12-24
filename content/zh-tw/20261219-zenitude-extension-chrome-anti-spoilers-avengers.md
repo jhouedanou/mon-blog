@@ -7,7 +7,7 @@ searchIntent: "怎樣在網上避開Avengers: Doomsday和Secret Wars的劇透？
 tags: ["科技", "電影", "漫威", "非洲"]
 ---
 
-好吧，我去電影院看了《Avengers: Doomsday》，[我對這部電影的看法](/zh-cn/20261219-avengers-doomsday-critique-pas-catastrophe)已經跟你說過了。我沒跟你講的是那一場放映，它讓我想起來，為什麼在《駭客帝國3：矩陣革命》和《黑豹2》之後，我決定再也不跟阿必尚人一起去電影院。
+好吧，我去電影院看了《Avengers: Doomsday》，[我對這部電影的看法](/zh-tw/20261219-avengers-doomsday-critique-pas-catastrophe)已經跟你說過了。我沒跟你講的是那一場放映，它讓我想起來，為什麼在《駭客帝國3：矩陣革命》和《黑豹2》之後，我決定再也不跟阿必尚人一起去電影院。
 
 ## 可是我明明什麼都計劃好了
 

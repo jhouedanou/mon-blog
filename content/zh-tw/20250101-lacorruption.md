@@ -75,7 +75,7 @@ summary: "在一家銀行網點，一個保安提出收錢讓我插到所有人�
 腐敗不會幫你省時間。  
 恰恰相反，**它讓你們所有人都遲到。**
 
-附言：說個完全不同的例子，[Abobo那位把我丟失的手機還給我的女士](/zh-cn/20260730-telephone-perdu-retrouve-abobo-findhub)什麼回報都沒要。還有，要匯錢的話，已經不用去櫃檯了：[PI-SPI把銀行和行動支付（mobile money）連在了一起](/zh-cn/20261105-pi-spi-bceao-banque-mobile-money-explique)，而[Djamo早就能跟Orange Money互轉了](/zh-cn/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)。
+附言：說個完全不同的例子，[Abobo那位把我丟失的手機還給我的女士](/zh-tw/20260730-telephone-perdu-retrouve-abobo-findhub)什麼回報都沒要。還有，要匯錢的話，已經不用去櫃檯了：[PI-SPI把銀行和行動支付（mobile money）連在了一起](/zh-tw/20261105-pi-spi-bceao-banque-mobile-money-explique)，而[Djamo早就能跟Orange Money互轉了](/zh-tw/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)。
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)，業餘吹哨人*

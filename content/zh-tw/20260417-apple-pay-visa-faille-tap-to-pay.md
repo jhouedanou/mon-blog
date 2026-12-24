@@ -90,9 +90,9 @@ Visa回應說，這類欺詐[**在現實世界中很難大規模實施**](https:
 
 如果你住的城市每天都要用手機坐公共交通，第2個辦法大概是最好的折中。方便還在，又不會讓Visa卡暴露在風險裡。
 
-如果iPhone丟了或者被偷了，研究人員建議開啟丟失模式，並打電話給銀行凍結卡片（[研究人員的頁面](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}）。在安卓上，用來定位裝置的是Find Hub，它幫我[在阿博博（Abobo）找回了丟失的手機](/zh-cn/20260730-telephone-perdu-retrouve-abobo-findhub)。
+如果iPhone丟了或者被偷了，研究人員建議開啟丟失模式，並打電話給銀行凍結卡片（[研究人員的頁面](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}）。在安卓上，用來定位裝置的是Find Hub，它幫我[在阿博博（Abobo）找回了丟失的手機](/zh-tw/20260730-telephone-perdu-retrouve-abobo-findhub)。
 
-無論如何，遇到可疑扣款，去查你的銀行帳單，絕不要打郵件裡給的電話號碼：[假冒Zoho續費的郵件](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)，整個陷阱就在這裡。
+無論如何，遇到可疑扣款，去查你的銀行帳單，絕不要打郵件裡給的電話號碼：[假冒Zoho續費的郵件](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)，整個陷阱就在這裡。
 
 ---
 
@@ -100,7 +100,7 @@ Visa回應說，這類欺詐[**在現實世界中很難大規模實施**](https:
 
 這件事讓我印象最深的，是手機廠商和支付網路一直要面對的那種拉扯，一頭是方便，一頭是安全。
 
-快捷交通很方便，Visa到處都能用也是優勢，但正是這些優點讓漏洞成為可能。[告訴老闆你去過哪裡的iPhone和AirTag](/zh-cn/20250705-cherscommerciaux)也是一樣，讓你生活更輕鬆的東西，也記錄著你的行蹤。
+快捷交通很方便，Visa到處都能用也是優勢，但正是這些優點讓漏洞成為可能。[告訴老闆你去過哪裡的iPhone和AirTag](/zh-tw/20250705-cherscommerciaux)也是一樣，讓你生活更輕鬆的東西，也記錄著你的行蹤。
 
 解決辦法就在你的設定裡，但大多數使用者根本不知道有這個攻擊面存在。
 

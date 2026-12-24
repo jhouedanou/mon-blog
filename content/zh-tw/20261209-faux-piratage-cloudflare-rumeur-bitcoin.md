@@ -47,7 +47,7 @@ Cloudflare只說了一句話。發言人告訴Investing.com，公司「運營正
 
 而且這個傳聞影響的不只是炒幣的人。如果Cloudflare真的被黑了，我就得更換我的API令牌和Workers裡的金鑰，檢查每個專案的日誌，通知我為之工作的人，還要琢磨我的VPN裡都經過了些什麼。Jen Zhu是X上另一個加密貨幣圈的聲音，當她[寫道](https://www.androidauthority.com/cloudflare-hacked-viral-claims-3744377/){target="_blank" rel="noopener"}「為了你自己的安全，趕緊把所有東西搬出Cloudflare」，總會有某個人，在某個地方，大半夜地把自己的網站搬走。
 
-搬家是會留下痕跡的。今年春天，這個部落格[從Vercel搬到Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)，網址也變了，我花了五個月才發現[舊網址不再重定向了](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)。所以因為一個匿名帳號的一句話，大半夜搬家會是什麼樣子，我寧願不去想。
+搬家是會留下痕跡的。今年春天，這個部落格[從Vercel搬到Cloudflare](/zh-tw/20260402-vercel-cloudflare-pages-migration)，網址也變了，我花了五個月才發現[舊網址不再重定向了](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)。所以因為一個匿名帳號的一句話，大半夜搬家會是什麼樣子，我寧願不去想。
 
 再說了，比特幣玩家有句口號，「Don't trust, verify」，不要相信，要驗證。昨天晚上，他們相信了一個他們誰都沒法驗證的帳號。
 

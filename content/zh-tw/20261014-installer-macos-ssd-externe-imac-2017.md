@@ -29,7 +29,7 @@ tags: ["教學", "蘋果", "macos", "mac", "硬體", "ssd"]
 外接SSD有三個好處：
 
 - **什麼都不用拆**：一根線就夠了；
-- **可以反悔**：拔掉SSD，iMac又會從原來的硬碟啟動（而且它還能[用Sharp當第二塊螢幕](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)）；
+- **可以反悔**：拔掉SSD，iMac又會從原來的硬碟啟動（而且它還能[用Sharp當第二塊螢幕](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)）；
 - **SSD不會浪費**：哪天iMac徹底罷工了，你還可以把它留著當儲存盤。
 
 還有一個好訊息，2017款iMac**沒有T2晶片**。所以不用改任何安全設定，它就能從外接硬碟啟動（[蘋果列出的配備T2晶片的Mac](https://support.apple.com/en-us/HT208862){target="_blank" rel="noopener"}）。別把它跟2017款iMac Pro搞混，那台是有的。
@@ -183,7 +183,7 @@ iMac會重啟好幾次。**安裝過程中，千萬不要拔掉SSD。** 最後�
 
 不用急。只要你不抹掉它，它就是你的備用方案：拔掉SSD，iMac就會跟以前一樣啟動。
 
-等一切都執行順暢了，你可以在磁碟工具裡把它抹掉，用來存大檔案，或者當**時間機器**的硬碟來備份SSD。[iCloud鎖住我的GitHub倉庫那次](/zh-cn/20260925-retrouver-dossier-github-icloud-time-machine)，就是時間機器救了我。放在同一台電腦上的備份代替不了外部備份，但總比沒有強。
+等一切都執行順暢了，你可以在磁碟工具裡把它抹掉，用來存大檔案，或者當**時間機器**的硬碟來備份SSD。[iCloud鎖住我的GitHub倉庫那次](/zh-tw/20260925-retrouver-dossier-github-icloud-time-machine)，就是時間機器救了我。放在同一台電腦上的備份代替不了外部備份，但總比沒有強。
 
 ## 在外接SSD上用macOS的局限
 
@@ -195,7 +195,7 @@ iMac會重啟好幾次。**安裝過程中，千萬不要拔掉SSD。** 最後�
 
 ## 舊Mac的其他出路
 
-如果你對這台電腦已經沒興趣，但螢幕還是很漂亮，那還有兩個選擇：[用Sharp把舊iMac變成第二塊螢幕](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)，或者[用OpenDisplay讓它當Linux電腦的顯示器](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)。至於舊的Mac筆記本，我也試過[在我的2017款MacBook Pro上裝Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。
+如果你對這台電腦已經沒興趣，但螢幕還是很漂亮，那還有兩個選擇：[用Sharp把舊iMac變成第二塊螢幕](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)，或者[用OpenDisplay讓它當Linux電腦的顯示器](/zh-tw/20261030-opendisplay-vieil-imac-ecran-mac-linux)。至於舊的Mac筆記本，我也試過[在我的2017款MacBook Pro上裝Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。
 
 **資料來源：**
 

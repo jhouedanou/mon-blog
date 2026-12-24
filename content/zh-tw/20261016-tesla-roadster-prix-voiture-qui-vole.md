@@ -7,9 +7,9 @@ searchIntent: "2026年10月亮相的新款特斯拉Roadster要多少錢？它真
 tags: ["科技", "特斯拉", "電動車"]
 ---
 
-我剛看完新款特斯拉Roadster的發布會，這大概是今年最瘋狂的產品演示了，連[iPhone Duo發布會](/zh-cn/20260911-samsung-tacle-iphone-duo-visibilite)都比不上它。
+我剛看完新款特斯拉Roadster的發布會，這大概是今年最瘋狂的產品演示了，連[iPhone Duo發布會](/zh-tw/20260911-samsung-tacle-iphone-duo-visibilite)都比不上它。
 
-不，這不是AI，跟[可口可樂的聖誕廣告](/zh-cn/20241220-coca-cola-et-ia)不一樣。
+不，這不是AI，跟[可口可樂的聖誕廣告](/zh-tw/20241220-coca-cola-et-ia)不一樣。
 
 這輛車會飛。
 
@@ -39,7 +39,7 @@ tags: ["科技", "特斯拉", "電動車"]
 
 要是星期一早上在阿必尚的HKB大橋上，那就意味著不用交過橋費，不用堵車，噗嘶一聲，你就從小巴頭頂上飛過去了。（不，這是不允許的，但是讓我做個夢吧。）
 
-CNET用十分鐘把一切都總結了，用的是真實畫面（不是[AI生成的影片](/zh-cn/20250604-liaetmoi)）。去看看，值得：
+CNET用十分鐘把一切都總結了，用的是真實畫面（不是[AI生成的影片](/zh-tw/20250604-liaetmoi)）。去看看，值得：
 
 :youtube{video="TWHXrLzUKJc" title="Tesla's Flying Roadster Revealed (CNET)"}
 

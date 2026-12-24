@@ -7,7 +7,7 @@ searchIntent: "哪些Omarchy外掛能幫你在Hyprland上用好平鋪視窗？Eq
 tags: ["linux", "omarchy", "hyprland", "開源", "生產力"]
 ---
 
-好吧，我的2017款MacBook Pro跑[Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)已經兩個月了，而Omarchy現在有了[外掛目錄](https://plugins.omarchy.org/){target="_blank" rel="noopener"}。其中五個外掛成了我的最愛。Equal Tiling和Lens讓平鋪視窗用起來更順手，Fathom不用Dock也能找到視窗，omac保留了Mac的快捷鍵，Theme Shelf清理主題列表。我再加上Omacale，這個我自己不用，但做得非常好。
+好吧，我的2017款MacBook Pro跑[Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)已經兩個月了，而Omarchy現在有了[外掛目錄](https://plugins.omarchy.org/){target="_blank" rel="noopener"}。其中五個外掛成了我的最愛。Equal Tiling和Lens讓平鋪視窗用起來更順手，Fathom不用Dock也能找到視窗，omac保留了Mac的快捷鍵，Theme Shelf清理主題列表。我再加上Omacale，這個我自己不用，但做得非常好。
 
 ## 為什麼我要告別Dock
 
@@ -170,9 +170,9 @@ omarchy plugin disable allie.image-picker
 
 ## 我自制的外掛，用Claude氛圍編程出來的
 
-除了目錄裡的那些，我還有五六個外掛，是我按自己的需要，用Claude氛圍編程（vibe coding）做出來的，用來控制MacBook的風扇、連線[熱敏印表機](/zh-cn/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)和DisplayLink擴充套件塢，或者使用iMac那根線。它們都在我GitHub上的dotfiles裡，和我的主題、快捷鍵放在一起，每天自動同步一次。
+除了目錄裡的那些，我還有五六個外掛，是我按自己的需要，用Claude氛圍編程（vibe coding）做出來的，用來控制MacBook的風扇、連線[熱敏印表機](/zh-tw/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)和DisplayLink擴充套件塢，或者使用iMac那根線。它們都在我GitHub上的dotfiles裡，和我的主題、快捷鍵放在一起，每天自動同步一次。
 
-對我來說，這是Omarchy的強項之一。再加上AI，你的電腦要正常執行需要哪些功能，你都能自己搞定。所以裝上它吧，至於該不該裝[這種沒意義的爭論](/zh-cn/20261204-to-omarchy-or-not-to-omarchy)，就留給那些每出一款新Mac就換的人，或者對電腦沒興趣的人。DHH不是什麼榜樣，但他的系統很好。
+對我來說，這是Omarchy的強項之一。再加上AI，你的電腦要正常執行需要哪些功能，你都能自己搞定。所以裝上它吧，至於該不該裝[這種沒意義的爭論](/zh-tw/20261204-to-omarchy-or-not-to-omarchy)，就留給那些每出一款新Mac就換的人，或者對電腦沒興趣的人。DHH不是什麼榜樣，但他的系統很好。
 
 ## 不會再回到Dock了
 

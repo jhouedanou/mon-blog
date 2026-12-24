@@ -46,7 +46,7 @@ Chrome需要你明確授權，才能寫入你的硬碟。
 
 ## 第二階段：Workspaces，把DevTools和VS Code結合起來（進階）
 
-Workspaces讓你在Chrome裡實時地直接編輯本地專案。不過用現代框架（Vue、Nuxt）的話，就需要更進階的工作流（Vite、Webpack）。這個部落格就是這種情況，它[從WordPress搬到了Nuxt](/zh-cn/20241005-on-fait-un-peu-le-menage)，變成了[一個沒有資料庫的純檔案部落格](/zh-cn/20241021-pendaison-de-cremaillere)。
+Workspaces讓你在Chrome裡實時地直接編輯本地專案。不過用現代框架（Vue、Nuxt）的話，就需要更進階的工作流（Vite、Webpack）。這個部落格就是這種情況，它[從WordPress搬到了Nuxt](/zh-tw/20241005-on-fait-un-peu-le-menage)，變成了[一個沒有資料庫的純檔案部落格](/zh-tw/20241021-pendaison-de-cremaillere)。
 
 ### 第1步：連線專案資料夾
 
@@ -75,7 +75,7 @@ Local Overrides是替換一個檔案，而Workspaces是把網路檔案的資料�
 
 ## 結論
 
-快速除錯用Local Overrides，正式開發用Workspaces。DevTools還可以模擬其他螢幕尺寸，例如用來[在iPhone Duo上測試網站](/zh-cn/20260911-site-responsive-iphone-duo)。
+快速除錯用Local Overrides，正式開發用Workspaces。DevTools還可以模擬其他螢幕尺寸，例如用來[在iPhone Duo上測試網站](/zh-tw/20260911-site-responsive-iphone-duo)。
 
 *2026年10月8日更新：在新版Chrome裡，**Filesystem**標籤頁改叫**Workspace**，連線資料夾要用**Add folder manually**。如果你的開發伺服器提供`.well-known/appspecific/com.chrome.devtools.json`檔案，Chrome也可以自動連線資料夾（[Chrome關於Workspaces的文件](https://developer.chrome.com/docs/devtools/workspaces)）。第二階段現在也說清楚了，只有按`Ctrl+S`才會把修改寫入硬碟；第一階段則指出，在HTML裡宣告的樣式，從Styles面板修改是不會儲存的。*
 

@@ -27,7 +27,7 @@ tags: ["觀點", "電影", "漫威", "youtube", "非洲"]
 
 ## 為了流量起的標題
 
-還有就是那些標題。法國網站Écran Large宣佈，這部電影[正被美國媒體罵得體無完膚，成了MCU最爛的電影](https://www.ecranlarge.com/films/news/avengers-doomsday-detruit-critique-americaine){target="_blank" rel="noopener"}，NBC說漫威正面臨「它自己的末日」，而聽YouTube上某些人的說法，每部新片都是一場「災難」。這些標題就是用來騙點選的，用來餵飽播放量，也餵飽某些人心裡的恨意，因為一個說「這部電影還行」的影片，沒有人會有反應。同樣的事情，我在[GTA VI所謂「覺醒」的爭議](/zh-cn/20261121-polemique-woke-gta-vi-inutile)裡就已經批評過了。
+還有就是那些標題。法國網站Écran Large宣佈，這部電影[正被美國媒體罵得體無完膚，成了MCU最爛的電影](https://www.ecranlarge.com/films/news/avengers-doomsday-detruit-critique-americaine){target="_blank" rel="noopener"}，NBC說漫威正面臨「它自己的末日」，而聽YouTube上某些人的說法，每部新片都是一場「災難」。這些標題就是用來騙點選的，用來餵飽播放量，也餵飽某些人心裡的恨意，因為一個說「這部電影還行」的影片，沒有人會有反應。同樣的事情，我在[GTA VI所謂「覺醒」的爭議](/zh-tw/20261121-polemique-woke-gta-vi-inutile)裡就已經批評過了。
 
 還有一些人，上映之前在腦子裡想得太多，等真看的時候，電影達不到他們的期待。他們失望了，因為失望，所以批評它。在傳言、假預告片和YouTube上的各種理論之間，沒有哪部電影能符合大家想像出來的一切。
 
@@ -37,7 +37,7 @@ tags: ["觀點", "電影", "漫威", "youtube", "非洲"]
 
 ## 漫威最有野心的電影
 
-我自己沒看過《洛基》，但我在YouTube上訂閱了[New Rockstars](https://www.youtube.com/@NewRockstars){target="_blank" rel="noopener"}和Le Lore，所以漫威宇宙我大致還算熟。其實我差不多料到了電影會怎麼發展，因為我最喜歡的YouTube頻道之一Le Lore，兩年前就把這部電影改編的那個故事大致講過了。在我看來，這部電影比《奧創紀元》好，但不如《無限戰爭》。我認為它是漫威最有野心的電影。MCU的電影還是第一次這麼虛無主義。再往下說就要劇透了，而我還有[一個擴充套件](/zh-cn/20261219-zenitude-extension-chrome-anti-spoilers-avengers)，足以說明我有多討厭劇透。片子裡有幽默，也有感情，X戰警全員到齊，萬磁王還是那麼有範兒，毀滅博士氣人氣得漂亮，是一部很好的娛樂片。
+我自己沒看過《洛基》，但我在YouTube上訂閱了[New Rockstars](https://www.youtube.com/@NewRockstars){target="_blank" rel="noopener"}和Le Lore，所以漫威宇宙我大致還算熟。其實我差不多料到了電影會怎麼發展，因為我最喜歡的YouTube頻道之一Le Lore，兩年前就把這部電影改編的那個故事大致講過了。在我看來，這部電影比《奧創紀元》好，但不如《無限戰爭》。我認為它是漫威最有野心的電影。MCU的電影還是第一次這麼虛無主義。再往下說就要劇透了，而我還有[一個擴充套件](/zh-tw/20261219-zenitude-extension-chrome-anti-spoilers-avengers)，足以說明我有多討厭劇透。片子裡有幽默，也有感情，X戰警全員到齊，萬磁王還是那麼有範兒，毀滅博士氣人氣得漂亮，是一部很好的娛樂片。
 
 至於所謂的場景難看，我們身處的是一個末日之前的時代，所以畫面有點灰是正常的。論氛圍，它讓我想起了《X戰警：逆轉未來》裡的未來，出於同樣的原因，那裡也是又暗又破敗。
 

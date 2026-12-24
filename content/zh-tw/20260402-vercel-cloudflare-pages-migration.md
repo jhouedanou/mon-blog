@@ -14,7 +14,7 @@ tags: ["教學", "開發", "非洲"]
 
 > **警告**：本文含有大量不合理的錯誤資訊、挫敗感，以及至少一個拒絕工作的網頁表單。心臟不好的人慎入。
 
-只不過，在我[被迫從cPanel搬到CyberPanel](/zh-cn/20260327-cpanel-cyberpanel-migration)，又沒法支付許可證費用以後（謝謝唐納德大叔🫡……呃，不對，這事跟他沒關係：是GIM-UEMOA跟Visa/Mastercard在較勁），我對自己說：**既然要選工具，那最好是免費的，也最好是好用的。**
+只不過，在我[被迫從cPanel搬到CyberPanel](/zh-tw/20260327-cpanel-cyberpanel-migration)，又沒法支付許可證費用以後（謝謝唐納德大叔🫡……呃，不對，這事跟他沒關係：是GIM-UEMOA跟Visa/Mastercard在較勁），我對自己說：**既然要選工具，那最好是免費的，也最好是好用的。**
 
 就這樣我發現，要用上很棒的託管，其實不一定要花錢。
 
@@ -31,7 +31,7 @@ Vercel用起來非常舒服。
 
 但免費額度是**每月100 GB頻寬**。一旦超過（或者快到了），價格就漲得很快。在免費的Hobby方案上，超出某個限額，通常要等30天才能再用這項資源；要想馬上繼續用，就得升到Pro，每個成員每月20美元（[Vercel Hobby方案](https://vercel.com/docs/plans/hobby){target="_blank" rel="noopener"}）。
 
-我要託管好幾個個人專案（包括這個部落格，[2024年從WordPress換到了Nuxt](/zh-cn/20241005-on-fait-un-peu-le-menage)，還有其他一些數字實驗），帳單就越積越多。
+我要託管好幾個個人專案（包括這個部落格，[2024年從WordPress換到了Nuxt](/zh-tw/20241005-on-fait-un-peu-le-menage)，還有其他一些數字實驗），帳單就越積越多。
 
 Vercel不差，但它更適合拿到融資的新創公司，對想保持獨立的非洲開發者來說就沒那麼合適了。
 
@@ -175,7 +175,7 @@ Cloudflare用的是`_redirects`或`_headers`，不用`vercel.json`。改起來�
 /api/* https://api.example.com/:splat 200
 ```
 
-順便把你的舊地址都做上301重定向。在這個部落格上，我過了好幾個月才做，代價是什麼，我寫在了[關於遷移後丟掉SEO的那篇文章](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
+順便把你的舊地址都做上301重定向。在這個部落格上，我過了好幾個月才做，代價是什麼，我寫在了[關於遷移後丟掉SEO的那篇文章](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
 
 ### 3. **`wrangler.toml`**
 
@@ -321,7 +321,7 @@ Cloudflare Pages是一項很出色的服務，要讓它跑起來很折騰，但�
 
 對一個要應付貨幣兌換、銀行手續費和隨機支付失敗的非洲開發者來說，**一個能用的免費工具是無價之寶**，哪怕讓它跑起來要賠上你幾根頭髮（對我來說沒什麼大不了，反正剩下的也不多了）。
 
-*2026年10月8日更新：第1步的例子已經更正；Nitro的配置鍵是`preset`（單數，一個普通字串），跟第4個坑裡的例子一樣（[Nitro文件](https://nitro.build/deploy/providers/cloudflare)）。表格裡的「Edge functions」一行現在寫的是免費方案的上限，每天100,000次請求（[Cloudflare Workers定價](https://developers.cloudflare.com/workers/platform/pricing/)）。Netlify改成了按積分計費：免費方案給300個積分，每GB頻寬消耗20個（[Netlify定價](https://www.netlify.com/pricing/)）。最後，Nitro文件現在建議新的部署用Cloudflare Workers，不再首推Pages，而這個部落格已經完全不用Worker了：它以靜態檔案的形式提供（[原因在這裡](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)）。*
+*2026年10月8日更新：第1步的例子已經更正；Nitro的配置鍵是`preset`（單數，一個普通字串），跟第4個坑裡的例子一樣（[Nitro文件](https://nitro.build/deploy/providers/cloudflare)）。表格裡的「Edge functions」一行現在寫的是免費方案的上限，每天100,000次請求（[Cloudflare Workers定價](https://developers.cloudflare.com/workers/platform/pricing/)）。Netlify改成了按積分計費：免費方案給300個積分，每GB頻寬消耗20個（[Netlify定價](https://www.netlify.com/pricing/)）。最後，Nitro文件現在建議新的部署用Cloudflare Workers，不再首推Pages，而這個部落格已經完全不用Worker了：它以靜態檔案的形式提供（[原因在這裡](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)）。*
 
 *更正，2026年11月8日：「謝謝唐納德大叔」這句話不公平。銀行卡付款受阻，是因為GIM-UEMOA的第31號決定，它給Visa和Mastercard下了最後通牒，要求在2026年3月31日之前合規（[Financial Afrik](https://www.financialafrik.com/2026/01/29/uemoa-les-cartes-visa-et-mastercard-ont-90-jours-pour-se-conformer/){target="_blank" rel="noopener"}）。在表格裡，Vercel其實公佈了免費方案的請求額度：每月100萬次（[Hobby方案](https://vercel.com/docs/plans/hobby){target="_blank" rel="noopener"}），不是「未公佈」。同一天補充的內容：超出Vercel免費方案會怎麼樣，Workers和Pages構建額度的區別，以及CNAME方案的限制。*
 

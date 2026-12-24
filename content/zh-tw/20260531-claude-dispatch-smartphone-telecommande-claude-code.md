@@ -14,7 +14,7 @@ tags: ["claude-code", "工具", "生產力", "開發"]
 
 生產環境有個bug，客戶又打電話來，20分鐘後要在阿必尚的另一頭開會，或者快下班時突然來了個需求。
 
-你可以認命，說一句「上班就是這樣」，然後邊抱怨邊做。我不是這麼幹的。少數情況下，我沒有[擋掉這些臨下班的需求](/zh-cn/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)，那我就回家，開啟MacBook，讓Claude Code跑起來，既能交付，又不用犧牲自己的生活品質。
+你可以認命，說一句「上班就是這樣」，然後邊抱怨邊做。我不是這麼幹的。少數情況下，我沒有[擋掉這些臨下班的需求](/zh-tw/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)，那我就回家，開啟MacBook，讓Claude Code跑起來，既能交付，又不用犧牲自己的生活品質。
 
 這個工作流要歸功於Remote Control，也就是我在這篇文章第一版裡隨口叫成Dispatch的那個Claude Code功能。真正的Dispatch是Cowork那邊的對應功能，在Claude Desktop應用裡（[MacStories試用過](https://www.macstories.net/stories/hands-on-with-claude-dispatch-for-cowork/)）。[Remote Control](https://code.claude.com/docs/en/remote-control)的原理，就是把你的智慧手機變成當前Claude Code會話的遙控器。
 
@@ -67,9 +67,9 @@ Claude Code會生成一個安全連結和一個QR Code。第一次使用時，�
 - **它不是自主代理。** 改動由你批准：在預設許可權模式下，Claude Code在大多數檔案修改、shell命令和網路訪問之前都會詢問，請求會出現在你的手機上。如果會話執行在更寬鬆的模式（比如`acceptEdits`），它會直接操作，不再詢問（[許可權模式](https://code.claude.com/docs/en/permission-modes){target="_blank" rel="noopener"}）。
 - **需要訂閱。** 這個功能在Pro、Max、Ultra、Team和Enterprise套餐裡可用（Team和Enterprise要先由管理員開啟）。不支援API金鑰，也不支援透過Amazon Bedrock、Google Cloud或Microsoft Foundry使用的Claude。
 - **通知。** 在`/config`裡開啟**Push when actions required**：許可權請求和Claude的提問會以通知的形式發到你的手機上（[文件](https://code.claude.com/docs/en/remote-control#mobile-push-notifications){target="_blank" rel="noopener"}）。
-- **小螢幕上看短回答。** [Claude Code的caveman模式](/zh-cn/20260515-claude-code-caveman-mode)會讓代理用電報式的短句回答，在手機上更容易跟。
+- **小螢幕上看短回答。** [Claude Code的caveman模式](/zh-tw/20260515-claude-code-caveman-mode)會讓代理用電報式的短句回答，在手機上更容易跟。
 
-我自己的用法很簡單，我從來沒有把寫程式碼這件事交給Claude Code（[原因我寫在關於氛圍編程局限的文章裡](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)）。我先寫，Claude Code之後再改，不用skills，也不用代理，只有我的終端。Remote Control正好適合這種方式，因為我在哪裡都能掌控局面。預覽就在智慧電視或iPad上看，取決於我在哪個房間。
+我自己的用法很簡單，我從來沒有把寫程式碼這件事交給Claude Code（[原因我寫在關於氛圍編程局限的文章裡](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)）。我先寫，Claude Code之後再改，不用skills，也不用代理，只有我的終端。Remote Control正好適合這種方式，因為我在哪裡都能掌控局面。預覽就在智慧電視或iPad上看，取決於我在哪個房間。
 
 *2026年10月8日更新：根據[Remote Control官方文件](https://code.claude.com/docs/en/remote-control)做了澄清：這個功能叫Remote Control（Dispatch是Cowork那邊的對應功能），Pro、Max、Team和Enterprise套餐都能用，會話顯示在應用的Code標籤頁裡，睡眠之後會重新連線。標題也相應更正了（原來寫的是「Claude Dispatch」）。*
 

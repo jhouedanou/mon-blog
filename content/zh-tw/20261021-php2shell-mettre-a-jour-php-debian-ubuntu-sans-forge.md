@@ -217,7 +217,7 @@ zgrep -E 'CVE-2026-10961[89]' /usr/share/doc/php8.3-fpm/changelog.Debian.gz
 
 ### 用LiteSpeed或CyberPanel
 
-OpenLiteSpeed和LiteSpeed既不用PHP-FPM，也不用mod_php，用的是它們自己的軟體包`lsphp`（比如`lsphp83`），裝在`/usr/local/lsws/`下面。CyberPanel就是這種情況，我在Hostinger的一台AlmaLinux VPS上用它（我在[從cPanel搬到CyberPanel](/zh-cn/20260327-cpanel-cyberpanel-migration)裡講過）。開頭那條命令看不到它們。步驟如下：
+OpenLiteSpeed和LiteSpeed既不用PHP-FPM，也不用mod_php，用的是它們自己的軟體包`lsphp`（比如`lsphp83`），裝在`/usr/local/lsws/`下面。CyberPanel就是這種情況，我在Hostinger的一台AlmaLinux VPS上用它（我在[從cPanel搬到CyberPanel](/zh-tw/20260327-cpanel-cyberpanel-migration)裡講過）。開頭那條命令看不到它們。步驟如下：
 
 ```bash
 # AlmaLinux, Rocky
@@ -238,7 +238,7 @@ sudo pkill lsphp
 如果命令顯示「NO PATCH AVAILABLE」，對比一下括號裡的兩個版本。除非你用的是Ubuntu和它自帶的PHP（見上文），否則就是修復好的軟體包還沒到你的映象。一小時後再執行一次。在這期間：
 
 - **`session.upload_progress`緩解措施**已經由命令啟用了。它能降低風險，但不能消除風險。
-- **Cloudflare**已經針對已知的攻擊部署了防火牆規則，所有客戶都有，包括免費套餐，根據[Help Net Security](https://www.helpnetsecurity.com/2026/10/21/php2shell-php-vulnerabilities-patched-cve-2026-109618-cve-2026-109619/){target="_blank" rel="noopener"}的說法。如果你的網站在Cloudflare後面，就多了一層保護。Cloudflare的防火牆已經幫我趕走過不受歡迎的機器人，那時候[我的部落格一直撞上Cloudflare Workers的CPU上限](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)。
+- **Cloudflare**已經針對已知的攻擊部署了防火牆規則，所有客戶都有，包括免費套餐，根據[Help Net Security](https://www.helpnetsecurity.com/2026/10/21/php2shell-php-vulnerabilities-patched-cve-2026-109618-cve-2026-109619/){target="_blank" rel="noopener"}的說法。如果你的網站在Cloudflare後面，就多了一層保護。Cloudflare的防火牆已經幫我趕走過不受歡迎的機器人，那時候[我的部落格一直撞上Cloudflare Workers的CPU上限](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)。
 - **英國NCSC**建議，不能馬上修復的東西就先下線。如果是一個可以等到明天早上的展示型網站，這是最穩妥的選擇。
 
 如果伺服器還在跑PHP 8.1或更早的版本，等多久都沒用：裝一個受支援的版本，把網站切過去。
@@ -253,15 +253,15 @@ sudo grep -lsE 'php.*\(deleted\)$' /proc/[0-9]*/maps
 
 如果沒有任何輸出，就說明沒有東西在用舊的PHP了。如果有，路徑裡的數字（`/proc/<number>/maps`）就是要重啟的行程。
 
-既然你已經透過SSH登入了一台WordPress伺服器，順便也看看Redis有沒有把記憶體佔滿：這裡是[Redis記憶體滿了該怎麼辦](/zh-cn/20261031-redis-plein-vps-wordpress-vider-limiter)。
+既然你已經透過SSH登入了一台WordPress伺服器，順便也看看Redis有沒有把記憶體佔滿：這裡是[Redis記憶體滿了該怎麼辦](/zh-tw/20261031-redis-plein-vps-wordpress-vider-limiter)。
 
 ## 我先忙去了
 
-一個不用密碼就能交出伺服器的漏洞，出在支撐著大半個Web的語言裡，而且攻擊已經開始了，沒什麼好分析的，打補丁就是了。昨天我講過一個[被黑的WordPress網站](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，說的是機器人並不專門針對誰，它們到處都試，什麼都試。今晚，它們在試PHP2Shell。
+一個不用密碼就能交出伺服器的漏洞，出在支撐著大半個Web的語言裡，而且攻擊已經開始了，沒什麼好分析的，打補丁就是了。昨天我講過一個[被黑的WordPress網站](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，說的是機器人並不專門針對誰，它們到處都試，什麼都試。今晚，它們在試PHP2Shell。
 
 我先忙去了……今晚會很長。
 
-**更新，2026年11月20日**：一個月以後，PHP和nginx又出現了嚴重漏洞。後續在這裡：[在Ubuntu上修復PHP會話漏洞和nginx2root](/zh-cn/20261120-failles-php-nginx2root-corriger-serveur-ubuntu)。
+**更新，2026年11月20日**：一個月以後，PHP和nginx又出現了嚴重漏洞。後續在這裡：[在Ubuntu上修復PHP會話漏洞和nginx2root](/zh-tw/20261120-failles-php-nginx2root-corriger-serveur-ubuntu)。
 
 ---
 
