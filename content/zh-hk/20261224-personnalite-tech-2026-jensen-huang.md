@@ -1,5 +1,5 @@
 ---
-title: "2026年度科技人物？黃仁勳，對唔住喇Claude"
+title: "2026年度科技人物？黃仁勳，對唔住喇Amodei先生"
 createdAt: "2026-12-24T18:00:00Z"
 image: "/images/articles/veste-cuir-poteau-jensen-huang.webp"
 description: "我心目中嘅2026年度科技人物係黃仁勳，雖然佢今年緋聞纏身。我亦都講吓Omarchy教識我嘅嘢，同埋喺非洲做科技嘅人。"
@@ -7,7 +7,7 @@ searchIntent: "2026年度科技人物係邊個？點解揀黃仁勳而唔揀Dari
 tags: ["觀點", "科技", "人工智能", "非洲"]
 ---
 
-對唔住喇Claude，對唔住喇Dario，黃仁勳先係年度人物。
+對唔住喇Amodei先生，黃仁勳先係年度人物。
 
 好啦，我知，12月10號，《時代》雜誌將[2026年度人物畀咗Anthropic嘅老闆Dario Amodei](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/){target="_blank" rel="noopener"}。而我自己揀嘅年度科技人物，係英偉達嘅老闆。
 

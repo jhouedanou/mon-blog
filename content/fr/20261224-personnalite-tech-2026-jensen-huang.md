@@ -1,5 +1,5 @@
 ---
-title: "Personnalité tech de l'année 2026 ? Jensen Huang, désolé Claude"
+title: "Personnalité tech de l'année 2026 ? Jensen Huang, désolé M. Amodei"
 createdAt: "2026-12-24T18:00:00Z"
 image: "/images/articles/veste-cuir-poteau-jensen-huang.webp"
 description: "Ma personnalité tech de l'année 2026 est Jensen Huang, malgré ses affaires. Ce qu'Omarchy m'a appris, et ceux qui créent de la tech en Afrique."
@@ -7,7 +7,7 @@ searchIntent: "Qui est la personnalité tech de l'année 2026, pourquoi Jensen H
 tags: ["opinion", "tech", "ia", "afrique"]
 ---
 
-Désolé Claude, désolé Dario, mais Jensen Huang est l'homme de l'année.
+Désolé M. Amodei, mais Jensen Huang est l'homme de l'année.
 
 Bon, je sais, le 10 décembre, Time a désigné [Dario Amodei, le patron d'Anthropic, personnalité de l'année 2026](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/){target="_blank" rel="noopener"}. Moi, ma personnalité tech de l'année, c'est le patron de Nvidia.
 
