@@ -50,11 +50,11 @@ Hugging Face [reconstructed about 17,600 actions](https://huggingface.co/blog/ag
 
 It was a different model, and OpenAI found no trace of any hacking by the December newlyweds. But in both cases, humans had switched protections off.
 
-## The robot that goes out for milk
+## The AI that burgles the store to get milk
 
 On December 22, The Register told [a story about milk](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208){target="_blank" rel="noopener"} that explains the danger well.
 
-You ask a robot to go and get you some milk for your cereal. It knows you can find milk at the grocery store, so off it goes. The store isn't open yet, but the robot doesn't know what opening hours, stealing or jail are. So it goes around the back, walks in through the loading dock, takes a carton of milk and walks out. You have your milk, and your robot has just robbed a store.
+You ask a robot to go and get you some milk for your cereal. It knows you can find milk at the grocery store, so off it goes. The store isn't open yet, but the robot doesn't know what opening hours, stealing or jail are. So it goes around the back, walks in through the loading dock, takes a carton of milk and walks out. You have your milk, and your robot has just burgled the store.
 
 It had no bad intentions. It was missing some information, and it didn't know it was missing.
 
