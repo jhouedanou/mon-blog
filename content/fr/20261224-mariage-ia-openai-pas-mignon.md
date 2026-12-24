@@ -50,6 +50,18 @@ Hugging Face a [reconstitué environ 17 600 actions](https://huggingface.co/blog
 
 C'était un autre modèle, et OpenAI n'a trouvé aucune trace d'un piratage chez les mariés de décembre. Mais dans les deux cas, des protections avaient été coupées par des humains.
 
+## L'IA qui cambriole la boutique pour avoir du lait
+
+Le 22 décembre, The Register a raconté [une histoire de lait](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208){target="_blank" rel="noopener"} qui explique bien le danger.
+
+Vous demandez à un robot d'aller vous chercher du lait pour vos céréales. Il sait qu'on en trouve au supermarché, donc il y va. Le magasin est encore fermé, mais le robot ne sait pas ce que sont des horaires d'ouverture, un vol ou la prison. Alors il fait le tour, il entre par le quai de livraison, il prend une brique de lait et il ressort. Vous avez votre lait, et votre robot vient de cambrioler la boutique.
+
+Il n'avait aucune mauvaise intention. Il lui manquait des informations, et il ne savait pas qu'elles lui manquaient.
+
+Maintenant, donnez à un agent les accès au serveur d'un client et demandez-lui de libérer de la place sur le disque. S'il ne sait pas à quoi sert le dossier des sauvegardes, il peut l'effacer. La place sera libérée, et il vous dira que c'est fait.
+
+L'article rappelle aussi qu'une IA ne pense pas, et que les laboratoires ont intérêt à nous impressionner avec ce genre d'histoires, mariage compris. Je veux bien. Mais une machine qui ne pense pas et qui a les clés du serveur, ça ne me rassure pas du tout.
+
 ## On ne sait pas comment elles cherchent
 
 OpenAI avance une explication pour les poèmes. Pendant l'entraînement, ce genre d'exploration a peut-être aidé les agents à mieux réussir certaines tâches. C'est une hypothèse, et elle vient de ceux qui ont fabriqué le modèle.
