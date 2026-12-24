@@ -66,7 +66,7 @@ import { CV_URL } from '~/utils/site.js'
 import { servicePath } from '~/utils/i18n.js'
 
 const localePath = useLocalePath()
-// Les modes immersifs (/vr, /blogvision) occupent tout l'écran, sans pied de page.
+// Le mode immersif (/vr) occupe tout l'écran, sans pied de page.
 const route = useRoute()
 const immersive = computed(() => Boolean(route.meta.immersive))
 

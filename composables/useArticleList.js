@@ -4,8 +4,8 @@ import { ARTICLE_LIST_FIELDS } from '~/utils/content-fields.js'
 
 /**
  * Liste des articles de la langue courante, du plus récent au plus ancien,
- * limitée aux champs de liste. Partagée par l'accueil, le mode VR et
- * Blogvision : même clé de cache, donc une seule requête par langue.
+ * limitée aux champs de liste. Partagée par l'accueil et le
+ * mode VR : même clé de cache, donc une seule requête par langue.
  */
 export function useArticleList() {
   const { locale } = useI18n()
