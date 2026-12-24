@@ -227,5 +227,15 @@ i18n: {
     // En dernier : garantit qu'aucune règle de prerender n'écrase une redirection.
     ...buildRedirectRouteRules(301),
   },
+  hooks: {
+    // « Voir en animé » : sans ça, Nuxt précharge le lecteur et tous les dessins
+    // sur chaque billet, alors qu'ils ne servent qu'au clic.
+    'build:manifest'(manifest) {
+      const animatics = /components\/(AnimaticPlayer|animatics\/)/
+      for (const chunk of Object.values(manifest)) {
+        chunk.dynamicImports = chunk.dynamicImports?.filter((id) => !animatics.test(id))
+      }
+    },
+  },
   compatibilityDate: '2024-10-10'
 })
