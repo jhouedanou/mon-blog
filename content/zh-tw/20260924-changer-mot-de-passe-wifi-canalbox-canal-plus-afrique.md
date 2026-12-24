@@ -32,7 +32,7 @@ tags: ["教學", "非洲", "科技", "資安", "canalbox"]
 https://my.canalbox.africa/login
 ```
 
-請自己把它輸入位址列，別從搜尋結果裡點進去，因為[Google上「Bing Webmaster Tools」的第一條結果就曾經是個釣魚網站](/zh-cn/20260618-alerte-phishing-bing-webmaster-tools)。
+請自己把它輸入位址列，別從搜尋結果裡點進去，因為[Google上「Bing Webmaster Tools」的第一條結果就曾經是個釣魚網站](/zh-tw/20260618-alerte-phishing-bing-webmaster-tools)。
 
 ### 2. 輸入序列號
 
@@ -52,14 +52,14 @@ https://my.canalbox.africa/login
 
 ## 關於新密碼的幾條建議
 
-- **至少十二個字元**。短密碼用免費軟體幾分鐘就能猜出來。[那個被黑的WordPress網站，後來是我把它修好的](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，當時別人就是靠一個猜出來的密碼進去的。
+- **至少十二個字元**。短密碼用免費軟體幾分鐘就能猜出來。[那個被黑的WordPress網站，後來是我把它修好的](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，當時別人就是靠一個猜出來的密碼進去的。
 - **別用你的電話號碼，也別用出生日期**。鄰居最先試的就是這些。
 - **用一句話，別用一個詞**。「MySundayJollofRice2026」比「Xk7#p2」更長、更強，也更好記。
 - **找個地方記下來**。比如手機的密碼管理器，別寫在貼在路由器上的便利貼上，不然你又回到原點了。
 
 如果你想再進一步，同一個**Wi-Fi**選單裡還可以修改網路名稱。把預設名稱換成看不出「CanalBox」的名字，就不會讓整棟樓都知道你用的是哪種路由器。
 
-為了[讓Wi-Fi在Omarchy上能用，也就是DHH做的Linux發行版](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，我還改過CanalBox的其他設定，那是在我的舊MacBook Pro上。
+為了[讓Wi-Fi在Omarchy上能用，也就是DHH做的Linux發行版](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，我還改過CanalBox的其他設定，那是在我的舊MacBook Pro上。
 
 ---
 

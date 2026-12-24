@@ -107,7 +107,7 @@ wp user session list <username> --fields=login_time,ip,ua
 
 - **同一個IP多次失敗，然後成功一次**：密碼被猜中了。它太短，或者太常見。
 - **`xmlrpc.php`上一連串請求，然後`wp-login.php`上只有一個`302`**：同樣的情況。密碼是透過`xmlrpc.php`找到的，然後用在登入頁上，所以登入頁沒有失敗記錄。
-- **一次成功的登入，哪裡都沒有失敗記錄，來自陌生的IP**：攻擊者本來就有密碼，可能是在別處重複使用的密碼、釣魚郵件，或者編輯電腦上的間諜軟體。這就是[假冒Zoho續費郵件](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)的套路，攻擊者直接向你要密碼，根本不用猜。
+- **一次成功的登入，哪裡都沒有失敗記錄，來自陌生的IP**：攻擊者本來就有密碼，可能是在別處重複使用的密碼、釣魚郵件，或者編輯電腦上的間諜軟體。這就是[假冒Zoho續費郵件](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)的套路，攻擊者直接向你要密碼，根本不用猜。
 
 ## 線索2：透過wp-admin上傳的惡意外掛
 
@@ -173,7 +173,7 @@ wp user list --role=administrator --fields=ID,user_login,user_email,user_registe
 | 被盜的FTP或SSH許可權 | `/var/log/secure`（AlmaLinux），`/var/log/auth.log`或`journalctl -u ssh`（Debian、Ubuntu），面板的FTP日誌 | 來自陌生IP的成功登入 |
 | 主機帳號被攻破 | 面板的登入歷史 | 不是你開啟的會話 |
 | 被感染的鄰居網站 | 同一帳號下的其他網站 | 同一個惡意檔案，時間更早，在別的地方 |
-| PHP本身的漏洞，比如2026年10月的PHP2Shell | 已安裝的PHP-FPM或mod_php版本 | 沒有打補丁的版本：看[怎麼給PHP打補丁防PHP2Shell](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge) |
+| PHP本身的漏洞，比如2026年10月的PHP2Shell | 已安裝的PHP-FPM或mod_php版本 | 沒有打補丁的版本：看[怎麼給PHP打補丁防PHP2Shell](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge) |
 
 對第一條線索，WP-CLI可以把WordPress核心和官方目錄裡的外掛跟原版對比。任何被修改或新增的檔案都會顯示出來：
 
@@ -206,7 +206,7 @@ define( 'DISALLOW_FILE_MODS', true );
 
 在那個網站上，沒有未知的漏洞，也沒有天才駭客。管理員密碼被猜中了，剩下的事WordPress代勞了，因為它讓任何管理員點三下就能在伺服器上安裝程式碼。一切都在日誌裡，只要你在全部清空之前去讀它們。
 
-這些機器人並不針對哪個人。它們在每個網站上試同樣的地址，包括已經不用WordPress的網站。這個部落格[兩年前](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)就離開了它，機器人還在找它的`wp-login.php`，這也是[我的部落格老是撞上Cloudflare Workers CPU上限的原因](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)。所以沒有哪個網站小到不會被黑。
+這些機器人並不針對哪個人。它們在每個網站上試同樣的地址，包括已經不用WordPress的網站。這個部落格[兩年前](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)就離開了它，機器人還在找它的`wp-login.php`，這也是[我的部落格老是撞上Cloudflare Workers CPU上限的原因](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)。所以沒有哪個網站小到不會被黑。
 
 *2026年11月8日更新：入口的表格現在多了一行，PHP本身的漏洞，比如2026年10月21日修復的PHP2Shell（[PHP專案公告](https://www.php.net/archive/2026.php){target="_blank" rel="noopener"}）。*
 

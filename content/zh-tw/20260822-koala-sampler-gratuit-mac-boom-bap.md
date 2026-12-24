@@ -8,7 +8,7 @@ searchIntent: "Koala Sampler在Mac上免費嗎？用它做boom bap節拍效果�
 tags: ["音樂", "工具", "mac"]
 ---
 
-一直看這個部落格的人，也許還記得[七月的那段插曲](/zh-cn/20260707-je-suis-encore-vivant#插曲趁容器预热玩玩采样)：部署拖拖拉拉，我盯著進度條一點點往前爬，又開啟Koala Sampler來打發空檔。伺服器幹活的時候，兩首伴奏就這麼誕生了。
+一直看這個部落格的人，也許還記得[七月的那段插曲](/zh-tw/20260707-je-suis-encore-vivant#插曲趁容器预热玩玩采样)：部署拖拖拉拉，我盯著進度條一點點往前爬，又開啟Koala Sampler來打發空檔。伺服器幹活的時候，兩首伴奏就這麼誕生了。
 
 從那以後，空檔成了習慣，在Mac上免費的Koala Sampler也從臨時湊合的東西變成了我做boom bap的主力工具。後面的事，我來講講。
 
@@ -69,9 +69,9 @@ items:
 
 ## 開始使用
 
-Koala Sampler可以在[Mac App Store](https://apps.apple.com/fr/app/koala-sampler/id1479881366?mt=12)免費下載，文件在[koalasampler.com](https://www.koalasampler.com)。請走應用商店，別點隨便碰到的連結，因為就連[Google的第一條結果都可能是釣魚網站](/zh-cn/20260618-alerte-phishing-bing-webmaster-tools)。如果你用它做了什麼東西，發給我聽聽🙂
+Koala Sampler可以在[Mac App Store](https://apps.apple.com/fr/app/koala-sampler/id1479881366?mt=12)免費下載，文件在[koalasampler.com](https://www.koalasampler.com)。請走應用商店，別點隨便碰到的連結，因為就連[Google的第一條結果都可能是釣魚網站](/zh-tw/20260618-alerte-phishing-bing-webmaster-tools)。如果你用它做了什麼東西，發給我聽聽🙂
 
-你想找的是一個完整的音樂製作軟體，像FL Studio那種？後來我測試了[Lemon Studio，免費的FL Studio克隆版](/zh-cn/20261026-lemon-studio-clone-fl-studio)，那篇文章會告訴你該選哪個免費軟體來代替它。
+你想找的是一個完整的音樂製作軟體，像FL Studio那種？後來我測試了[Lemon Studio，免費的FL Studio克隆版](/zh-tw/20261026-lemon-studio-clone-fl-studio)，那篇文章會告訴你該選哪個免費軟體來代替它。
 
 *更正，2026年11月8日：iPhone和iPad版在法國App Store的價格是5.99歐元，不是「5歐元左右」。另外也有Android版。*
 

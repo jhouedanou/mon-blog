@@ -37,13 +37,13 @@ macOS出廠就自帶保護，什麼都不用你管：
 
 沒有要續費的許可證，也沒有閃個不停的橙色視窗，想賣給你高階版。
 
-不過要提醒一句：「不用設定防毒軟體」並不等於「沒有病毒」。2026年8月，微軟剖析了一場針對Mac的攻擊，用的是假的下載頁面，要你往終端裡貼上一條命令，而這條命令會安裝一個竊取密碼的程式（[微軟](https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/){target="_blank" rel="noopener"}）。如果是使用者自己執行了命令，什麼保護都擋不住。所以，絕對不要因為某個網頁叫你貼上命令，你就去貼上。面對[假的Bing Webmaster Tools頁面](/zh-cn/20260618-alerte-phishing-bing-webmaster-tools)或[假冒Zoho續費的郵件](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)，也要有同樣的警覺。
+不過要提醒一句：「不用設定防毒軟體」並不等於「沒有病毒」。2026年8月，微軟剖析了一場針對Mac的攻擊，用的是假的下載頁面，要你往終端裡貼上一條命令，而這條命令會安裝一個竊取密碼的程式（[微軟](https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/){target="_blank" rel="noopener"}）。如果是使用者自己執行了命令，什麼保護都擋不住。所以，絕對不要因為某個網頁叫你貼上命令，你就去貼上。面對[假的Bing Webmaster Tools頁面](/zh-tw/20260618-alerte-phishing-bing-webmaster-tools)或[假冒Zoho續費的郵件](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)，也要有同樣的警覺。
 
 ### 安裝應用，小孩都會
 
 從App Store安裝，點一下就行。在App Store之外，你開啟下載的檔案，把應用拖進**應用程式**資料夾。要解除安裝的話，蘋果真的就是叫你把它拖進廢紙簍（[蘋果](https://support.apple.com/en-us/102610){target="_blank" rel="noopener"}）。沒有十二個頁面的安裝嚮導，也沒有預設勾選、偷偷給你裝工具欄的選項。
 
-但是，廢紙簍清不乾淨所有東西，因為有些應用會留下檔案。這時候可以用一些免費工具，比如[PureMac](/zh-cn/20260718-puremac-nettoyeur-mac-gratuit-open-source)，或者[MacSai和Mole](/zh-cn/20260901-macsai-mole-alternatives-gratuites-cleanmymac)。
+但是，廢紙簍清不乾淨所有東西，因為有些應用會留下檔案。這時候可以用一些免費工具，比如[PureMac](/zh-tw/20260718-puremac-nettoyeur-mac-gratuit-open-source)，或者[MacSai和Mole](/zh-tw/20260901-macsai-mole-alternatives-gratuites-cleanmymac)。
 
 ## Linux，不是專家也能用
 
@@ -63,13 +63,13 @@ macOS出廠就自帶保護，什麼都不用你管：
 
 ### 靈活，只要你想要
 
-在這一點上，Linux無敵。什麼都能改：外觀、桌面、視窗的行為、預設應用。沒人逼你改，但哪天你想改了，也沒人攔著你。2024年，我的主力電腦是一台裝著Zorin OS的HP Pro x2平板，我就是在那上面發現了[Ghostwriter](/zh-cn/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)，這個Markdown編輯器替代了我的iA Writer。
+在這一點上，Linux無敵。什麼都能改：外觀、桌面、視窗的行為、預設應用。沒人逼你改，但哪天你想改了，也沒人攔著你。2024年，我的主力電腦是一台裝著Zorin OS的HP Pro x2平板，我就是在那上面發現了[Ghostwriter](/zh-tw/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)，這個Markdown編輯器替代了我的iA Writer。
 
 ### 如果有一天你想寫程式碼……
 
 ……那Linux就是為這個而生的。在作業系統已知的網站裡，62.7%跑在Linux上（[W3Techs](https://w3techs.com/technologies/details/os-linux){target="_blank" rel="noopener"}），而且從2017年起，全球最強的500台超級電腦全都用Linux（[TOP500](https://www.top500.org/statistics/details/osfam/1/){target="_blank" rel="noopener"}）。連微軟最後都透過WSL把一個真正的Linux裝進了Windows，並在2025年把它開源（[微軟](https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/){target="_blank" rel="noopener"}），昨天的敵人都來用了，說明這個工具一定不錯。
 
-在日常用的電腦上學Linux，就等於在學網際網路很大一部分所執行的環境。如果你想把個性化玩得更深，還有[Omarchy，我抵制過它](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，最後卻把它裝到了我的舊MacBook上。
+在日常用的電腦上學Linux，就等於在學網際網路很大一部分所執行的環境。如果你想把個性化玩得更深，還有[Omarchy，我抵制過它](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，最後卻把它裝到了我的舊MacBook上。
 
 ## 讓人頭疼的地方
 
@@ -129,7 +129,7 @@ Wi-Fi並不是唯一的坑。輝達顯示卡常常需要單獨裝驅動（[Ubunt
 
 *封面照片：[Mikhail Nilov](https://www.pexels.com/@mikhail-nilov/){target="_blank" rel="noopener"}，來自Pexels。*
 
-*2026年10月：後來，我那台2017款的舊MacBook Pro裝上了Linux，又成了我的主力電腦。用了三天，結論在這裡：[在我的2017款MacBook Pro上用Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。*
+*2026年10月：後來，我那台2017款的舊MacBook Pro裝上了Linux，又成了我的主力電腦。用了三天，結論在這裡：[在我的2017款MacBook Pro上用Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)，鬍子可留可不留*

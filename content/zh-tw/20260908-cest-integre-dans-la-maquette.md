@@ -32,7 +32,7 @@ grep -n -i -E "confidentialit|mentions l|cookie|consentement|RGPD" *.dc.html
 grep -n -i -o -E ".{0,90}(cookie|consent|données personnelles|j'accepte).{0,90}" *.dc.html
 ```
 
-只有一條結果，是後台的一個開關：「Autoriser l'export de données personnelles」（允許匯出個人資料）。沒有cookie橫幅，沒有同意勾選框，「cookie」這個詞在[設計稿檔案](/zh-cn/20260519-comment-installer-adobe-xd-en-2026)里根本沒出現過。
+只有一條結果，是後台的一個開關：「Autoriser l'export de données personnelles」（允許匯出個人資料）。沒有cookie橫幅，沒有同意勾選框，「cookie」這個詞在[設計稿檔案](/zh-tw/20260519-comment-installer-adobe-xd-en-2026)里根本沒出現過。
 
 所以四點裡只有兩點。我把檢查結果發了回去，附上行號和畫板名稱。行號能這麼快結束一場爭論，真是神奇，因為你沒法跟`grep`打個電話聊聊。
 
@@ -84,7 +84,7 @@ API token不是專案資料。它不該放在交付物裡傳來傳去，不該�
 
 ## 依賴關係和日期
 
-在這類專案裡，我很長時間都用分析來回復，寫論據充分、內容精確的郵件，有標題、有要點、有附件，解釋為什麼這個卡住了那個。沒有人看。換來的是那句永恆的經典：「我沒太看明白，要不我們打個電話聊聊？」我已經專門寫過[一整篇文章講這種「聊聊」的會](/zh-cn/20260326-lareunionpourenparler)，它跟「已經集成了」很像，因為這兩種情況下，大家都更願意用嘴說，寫成文字就能查了。
+在這類專案裡，我很長時間都用分析來回復，寫論據充分、內容精確的郵件，有標題、有要點、有附件，解釋為什麼這個卡住了那個。沒有人看。換來的是那句永恆的經典：「我沒太看明白，要不我們打個電話聊聊？」我已經專門寫過[一整篇文章講這種「聊聊」的會](/zh-tw/20260326-lareunionpourenparler)，它跟「已經集成了」很像，因為這兩種情況下，大家都更願意用嘴說，寫成文字就能查了。
 
 真正管用的是依賴關係和日期，更短，也沒那麼累。
 
@@ -94,7 +94,7 @@ API token不是專案資料。它不該放在交付物裡傳來傳去，不該�
 
 它讀起來像事實，不像指責，所以沒有人會爭辯。
 
-最重要的是，所有東西都要寫成文字，放在大家都看得到的渠道裡，凡是涉及日期承諾的事，不要用[WhatsApp私信](/zh-cn/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)，也不要用別的私下渠道，因為期限延誤的那一天，唯一能保護你的，就是一份帶日期、誰也改不了的記錄。
+最重要的是，所有東西都要寫成文字，放在大家都看得到的渠道裡，凡是涉及日期承諾的事，不要用[WhatsApp私信](/zh-tw/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)，也不要用別的私下渠道，因為期限延誤的那一天，唯一能保護你的，就是一份帶日期、誰也改不了的記錄。
 
 ## 我現在每次都會做的事
 

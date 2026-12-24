@@ -20,7 +20,7 @@ tags: ["教學", "linux", "系統管理", "wordpress", "開發"]
 - **什麼都不刪。** 預設策略叫`noeviction`。沒有空間的時候，Redis會拒絕新的寫入，而不去刪除鍵。
 - **WordPress的鍵不過期。** WordPress把查詢結果存在Redis裡。其中很多鍵沒有過期時間。用Redis Object Cache外掛的話，預設沒有設定最長有效期（`WP_REDIS_MAXTTL`是0）。
 
-所以每個頁面、每次搜尋、每次[機器人來訪](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)都會增加鍵，而一個也不會消失。
+所以每個頁面、每次搜尋、每次[機器人來訪](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)都會增加鍵，而一個也不會消失。
 
 記憶體滿了，伺服器就變慢。然後Linux會停掉一些程式來釋放記憶體：有時是MySQL，有時就是Redis自己。如果設了上限卻沒有刪除鍵的策略，WordPress就會收到錯誤`OOM command not allowed when used memory > 'maxmemory'`。
 
@@ -124,7 +124,7 @@ define( 'WP_REDIS_MAXTTL', 86400 ); // 24 hours at most
 - `maxmemory`和`allkeys-lru`能徹底解決問題。
 - `CONFIG REWRITE`，或者直接修改`redis.conf`，能讓設定在重啟後保留下來。
 
-既然都用SSH連上伺服器了，也順便看看PHP是不是最新的，這裡講了[怎樣給PHP打補丁防範PHP2Shell](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)。如果伺服器上有WordPress網站被黑了，[它的日誌會告訴你攻擊者是怎麼進來的](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)。
+既然都用SSH連上伺服器了，也順便看看PHP是不是最新的，這裡講了[怎樣給PHP打補丁防範PHP2Shell](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)。如果伺服器上有WordPress網站被黑了，[它的日誌會告訴你攻擊者是怎麼進來的](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)。
 
 **資料來源：**
 

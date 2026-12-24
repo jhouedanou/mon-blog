@@ -23,17 +23,17 @@ Claude、ChatGPT和Gemini是語言模型，也就是讀過海量文字的程式�
 
 很長時間裡，我都不想要AI，GitHub Copilot、Cursor也好，Windsurf也好，我都說不用了，謝謝。
 
-我怕它讓我變差，怕它替我把活幹了，因為我花了好多年學會這一行，不想把它丟掉。這些我寫在[用了一年AI之後的總結](/zh-cn/20250604-liaetmoi)裡。
+我怕它讓我變差，怕它替我把活幹了，因為我花了好多年學會這一行，不想把它丟掉。這些我寫在[用了一年AI之後的總結](/zh-tw/20250604-liaetmoi)裡。
 
 後來我試了Claude。我問它具體的問題，用它來除錯，程式碼始終由我掌控，效果很好。
 
-但我不肯把整個應用交給它，至於[氛圍編程（vibe coding）](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，我是遠遠看著，心裡把它想得要多壞有多壞。
+但我不肯把整個應用交給它，至於[氛圍編程（vibe coding）](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，我是遠遠看著，心裡把它想得要多壞有多壞。
 
 ## AI是有用的
 
 我不騙你，我每天都用。
 
-**給我侄女用**。我用AI給她準備複習資料，它往往講得比我好。她小學畢業考試那年我就說過這件事，那篇寫的是[AI和她的數學作業](/zh-cn/20250604-liaetmoi)。
+**給我侄女用**。我用AI給她準備複習資料，它往往講得比我好。她小學畢業考試那年我就說過這件事，那篇寫的是[AI和她的數學作業](/zh-tw/20250604-liaetmoi)。
 
 **用來除錯**。我把報錯資訊貼上去，講清楚來龍去脈，然後我們一起找原因。AI不是每次都能找到，但總比在論壇上翻2014年的回答快。
 
@@ -43,7 +43,7 @@ Claude、ChatGPT和Gemini是語言模型，也就是讀過海量文字的程式�
 
 ## 有了Omarchy和Claude的Linux
 
-然後還有Omarchy，DHH的Linux發行版，我把它[裝到了我那台2017年的舊MacBook Pro上](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。對，那是在我[發誓絕不碰Omarchy](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)之後，我知道。
+然後還有Omarchy，DHH的Linux發行版，我把它[裝到了我那台2017年的舊MacBook Pro上](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。對，那是在我[發誓絕不碰Omarchy](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)之後，我知道。
 
 我用Linux從來沒有這麼開心過，這麼多年的論壇都沒做到這一點。Linux並沒有變簡單，只是我的問題Claude全都能解決。沒有聲音的時候，它能找到對的驅動，藍牙不太靈的時候，它給我可以試的命令，還有一套一直做到開機畫面的《駭客帝國》主題，是我們一起做的。
 
@@ -60,7 +60,7 @@ Claude、ChatGPT和Gemini是語言模型，也就是讀過海量文字的程式�
 - 知道自己想做什麼；
 - 檢查AI寫的東西；
 - 六個月以後還看得懂程式碼；
-- [出故障的時候人在場](/zh-cn/20260707-je-suis-encore-vivant)。
+- [出故障的時候人在場](/zh-tw/20260707-je-suis-encore-vivant)。
 
 也許有一天，AI能決定該做什麼，能對客戶說不，還能修好它自己欠下的債。到了那天，我們可能不再需要開發者了，但還是需要一個看得懂程式碼的人，不管叫他開發者還是別的什麼。
 

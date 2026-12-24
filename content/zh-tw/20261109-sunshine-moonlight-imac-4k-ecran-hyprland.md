@@ -11,9 +11,9 @@ tags: ["教學", "蘋果", "macos", "mac", "linux", "omarchy", "開源", "硬體
 
 是的，我知道，我又繞回這個話題了，但我覺得這台電腦太漂亮，不該讓它落灰。
 
-下面就講怎麼把我那台2017款21.5英寸Retina 4K iMac，變成我那台執行[Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)的2017款MacBook Pro的顯示器。你需要兩個免費應用，MacBook上裝**Sunshine**，iMac上裝**Moonlight**，兩台機器之間再連一根雷靂線。不用拆開iMac。
+下面就講怎麼把我那台2017款21.5英寸Retina 4K iMac，變成我那台執行[Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)的2017款MacBook Pro的顯示器。你需要兩個免費應用，MacBook上裝**Sunshine**，iMac上裝**Moonlight**，兩台機器之間再連一根雷靂線。不用拆開iMac。
 
-這是我寫這台iMac的第四篇文章，前三篇分別講了[Sharp](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)、[外接SSD](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)和[OpenDisplay](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)。
+這是我寫這台iMac的第四篇文章，前三篇分別講了[Sharp](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)、[外接SSD](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)和[OpenDisplay](/zh-tw/20261030-opendisplay-vieil-imac-ecran-mac-linux)。
 
 ## 為什麼不直接用一根影片線
 
@@ -176,7 +176,7 @@ hyprctl output remove imac
 
 ## Sunshine加Moonlight，還是OpenDisplay？
 
-我已經[在這台執行Omarchy的MacBook上測試過OpenDisplay](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)，它能用：iMac確實顯示了擴充套件桌面。但在Linux上，OpenDisplay只靠處理器壓縮畫面。在我的MacBook上，它的日誌顯示，壓縮一幀大約要24毫秒，從捕獲到傳送要60到100毫秒。每秒60幀的話，每16.7毫秒就需要一幀新畫面，處理器跟不上這個節奏。
+我已經[在這台執行Omarchy的MacBook上測試過OpenDisplay](/zh-tw/20261030-opendisplay-vieil-imac-ecran-mac-linux)，它能用：iMac確實顯示了擴充套件桌面。但在Linux上，OpenDisplay只靠處理器壓縮畫面。在我的MacBook上，它的日誌顯示，壓縮一幀大約要24毫秒，從捕獲到傳送要60到100毫秒。每秒60幀的話，每16.7毫秒就需要一幀新畫面，處理器跟不上這個節奏。
 
 Sunshine則可以用圖形晶片來壓縮，在英特爾和AMD晶片上透過VA-API實現（[Sunshine README](https://github.com/LizardByte/Sunshine){target="_blank" rel="noopener"}）。要跑4K，Sunshine建議至少用Intel HD Graphics 510。2017款MacBook Pro用的是第7代英特爾晶片（Kaby Lake），比它更新。想確認它能不能壓縮HEVC，就執行`vainfo`（軟體包`libva-utils`），找一行`VAProfileHEVCMain`，後面跟著`VAEntrypointEncSlice`。
 

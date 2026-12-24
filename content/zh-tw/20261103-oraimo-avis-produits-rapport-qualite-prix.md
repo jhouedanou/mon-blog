@@ -8,7 +8,7 @@ searchIntent: "Oraimo的產品（耳機、行動電源、廚房電器、清潔�
 tags: ["科技", "硬體", "評測", "非洲"]
 ---
 
-沒錯，我居然敢套用那個老反動派Pierre Perret的歌（就是他那首「Tout, tout, tout, vous saurez tout sur le zizi」，意思是「全部，全部，全部，關於小雞雞你全都會知道」）。但是有什麼辦法呢，我的音樂口味就是亂七八糟，美國說唱、日本音樂、Afrobeats和法語香頌混在一起。而且我能把藝術家和作品分開看（看看我是怎麼對[Omarchy和DHH](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)改主意的）。
+沒錯，我居然敢套用那個老反動派Pierre Perret的歌（就是他那首「Tout, tout, tout, vous saurez tout sur le zizi」，意思是「全部，全部，全部，關於小雞雞你全都會知道」）。但是有什麼辦法呢，我的音樂口味就是亂七八糟，美國說唱、日本音樂、Afrobeats和法語香頌混在一起。而且我能把藝術家和作品分開看（看看我是怎麼對[Omarchy和DHH](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)改主意的）。
 
 所以今天全部都講Oraimo。接下來要說的這些產品，我一分錢佣金都沒有。我寫這篇，是因為在阿必尚到處都能看到這個品牌和它的產品，很多人想知道它們到底值不值。
 
@@ -82,7 +82,7 @@ tags: ["科技", "硬體", "評測", "非洲"]
 
 ![Oraimo BoomPop Pro無線頭戴式耳機，黑色，頭梁上有金色點綴](/images/articles/oraimo-boompop-pro.webp)
 
-我很喜歡智慧手錶。我已經在[跟Infinix Watch 3的對比](/zh-cn/20251225-infinix-ou-oraimo)裡寫過Oraimo Watch Nova AM。今天這兩塊我都不戴了，因為我有[Google Pixel Watch](/zh-cn/20260311-comment-allumer-lecran-pixel-watch-notifications)，它更好。
+我很喜歡智慧手錶。我已經在[跟Infinix Watch 3的對比](/zh-tw/20251225-infinix-ou-oraimo)裡寫過Oraimo Watch Nova AM。今天這兩塊我都不戴了，因為我有[Google Pixel Watch](/zh-tw/20260311-comment-allumer-lecran-pixel-watch-notifications)，它更好。
 
 ![Oraimo Watch Nova AM智慧手錶，方形錶殼，黑色錶帶](/images/articles/oraimo-watch-nova-am.webp)
 

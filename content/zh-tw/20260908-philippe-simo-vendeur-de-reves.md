@@ -7,9 +7,9 @@ searchIntent: "Philippe Simo關於30歲擁有房產的爭議，為什麼問題�
 tags: ["觀點", "社會", "個人理財", "非洲"]
 ---
 
-從八月初開始，法語非洲的網路圈就在圍攻Philippe Simo，因為他說，到了30歲，如果你還沒有自己的主要住房，[「貧窮就在盯著你」](https://www.lebledparle.com/philippe-simo-sur-lacces-a-la-propriete-a-30-ans-si-tu-nes-pas-proprietaire-la-pauvrete-te-guette/){target="_blank" rel="noopener"}。幾十個頻道，包括那些靠「黑Philippe Simo」吃飯的頻道，[那一週的流量全靠這個](/zh-cn/20260822-oui-a-lexcision-non-diversion-rhetorique)。
+從八月初開始，法語非洲的網路圈就在圍攻Philippe Simo，因為他說，到了30歲，如果你還沒有自己的主要住房，[「貧窮就在盯著你」](https://www.lebledparle.com/philippe-simo-sur-lacces-a-la-propriete-a-30-ans-si-tu-nes-pas-proprietaire-la-pauvrete-te-guette/){target="_blank" rel="noopener"}。幾十個頻道，包括那些靠「黑Philippe Simo」吃飯的頻道，[那一週的流量全靠這個](/zh-tw/20260822-oui-a-lexcision-non-diversion-rhetorique)。
 
-我不打算參加（網際網路把話筒遞給了一幫愛發表意見的人，[我怎麼看他們](/zh-cn/20241022-restons-zen)，我已經說過了），所以不攻擊他本人，不說他是「feymân」（騙子），不給他扣詐騙的帽子。我要談的是他說的話，以及這些話值多少。
+我不打算參加（網際網路把話筒遞給了一幫愛發表意見的人，[我怎麼看他們](/zh-tw/20241022-restons-zen)，我已經說過了），所以不攻擊他本人，不說他是「feymân」（騙子），不給他扣詐騙的帽子。我要談的是他說的話，以及這些話值多少。
 
 ## 關於30歲買房的那句話是錯的
 
@@ -35,7 +35,7 @@ tags: ["觀點", "社會", "個人理財", "非洲"]
 
 我們的公眾榜樣是足球運動員、藝人，還有不少誰也不知道錢從哪裡來的人（我不點名，你知道是誰）。一個人在幾十萬人關注的頻道上講儲蓄、講回鄉投資、講積累財富，這是在把我們往上拉，哪怕他有一句話說砸了。
 
-問題在於，講這些的幾乎只有他一個人。如果有二十個思路各不相同的Philippe Simo，一句關於30歲的失言就只是眾多意見裡的一個，不會變成[一場圍獵](/zh-cn/20250115-l-histoire-danne)。
+問題在於，講這些的幾乎只有他一個人。如果有二十個思路各不相同的Philippe Simo，一句關於30歲的失言就只是眾多意見裡的一個，不會變成[一場圍獵](/zh-tw/20250115-l-histoire-danne)。
 
 所以，想往前走的人，去討論這個觀點，去糾正錯的地方，但是別毀掉今年我們僅有的幾場有用的討論之一。
 

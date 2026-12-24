@@ -13,7 +13,7 @@ tags: ["linux", "omarchy", "人工智慧", "氛圍編程", "硬體", "開源", "
 
 這個點子已經在GitHub上被人接了過去，有[tv-vibehack](https://github.com/Gathin23/tv-vibehack){target="_blank" rel="noopener"}和[dumbtv](https://github.com/humblemuzzu/dumbtv){target="_blank" rel="noopener"}這樣的專案。原理都一樣：Android電視跟我們的手機有同一個除錯工具ADB，Claude就用它把那些亂七八糟的東西關掉（[It's FOSS](https://itsfoss.com/news/debloat-smart-tv/){target="_blank" rel="noopener"}）。
 
-這讓我有了個主意。在[我對2017款MacBook Pro上的Omarchy的評測](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)裡，我最後留下了一台還沒來得及試的印表機。既然Claude能讓電視變聰明，那它說不定也能讓我的印表機在Linux上工作。
+這讓我有了個主意。在[我對2017款MacBook Pro上的Omarchy的評測](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)裡，我最後留下了一台還沒來得及試的印表機。既然Claude能讓電視變聰明，那它說不定也能讓我的印表機在Linux上工作。
 
 我答應過告訴你它到底能不能列印。它能列印。Claude找出了問題所在，並且修好了，額外還送了我一個小元件。
 
@@ -162,7 +162,7 @@ a401s-print --photo photo.jpg      # dithering for photos
 
 ## 我的發行版漂流到此為止
 
-發行版漂流者（distro hopper）就是頻繁更換Linux發行版的人，總在尋找那個一上來什麼都能用的版本。我就當過，先是在我的HP Pro x2平板上用Zorin OS，那時我在上面發現了[Ghostwriter](/zh-cn/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)，然後[又是Zorin，裝在一台MacBook上](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，Wi-Fi從來沒有好過，再然後是[抵制之後又不情不願裝上的Omarchy](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)。
+發行版漂流者（distro hopper）就是頻繁更換Linux發行版的人，總在尋找那個一上來什麼都能用的版本。我就當過，先是在我的HP Pro x2平板上用Zorin OS，那時我在上面發現了[Ghostwriter](/zh-tw/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)，然後[又是Zorin，裝在一台MacBook上](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，Wi-Fi從來沒有好過，再然後是[抵制之後又不情不願裝上的Omarchy](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)。
 
 我想，我的漂流今天結束了。
 

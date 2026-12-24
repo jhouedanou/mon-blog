@@ -13,13 +13,13 @@ tags: ["linux", "omarchy", "hyprland", "蘋果", "開源", "觀點"]
 
 有時候得承認自己錯了，也得承認自己什麼時候向恐懼低了頭，這一次，是害怕給他背書的恐懼。我把兩個問題混在了一起，一個是這個工具好不好，另一個是我怎麼看它的作者，而第一個問題，我連試都沒試就下了結論。
 
-我已經解釋過[為什麼放棄抵制Omarchy](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，裡面有你們的反應，還有讓這台MacBook起死回生所需的調整。這一篇是在2017款MacBook Pro上用了三天Omarchy的總結。
+我已經解釋過[為什麼放棄抵制Omarchy](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，裡面有你們的反應，還有讓這台MacBook起死回生所需的調整。這一篇是在2017款MacBook Pro上用了三天Omarchy的總結。
 
 ## Omarchy是什麼？
 
 Omarchy是一個基於Arch Linux的發行版，桌面用的是Hyprland。你不用拿滑鼠拖視窗，視窗會自己排好，你用鍵盤來操控。從快捷鍵到主題，一切都已經裝好、配置好。當前版本是4.0.4，9月15日發布（[GitHub](https://github.com/omacom/omarchy/releases){target="_blank" rel="noopener"}）。
 
-對舊Mac來說是好訊息，手冊承諾內建支援Intel Mac，安裝程式會自己加上博通（Broadcom）Wi-Fi驅動，以及2016和2017款MacBook Pro的鍵盤驅動（[Omarchy手冊](https://github.com/omacom/omarchy/blob/v4.0.4/manual/44-mac-support.md){target="_blank" rel="noopener"}）。如果你還記得我那個[在Zorin OS下用不了的Wi-Fi](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，讀到這裡真是鬆了一口氣。在我這邊，還是得[改一改我的CanalBox路由器的幾項設定](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，這個我已經解釋過了。
+對舊Mac來說是好訊息，手冊承諾內建支援Intel Mac，安裝程式會自己加上博通（Broadcom）Wi-Fi驅動，以及2016和2017款MacBook Pro的鍵盤驅動（[Omarchy手冊](https://github.com/omacom/omarchy/blob/v4.0.4/manual/44-mac-support.md){target="_blank" rel="noopener"}）。如果你還記得我那個[在Zorin OS下用不了的Wi-Fi](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，讀到這裡真是鬆了一口氣。在我這邊，還是得[改一改我的CanalBox路由器的幾項設定](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，這個我已經解釋過了。
 
 不過有一點要注意：Omarchy會清空整個硬碟。在Mac上，它不是那種可以跟macOS並排安裝的東西。
 
@@ -51,7 +51,7 @@ Hyprland是另一種組織工作的方式。第一天，你到處找視窗，因
 
 第一個小麻煩，我沒有聲音。揚聲器一聲不響，可系統顯示的音訊輸出完全正常。
 
-這是2016和2017款MacBook Pro的已知問題，它們的Cirrus Logic音訊晶片，Linux自帶的驅動支援得不好（[Arch Wiki](https://wiki.archlinux.org/title/Laptop/Apple){target="_blank" rel="noopener"}）。解決辦法是一個社群驅動[snd_hda_macbookpro](https://github.com/davidjo/snd_hda_macbookpro){target="_blank" rel="noopener"}，我裝上以後，聲音就回來了。我在上一篇文章裡[一步一步講了這個驅動怎麼裝](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)。在Arch上，它也有AUR軟體包：
+這是2016和2017款MacBook Pro的已知問題，它們的Cirrus Logic音訊晶片，Linux自帶的驅動支援得不好（[Arch Wiki](https://wiki.archlinux.org/title/Laptop/Apple){target="_blank" rel="noopener"}）。解決辦法是一個社群驅動[snd_hda_macbookpro](https://github.com/davidjo/snd_hda_macbookpro){target="_blank" rel="noopener"}，我裝上以後，聲音就回來了。我在上一篇文章裡[一步一步講了這個驅動怎麼裝](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)。在Arch上，它也有AUR軟體包：
 
 ```bash
 yay -S snd-hda-macbookpro-dkms-git
@@ -94,7 +94,7 @@ bluetoothctl info AA:BB:CC:DD:EE:FF
 yay -S hyprmon-bin
 ```
 
-我要試的就是這個。當你[從來不只用一塊螢幕工作](/zh-cn/20260810-double-moniteur-portable-blackview-dcm6)的時候，這可不是奢侈品。
+我要試的就是這個。當你[從來不只用一塊螢幕工作](/zh-tw/20260810-double-moniteur-portable-blackview-dcm6)的時候，這可不是奢侈品。
 
 ### 我的良心
 
@@ -112,9 +112,9 @@ yay -S hyprmon-bin
 
 我沒想到會得出這個結論，但從星期六起，我每天都在用我的2017款MacBook Pro，用得甚至比M1 MacBook還多。
 
-M1那台呢，自從我裝了macOS 27 「Golden Gate」，就感覺變慢了，我在[關於Mac和Linux的文章](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)裡提過。與此同時，這台在macOS Ventura之後就被蘋果放棄的機器，開啟Chrome毫不費力，一秒鐘換好主題，啟動時還下著《駭客帝國》的字元雨。你可以讓一台舊機器繼續活著，不用問任何人批不批准。我之前就已經這麼做了，把[舊iMac變成了副屏](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)。
+M1那台呢，自從我裝了macOS 27 「Golden Gate」，就感覺變慢了，我在[關於Mac和Linux的文章](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)裡提過。與此同時，這台在macOS Ventura之後就被蘋果放棄的機器，開啟Chrome毫不費力，一秒鐘換好主題，啟動時還下著《駭客帝國》的字元雨。你可以讓一台舊機器繼續活著，不用問任何人批不批准。我之前就已經這麼做了，把[舊iMac變成了副屏](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)。
 
-剩下的是大考，[熱敏印表機](/zh-cn/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)，我還沒有時間試。
+剩下的是大考，[熱敏印表機](/zh-tw/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)，我還沒有時間試。
 
 從紙面上看，Omarchy已經準備好了：CUPS列印服務已經安裝並啟用，在選單裡搜尋「Print Settings」就能新增印表機（[Omarchy常見問題](https://github.com/omacom/omarchy/blob/v4.0.4/manual/46-faq.md){target="_blank" rel="noopener"}）。不過，從4.0.2版起，網路印表機的自動發現被「暫時」停用了（[版本說明](https://github.com/omacom/omarchy/releases/tag/v4.0.2){target="_blank" rel="noopener"}），我可能得手動把地址填給它。
 

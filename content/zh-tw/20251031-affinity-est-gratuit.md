@@ -17,11 +17,11 @@ Affinity又一次讓所有人大吃一驚。在此之前，這套創意軟體是
 
 ## 為什麼免費的Affinity是好事
 
-我買過第1版，後來又買了第2版。儘管如此，我還是歡迎這個變化，因為在我看來，平面設計這個領域，[Adobe](/zh-cn/20241212-cher-gens-dadobe)不要一家獨大才更好。
+我買過第1版，後來又買了第2版。儘管如此，我還是歡迎這個變化，因為在我看來，平面設計這個領域，[Adobe](/zh-tw/20241212-cher-gens-dadobe)不要一家獨大才更好。
 
 所以對，Adobe仍然是標杆。我到現在都沒找到能替代Lightroom的軟體，特別是在修我用Ricoh Theta拍的照片的時候。就連Darktable和Affinity Photo也沒完全達到那個水準。
 
-但在其他方面，Affinity依然是我的首選，因為它的介面清晰，比Adobe的更有條理，商業模式也不靠訂閱。再加上出色的效能，還有各個平台上統一的體驗（可惜[Linux](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)除外，那邊一直沒有原生版本）。
+但在其他方面，Affinity依然是我的首選，因為它的介面清晰，比Adobe的更有條理，商業模式也不靠訂閱。再加上出色的效能，還有各個平台上統一的體驗（可惜[Linux](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)除外，那邊一直沒有原生版本）。
 
 這套軟體變得人人都能用，沒有金錢上的門檻，對獨立創作者來說是個很棒的訊息。
 
@@ -65,7 +65,7 @@ AI工具是可選的，體驗依然精緻，最初那種「反訂閱」的理念
 
 *2026年10月8日更新：說明了使用條件。用Affinity，一個免費的Canva帳號就夠了，但AI工具需要[Canva付費方案](https://www.affinity.studio/)。官方網站連結已更新（affinity.studio）。*
 
-*2026年10月：說到我對Lightroom的那點遺憾，我正在試用[ArtCraft，一套在Windows、Mac和Linux上模仿Adobe的開源軟體](/zh-cn/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)，尤其是用我的Theta預設試LightCraft。*
+*2026年10月：說到我對Lightroom的那點遺憾，我正在試用[ArtCraft，一套在Windows、Mac和Linux上模仿Adobe的開源軟體](/zh-tw/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)，尤其是用我的Theta預設試LightCraft。*
 
 *2026年11月8日更新：從2026年11月2日起，免費的Affinity應用也登陸了iPad，條件一樣（免費Canva帳號，AI工具只留給Canva付費方案），還多了一個為Apple Pencil打造的新工作區Sketch（[MacRumors](https://www.macrumors.com/2026/11/02/canva-free-affinity-app-ipad/){target="_blank" rel="noopener"}）。*
 

@@ -16,7 +16,7 @@ tags: ["教學", "開發"]
 
 - 伺服器的SSH許可權（最起碼要有phpMyAdmin + FTP）
 - 一份完整備份：檔案 + 資料庫
-- 新域名的DNS已經配置好（A記錄和CNAME記錄指向伺服器）。如果走Cloudflare，就透過Cloudflare的域名伺服器把域名交給它管，跟[我從Vercel遷移到Cloudflare Pages](/zh-cn/20260402-vercel-cloudflare-pages-migration)那篇文章裡的方案A一樣
+- 新域名的DNS已經配置好（A記錄和CNAME記錄指向伺服器）。如果走Cloudflare，就透過Cloudflare的域名伺服器把域名交給它管，跟[我從Vercel遷移到Cloudflare Pages](/zh-tw/20260402-vercel-cloudflare-pages-migration)那篇文章裡的方案A一樣
 - 一張準備好部署到新域名上的SSL證書
 
 > **黃金法則**：永遠不要在高峰時段做這件事。選一個流量低的時段。
@@ -83,7 +83,7 @@ sudo certbot --apache -d nouveau-domaine.com -d www.nouveau-domaine.com
 sudo certbot certonly --webroot -w /var/www/nouveau-domaine -d nouveau-domaine.com
 ```
 
-在CyberPanel上（[我為什麼從cPanel換到CyberPanel](/zh-cn/20260327-cpanel-cyberpanel-migration)）更簡單：**Websites > List Websites > SSL > Issue SSL**。
+在CyberPanel上（[我為什麼從cPanel換到CyberPanel](/zh-tw/20260327-cpanel-cyberpanel-migration)）更簡單：**Websites > List Websites > SSL > Issue SSL**。
 
 然後在PrestaShop後台啟用SSL：
 **Shop Parameters > General > Enable SSL**，還有**Enable SSL on all pages**。
@@ -103,7 +103,7 @@ rm -rf var/cache/prod/* var/cache/dev/*
 
 ## 第5步：做301重定向，別丟掉SEO排名
 
-對SEO來說，這是最重要的一步。沒有301重定向，你積累的排名會全部丟掉。這個部落格就經歷過，沒有重定向的舊地址讓我付出了什麼代價，我寫在[遷移後丟掉的SEO排名，我是怎麼找回來的](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
+對SEO來說，這是最重要的一步。沒有301重定向，你積累的排名會全部丟掉。這個部落格就經歷過，沒有重定向的舊地址讓我付出了什麼代價，我寫在[遷移後丟掉的SEO排名，我是怎麼找回來的](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
 
 在舊域名上，把這個`.htaccess`放到根目錄：
 

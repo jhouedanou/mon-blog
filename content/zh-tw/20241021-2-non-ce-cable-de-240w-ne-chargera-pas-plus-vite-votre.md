@@ -14,7 +14,7 @@ summary: "有個銷售員想賣給我一根240W的USB-C線，說是給我的2017
 
 第一種是因為修理費總愛亂收，第二種是因為出了名的不守工期、不守約，最後一種是因為他們當中不少人對自己賣的東西其實不太懂，卻用傲慢或者不誠實來填補腦子裡的空白。
 
-就拿我今天在城裡一家大商場碰到的這個銷售員來說吧，當時我正在找一根線，給我那台（其實也沒那麼老的）[2017款MacBook Pro](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)充電。
+就拿我今天在城裡一家大商場碰到的這個銷售員來說吧，當時我正在找一根線，給我那台（其實也沒那麼老的）[2017款MacBook Pro](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)充電。
 
 「先生您好，有什麼可以幫您的嗎？」
 
@@ -60,7 +60,7 @@ summary: "有個銷售員想賣給我一根240W的USB-C線，說是給我的2017
 
 這一點沒有哪個傲慢的銷售員能賣給你，得你自己知道。
 
-想看更多關於瓦數和舊Mac的故事：[透過USB-C給MacBook轉接供電的便攜雙螢幕顯示器](/zh-cn/20260810-double-moniteur-portable-blackview-dcm6)，還有[怎麼在外接SSD上安裝macOS，讓一台2017款舊iMac重獲新生](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)。
+想看更多關於瓦數和舊Mac的故事：[透過USB-C給MacBook轉接供電的便攜雙螢幕顯示器](/zh-tw/20260810-double-moniteur-portable-blackview-dcm6)，還有[怎麼在外接SSD上安裝macOS，讓一台2017款舊iMac重獲新生](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)。
 
 *更正，2026年10月8日：銷售員對240W的線說錯了，但我對60W的線也說錯了：用原裝的87W充電器，需要5A（100W）的USB-C線才能拿到全部功率；60W的線會把充電功率限制在60W。*
 

@@ -19,13 +19,13 @@ _所以我們可以心平氣和地談這件事，而不去消費受害者的慌�
 
 最近有個例子完美地說明了它有多過火：Anne事件。一個女人被一個冒充Brad Pitt的網路騙子（brouteur）盯上，一年半裡被騙走了[83萬歐元](https://www.parismatch.be/actualites/people/2025/01/13/anne-pensait-avoir-une-relation-avec-brad-pitt-elle-divorce-et-se-fait-escroquer-de-830-000-euros-4PRKTEXB4JAZFG36JEFN7BWDTI/){target="_blank" rel="noopener"}的鉅款。[一篇電視報道](https://www.ozap.com/actu/pour-la-protection-des-victimes-sept-a-huit-decide-de-retirer-le-replay-du-reportage-sur-le-faux-brad-pitt-qui-a-extorque-830000-euros-a-une-francaise/648321){target="_blank" rel="noopener"}講了她的故事之後，Twitter很快就被嘲笑淹沒了。短短幾個小時，本該是私事的事情變成了公開的熱鬧。
 
-報道的片段到處流傳，常常斷章取義。最抓人的段落被做成了表情包，玩笑和惡搞一個比一個過分。「Brad Pitt」這個話題標籤火了，推波助瀾的是嘲諷的評論，還有一些有時很殘忍的惡搞。[這種現象會自己養活自己](/zh-cn/20260822-oui-a-lexcision-non-diversion-rhetorique)，每個人都想拿出比別人更厲害的「貢獻」。
+報道的片段到處流傳，常常斷章取義。最抓人的段落被做成了表情包，玩笑和惡搞一個比一個過分。「Brad Pitt」這個話題標籤火了，推波助瀾的是嘲諷的評論，還有一些有時很殘忍的惡搞。[這種現象會自己養活自己](/zh-tw/20260822-oui-a-lexcision-non-diversion-rhetorique)，每個人都想拿出比別人更厲害的「貢獻」。
 
 ## Anne是怎麼掉進假Brad Pitt騙局的
 
-早在這件事之前，Anne的日子就已經很難了。她在跟腦癌作鬥爭，攜帶愛滋病毒，又剛剛經歷了一場折磨人的離婚。2023年，她接觸到社交網路，在這個世界裡她還是新手，不知道裡面藏著多少陷阱：圖片造假、身份盜用、[深度偽造](/zh-cn/20250604-liaetmoi)等等。
+早在這件事之前，Anne的日子就已經很難了。她在跟腦癌作鬥爭，攜帶愛滋病毒，又剛剛經歷了一場折磨人的離婚。2023年，她接觸到社交網路，在這個世界裡她還是新手，不知道裡面藏著多少陷阱：圖片造假、身份盜用、[深度偽造](/zh-tw/20250604-liaetmoi)等等。
 
-一切從一條看似無害的訊息開始，發訊息的女人自稱是Brad Pitt的母親。這個人定期給Anne寫信，跟她建立了信任。慢慢地，故事裡出現了別的角色：Brad Pitt本人、他的經紀人、他的經理。騙子們可真有辦法。他們偽造新聞報道、動過手腳的影片、官方檔案，甚至假護照。他們用[美國電話號碼](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)讓這個幻象更逼真。
+一切從一條看似無害的訊息開始，發訊息的女人自稱是Brad Pitt的母親。這個人定期給Anne寫信，跟她建立了信任。慢慢地，故事裡出現了別的角色：Brad Pitt本人、他的經紀人、他的經理。騙子們可真有辦法。他們偽造新聞報道、動過手腳的影片、官方檔案，甚至假護照。他們用[美國電話號碼](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)讓這個幻象更逼真。
 
 當假Brad Pitt宣佈自己得了腎癌時，陷阱合上了。Anne被這個訊息打動，開始回應對方提出的要錢請求。一年半裡，她總共轉了83萬歐元，堅信自己在幫助一位落難的名人。
 

@@ -18,7 +18,7 @@ tags: ["macOS", "開源", "清理工具", "PureMac", "自由軟體", "Homebrew"]
 
 PureMac是一款免費開源的macOS解除安裝和清理工具，用MIT許可證發布。沒有訂閱，不用註冊帳號，沒有遙測。這個應用從來不會偷偷往回「打電話」。
 
-程式碼是公開的，所以如果你是開發者（或者只是好奇：[不是程式設計師也可以愛上Mac和Linux](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)），你可以在刪除任何東西之前，自己查清楚它到底做了什麼。
+程式碼是公開的，所以如果你是開發者（或者只是好奇：[不是程式設計師也可以愛上Mac和Linux](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)），你可以在刪除任何東西之前，自己查清楚它到底做了什麼。
 
 ---
 
@@ -86,7 +86,7 @@ PureMac需要完全磁碟訪問許可權，才能讀取macOS保護的資料夾�
 
 ## 我的看法
 
-對一個每天要管伺服器和好幾台電腦的人來說（包括一台[用外接SSD裝上macOS救活的2017款iMac](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)），這種既不要訂閱、也不要你盲目信任的工具，正是我們需要的。如果你想比較一下，我也寫過[MacSai和Mole，CleanMyMac的另外兩個免費替代品](/zh-cn/20260901-macsai-mole-alternatives-gratuites-cleanmymac)。
+對一個每天要管伺服器和好幾台電腦的人來說（包括一台[用外接SSD裝上macOS救活的2017款iMac](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)），這種既不要訂閱、也不要你盲目信任的工具，正是我們需要的。如果你想比較一下，我也寫過[MacSai和Mole，CleanMyMac的另外兩個免費替代品](/zh-tw/20260901-macsai-mole-alternatives-gratuites-cleanmymac)。
 
 如果你想試試：`brew install --cask puremac`。
 

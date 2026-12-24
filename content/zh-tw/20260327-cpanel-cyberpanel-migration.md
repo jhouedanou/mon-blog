@@ -38,7 +38,7 @@ VPS本來就在Hostinger上，一台很強的伺服器，8個vCPU、32 GB記憶�
 
 **第二，它原生自帶OpenLiteSpeed。** 不用像在cPanel上那樣把Apache + Nginx + Engintron疊在一起。OpenLiteSpeed從安裝起就整合好了，效能上的差別就在這裡。
 
-**第三，介面現代又輕便。** 用了10年cPanel，你會以為要受點衝擊，但CyberPanel比想像中直觀。管理網站、資料庫、SSL證書，都有。（簽發證書只要點幾下，具體路徑我寫在了[給PrestaShop商店更換域名的指南](/zh-cn/20260331-migrer-prestashop-nouveau-nom-de-domaine)裡。）
+**第三，介面現代又輕便。** 用了10年cPanel，你會以為要受點衝擊，但CyberPanel比想像中直觀。管理網站、資料庫、SSL證書，都有。（簽發證書只要點幾下，具體路徑我寫在了[給PrestaShop商店更換域名的指南](/zh-tw/20260331-migrer-prestashop-nouveau-nom-de-domaine)裡。）
 
 ## 用數字看速度提升
 
@@ -65,7 +65,7 @@ VPS本來就在Hostinger上，一台很強的伺服器，8個vCPU、32 GB記憶�
 - **OpenLiteSpeed**透過LSAPI處理PHP，比Apache後面的PHP-FPM高效得多
 - **LiteSpeed Cache**（WordPress外掛）原生利用伺服器的能力，這跟通用的快取外掛不一樣
 - **OPcache**配置得當（512 MB記憶體，20,000個加速檔案）
-- **Redis**用於WordPress物件快取，每次載入省掉幾百個MySQL查詢（前提是給它設上限，不然[Redis最後會佔滿WordPress VPS的記憶體](/zh-cn/20261031-redis-plein-vps-wordpress-vider-limiter)）
+- **Redis**用於WordPress物件快取，每次載入省掉幾百個MySQL查詢（前提是給它設上限，不然[Redis最後會佔滿WordPress VPS的記憶體](/zh-tw/20261031-redis-plein-vps-wordpress-vider-limiter)）
 - **DNS**：我們發現Hostinger的主域名伺服器已經掛了，每次解析都造成15秒延遲。換成Cloudflare/Google，再用 `chattr +i` 鎖定
 
 ### 最終的技術棧
@@ -92,7 +92,7 @@ Client → Cloudflare CDN → Nginx (Engintron) → Apache → PHP-FPM + OPcache
 
 ### 2. ionCube + PHP 8.4的坑
 
-CyberPanel會很痛快地裝上 `lsphp84`（PHP 8.4），但ionCube Loader跟這個版本不相容。結果PHP徹底死鎖，沒有一個頁面能載入，日誌裡是一條看不懂的 *"No request delivery notification has been received from LSAPI application, possible dead lock"*。解決辦法是退回 `lsphp82`。（在CyberPanel上更新這些 `lsphp` 包的步驟，寫在[我那篇更新PHP防範PHP2Shell的文章](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)裡。）
+CyberPanel會很痛快地裝上 `lsphp84`（PHP 8.4），但ionCube Loader跟這個版本不相容。結果PHP徹底死鎖，沒有一個頁面能載入，日誌裡是一條看不懂的 *"No request delivery notification has been received from LSAPI application, possible dead lock"*。解決辦法是退回 `lsphp82`。（在CyberPanel上更新這些 `lsphp` 包的步驟，寫在[我那篇更新PHP防範PHP2Shell的文章](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)裡。）
 
 ### 3. 沒有相當於WHM的多帳戶管理
 
@@ -124,9 +124,9 @@ CyberPanel和OpenLiteSpeed並不完美，但它們免費、快，而且**沒有�
 
 **先在測試伺服器上做。** 開一台每月10美元的VPS，裝上CyberPanel，遷移一個不重要的網站。動生產環境之前，先弄清楚兩者的差別。
 
-**掌握命令列。** CyberPanel有網頁介面，但出問題的時候（一定會出問題），得靠SSH來解決。如果你對 `systemctl`、`vim` 和日誌不熟，先去練練。日誌已經不在cPanel原來放的地方了，兩邊的位置我都寫在了[我那篇講WordPress網站被黑的文章](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)裡。
+**掌握命令列。** CyberPanel有網頁介面，但出問題的時候（一定會出問題），得靠SSH來解決。如果你對 `systemctl`、`vim` 和日誌不熟，先去練練。日誌已經不在cPanel原來放的地方了，兩邊的位置我都寫在了[我那篇講WordPress網站被黑的文章](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)裡。
 
-**前面留著Cloudflare。** 免費的Cloudflare CDN放在OpenLiteSpeed前面，是很好的組合，快取、SSL和DDoS防護全都免費。（如果是靜態網站或Nuxt專案，Cloudflare甚至可以代替託管商，我[把這個部落格從Vercel遷到Cloudflare Pages](/zh-cn/20260402-vercel-cloudflare-pages-migration)時就是這麼做的。）
+**前面留著Cloudflare。** 免費的Cloudflare CDN放在OpenLiteSpeed前面，是很好的組合，快取、SSL和DDoS防護全都免費。（如果是靜態網站或Nuxt專案，Cloudflare甚至可以代替託管商，我[把這個部落格從Vercel遷到Cloudflare Pages](/zh-tw/20260402-vercel-cloudflare-pages-migration)時就是這麼做的。）
 
 **至少預留兩週。** 遷移網站、配置DNS、測試、遷移郵件，再加上躲不掉的bug，這是比較現實的最低限度。
 

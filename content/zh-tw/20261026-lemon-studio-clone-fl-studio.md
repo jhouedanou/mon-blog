@@ -8,7 +8,7 @@ searchIntent: "Lemon Studio這個藉助AI做出來的免費開源FL Studio克隆
 tags: ["觀點", "音樂", "人工智慧", "開源", "氛圍編程"]
 ---
 
-10月初，我寫過[ArtCraft，用Claude重做的Adobe全家桶](/zh-cn/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)。這一次，輪到FL Studio有了自己的免費開源克隆版，名字叫Lemon Studio。
+10月初，我寫過[ArtCraft，用Claude重做的Adobe全家桶](/zh-tw/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)。這一次，輪到FL Studio有了自己的免費開源克隆版，名字叫Lemon Studio。
 
 _更新，2026年10月28日：我測試過了。我的結論在文章最後。_
 
@@ -46,7 +46,7 @@ Lemon Studio是一款免費的開源音樂製作軟體（數字音訊工作站�
 
 將來，軟體開發的門檻可能會倒下。一個開發者，加上Claude，就能重做一家公司花了很多年才做出來的軟體。FL Studio從1998年就有了，那時候它還叫FruityLoops。
 
-對買不起它的人來說，這是好訊息。我在講[Koala Sampler，Mac上的免費取樣器](/zh-cn/20260822-koala-sampler-gratuit-mac-boom-bap)的文章裡寫過：很多人在Facebook群裡買破解版FL Studio，裡面經常帶著間諜軟體。一個免費又合法的克隆版，比那個強。
+對買不起它的人來說，這是好訊息。我在講[Koala Sampler，Mac上的免費取樣器](/zh-tw/20260822-koala-sampler-gratuit-mac-boom-bap)的文章裡寫過：很多人在Facebook群裡買破解版FL Studio，裡面經常帶著間諜軟體。一個免費又合法的克隆版，比那個強。
 
 但是，如果誰都能把任何東西重做一遍，光重做就不夠了。有兩件事會變得重要：
 
@@ -66,7 +66,7 @@ AI讓抄襲變得容易，品質和原創性卻沒有變容易。這是我的看
 
 不如去看看[MorningDAW](https://www.morningdaw.com/){target="_blank" rel="noopener"}，由Morningdew Media的Mattias Holmgren和Nicklas Holmgren開發。它是免費的，沒有試用期，沒有時間限制，支援macOS、Windows和Linux。你只需要註冊一個帳號就能下載。
 
-它看起來也是[氛圍編程（vibe coding）](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)做出來的，這一點我承認。[Bedroom Producers Blog](https://bedroomproducersblog.com/2026/10/24/morningdew-media-releases-morningdaw-a-free-daw-for-macos-windows-and-linux/){target="_blank" rel="noopener"}覺得它的介面有「一些vibe coding審美的常見特徵」。它還自帶一個助手，用你自己的Claude Code帳號來執行。開發者沒有說明他們是怎麼寫的程式碼。
+它看起來也是[氛圍編程（vibe coding）](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)做出來的，這一點我承認。[Bedroom Producers Blog](https://bedroomproducersblog.com/2026/10/24/morningdew-media-releases-morningdaw-a-free-daw-for-macos-windows-and-linux/){target="_blank" rel="noopener"}覺得它的介面有「一些vibe coding審美的常見特徵」。它還自帶一個助手，用你自己的Claude Code帳號來執行。開發者沒有說明他們是怎麼寫的程式碼。
 
 不過MorningDAW是原創的，沒有抄襲現有的軟體：
 

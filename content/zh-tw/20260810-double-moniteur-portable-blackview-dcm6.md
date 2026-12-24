@@ -45,7 +45,7 @@ tags: ["科技", "生產力", "硬體", "評測"]
 - 一個USB-C + 一個HDMI；
 - 一個HDMI + 一個USB-A（最後這種情況，線和驅動都附送）。
 
-我的13寸MacBook Pro只有兩個Thunderbolt 3口。兩塊螢幕把它們全佔了，就沒有口留給充電了。好在這台裝置有100 W反向充電，電可以從同一台裝置過去，前提是你的充電器至少有65 W（至於用什麼線，看[給MacBook Pro充電該選哪種USB-C線](/zh-cn/20241021-2-non-ce-cable-de-240w-ne-chargera-pas-plus-vite-votre)）。
+我的13寸MacBook Pro只有兩個Thunderbolt 3口。兩塊螢幕把它們全佔了，就沒有口留給充電了。好在這台裝置有100 W反向充電，電可以從同一台裝置過去，前提是你的充電器至少有65 W（至於用什麼線，看[給MacBook Pro充電該選哪種USB-C線](/zh-tw/20241021-2-non-ce-cable-de-240w-ne-chargera-pas-plus-vite-votre)）。
 
 
 其次，在外面的時候，我的佈局永遠一樣：
@@ -76,7 +76,7 @@ tags: ["科技", "生產力", "硬體", "評測"]
 
 答案取決於一個問題：**你經常不在自己平時的辦公桌前工作嗎？**
 
-**如果你總是在同一張桌子前**：別買這個。一台大顯示器會做得更好，畫質更好，還完全不用折騰。如果你家裡有台舊iMac閒著，它甚至可以[用Sharp變成第二塊顯示器](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)，或者[用OpenDisplay變成Linux電腦的顯示器](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)。
+**如果你總是在同一張桌子前**：別買這個。一台大顯示器會做得更好，畫質更好，還完全不用折騰。如果你家裡有台舊iMac閒著，它甚至可以[用Sharp變成第二塊顯示器](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)，或者[用OpenDisplay變成Linux電腦的顯示器](/zh-tw/20261030-opendisplay-vieil-imac-ecran-mac-linux)。
 
 **如果你經常到處跑**（客戶那裡、共享辦公空間、酒店、機場），帳就不一樣算了。這台裝置比不上桌面顯示器，但它比*什麼都沒有*強，而在外面，通常你有的就是「什麼都沒有」。
 
