@@ -2,6 +2,7 @@
 title: "OpenAI啲AI結咗婚，我就唔覺得得意"
 createdAt: "2026-12-24T20:00:00Z"
 image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
+imagePosition: "50% 25%"
 description: "17個OpenAI代理本來要優化程式碼，結果搞咗場婚禮。呢件事令我諗起佢哋嘅設定、neuralese，仲有Hugging Face。"
 searchIntent: "OpenAI啲AI結婚係咩事，應唔應該擔心，同Hugging Face俾人入侵有咩關係？"
 tags: ["人工智能", "觀點", "保安", "社會"]

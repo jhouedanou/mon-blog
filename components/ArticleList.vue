@@ -30,6 +30,7 @@
                 <img
                     v-if="featured.image"
                     :src="featured.image"
+                    :style="featured.imagePosition ? { objectPosition: featured.imagePosition } : undefined"
                     :alt="imgText(featured.title)"
                     :title="imgText(featured.title)"
                     width="1600"

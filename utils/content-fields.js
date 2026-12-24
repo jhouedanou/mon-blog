@@ -8,6 +8,7 @@ export const ARTICLE_LIST_FIELDS = [
   'summary',
   'searchIntent',
   'image',
+  'imagePosition',
   'createdAt',
   'updatedAt',
   'tags',
