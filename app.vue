@@ -4,7 +4,7 @@
 
     <a href="#main-content" class="skip-link">{{ $t('skipToContent') }}</a>
 
-    <!-- Les modes immersifs (/vr, /blogvision) ont leur propre barre. -->
+    <!-- Le mode immersif (/vr) a sa propre barre. -->
     <SiteHeader v-if="!immersive" />
 
     <main id="main-content">
@@ -13,7 +13,6 @@
 
     <ClientOnly v-if="!immersive">
       <ScrollToTop />
-      <BlogvisionSheet />
     </ClientOnly>
   </NuxtLayout>
 </template>
@@ -22,9 +21,9 @@
 import { useI18n } from 'vue-i18n'
 import ScrollToTop from '~/components/ScrollToTop.vue'
 import SiteHeader from '~/components/SiteHeader.vue'
-import BlogvisionSheet from '~/components/BlogvisionSheet.vue'
 import { SITE_URL, SITE_NAME, AUTHOR_NAME, AUTHOR_JOB_TITLE, PERSON_ID, PERSON_URL, WEBSITE_ID, BLOG_ID, SAME_AS } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
+import { viewModeScript } from '~/utils/view-mode.js'
 
 const { locale } = useI18n()
 const route = useRoute()
@@ -148,6 +147,12 @@ useHead(() => ({
       innerHTML: languageRedirectScript(untranslatedSlugs),
     },
     {
+      // Mode animé ou classique, avant le premier rendu (voir utils/view-mode.js).
+      id: 'mode-init',
+      tagPosition: 'head',
+      innerHTML: viewModeScript,
+    },
+    {
       // Exécuté avant le premier rendu : pose le thème (sombre, ou clair si le
       // lecteur l'a choisi pendant la visite) sur <html> pour éviter un flash
       // de la mauvaise couleur.
@@ -156,7 +161,7 @@ useHead(() => ({
       innerHTML: `(function(){try{var l=false;try{l=sessionStorage.getItem('${THEME_OVERRIDE_KEY}')==='light'}catch(e){}document.documentElement.setAttribute('data-theme',l?'light':'dark')}catch(e){}})();`,
     },
   ],
-  // Pas de `data-theme` ici : unhead ré-appliquerait la valeur à chaque mise à
+  // Pas de `data-theme` ni de `data-mode` ici : unhead ré-appliquerait la valeur à chaque mise à
   // jour réactive et écraserait le thème posé par le script ci-dessus. Sans
   // JavaScript, `html:not([data-theme])` reçoit les couleurs du thème sombre.
   htmlAttrs: {
@@ -187,6 +192,13 @@ html {
 main {
   background: transparent;
   min-height: calc(100vh - var(--header-h));
+}
+
+/* Mode de visite (utils/view-mode.js). Sans JavaScript, `data-mode` manque :
+   on voit la version classique. */
+html:not([data-mode='anime']) .when-anime,
+html[data-mode='anime'] .when-classic {
+  display: none !important;
 }
 
 /* Skip link */

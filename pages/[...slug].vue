@@ -18,6 +18,10 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
+        <p v-if="hasAnimatic" class="article-header__modes">
+          <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
+          <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
+        </p>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -38,8 +42,11 @@
       </div>
     </section>
 
+    <!-- Les scènes ne viennent qu'au clic sur « Voir en animé » : le billet s'ouvre sur son texte. -->
+    <ArticleAnimatic v-if="animated" ref="animaticEl" :article="article" @skip="toText" />
+
     <div class="article-layout">
-      <article class="article-container">
+      <article ref="textEl" class="article-container" tabindex="-1">
         <div v-if="articleSummary" class="article-summary">
           <span class="article-summary__label">{{ $t('summary') }}</span>
           <p>{{ articleSummary }}</p>
@@ -91,8 +98,9 @@
 import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
-import { onMounted, watch, computed, nextTick } from "vue";
+import { onMounted, watch, computed, nextTick, ref } from "vue";
 import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
+import ArticleAnimatic from "~/components/ArticleAnimatic.vue";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -106,6 +114,8 @@ import { articleGraph } from "~/utils/schema.js";
 import { frenchSpacing } from "~/utils/typography.js";
 import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
+import { useJump } from "~/composables/useJump.js";
+import { isAnimatedInText } from "~/data/animatics/index.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
   THEME_DEFINITIONS,
@@ -120,6 +130,18 @@ const route = useRoute();
 const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useArticleImageText();
+const textEl = ref(null);
+const toText = useJump(textEl, 96);
+const hasAnimatic = !isAnimatedInText(route.path);
+const animated = ref(false);
+const animaticEl = ref(null);
+const toScenes = useJump(computed(() => animaticEl.value?.$el));
+async function showScenes() {
+  animated.value = true;
+  await nextTick();
+  toScenes();
+  window.gtag?.("event", "animatic_open", { article: route.path.split("/").pop() });
+}
 const { untranslatedSlugs } = useAppConfig();
 // Langues où ce billet existe : le chinois seulement s'il est traduit.
 const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)
@@ -436,6 +458,10 @@ function capitalize(text) {
   gap: 0.45rem;
 }
 
+.article-header__modes {
+  margin: 0 0 1.25rem;
+}
+
 .article-header__tags {
   margin-bottom: 0.75rem;
 }
@@ -451,6 +477,9 @@ function capitalize(text) {
   width: 100%;
   min-width: 0;
   padding: 0 0 2rem;
+
+  /* Reçoit le focus après « Lire le texte », sans cadre. */
+  &:focus { outline: none; }
 }
 
 /* Résumé : un chapô en Fraunces italique, sans encadré. Le mot « Résumé »

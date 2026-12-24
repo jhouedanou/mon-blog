@@ -47,9 +47,9 @@ i18n: {
     // Les articles viennent déjà de /api/_sitemap-urls avec leur lastmod ;
     // la source document-driven les ajouterait une seconde fois sans date.
     excludeAppSources: ['@nuxt/content:document-driven'],
-    // /vr et /blogvision : vues alternatives des mêmes articles, en noindex.
-    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/blogvision', '/en/vr', '/en/blogvision',
-      ...CHINESE_LOCALES.flatMap((code) => [`/${code}/vr`, `/${code}/blogvision`])],
+    // /vr : autre vue des mêmes articles, en noindex.
+    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/en/vr',
+      ...CHINESE_LOCALES.map((code) => `/${code}/vr`)],
     xsl: false,
     credits: false,
   },
@@ -79,13 +79,11 @@ i18n: {
         '/a-propos',
         '/cv',
         '/vr',
-        '/blogvision',
         '/en/vr',
-        '/en/blogvision',
         '/confidentialite',
         '/en',
         // Toutes les pages existent en chinois, y compris celles sans lien interne.
-        ...CHINESE_LOCALES.flatMap((code) => ['', '/tags', '/themes', '/themes/tutoriels', '/themes/apple', '/themes/developpement', '/themes/afrique-numerique', '/themes/opinions', '/a-propos', '/cv', '/confidentialite', '/vr', '/blogvision'].map((page) => `/${code}${page}`)),
+        ...CHINESE_LOCALES.flatMap((code) => ['', '/tags', '/themes', '/themes/tutoriels', '/themes/apple', '/themes/developpement', '/themes/afrique-numerique', '/themes/opinions', '/a-propos', '/cv', '/confidentialite', '/vr'].map((page) => `/${code}${page}`)),
         '/en/tags',
         '/en/themes',
         '/en/themes/tutoriels',
@@ -164,7 +162,7 @@ i18n: {
         // Ajouter ici le nom de toute nouvelle icône utilisée dans un template.
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
+          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_downward,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
         },
         { rel: 'apple-touch-icon', sizes: '57x57', href: '/apple-icon-57x57.png' },
         { rel: 'apple-touch-icon', sizes: '60x60', href: '/apple-icon-60x60.png' },
@@ -226,6 +224,16 @@ i18n: {
     '/manifest.json': { prerender: false },
     // En dernier : garantit qu'aucune règle de prerender n'écrase une redirection.
     ...buildRedirectRouteRules(301),
+  },
+  hooks: {
+    // Scènes des billets : sans ça, Nuxt précharge celles de tous les billets sur
+    // chaque page, même en mode classique. ArticleAnimatic charge la bonne.
+    'build:manifest'(manifest) {
+      const animatics = /components\/animatics\//
+      for (const chunk of Object.values(manifest)) {
+        chunk.dynamicImports = chunk.dynamicImports?.filter((id) => !animatics.test(id))
+      }
+    },
   },
   compatibilityDate: '2024-10-10'
 })
