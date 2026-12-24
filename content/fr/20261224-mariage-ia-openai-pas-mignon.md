@@ -2,6 +2,7 @@
 title: "Des IA d'OpenAI se sont mariées, et je ne trouve pas ça mignon"
 createdAt: "2026-12-24T20:00:00Z"
 image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
+imagePosition: "50% 25%"
 description: "17 agents d'OpenAI devaient optimiser du code, ils ont organisé un mariage. Ce que ça dit de leur configuration, du neuralese et de Hugging Face."
 searchIntent: "Que s'est-il passé avec les IA d'OpenAI qui se sont mariées, faut-il s'en inquiéter, et quel rapport avec le piratage de Hugging Face ?"
 tags: ["IA", "opinion", "sécurité", "société"]

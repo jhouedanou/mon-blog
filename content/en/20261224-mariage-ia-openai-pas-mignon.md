@@ -2,6 +2,7 @@
 title: "OpenAI's AIs got married, and I don't find it cute"
 createdAt: "2026-12-24T20:00:00Z"
 image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
+imagePosition: "50% 25%"
 description: "17 OpenAI agents were supposed to optimize code, and they threw a wedding. What it says about their configuration, neuralese and Hugging Face."
 searchIntent: "What happened with the OpenAI AIs that got married, should we worry, and how does it relate to the Hugging Face hack?"
 tags: ["AI", "opinion", "security", "society"]
