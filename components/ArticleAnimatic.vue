@@ -1,9 +1,8 @@
 <template>
-  <!-- Les scènes du billet, entre l'ouverture et le texte. Le HTML généré ne
-       contient qu'un emplacement vide, réservé pour que le texte ne bouge pas à
-       l'arrivée des scènes. Elles répètent des phrases du texte : les lecteurs
+  <!-- Les scènes du billet, entre l'ouverture et le texte, après un clic sur
+       « Voir en animé ». Elles répètent des phrases du texte : les lecteurs
        d'écran passent directement à celui-ci. -->
-  <section v-if="mode !== 'classique'" class="article-animatic when-anime">
+  <section class="article-animatic">
     <button v-if="scenes" type="button" class="article-animatic__skip" @click="$emit('skip')">
       {{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i>
     </button>
@@ -12,8 +11,7 @@
 </template>
 
 <script setup>
-import { onMounted, shallowRef, watch } from 'vue'
-import { useViewMode } from '~/composables/useViewMode.js'
+import { onMounted, shallowRef } from 'vue'
 import { loadAnimatic } from '~/data/animatics/index.js'
 
 const props = defineProps({
@@ -21,16 +19,11 @@ const props = defineProps({
 })
 defineEmits(['skip'])
 
-const { mode } = useViewMode()
 const scenes = shallowRef(null)
 
-async function load() {
-  if (mode.value !== 'anime' || scenes.value) return
+onMounted(async () => {
   scenes.value = (await loadAnimatic(props.article._path.split('/').pop())).default
-}
-
-onMounted(load)
-watch(mode, load)
+})
 </script>
 
 <style lang="scss" scoped>

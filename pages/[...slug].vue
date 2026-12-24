@@ -19,8 +19,8 @@
           </template>
         </p>
         <p v-if="hasAnimatic" class="article-header__modes">
-          <button type="button" class="btn btn--secondary when-anime" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
-          <button type="button" class="btn btn--secondary when-classic" @click="toggle"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
+          <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
+          <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
         </p>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
@@ -42,7 +42,8 @@
       </div>
     </section>
 
-    <ArticleAnimatic v-if="hasAnimatic" :article="article" @skip="toText" />
+    <!-- Les scènes ne viennent qu'au clic sur « Voir en animé » : le billet s'ouvre sur son texte. -->
+    <ArticleAnimatic v-if="animated" ref="animaticEl" :article="article" @skip="toText" />
 
     <div class="article-layout">
       <article ref="textEl" class="article-container" tabindex="-1">
@@ -113,7 +114,6 @@ import { articleGraph } from "~/utils/schema.js";
 import { frenchSpacing } from "~/utils/typography.js";
 import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
-import { useViewMode } from "~/composables/useViewMode.js";
 import { useJump } from "~/composables/useJump.js";
 import { isAnimatedInText } from "~/data/animatics/index.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
@@ -130,10 +130,18 @@ const route = useRoute();
 const { locale, t } = useI18n();
 const localePath = useLocalePath();
 const imgText = useArticleImageText();
-const { toggle } = useViewMode();
 const textEl = ref(null);
 const toText = useJump(textEl, 96);
 const hasAnimatic = !isAnimatedInText(route.path);
+const animated = ref(false);
+const animaticEl = ref(null);
+const toScenes = useJump(computed(() => animaticEl.value?.$el));
+async function showScenes() {
+  animated.value = true;
+  await nextTick();
+  toScenes();
+  window.gtag?.("event", "animatic_open", { article: route.path.split("/").pop() });
+}
 const { untranslatedSlugs } = useAppConfig();
 // Langues où ce billet existe : le chinois seulement s'il est traduit.
 const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)

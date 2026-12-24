@@ -195,15 +195,16 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   sa barre `.mode-bar`. Un clic sur une miniature ouvre `ArticleSheet`. Elle est en
   `noindex, follow` et hors sitemap : c'est une autre vue des mêmes articles. Elle a un lien
   texte dans l'en-tête.
-- **Mode animé et mode classique** : le mode animé est celui par défaut. À l'accueil,
-  `HomeGrid` montre les billets en mosaïque. Dans un billet, `ArticleAnimatic` place les
-  scènes entre l'ouverture et le texte, avec un bouton « Lire le texte » toujours visible.
-  `ViewModeToggle`, dans l'en-tête, passe d'un mode à l'autre, et le choix est gardé dans
-  `localStorage`. Le HTML généré contient toujours la version classique complète : c'est elle
-  que lisent les visiteurs sans JavaScript. Ne jamais poser l'animation par-dessus le texte.
-  Un lien vers un intertitre (`#…`) et le réglage « réduire les animations » ouvrent le mode
-  classique. Règles dans `utils/view-mode.js` ; classes `.when-anime` et `.when-classic` pour
-  ce qui n'existe que dans un mode.
+- **Mode animé et mode classique** : seulement à l'accueil. Le mode animé est celui par
+  défaut : `HomeGrid` montre les billets en mosaïque. `ViewModeToggle`, dans l'en-tête, passe
+  d'un mode à l'autre, et le choix est gardé dans `localStorage`. Le HTML généré contient
+  toujours la version classique complète : c'est elle que lisent les visiteurs sans
+  JavaScript. Le réglage « réduire les animations » ouvre le mode classique. Règles dans
+  `utils/view-mode.js` ; classes `.when-anime` et `.when-classic` pour ce qui n'existe que
+  dans un mode.
+- **Billet en animé** : un billet s'ouvre toujours sur son texte. Le bouton « Voir en animé »
+  de son en-tête fait venir les scènes entre l'ouverture et le texte (`ArticleAnimatic`), avec
+  un bouton « Lire le texte » toujours visible. Ne jamais poser l'animation par-dessus le texte.
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
   téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
   rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile

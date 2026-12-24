@@ -26,13 +26,13 @@
              ils vivent dans les actions de l'en-tête et le pied de page. -->
         <a href="/feed.xml" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('rssFeed') }}</a>
         <NuxtLink :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
-        <ViewModeToggle v-if="hasModes" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
+        <ViewModeToggle v-if="isHome" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
         <a :href="CV_URL" class="site-header__nav-link site-header__nav-link--mobile site-header__nav-link--external" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="closeMenu">{{ $t('cv') }}</a>
       </nav>
 
       <div class="site-header__actions">
         <NuxtLink :to="localePath('/vr')" class="site-header__mode" :aria-label="$t('vrModeLabel')">{{ $t('vrMode') }}</NuxtLink>
-        <ViewModeToggle v-if="hasModes" class="site-header__mode" />
+        <ViewModeToggle v-if="isHome" class="site-header__mode" />
         <button
           type="button"
           class="site-header__icon-btn"
@@ -85,8 +85,6 @@ const { locale } = useI18n()
 const route = useRoute()
 const isHome = computed(() => /^\/((en|zh-cn|zh-tw|zh-hk)\/?)?$/.test(route.path))
 
-// Les pages qui existent en deux modes : l'accueil et les billets.
-const hasModes = computed(() => isHome.value || /\/\d{8}-[^/]+\/?$/.test(route.path))
 
 const isDark = ref(true)
 const mobileMenuOpen = ref(false)

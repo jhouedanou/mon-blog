@@ -2,7 +2,7 @@ import { useState } from '#app'
 import { VIEW_MODE_KEY } from '~/utils/view-mode.js'
 
 /**
- * Mode de visite, tenu à jour par plugins/view-mode.client.js. `null` jusqu'au
+ * Mode de l'accueil, tenu à jour par plugins/view-mode.client.js. `null` jusqu'au
  * montage : le HTML généré ne connaît pas le choix du visiteur, et c'est
  * l'attribut `data-mode` de <html> qui montre ou cache en attendant.
  */
