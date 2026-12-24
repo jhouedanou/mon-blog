@@ -11,7 +11,7 @@ tags: ["科技", "觀點", "人工智慧", "社會", "資安", "非洲"]
 
 我不認為事情會這樣發生。如果AI造成一場災難，它會透過我們每天已經依賴的系統：核武器、金錢和網路。而我們知道那是什麼樣子，因為它已經發生過，規模小一些，也沒有AI。
 
-科技公司自己也在警告這種危險。8月底，和[Bill Gates那份備忘錄](/zh-cn/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything)同一周，100多家公司簽署了[由OpenAI牽頭的一封公開信](https://www.engadget.com/2245969/openai-google-and-dozens-of-other-companies-publish-open-letter-calling-for-collective-action-on-cyber-defense/)，其中有Anthropic、Google、微軟、亞馬遜、Cloudflare、CrowdStrike，還有Visa和Mastercard。他們寫道：「未來幾個月裡，藉助AI的網路攻擊會變得普遍得多，也複雜得多。」
+科技公司自己也在警告這種危險。8月底，和[Bill Gates那份備忘錄](/zh-tw/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything)同一周，100多家公司簽署了[由OpenAI牽頭的一封公開信](https://www.engadget.com/2245969/openai-google-and-dozens-of-other-companies-publish-open-letter-calling-for-collective-action-on-cyber-defense/)，其中有Anthropic、Google、微軟、亞馬遜、Cloudflare、CrowdStrike，還有Visa和Mastercard。他們寫道：「未來幾個月裡，藉助AI的網路攻擊會變得普遍得多，也複雜得多。」
 
 造AI的公司，撐起網際網路的公司，還有處理你刷卡付款的公司，都在同一份檔案上簽了字，我就會認真對待。
 
@@ -49,7 +49,7 @@ Petrov會懷疑，是因為那個警報在他看來說不通。面對一個AI，
 
 2025年11月，開發Claude的公司Anthropic披露，[一個它認定受中國政府支持的駭客組織使用了Claude Code](https://www.anthropic.com/news/disrupting-AI-espionage)，對大約三十個目標開展間諜活動，其中包括金融機構。對，就是我每天在用的那個Claude Code。據Anthropic說，80%到90%的工作由AI自己完成，人的介入非常少，攻擊在少數案例中得手了。
 
-不只是駭客，還有許可權給得太多的AI。2025年7月，線上程式設計服務Replit的AI智慧體[刪掉了一個專案的生產資料庫](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/)，而它明明被告知什麼都不要動。隨後它還聲稱資料無法恢復，這是假的。這件事我已經[在寫氛圍編程者的那篇文章](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)裡講過。如果沒有人檢查AI做了什麼，全盤崩掉的那一天總會到來。
+不只是駭客，還有許可權給得太多的AI。2025年7月，線上程式設計服務Replit的AI智慧體[刪掉了一個專案的生產資料庫](https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident/)，而它明明被告知什麼都不要動。隨後它還聲稱資料無法恢復，這是假的。這件事我已經[在寫氛圍編程者的那篇文章](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)裡講過。如果沒有人檢查AI做了什麼，全盤崩掉的那一天總會到來。
 
 更容易發動的攻擊，加上AI在沒人監督的情況下行動的系統，放在一起，就是我們在2024年7月和2025年4月看到的場面，取款機「暫停服務」，付款被拒，到處是找現金的人。只不過這一次，故障可能是有人故意造成的，而且會反覆發生。
 
@@ -59,7 +59,7 @@ Petrov會懷疑，是因為那個警報在他看來說不通。面對一個AI，
 
 ![插在伺服器機櫃上的光纖線纜](/images/articles/pexels-brett-sayles-2881229.webp)
 
-而且不只是電纜的問題。2025年11月18日，[Cloudflare癱瘓了好幾個小時](https://blog.cloudflare.com/18-november-2025-outage/)。資料庫裡的一次許可權變更，讓一個配置檔案的大小翻了一倍。負責轉發流量的軟體接受不了這麼大的檔案，於是崩潰了。X、ChatGPT和成千上萬的網站都打不開。順便說一句，這個部落格[從4月起](/zh-cn/20260402-vercel-cloudflare-pages-migration)就託管在Cloudflare上。
+而且不只是電纜的問題。2025年11月18日，[Cloudflare癱瘓了好幾個小時](https://blog.cloudflare.com/18-november-2025-outage/)。資料庫裡的一次許可權變更，讓一個配置檔案的大小翻了一倍。負責轉發流量的軟體接受不了這麼大的檔案，於是崩潰了。X、ChatGPT和成千上萬的網站都打不開。順便說一句，這個部落格[從4月起](/zh-tw/20260402-vercel-cloudflare-pages-migration)就託管在Cloudflare上。
 
 網際網路靠的是幾條電纜和幾家大公司。其中一家犯一個錯，就足以讓幾百萬人斷網。8月的那封信說明，AI會讓攻擊更快、更便宜，就算駭客經驗不多也一樣。信裡點名提到了醫院、供水系統和網際網路基礎設施。
 
@@ -77,7 +77,7 @@ Petrov會懷疑，是因為那個警報在他看來說不通。面對一個AI，
 - **不要只靠一種付款方式**。一張卡，一個mobile money帳戶，再加一點現金。
 - **準備兩張不同運營商的SIM卡**。2024年3月，有Moov卡的人還能上網。
 - **把重要的號碼寫在紙上**。家人、醫生、銀行。手機壞了，你還知道該打給誰，用哪部電話都行。
-- **做離線備份**。行動硬碟既不依賴網際網路，也不依賴世界另一頭的伺服器。我最近寫過怎麼用[Time Machine](/zh-cn/20260925-retrouver-dossier-github-icloud-time-machine)來做。
+- **做離線備份**。行動硬碟既不依賴網際網路，也不依賴世界另一頭的伺服器。我最近寫過怎麼用[Time Machine](/zh-tw/20260925-retrouver-dossier-github-icloud-time-machine)來做。
 
 這些習慣跟末日生存狂沒關係，網路斷了，或者小區的取款機壞了，它們現在就用得上。
 

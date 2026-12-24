@@ -71,13 +71,13 @@ The config.json file has an error on line 12, a comma is missing.
 
 ## 天網、我的假期和我侄女
 
-那麼，天網什麼時候來？沒有日期，日曆上也沒有安排機器起義。我以前寫過，[AI末日](/zh-cn/20260926-apocalypse-ia-nucleaire-distributeurs-internet)更可能透過核武器、金錢和網路發生，neuralese沒有改變這一點。
+那麼，天網什麼時候來？沒有日期，日曆上也沒有安排機器起義。我以前寫過，[AI末日](/zh-tw/20260926-apocalypse-ia-nucleaire-distributeurs-internet)更可能透過核武器、金錢和網路發生，neuralese沒有改變這一點。
 
 不過，這個話題是嚴肅的。要不要讓自己的智慧體說neuralese，決定權在公司手裡，問題是它們會不會為了速度，放棄看懂自家AI在做什麼。微軟證明了可以用文字明文禁止，現在就看其他公司會不會跟上。
 
 ![一個小女孩趴在客廳地毯上，用懷疑的眼神看著平板電腦](/images/articles/pexels-werner-pfennig-6482238.webp)
 
-對我侄女來說，防範天網最好的辦法，就是學會核實她在網上讀到的東西，Axios的標題也不例外。我已經在用AI給她準備[複習指南](/zh-cn/20261016-pourquoi-lia-ne-me-remplacera-pas)了，所以她不妨也學學，別把機器說的話全都當真。
+對我侄女來說，防範天網最好的辦法，就是學會核實她在網上讀到的東西，Axios的標題也不例外。我已經在用AI給她準備[複習指南](/zh-tw/20261016-pourquoi-lia-ne-me-remplacera-pas)了，所以她不妨也學學，別把機器說的話全都當真。
 
 所以就這樣吧，我的假留著度假用，我侄女待在家裡，而我會繼續讀AI寫的東西，只要它寫的是我看得懂的語言。
 

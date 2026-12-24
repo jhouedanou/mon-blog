@@ -43,7 +43,7 @@ tags: ["觀點", "專案管理", "開發", "方法"]
 
 ### 1. 我不在WhatsApp上回復
 
-在WhatsApp上問的技術問題，沒有見證人，也沒有存檔，三個星期以後誰也找不到。如果問題是從那裡來的，答覆就用郵件發出去。我在另一篇文章裡解釋過[為什麼WhatsApp不是工作工具](/zh-cn/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)。
+在WhatsApp上問的技術問題，沒有見證人，也沒有存檔，三個星期以後誰也找不到。如果問題是從那裡來的，答覆就用郵件發出去。我在另一篇文章裡解釋過[為什麼WhatsApp不是工作工具](/zh-tw/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)。
 
 ### 2. 我抄送所有人
 

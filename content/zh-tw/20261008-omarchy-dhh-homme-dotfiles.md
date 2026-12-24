@@ -123,7 +123,7 @@ Omarchy沒有自己解決所有問題。下面是我必須做的三處改動。
 
 ### 在CanalBox上調整Wi-Fi設定
 
-剛裝好的時候，Wi-Fi不能用。我得去改[我的CanalBox](/zh-cn/20260924-changer-mot-de-passe-wifi-canalbox-canal-plus-afrique)上的一些設定，那是我家的上網盒子。
+剛裝好的時候，Wi-Fi不能用。我得去改[我的CanalBox](/zh-tw/20260924-changer-mot-de-passe-wifi-canalbox-canal-plus-afrique)上的一些設定，那是我家的上網盒子。
 
 ### 用`omarchy update`更新，而不是`pacman -Syu`
 
@@ -167,7 +167,7 @@ speaker-test -c 2 -t wav -l 1
 
 關於DHH，我沒有改變看法，他寫移民的那些文章就是那樣，在這一點上我仍然同意Korben。關於Omarchy，我改變了看法，這不怎麼光彩，但我寧願告訴你，也不想藏著。
 
-三天以後，我在[2017款MacBook Pro上的Omarchy體驗總結](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)裡盤點了哪些能用、哪些還不能用（藍牙、外接顯示器），還有等著我的[熱敏印表機](/zh-cn/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)。
+三天以後，我在[2017款MacBook Pro上的Omarchy體驗總結](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)裡盤點了哪些能用、哪些還不能用（藍牙、外接顯示器），還有等著我的[熱敏印表機](/zh-tw/20261021-imprimante-thermique-netum-a401s-linux-omarchy-claude)。
 
 ## 資料來源
 

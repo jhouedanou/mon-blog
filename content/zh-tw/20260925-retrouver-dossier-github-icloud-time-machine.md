@@ -7,11 +7,11 @@ searchIntent: "Mac上的GitHub資料夾被iCloud雲盤的「桌面與文稿資�
 tags: ["教學", "蘋果", "macos", "icloud", "git", "開發"]
 ---
 
-> **開始之前。** 有人問我最近怎麼這麼高產，我來回答：對，我用AI。幾個月來，它一直在**修改**我的文章，更重要的是，它會去Pexels找配圖，比如這篇文章裡的這些。問題出在濫用AI。就我而言，它幫我避免錯別字，也幫我改進front matter，也就是每篇文章開頭的資訊塊（標題、日期、圖片、描述、標籤），因為[這個部落格完全靠Markdown檔案執行](/zh-cn/20241021-pendaison-de-cremaillere)。更不用說，它還讓我更容易做出新功能，比如[Koala Sampler那篇文章](/zh-cn/20260822-koala-sampler-gratuit-mac-boom-bap)裡的輪播圖和音訊播放器。
+> **開始之前。** 有人問我最近怎麼這麼高產，我來回答：對，我用AI。幾個月來，它一直在**修改**我的文章，更重要的是，它會去Pexels找配圖，比如這篇文章裡的這些。問題出在濫用AI。就我而言，它幫我避免錯別字，也幫我改進front matter，也就是每篇文章開頭的資訊塊（標題、日期、圖片、描述、標籤），因為[這個部落格完全靠Markdown檔案執行](/zh-tw/20241021-pendaison-de-cremaillere)。更不用說，它還讓我更容易做出新功能，比如[Koala Sampler那篇文章](/zh-tw/20260822-koala-sampler-gratuit-mac-boom-bap)裡的輪播圖和音訊播放器。
 
 好吧，我不太相信一個稱職的開發者會讓Git倉庫卡在iCloud雲盤裡，但這種錯誤，再有經驗的人也可能犯。
 
-我最近訂閱了[iCloud的付費方案](/zh-cn/20261006-icloud-plus-099-apple-tv-apple-arcade-murderbot-pluribus)，很大程度上是因為價格：每月700非洲法郎，就有50 GB雲端儲存，還能看Apple TV（以前叫Apple TV+）和玩Apple Arcade，[從9月起，這些在象牙海岸都包含在iCloud+裡](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/)。
+我最近訂閱了[iCloud的付費方案](/zh-tw/20261006-icloud-plus-099-apple-tv-apple-arcade-murderbot-pluribus)，很大程度上是因為價格：每月700非洲法郎，就有50 GB雲端儲存，還能看Apple TV（以前叫Apple TV+）和玩Apple Arcade，[從9月起，這些在象牙海岸都包含在iCloud+裡](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/)。
 
 然後我打開了iCloud雲盤的「桌面與文稿資料夾」選項，它會在你的各台Mac之間同步桌面和「文稿」資料夾裡的檔案和資料夾。一切都很好，直到我想從一個GitHub倉庫拉取程式碼。小圈轉啊轉，轉個沒完，就是不更新。
 
@@ -117,7 +117,7 @@ git push
 
 - **更改GitHub Desktop的克隆資料夾。** 克隆的時候，在**Local path**欄位裡把`Documents/GitHub`換成`~/Developer`。GitHub Desktop會記住你上次用的資料夾。
 - **想用的話，可以重新開啟「桌面與文稿資料夾」**，前提是程式碼已經搬出「文稿」。
-- **繼續用時間機器**，我就是靠它把倉庫找回來的。在一台[靠外接SSD上的macOS復活的iMac](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)上，舊的內建硬碟甚至可以當時間機器的硬碟：總比沒有好，但代替不了真正的外部備份。還有，要經常推送到GitHub，因為提交一旦推送出去，就不再依賴你的Mac了。
+- **繼續用時間機器**，我就是靠它把倉庫找回來的。在一台[靠外接SSD上的macOS復活的iMac](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)上，舊的內建硬碟甚至可以當時間機器的硬碟：總比沒有好，但代替不了真正的外部備份。還有，要經常推送到GitHub，因為提交一旦推送出去，就不再依賴你的Mac了。
 
 ---
 

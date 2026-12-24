@@ -48,7 +48,7 @@ tags: []
 
 - **每次都檢查網址**。官方地址是`bing.com/webmasters`。如果域名既不是`microsoft.com`也不是`bing.com`，就關掉標籤頁。`camp.recettee.com`上從來沒有過任何微軟服務。
 - **別相信登入按鈕**。Bing Webmaster Tools支援微軟、Google和Facebook帳號，所以釣魚頁面可以顯示一模一樣的選項。只有位址列裡的域名靠得住。
-- **永遠不要從贊助結果登入**。凡是要輸密碼的服務（Search Console、Bing、你的銀行、你的主機商），都自己手動輸入網址，或者用你自己儲存的書籤。別理廣告。郵件也一樣：我拆解過一封[358.25美元的假Zoho續費郵件](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)，用的是同樣的套路。
+- **永遠不要從贊助結果登入**。凡是要輸密碼的服務（Search Console、Bing、你的銀行、你的主機商），都自己手動輸入網址，或者用你自己儲存的書籤。別理廣告。郵件也一樣：我拆解過一封[358.25美元的假Zoho續費郵件](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)，用的是同樣的套路。
 
 ## 已經輸入了帳號密碼怎麼辦
 
@@ -58,12 +58,12 @@ tags: []
 - 如果還沒開雙重驗證（MFA），就把它開啟。就算密碼洩露了，它也能保護你；
 - 撤銷正在進行的登入會話，檢查跟帳號關聯的應用；
 - 檢查Search Console、Bing Webmaster Tools和Google Ads，看看有沒有你不認識的訪問許可權、網站或支出；
-- 如果你管理的某個WordPress網站在你不知情的時候變了樣，[查日誌，找出駭客是從哪裡進來的](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)；
+- 如果你管理的某個WordPress網站在你不知情的時候變了樣，[查日誌，找出駭客是從哪裡進來的](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)；
 - 向Google舉報這條廣告，並把這個網站舉報為釣魚網站。
 
 ## 點之前
 
-我們整天都在加固伺服器、[給PHP漏洞打補丁](/zh-cn/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)、保護配置，可是某天早上，咖啡還沒喝，在贊助結果上點一下，就足以讓一切都完蛋。
+我們整天都在加固伺服器、[給PHP漏洞打補丁](/zh-tw/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge)、保護配置，可是某天早上，咖啡還沒喝，在贊助結果上點一下，就足以讓一切都完蛋。
 
 檢查一下你的標籤頁，提醒你的同事，養成先看網址再點的習慣。
 

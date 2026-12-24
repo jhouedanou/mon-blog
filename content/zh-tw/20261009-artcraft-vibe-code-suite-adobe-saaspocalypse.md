@@ -37,7 +37,7 @@ LightCraft的路線圖給出了數字：四到六個AI智慧體並行工作，�
 
 ## 這算氛圍編程嗎？
 
-我得說實話，畢竟我用了整整一篇文章來[批評氛圍編程者](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)。
+我得說實話，畢竟我用了整整一篇文章來[批評氛圍編程者](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)。
 
 Brandon Thomas不是Bronny James。據Gizmodo報道，他在Reddit的公告裡介紹自己是一個入行十五年的老手，不是隨便玩玩的氛圍編程者。他的GitHub資料寫明瞭他的專長，Rust。他知道自己在讓機器做什麼，也看得懂機器交回來的東西。
 
@@ -63,13 +63,13 @@ PhotoCraft在macOS上提供同時支援Apple晶片和Intel的通用版本，由�
 
 Adobe從來沒有為Linux推出過Photoshop或Lightroom。而我很喜歡的Affinity，至今也沒有官方Linux版，只能靠[基於Wine的變通辦法](https://www.omgubuntu.co.uk/2026/01/run-affinity-linux-ubuntu-appimage){target="_blank" rel="noopener"}。
 
-我[在Mac和Linux之間來回切換](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，毫無負擔，最近還借用我侄女的ChromeOS電腦。這是第一次有一套模仿Adobe的軟體，從Photoshop到Lightroom，能跟著我到處走。在ChromeOS上，我會用Linux環境和.deb包，因為網頁版是一個要自己託管的壓縮包。
+我[在Mac和Linux之間來回切換](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)，毫無負擔，最近還借用我侄女的ChromeOS電腦。這是第一次有一套模仿Adobe的軟體，從Photoshop到Lightroom，能跟著我到處走。在ChromeOS上，我會用Linux環境和.deb包，因為網頁版是一個要自己託管的壓縮包。
 
 在阿必尚，有平面設計師因為Windows卡得要命，救回一台舊PC，裝上了Ubuntu，他們本來就有GIMP、Krita或Darktable。很快他們也許就能用上在Photoshop裡學會的工具和快捷鍵，而且是原生的，沒有用外幣扣費的訂閱，也不用破解版。Brandon Thomas在Hacker News上也是這麼說的：他受夠了GIMP、Krita和Inkscape就是Linux和開源所能拿出的最好的東西。
 
 ## LightCraft和我的舊Ricoh Theta預設
 
-我從Affinity的第一個版本就開始用它。第1版我付了錢，第2版也付了，[Affinity變成免費](/zh-cn/20251031-affinity-est-gratuit)的時候，我為它叫好。但我一直有一個遺憾，當時我也寫了：我始終沒找到一個相當於Lightroom的軟體來處理我的Ricoh Theta照片，Darktable不行，Affinity Photo也不行。
+我從Affinity的第一個版本就開始用它。第1版我付了錢，第2版也付了，[Affinity變成免費](/zh-tw/20251031-affinity-est-gratuit)的時候，我為它叫好。但我一直有一個遺憾，當時我也寫了：我始終沒找到一個相當於Lightroom的軟體來處理我的Ricoh Theta照片，Darktable不行，Affinity Photo也不行。
 
 所以我有一批舊的Lightroom預設躺在資料夾裡用不上，是專門為Theta的360度照片調的。
 
@@ -93,7 +93,7 @@ Affinity這邊還有一個驚喜，PhotoCraft能以只讀方式開啟Affinity檔
 
 ## ArtCraft能代替Photoshop嗎？
 
-ArtCraft還不能代替Photoshop，專案自己也承認，我不打算[向你兜售美夢](/zh-cn/20260908-philippe-simo-vendeur-de-reves)。
+ArtCraft還不能代替Photoshop，專案自己也承認，我不打算[向你兜售美夢](/zh-tw/20260908-philippe-simo-vendeur-de-reves)。
 
 - PhotoCraft在文件裡就說了：對日常的專業工作來說，它還不能代替Photoshop。它缺少生成式AI、大約二十個工具、更深入的文字排版，以及外掛相容性。
 - Brandon Thomas在Hacker News上承認：他的應用還遠遠沒有準備好。他預計接近Adobe的水準需要「幾個月，而不是幾年」。
@@ -111,9 +111,9 @@ ArtCraft還不能代替Photoshop，專案自己也承認，我不打算[向你�
 
 2月，市場害怕的是AI會做員工的工作，所以Adobe和其他公司會賣出更少的席位。而10月的ArtCraft表明，AI可以把軟體本身重新做出來。過去保護Adobe的，是一個觀念，也就是沒有人付得起重寫Photoshop的代價，而這層保護正在迅速消失。
 
-當然，Adobe還有它的籌碼：檔案格式、大家的習慣、外掛、Firefly，還有那些整條流程都建在它上面的工作室。但是當一個免費的alpha版能在Linux上開啟你的PSD，每月的訂閱就更難說得過去了，特別是Adobe在3月剛同意支付[1.5億美元和解](https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online){target="_blank" rel="noopener"}，了結美國司法部的起訴，司法部指控它隱瞞提前終止費用，還讓訂閱很難取消。[2024年我就寫過這起起訴](/zh-cn/20241212-cher-gens-dadobe)。
+當然，Adobe還有它的籌碼：檔案格式、大家的習慣、外掛、Firefly，還有那些整條流程都建在它上面的工作室。但是當一個免費的alpha版能在Linux上開啟你的PSD，每月的訂閱就更難說得過去了，特別是Adobe在3月剛同意支付[1.5億美元和解](https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online){target="_blank" rel="noopener"}，了結美國司法部的起訴，司法部指控它隱瞞提前終止費用，還讓訂閱很難取消。[2024年我就寫過這起起訴](/zh-tw/20241212-cher-gens-dadobe)。
 
-就像Wu-Tang說的，[C.R.E.A.M.](/zh-cn/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything)，*Cash Rules Everything Around Me*（錢主宰我身邊的一切）。在Adobe，長期以來是*Cloud Rules Everything Around Me*（雲主宰我身邊的一切），我不知道還能持續多久。
+就像Wu-Tang說的，[C.R.E.A.M.](/zh-tw/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything)，*Cash Rules Everything Around Me*（錢主宰我身邊的一切）。在Adobe，長期以來是*Cloud Rules Everything Around Me*（雲主宰我身邊的一切），我不知道還能持續多久。
 
 ## 週末以後見
 

@@ -15,7 +15,7 @@ summary: "我為什麼、又是怎麼在客戶專案的間隙裡做出自己的�
 
 再說了，為了練習Udemy上的React課程，再寫一個「待辦事項」應用，這種事大家都見多了。
 
-在Visual Studio Code前熬的通宵、[最後一刻才趕出來的交付物](/zh-cn/20260707-je-suis-encore-vivant)、沒完沒了的客戶專案，讓我很長時間都把身體狀況放在了後面。
+在Visual Studio Code前熬的通宵、[最後一刻才趕出來的交付物](/zh-tw/20260707-je-suis-encore-vivant)、沒完沒了的客戶專案，讓我很長時間都把身體狀況放在了後面。
 
 換來的是慢性疲勞、跌到谷底的體能，還有一種把自己給忘了的難受感覺。
 
@@ -47,7 +47,7 @@ summary: "我為什麼、又是怎麼在客戶專案的間隙裡做出自己的�
 我不騙你，**它離我在這個專案裡做出來的樣子還差得遠（厚著臉皮自我推銷一下）**，[DinoR熱量計算器](https://dinor-calorie-counter-alt.vercel.app/)。  
 目前的設計是實用、極簡，有時候還有點粗糙。不過我正在改。接下來幾天，介面會更精緻、更流暢，會有動畫，也會更好讀。
 
-在那之後，我[用Cursor和AI改進了Project Fat Loss](/zh-cn/20250604-liaetmoi)。想練有氧的話，還有[我的Quest 3S遊戲，從最簡單到最難](/zh-cn/20261008-jeux-quest-3s-recommandations)，另外我還對比了[兩款運動智慧手錶，Infinix Watch 3和Oraimo Nova AM](/zh-cn/20251225-infinix-ou-oraimo)。
+在那之後，我[用Cursor和AI改進了Project Fat Loss](/zh-tw/20250604-liaetmoi)。想練有氧的話，還有[我的Quest 3S遊戲，從最簡單到最難](/zh-tw/20261008-jeux-quest-3s-recommandations)，另外我還對比了[兩款運動智慧手錶，Infinix Watch 3和Oraimo Nova AM](/zh-tw/20251225-infinix-ou-oraimo)。
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)，滿身大汗的開發者*

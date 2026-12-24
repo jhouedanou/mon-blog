@@ -34,8 +34,8 @@ OpenDisplay也支援iPhone、iPad或安卓平板。這裡我只講iMac。
 
 有兩個坑：
 
-- **2012到2014年的iMac不能當螢幕用**：它裝不了macOS Monterey。這種機器請看[Sharp，它用一根乙太網路線把iMac變成Mac的第二台顯示器](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)。
-- **太舊、裝不了Sonoma的Mac不能傳送**。比如我的2017款MacBook Pro，最高只能到macOS Ventura。不過裝上[Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)以後，它就可以當傳送端了：照片裡就是這套組合。所以才有下面的Linux那種情況。
+- **2012到2014年的iMac不能當螢幕用**：它裝不了macOS Monterey。這種機器請看[Sharp，它用一根乙太網路線把iMac變成Mac的第二台顯示器](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)。
+- **太舊、裝不了Sonoma的Mac不能傳送**。比如我的2017款MacBook Pro，最高只能到macOS Ventura。不過裝上[Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)以後，它就可以當傳送端了：照片裡就是這套組合。所以才有下面的Linux那種情況。
 
 ## 在iMac上安裝接收端
 
@@ -150,14 +150,14 @@ od-sender run --to iMac --max-fps 30
 
 ## OpenDisplay還是Sharp？
 
-我已經寫過[Sharp，它用一根線把舊iMac變成第二台顯示器](/zh-cn/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)：它做的是同樣的事，但是只能在兩台Mac之間用。
+我已經寫過[Sharp，它用一根線把舊iMac變成第二台顯示器](/zh-tw/20260929-sharp-vieil-imac-ecran-secondaire-ethernet)：它做的是同樣的事，但是只能在兩台Mac之間用。
 
 - **Sharp**對靜止文字是無損傳輸，所以非常清晰。它能傳聲音。它支援2012年末以後的iMac，傳送的Mac用macOS 12.3就行。但是它需要一根線，而且只能在兩台Mac之間用。
 - **OpenDisplay**可以走Wi-Fi，可以用Linux電腦當傳送端，也支援iPhone和iPad。但是所有畫面都經過影片壓縮，也沒有聲音。
 
 兩台Mac用線連線，看東西、寫程式碼，Sharp的文字更清晰。如果是Linux電腦，或者要走Wi-Fi，兩個裡面只有OpenDisplay能用。
 
-如果你想救活的是這台電腦本身，還有另一個辦法：[把macOS裝到外接SSD上](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)，不用拆開iMac。
+如果你想救活的是這台電腦本身，還有另一個辦法：[把macOS裝到外接SSD上](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)，不用拆開iMac。
 
 **資料來源：**
 

@@ -7,7 +7,7 @@ searchIntent: "網站被黑後，怎樣保護WordPress後台（wp-admin）？網
 tags: ["教學", "wordpress", "資安", "開發"]
 ---
 
-10月，我講過怎樣[找出攻擊者是從哪裡進入WordPress網站的](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，並答應寫個後續，因為找到那扇門還不夠，你還得確認沒有另外一扇。常常有三扇門是開著的：沒有雙重驗證的wp-admin、留在伺服器上的Duplicator殘留檔案，以及還裝著的WP File Manager外掛。
+10月，我講過怎樣[找出攻擊者是從哪裡進入WordPress網站的](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，並答應寫個後續，因為找到那扇門還不夠，你還得確認沒有另外一扇。常常有三扇門是開著的：沒有雙重驗證的wp-admin、留在伺服器上的Duplicator殘留檔案，以及還裝著的WP File Manager外掛。
 
 下面是檢查清單，附帶命令。
 

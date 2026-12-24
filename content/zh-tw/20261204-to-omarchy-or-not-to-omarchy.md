@@ -7,7 +7,7 @@ searchIntent: "該不該抵制DHH的Linux發行版Omarchy？stopomarchy.org和do
 tags: ["觀點", "linux", "omarchy", "開源", "社會"]
 ---
 
-好吧，我以為Omarchy和DHH的事我已經寫完了。10月，我[宣佈抵制Omarchy](/zh-cn/20261008-omarchy-dhh-homme-dotfiles)，三天以後又[改了主意](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)，從那以後，我的2017款MacBook Pro就一直跑著Omarchy。可是這週，這個發行版又在Twitter上熱了起來，因為有兩個網站，[stopomarchy.org](https://stopomarchy.org/){target="_blank" rel="noopener"}呼籲抵制，[dontstopomarchy.org](https://dontstopomarchy.org/){target="_blank" rel="noopener"}則逐條回應。
+好吧，我以為Omarchy和DHH的事我已經寫完了。10月，我[宣佈抵制Omarchy](/zh-tw/20261008-omarchy-dhh-homme-dotfiles)，三天以後又[改了主意](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)，從那以後，我的2017款MacBook Pro就一直跑著Omarchy。可是這週，這個發行版又在Twitter上熱了起來，因為有兩個網站，[stopomarchy.org](https://stopomarchy.org/){target="_blank" rel="noopener"}呼籲抵制，[dontstopomarchy.org](https://dontstopomarchy.org/){target="_blank" rel="noopener"}則逐條回應。
 
 ![左邊是stopomarchy.org的頂部：「Omarchy是一場偽裝成Linux發行版的政治運動」。右邊是dontstopomarchy.org的頂部：「這就是個該死的Linux發行版。你的桌面，你的選擇。」](/images/articles/stopomarchy-dontstopomarchy.webp)
 
@@ -43,7 +43,7 @@ dontstopomarchy.org把這份邀請當真了。它抄了風格，頁尾也以同�
 
 同一天，9月30日，Vercel[宣佈了3億美元的融資](https://www.businesswire.com/news/home/20250930898216/en/Vercel-Closes-Series-F-at-$9.3B-Valuation-to-Scale-the-AI-Cloud){target="_blank" rel="noopener"}，公司估值93億美元。
 
-Omarchy這邊的劇情也一樣。一個老闆的觀點成了離開他的工具的理由，大家在Twitter上吵，有人發布一份替代品名單，而工具照樣運轉。其實當時這個部落格就託管在Vercel上。六個月以後，我[把它搬到了Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)，原因是頻寬限制和帳單，跟Netanyahu毫無關係。
+Omarchy這邊的劇情也一樣。一個老闆的觀點成了離開他的工具的理由，大家在Twitter上吵，有人發布一份替代品名單，而工具照樣運轉。其實當時這個部落格就託管在Vercel上。六個月以後，我[把它搬到了Cloudflare](/zh-tw/20260402-vercel-cloudflare-pages-migration)，原因是頻寬限制和帳單，跟Netanyahu毫無關係。
 
 ## 如果兩邊的抵制我都照做
 

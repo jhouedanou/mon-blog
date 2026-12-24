@@ -16,11 +16,11 @@ Google的Find Hub在Abobo找到了我丟失的手機。剩下的事，是一位�
 
 沒了自己的車，我就叫Yango（打車應用）出行。這時我犯了第一個錯誤，很蠢，但整個故事就是從它開始的：我坐到了後排。這不是我們這邊的習慣，因為平時我都坐前面，可那天晚上我想舒服一點，後來就後悔了。
 
-接下來的一天跟往常一樣（[要翻過去的牆](/zh-cn/20260707-je-suis-encore-vivant)，修好的bug，處理掉的急事）。我累了，下午4點左右取回了車，晚上9點左右動身回家（我住在Riviera Triangle，只有這個時間離開辦公室，才能不堵車，30分鐘之內到家）。
+接下來的一天跟往常一樣（[要翻過去的牆](/zh-tw/20260707-je-suis-encore-vivant)，修好的bug，處理掉的急事）。我累了，下午4點左右取回了車，晚上9點左右動身回家（我住在Riviera Triangle，只有這個時間離開辦公室，才能不堵車，30分鐘之內到家）。
 
 快到Lycée Français的時候，我發現自己有一部手機，一台我用來做行動開發的CMF Phone 1，還留在那輛Yango上。
 
-出於開發者的本能，我抓起另一部手機，打開了 **[Find Hub](https://www.google.com/android/find)**（Google新版的「查詢我的裝置」）。藍點就在那兒，安安靜靜地停在……Abobo，新的大學醫院（CHU）後面。這一次，[定位跟蹤](/zh-cn/20250705-cherscommerciaux)總算幫了我的忙。
+出於開發者的本能，我抓起另一部手機，打開了 **[Find Hub](https://www.google.com/android/find)**（Google新版的「查詢我的裝置」）。藍點就在那兒，安安靜靜地停在……Abobo，新的大學醫院（CHU）後面。這一次，[定位跟蹤](/zh-tw/20250705-cherscommerciaux)總算幫了我的忙。
 
 ## 關於Abobo的題外話（因為非說不可）
 
@@ -33,7 +33,7 @@ Google的Find Hub在Abobo找到了我丟失的手機。剩下的事，是一位�
 現在說說恐慌，讓我慌的主要是手機裡面的東西，手機本身倒在其次：
 
 - **Authenticator**，也就是我的雙重驗證。
-- **Ecobank、[Djamo](/zh-cn/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)和Wave**，也就是錢。
+- **Ecobank、[Djamo](/zh-tw/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)和Wave**，也就是錢。
 - 最要命的是**所有的通知**，包括銀行的。
 
 而且在回家的路上，車子給我亮出一個大大的STOP，跟ABS線纜故障有關，也就是大毛病。謝謝你啊，生活。

@@ -20,9 +20,9 @@ tags: ["科技", "蘋果", "觀點"]
 
 話說回來，這個價格是有犧牲的：沒有原生HDMI介面，沒有MagSafe，最要命的是記憶體焊死了，沒法升級，對一台工作用的機器來說，這不可原諒。你買到的就是你下單的那個配置，蘋果一向如此，然後這台機器的一輩子，你都跟蘋果綁在一起。
 
-生態系統從這裡就開始了，比[第一筆iCloud訂閱](/zh-cn/20261006-icloud-plus-099-apple-tv-apple-arcade-murderbot-pluribus)還早。
+生態系統從這裡就開始了，比[第一筆iCloud訂閱](/zh-tw/20261006-icloud-plus-099-apple-tv-apple-arcade-murderbot-pluribus)還早。
 
-用我們埃布里耶潟湖（Ébrié，阿必尚就在它邊上）岸邊的話說，我不是目標客戶。我的日常是Docker、VS Code、Chrome，還有整個網頁開發的生態，這些在M1晶片上跑起來毫無壓力，在「遊戲PC」上則是風扇全速狂轉。但A18 Pro跑的是Apple Silicon架構的macOS，這就意外地帶來了iPad應用。LumaFusion、[Koala Sampler](/zh-cn/20260822-koala-sampler-gratuit-mac-boom-bap)、Lightroom都是我經常用的工具，能在一塊比[iPad Mini](/zh-cn/20250615-ipados26)更大的螢幕上用它們，這個好處在我看來一點都不小。
+用我們埃布里耶潟湖（Ébrié，阿必尚就在它邊上）岸邊的話說，我不是目標客戶。我的日常是Docker、VS Code、Chrome，還有整個網頁開發的生態，這些在M1晶片上跑起來毫無壓力，在「遊戲PC」上則是風扇全速狂轉。但A18 Pro跑的是Apple Silicon架構的macOS，這就意外地帶來了iPad應用。LumaFusion、[Koala Sampler](/zh-tw/20260822-koala-sampler-gratuit-mac-boom-bap)、Lightroom都是我經常用的工具，能在一塊比[iPad Mini](/zh-tw/20250615-ipados26)更大的螢幕上用它們，這個好處在我看來一點都不小。
 
 ## Apple Intelligence，市面上最差的AI
 
@@ -40,7 +40,7 @@ Apple Intelligence是市面上最差的AI，答非所問，影像生成落後，
 
 先說說普通的iPhone，因為它概括了這個新一代的蘋果。每年都是同一套，設計跟去年幾乎一樣，薄了幾毫米，輕了幾克，晶片快一點點，相機好一點點。手裡拿著兩年前型號的人覺得自己有點落伍了，於是就下手了（除了我，因為我還在用iPhone 13 Pro，它好得很）。
 
-摺疊屏就是另一回事了。我不知道它到底什麼時候來，也許很快，也許永遠不來。但如果蘋果推出[摺疊屏iPhone](/zh-cn/20260911-samsung-tacle-iphone-duo-visibilite)，我預測它會更薄、更輕，螢幕上沒有看得見的摺痕，這些全是三星到現在還沒做好的。當然，Oppo在這方面給大家上了精彩的一課，但Oppo沒有蘋果那種象徵性的力量。
+摺疊屏就是另一回事了。我不知道它到底什麼時候來，也許很快，也許永遠不來。但如果蘋果推出[摺疊屏iPhone](/zh-tw/20260911-samsung-tacle-iphone-duo-visibilite)，我預測它會更薄、更輕，螢幕上沒有看得見的摺痕，這些全是三星到現在還沒做好的。當然，Oppo在這方面給大家上了精彩的一課，但Oppo沒有蘋果那種象徵性的力量。
 
 說回摺疊屏iPhone，它會是一件純粹的身份象徵，象徵意義強大，外觀優雅，維修起來讓你傾家蕩產。
 

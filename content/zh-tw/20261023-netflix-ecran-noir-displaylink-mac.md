@@ -12,7 +12,7 @@ tags: ["教學", "蘋果", "macos", "硬體", "科技"]
 
 ## 我的裝置
 
-我的機器用得很久，能榨出多少就榨出多少：我的[2017款iMac從外接SSD啟動](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)，我的[2017款MacBook Pro換成了Omarchy](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。在家裡，我用一台M1 MacBook工作，基礎款，幾乎當桌上型電腦用。
+我的機器用得很久，能榨出多少就榨出多少：我的[2017款iMac從外接SSD啟動](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)，我的[2017款MacBook Pro換成了Omarchy](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)。在家裡，我用一台M1 MacBook工作，基礎款，幾乎當桌上型電腦用。
 
 麻煩在於，基礎款M1 Mac只支援**一台外接顯示器**，而我有兩台：
 
@@ -21,7 +21,7 @@ tags: ["教學", "蘋果", "macos", "硬體", "科技"]
 
 ![桌上一台曲面帶魚屏，還有鍵盤、滑鼠和耳機](/images/articles/pexels-minhphuc-workspace-20648391.webp)
 
-為了兩台都接上，我用了一個**綠聯CM555**擴充套件塢（型號90325，也以Revodok Pro 312的名字銷售）。有點貴，但值得。它用的是**DisplayLink**：一個叫DisplayLink Manager的軟體，給Mac增加螢幕，再透過USB線把畫面傳過去。[我的多屏佈局](/zh-cn/20260810-double-moniteur-portable-blackview-dcm6)就是靠它實現的。
+為了兩台都接上，我用了一個**綠聯CM555**擴充套件塢（型號90325，也以Revodok Pro 312的名字銷售）。有點貴，但值得。它用的是**DisplayLink**：一個叫DisplayLink Manager的軟體，給Mac增加螢幕，再透過USB線把畫面傳過去。[我的多屏佈局](/zh-tw/20260810-double-moniteur-portable-blackview-dcm6)就是靠它實現的。
 
 ![一台筆記型電腦連著USB-C轉接器](/images/articles/pexels-pixabay-461461.webp)
 

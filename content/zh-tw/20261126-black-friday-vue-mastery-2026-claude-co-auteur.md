@@ -29,9 +29,9 @@ Vue Mastery還在[價格頁面](https://www.vuemastery.com/pricing)上說，頭1
 
 ## 為什麼我寧願學Vue
 
-很長時間裡，[我都不想要AI](/zh-cn/20261016-pourquoi-lia-ne-me-remplacera-pas)，因為我怕它替我把活幹了，怕丟掉我花了好多年才學會的手藝。現在我用它，但我還是想看懂自己放到網上的程式碼。
+很長時間裡，[我都不想要AI](/zh-tw/20261016-pourquoi-lia-ne-me-remplacera-pas)，因為我怕它替我把活幹了，怕丟掉我花了好多年才學會的手藝。現在我用它，但我還是想看懂自己放到網上的程式碼。
 
-自從我[離開WordPress](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)，這個部落格就一直跑在Nuxt上，所以我去上課，而沒有讓AI替我把網站寫出來。我已經說過我怎麼看[氛圍編程的局限](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，生成你讀不懂的程式碼，在第一個嚴重的bug出現之前都沒問題，到了那天，你就需要一個懂Vue的人。
+自從我[離開WordPress](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)，這個部落格就一直跑在Nuxt上，所以我去上課，而沒有讓AI替我把網站寫出來。我已經說過我怎麼看[氛圍編程的局限](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，生成你讀不懂的程式碼，在第一個嚴重的bug出現之前都沒問題，到了那天，你就需要一個懂Vue的人。
 
 親手寫過一條規則的人能把它講清楚，而靠提示詞得來的人，得去問別人自己的應用到底在幹什麼，這就是我繼續學習的原因。
 
@@ -39,7 +39,7 @@ Vue Mastery還在[價格頁面](https://www.vuemastery.com/pricing)上說，頭1
 
 好吧，我要繞到嘻哈音樂去說幾句，因為這部電影我已經看過了。說唱有過Treach的唇舌功夫，有過RZA和DJ Premier切的取樣，有過Dr. Dre的混音、Timbaland的瘋狂創意和Just Blaze的多面手本事，這些人有熱情、有天賦，而且早在工具變得好用之前很久，就學會了自己的手藝。（對我來說，Treach始終是真正的史上最強，這一點我死都不改口。《Feel Me Flow》是首神曲。）
 
-後來，[FL Studio](/zh-cn/20261026-lemon-studio-clone-fl-studio)、Auto-Tune和MIDI迴圈誰都能用了，隨便一個人都能出歌，不用會寫詞，不用會切取樣，也不用會混人聲。於是我們迎來了Shawty Redd的複製品的複製品，還有一些Sexyy Red，總之就是一幫只為錢來的模仿者，待在什麼都賣不出去的小圈子裡，汙染電波。
+後來，[FL Studio](/zh-tw/20261026-lemon-studio-clone-fl-studio)、Auto-Tune和MIDI迴圈誰都能用了，隨便一個人都能出歌，不用會寫詞，不用會切取樣，也不用會混人聲。於是我們迎來了Shawty Redd的複製品的複製品，還有一些Sexyy Red，總之就是一幫只為錢來的模仿者，待在什麼都賣不出去的小圈子裡，汙染電波。
 
 氛圍編程是我這一行的同一個問題。有了Claude Code，隨便一個人都能發布應用，連一個函式都不用會讀，我們看到的是現有應用的複製品的複製品，做得很快，為的是錢，而且同樣什麼都賣不出去。
 

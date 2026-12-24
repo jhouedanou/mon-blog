@@ -19,7 +19,7 @@ tags: ["觀點", "自由軟體", "開源", "工具", "linux"]
 
 在那之前，還有[假的KMSPico](https://www.zscaler.com/blogs/cybersecurity-best-practices/kmspico-cryptbot){target="_blank" rel="noopener"}，專門偷帳號密碼。微軟也在[關於盜版軟體的頁面](https://support.microsoft.com/en-us/accounts-billing/stay-safe-with-a-genuine-office-license){target="_blank" rel="noopener"}上列出了風險：病毒、檔案損壞，還有收不到安全更新。
 
-寫[Koala Sampler](/zh-cn/20260822-koala-sampler-gratuit-mac-boom-bap)的時候我就講過這件事，當時說的是Facebook群組裡賣5000非洲法郎的FL Studio「授權」。Office也一樣，免費又合法的版本明明只差一次下載。
+寫[Koala Sampler](/zh-tw/20260822-koala-sampler-gratuit-mac-boom-bap)的時候我就講過這件事，當時說的是Facebook群組裡賣5000非洲法郎的FL Studio「授權」。Office也一樣，免費又合法的版本明明只差一次下載。
 
 ## 穩妥的選擇
 
@@ -33,11 +33,11 @@ tags: ["觀點", "自由軟體", "開源", "工具", "linux"]
 
 ArtCraft的那幾款和Elixir Office引起了我的好奇。我都用過，但憑直覺，我又回到了LibreOffice。
 
-WordCraft和DeckCraft出自ArtCraft團隊，這個團隊重做Adobe全家桶的時候，[我在10月寫過他們](/zh-cn/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)。它們是用Rust寫的Word和PowerPoint克隆版，採用MIT或Apache-2.0許可證開源，能直接開啟和儲存.docx和.pptx檔案，支援[Windows、Mac和Linux](https://getartcraft.com/apps){target="_blank" rel="noopener"}。它們還在alpha階段，頁面上也寫得很明白，[WordCraft](https://github.com/storytold/wordcraft){target="_blank" rel="noopener"}自稱對真正的工作來說完成了60%，[DeckCraft](https://github.com/storytold/deckcraft){target="_blank" rel="noopener"}則是55%。和這套軟體的其他成員一樣，它們是用Claude寫的，以至於The Register在10月8日用了這樣的標題：「[Rust新秀公佈微軟Office的‘重新實現’，由Claude負責寫程式碼](https://www.theregister.com/a/5301952){target="_blank" rel="noopener"}」。
+WordCraft和DeckCraft出自ArtCraft團隊，這個團隊重做Adobe全家桶的時候，[我在10月寫過他們](/zh-tw/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)。它們是用Rust寫的Word和PowerPoint克隆版，採用MIT或Apache-2.0許可證開源，能直接開啟和儲存.docx和.pptx檔案，支援[Windows、Mac和Linux](https://getartcraft.com/apps){target="_blank" rel="noopener"}。它們還在alpha階段，頁面上也寫得很明白，[WordCraft](https://github.com/storytold/wordcraft){target="_blank" rel="noopener"}自稱對真正的工作來說完成了60%，[DeckCraft](https://github.com/storytold/deckcraft){target="_blank" rel="noopener"}則是55%。和這套軟體的其他成員一樣，它們是用Claude寫的，以至於The Register在10月8日用了這樣的標題：「[Rust新秀公佈微軟Office的‘重新實現’，由Claude負責寫程式碼](https://www.theregister.com/a/5301952){target="_blank" rel="noopener"}」。
 
 Elixir Office是給那些不想重新學按鈕在哪裡的人用的。[它的倉庫](https://github.com/leag1234/elixiroffice){target="_blank" rel="noopener"}用一句話就說清楚了，「它的行為和Microsoft Office一樣」，有功能區、快捷鍵，還有KeyTips按鍵提示。它採用AGPL許可證，沒有遙測，也不用帳戶，[0.9.5版](https://github.com/leag1234/elixiroffice/releases){target="_blank" rel="noopener"}昨天，也就是11月26日發布，支援Windows、Mac（僅限蘋果晶片）和Linux。這是個測試版，專案方也提醒你，「會有些毛糙的地方」。
 
-話說回來，在這兩類之間，比起一味照抄Office的，我更喜歡有自己特色的，比如LibreOffice。講[Lemon Studio，那個FL Studio克隆版](/zh-cn/20261026-lemon-studio-clone-fl-studio)的時候我就說過，AI讓抄襲變得容易，但原創性它給不了。
+話說回來，在這兩類之間，比起一味照抄Office的，我更喜歡有自己特色的，比如LibreOffice。講[Lemon Studio，那個FL Studio克隆版](/zh-tw/20261026-lemon-studio-clone-fl-studio)的時候我就說過，AI讓抄襲變得容易，但原創性它給不了。
 
 ## 用網頁版Office處理客戶的檔案
 
@@ -45,7 +45,7 @@ Elixir Office是給那些不想重新學按鈕在哪裡的人用的。[它的倉
 
 ## 我用的是哪一款
 
-所以就這樣吧，要是有人問我用哪一款，答案是LibreOffice，因為它穩定。它不要我開帳戶，也不要我訂閱，續訂時也不會漲價，因為根本沒有東西要續，而且每六個月就有一個新版本。說到底，文書處理軟體只是寫文件的方式之一，要寫東西的話，我更喜歡[Nuxt Studio](https://nuxt.studio/){target="_blank" rel="noopener"}或者[iA Writer](/zh-cn/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)。至於破解版，就留給那些想把攝像頭借給陌生人的人吧。
+所以就這樣吧，要是有人問我用哪一款，答案是LibreOffice，因為它穩定。它不要我開帳戶，也不要我訂閱，續訂時也不會漲價，因為根本沒有東西要續，而且每六個月就有一個新版本。說到底，文書處理軟體只是寫文件的方式之一，要寫東西的話，我更喜歡[Nuxt Studio](https://nuxt.studio/){target="_blank" rel="noopener"}或者[iA Writer](/zh-tw/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)。至於破解版，就留給那些想把攝像頭借給陌生人的人吧。
 
 _照片：[Darlene Alderson](https://www.pexels.com/@darlene-alderson/){target="_blank" rel="noopener"}，來自Pexels。_
 

@@ -7,7 +7,7 @@ searchIntent: "網站從WordPress遷移到Nuxt以後為什麼會丟掉SEO排名�
 tags: ["開發", "教學", "seo", "nuxt", "cloudflare"]
 ---
 
-這個部落格在2024年10月換了引擎。當時我寫過[我為什麼離開WordPress改用Nuxt](/zh-cn/20241005-on-fait-un-peu-le-menage)，後來又寫了[最後的成果，一個沒有資料庫、全是檔案的部落格](/zh-cn/20241021-pendaison-de-cremaillere)。我沒寫的，是遷移以後丟掉的SEO排名。其實我到今天才完全弄明白，靠的是一個提交一個提交地翻網站的Git歷史，把網站還原成不同日期的樣子。
+這個部落格在2024年10月換了引擎。當時我寫過[我為什麼離開WordPress改用Nuxt](/zh-tw/20241005-on-fait-un-peu-le-menage)，後來又寫了[最後的成果，一個沒有資料庫、全是檔案的部落格](/zh-tw/20241021-pendaison-de-cremaillere)。我沒寫的，是遷移以後丟掉的SEO排名。其實我到今天才完全弄明白，靠的是一個提交一個提交地翻網站的Git歷史，把網站還原成不同日期的樣子。
 
 主要的問題出在網址上，跟Nuxt的關係沒那麼大。同一篇文章的網址換了四次，將近兩年時間裡，舊網址哪兒也去不了。
 
@@ -46,9 +46,9 @@ Google收錄的就是這些網址，其他網站的連結指向的也是它們�
 
 當`robots.txt`返回伺服器錯誤時，[Google會停止抓取網站12小時](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt){target="_blank" rel="noopener"}，接下來30天使用這個檔案最後一個已知的版本，再往後就當它不存在。長遠來看不是什麼災難，但開頭開得很糟，偏偏還是Google該來發現新網站的時候。
 
-**2026年3月底到9月：一個「找不到文章」的頁面，返回200程式碼**。網站[從Vercel搬到了Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)。不認識的網址會顯示一條錯誤資訊，可伺服器回答的是「200，一切正常」。Google把這叫作*軟404*（soft 404）：頁面說自己不存在，卻當作存在的頁面返回。偏偏在2026年3月26日，所有文章的網址剛剛全換了一遍。於是有五個月的時間，Google記住的每個網址都回答「找不到文章」，沒有任何重定向。
+**2026年3月底到9月：一個「找不到文章」的頁面，返回200程式碼**。網站[從Vercel搬到了Cloudflare](/zh-tw/20260402-vercel-cloudflare-pages-migration)。不認識的網址會顯示一條錯誤資訊，可伺服器回答的是「200，一切正常」。Google把這叫作*軟404*（soft 404）：頁面說自己不存在，卻當作存在的頁面返回。偏偏在2026年3月26日，所有文章的網址剛剛全換了一遍。於是有五個月的時間，Google記住的每個網址都回答「找不到文章」，沒有任何重定向。
 
-**2026年9月：伺服器錯誤**。支撐網站的Cloudflare Worker老是超出CPU時間限制，主要是因為有機器人在找敏感檔案。連鎖反應就是，真正的讀者看到了522錯誤，連首頁都是。這件事我寫在[關於Cloudflare Workers的CPU限制和機器人的那篇文章](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)裡。
+**2026年9月：伺服器錯誤**。支撐網站的Cloudflare Worker老是超出CPU時間限制，主要是因為有機器人在找敏感檔案。連鎖反應就是，真正的讀者看到了522錯誤，連首頁都是。這件事我寫在[關於Cloudflare Workers的CPU限制和機器人的那篇文章](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)裡。
 
 **至於`www`上的舊WordPress：522錯誤，一直到2026年10月18日**。`www.houedanou.com`沒有重定向到`houedanou.com`。Cloudflare收到請求，卻發現後面沒有伺服器。每個指向WordPress網站的舊連結，落到的都是這個錯誤。
 
@@ -66,7 +66,7 @@ Google收錄的就是這些網址，其他網站的連結指向的也是它們�
 
 ### 用301重定向每一箇舊網址
 
-這是最重要的一項修復，就跟[給PrestaShop商店換域名](/zh-cn/20260331-migrer-prestashop-nouveau-nom-de-domaine)的時候一樣。頭九個重定向是2026年9月1日做的。在[我9月22日那篇關於Cloudflare Workers的CPU限制的文章](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)裡，我寫過所有舊網址都會重定向到對的文章。那是錯的：還缺42個。
+這是最重要的一項修復，就跟[給PrestaShop商店換域名](/zh-tw/20260331-migrer-prestashop-nouveau-nom-de-domaine)的時候一樣。頭九個重定向是2026年9月1日做的。在[我9月22日那篇關於Cloudflare Workers的CPU限制的文章](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)裡，我寫過所有舊網址都會重定向到對的文章。那是錯的：還缺42個。
 
 有了Git歷史，就能把它們全找出來。每個時期，你都知道每個檔案在`content/`裡的位置，也就知道它的網址是什麼。今天，有51箇舊網址重定向到了對的文章：
 

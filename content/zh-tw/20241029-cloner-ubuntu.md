@@ -115,7 +115,7 @@ sudo fdisk -l
 - 疲憊的磁碟：如果源磁碟有讀取錯誤，不要指望腳本裡的`conv=noerror,sync`選項。[Arch Linux文件](https://wiki.archlinux.org/title/Dd#Cloning_an_entire_hard_disk)在這種情況下不建議使用這些選項，推薦用ddrescue；
 - 重複的識別符號：dd什麼都複製，連分割槽的UUID也一樣（[同一來源](https://wiki.archlinux.org/title/Dd#Cloning_an_entire_hard_disk)）。從新磁碟重啟之前，先把舊磁碟拔掉，免得系統把兩塊盤搞混。
 
-也是在這台裝著Linux的HP Pro x2上，我發現了[Ghostwriter，iA Writer的免費替代品](/zh-cn/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)。至於Mac這邊，對付一台硬碟老化的舊iMac，我走了另一條路：[把macOS裝到外接SSD上](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)。如果你還要重灌一台Windows電腦，可以看看[怎麼不用微軟帳戶安裝Windows 11](/zh-cn/20260414-windows-sans-prise-de-tete)。
+也是在這台裝著Linux的HP Pro x2上，我發現了[Ghostwriter，iA Writer的免費替代品](/zh-tw/20241020-ghostwriter-une-alternative-gratuite-a-ia-writer-pour-linux)。至於Mac這邊，對付一台硬碟老化的舊iMac，我走了另一條路：[把macOS裝到外接SSD上](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)。如果你還要重灌一台Windows電腦，可以看看[怎麼不用微軟帳戶安裝Windows 11](/zh-tw/20260414-windows-sans-prise-de-tete)。
 
 *2026年10月8日更新：增加了有出處的注意事項（從live會話克隆、源磁碟有讀取錯誤、克隆後UUID相同）；修正了指令碼：在`resize2fs`之前執行`e2fsck -f`，並在NVMe或eMMC磁碟上使用正確的分割槽名（用`/dev/nvme0n1p2`代替`/dev/nvme0n12`）。*
 
