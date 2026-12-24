@@ -8,13 +8,13 @@ searchIntent: "怎麼測試網站在iPhone Duo上是否響應式，摺疊和展�
 tags: ["開發", "響應式設計", "工具", "蘋果", "資安"]
 ---
 
-蘋果這週發布了它的第一款摺疊iPhone，iPhone Duo。我完全沒打算買（[我的iPad mini](/zh-cn/20250615-ipados26)還能用），但跟所有做網站的人一樣，我很快就想到一個問題：我的網站在它上面是什麼樣子？
+蘋果這週發布了它的第一款摺疊iPhone，iPhone Duo。我完全沒打算買（[我的iPad mini](/zh-tw/20250615-ipados26)還能用），但跟所有做網站的人一樣，我很快就想到一個問題：我的網站在它上面是什麼樣子？
 
 有個開發者剛發布了一個小工具，用來測試網站在iPhone Duo上是不是響應式的。我拿houedanou.com試了試，結果跟我想的不一樣。
 
 ## iPhone Duo摺疊和展開時的螢幕尺寸
 
-這是第一款摺疊iPhone，走的是三星Galaxy Fold的路子（順帶一提，三星在整場發布會期間都在[嘲笑iPhone Duo](/zh-cn/20260911-samsung-tacle-iphone-duo-visibilite)）。摺疊時它跟護照一樣大，外屏5.4英寸（1398 × 2034像素）。展開後是一台橫向的小平板，內屏7.6英寸（1878 × 2670像素），機身6.48 × 4.64英寸。
+這是第一款摺疊iPhone，走的是三星Galaxy Fold的路子（順帶一提，三星在整場發布會期間都在[嘲笑iPhone Duo](/zh-tw/20260911-samsung-tacle-iphone-duo-visibilite)）。摺疊時它跟護照一樣大，外屏5.4英寸（1398 × 2034像素）。展開後是一台橫向的小平板，內屏7.6英寸（1878 × 2670像素），機身6.48 × 4.64英寸。
 
 對做網站的人來說，這意味著一台裝置上要應付兩種螢幕尺寸，訪客還可能看到一半就展開手機，從一種切到另一種。下面是[蘋果的技術規格](https://www.apple.com/iphone-duo/specs/){target="_blank" rel="noopener"}裡的數字，CSS像素是我自己換算的：
 
@@ -75,7 +75,7 @@ Content-Security-Policy: frame-ancestors 'self';
 
 ## 用Chrome開發者工具做響應式測試
 
-既然工具不肯回答我，我就自己動手[在Chrome裡](/zh-cn/20260401-persistance-css-chrome-devtools)測試，模擬兩塊螢幕。蘋果只公佈了物理像素，所以我按近幾代iPhone的比率3來算，得出外屏大約466 × 678個CSS像素，內屏890 × 626。
+既然工具不肯回答我，我就自己動手[在Chrome裡](/zh-tw/20260401-persistance-css-chrome-devtools)測試，模擬兩塊螢幕。蘋果只公佈了物理像素，所以我按近幾代iPhone的比率3來算，得出外屏大約466 × 678個CSS像素，內屏890 × 626。
 
 兩種情況下佈局都沒問題：外屏單欄，內屏佔滿寬度，沒有橫向溢位。
 

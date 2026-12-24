@@ -178,7 +178,7 @@ Julius推崇一種理念：*智慧體用更少的東西做更多的事。* 從4.
 
 ## 結論
 
-如果你每天都用Claude Code，又覺得它的回答沒完沒了，那就裝上Caveman。安裝只要一行命令、30秒，回答也確實變短，即使測出來的token節省並不多（按現在的README是3%，按JetBrains是8.5%）。解釋依然正確，只是沒有了花哨的修飾。但還是要讀一讀，因為不讀就推送，正是[氛圍編程的極限](/zh-cn/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，而讀懂它們，也屬於[開發者身上AI取代不了的東西](/zh-cn/20261016-pourquoi-lia-ne-me-remplacera-pas)。想用手機操控這一切的話，有[Claude Code Remote Control](/zh-cn/20260531-claude-dispatch-smartphone-telecommande-claude-code)。
+如果你每天都用Claude Code，又覺得它的回答沒完沒了，那就裝上Caveman。安裝只要一行命令、30秒，回答也確實變短，即使測出來的token節省並不多（按現在的README是3%，按JetBrains是8.5%）。解釋依然正確，只是沒有了花哨的修飾。但還是要讀一讀，因為不讀就推送，正是[氛圍編程的極限](/zh-tw/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite)，而讀懂它們，也屬於[開發者身上AI取代不了的東西](/zh-tw/20261016-pourquoi-lia-ne-me-remplacera-pas)。想用手機操控這一切的話，有[Claude Code Remote Control](/zh-tw/20260531-claude-dispatch-smartphone-telecommande-claude-code)。
 
 從3.0.0版起採用Apache-2.0許可證（之前是：skill用MIT，引擎用BSL）。*免費，像大草原上的大猛獁。*
 

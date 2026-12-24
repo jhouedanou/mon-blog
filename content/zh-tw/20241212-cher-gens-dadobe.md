@@ -12,7 +12,7 @@ summary: "糟糕的客服、強塞的訂閱、誤導人的介面：為什麼對A
 
 大家討厭Adobe，而且是它自找的。
 
-雖然Affinity Designer是個不錯的替代品，但在工作場合，我沒得選，只能用Adobe。我要轉成程式碼和網站的設計稿，大部分都是[用Adobe做的](/zh-cn/20260519-comment-installer-adobe-xd-en-2026)，而我對Affinity Photo 2還不夠熟，沒把握用它來處理我的Theta Z1相機拍出來的RAW檔案。
+雖然Affinity Designer是個不錯的替代品，但在工作場合，我沒得選，只能用Adobe。我要轉成程式碼和網站的設計稿，大部分都是[用Adobe做的](/zh-tw/20260519-comment-installer-adobe-xd-en-2026)，而我對Affinity Photo 2還不夠熟，沒把握用它來處理我的Theta Z1相機拍出來的RAW檔案。
 
 所以我只能用Adobe……但有時候要搭上我的心理健康，價格就更別提了。我承認我的評價可能有點誇張，但是除了Adobe沒有別的選擇，這讓我非常失望。
 
@@ -50,11 +50,11 @@ summary: "糟糕的客服、強塞的訂閱、誤導人的介面：為什麼對A
 
 從這些事情能看出一套很熟練的策略，就是故意讓使用者用得憋屈。
 
-能不用他們的服務就別用了。或者選沒有訂閱、一次付清的軟體（比如[Affinity](/zh-cn/20251031-affinity-est-gratuit)，它賣的是永久許可：[ProVideo Coalition](https://www.provideocoalition.com/affinity-suite-version-2-a-new-standard-in-creative-software/){target="_blank" rel="noopener"}）。
+能不用他們的服務就別用了。或者選沒有訂閱、一次付清的軟體（比如[Affinity](/zh-tw/20251031-affinity-est-gratuit)，它賣的是永久許可：[ProVideo Coalition](https://www.provideocoalition.com/affinity-suite-version-2-a-new-standard-in-creative-software/){target="_blank" rel="noopener"}）。
 
 *2026年10月8日更正：Affinity賣的是永久許可，不是按月訂閱；Adobe面對的是一起訴訟（由司法部提起，FTC轉交），不是好幾場官司。後來在2026年3月，Adobe同意以1.5億美元和解來了結此案：7500萬美元民事罰款，加上向客戶提供價值7500萬美元的免費服務，同時必須清楚標明提前解約費，並讓使用者能輕鬆取消。和解宣佈時，還需要法院批准（[美國司法部](https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online){target="_blank" rel="noopener"}）。*
 
-*2026年11月：擺脫訂閱還有一條路，[ArtCraft，用AI寫出來的Photoshop、Lightroom和Premiere開源克隆](/zh-cn/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)，建議拿檔案的副本來試。*
+*2026年11月：擺脫訂閱還有一條路，[ArtCraft，用AI寫出來的Photoshop、Lightroom和Premiere開源克隆](/zh-tw/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse)，建議拿檔案的副本來試。*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)，Adobe倖存者*

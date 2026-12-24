@@ -15,7 +15,7 @@ PI-SPI是**Plateforme interopérable du système de paiement instantané**（即
 
 它把錢從一家機構轉到另一家：從銀行到行動支付帳戶，從行動支付到小額信貸機構，等等。它覆蓋西非經貨聯盟的8個國家：貝南、布吉納法索、象牙海岸、幾內亞比索、馬利、尼日、塞內加爾和多哥。
 
-你什麼都不用下載。用你平時那家機構的應用就行，只要它接入了PI-SPI（比如[Djamo](/zh-cn/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)）。
+你什麼都不用下載。用你平時那家機構的應用就行，只要它接入了PI-SPI（比如[Djamo](/zh-tw/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)）。
 
 ## 我用它在Ecobank和Orange Money之間轉帳
 
@@ -23,7 +23,7 @@ PI-SPI是**Plateforme interopérable du système de paiement instantané**（即
 
 ![從Ecobank到Orange Money的PI-SPI轉帳示意圖。在Ecobank應用裡，輸入收款人的別名，核對對方的姓名和國家，然後確認。PI-SPI是BCEAO的網路，把西非經貨聯盟8個國家的銀行、行動支付和小額信貸連在一起，幾秒鐘內把錢送到收款人的Orange Money帳戶。每天8,000非洲法郎以內免費，超出部分最多收0.8%（不含稅）。轉帳不能撤銷。](/images/articles/pi-spi-schema-en.svg)
 
-一切都在Ecobank的應用裡完成。不用去網點，也不用像[那個星期六早上在Aghien，面對一個兜售「捷徑」的保安主管](/zh-cn/20250101-lacorruption)那樣排隊。
+一切都在Ecobank的應用裡完成。不用去網點，也不用像[那個星期六早上在Aghien，面對一個兜售「捷徑」的保安主管](/zh-tw/20250101-lacorruption)那樣排隊。
 
 ## 怎麼用PI-SPI轉帳
 
@@ -58,7 +58,7 @@ PI-SPI轉帳是即時的，不可撤回。錢一出去，你就取消不了了�
 
 在你確認之前，應用會顯示收款人的姓名和國家。**每次都要核對。**
 
-騙子指望的恰恰就是這一點，[假冒Zoho續費郵件的騙局](/zh-cn/20260831-faux-mail-renouvellement-zoho-358-dollars)，最後一步就是受害者自己把錢轉出去。
+騙子指望的恰恰就是這一點，[假冒Zoho續費郵件的騙局](/zh-tw/20260831-faux-mail-renouvellement-zoho-358-dollars)，最後一步就是受害者自己把錢轉出去。
 
 ## 要點
 

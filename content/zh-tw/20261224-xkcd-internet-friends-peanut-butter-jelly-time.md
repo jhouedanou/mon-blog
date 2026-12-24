@@ -59,7 +59,7 @@ Cueball重新連上以前的論壇，朋友們一個接一個回來了。他們�
 
 ## 我記住的東西
 
-有個人物說，他現在把每個陌生帳號都當成假的。看看[訪問這個部落格的機器人](/zh-cn/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)，我沒法說他錯。
+有個人物說，他現在把每個陌生帳號都當成假的。看看[訪問這個部落格的機器人](/zh-tw/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec)，我沒法說他錯。
 
 所以就這樣吧，去[xkcd](https://xkcd.com/3338/){target="_blank" rel="noopener"}看這部漫畫，一直看到最後。如果你喜歡過的某個老論壇還在線上，去那裡打個招呼。
 

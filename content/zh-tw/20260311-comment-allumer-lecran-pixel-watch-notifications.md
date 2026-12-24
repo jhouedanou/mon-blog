@@ -12,7 +12,7 @@ summary: "怎樣不用抬手腕，就讓通知自動顯示在你的Pixel Watch�
 
 預設情況下，Pixel Watch收到通知時不會亮屏。想讓它每次來通知都亮屏，你需要在手機**和**手錶上都安裝**Wear Notification Helper**這個應用，然後選擇哪些應用的通知可以點亮螢幕。
 
-上個月，我手腕上的夥伴還是一塊Oraimo Watch Nova（我在[Infinix Watch 3對比Oraimo Nova AM](/zh-cn/20251225-infinix-ou-oraimo)裡寫過它）。它價效比很高，OLED螢幕很漂亮，色彩鮮豔，續航也不錯。但它有一個說大不大、說小不小的缺點，至少對我來說是這樣，因為我[自己做了一個健身應用](/zh-cn/20250508-project-fat-loss)：它的計步、心率測量和訓練強度估算都不太準。
+上個月，我手腕上的夥伴還是一塊Oraimo Watch Nova（我在[Infinix Watch 3對比Oraimo Nova AM](/zh-tw/20251225-infinix-ou-oraimo)裡寫過它）。它價效比很高，OLED螢幕很漂亮，色彩鮮豔，續航也不錯。但它有一個說大不大、說小不小的缺點，至少對我來說是這樣，因為我[自己做了一個健身應用](/zh-tw/20250508-project-fat-loss)：它的計步、心率測量和訓練強度估算都不太準。
 
 所以我選了Pixel Watch。Google的手錶自帶Fitbit健身應用，能測量步數、心臟負荷、恢復時間和其他好幾項資料，讓你更瞭解自己的體能和身體狀況，而且準確得多。它也是一塊非常好看的手錶。
 
@@ -26,7 +26,7 @@ summary: "怎樣不用抬手腕，就讓通知自動顯示在你的Pixel Watch�
 
 我真希望能有辦法設定這個行為。我幾乎總是開著**螢幕常亮**（Always On Display），這樣就不會只能靠傾斜喚醒。
 
-我不喜歡為了看一條通知還得做個動作，更何況[我用過的其他幾款智慧手錶](/zh-cn/20251225-infinix-ou-oraimo)在自動亮屏這件事上，比Pixel Watch做得更好。
+我不喜歡為了看一條通知還得做個動作，更何況[我用過的其他幾款智慧手錶](/zh-tw/20251225-infinix-ou-oraimo)在自動亮屏這件事上，比Pixel Watch做得更好。
 
 ## 用Wear Notification Helper讓每條通知都亮屏
 

@@ -10,9 +10,9 @@ tags: ["開發", "教學", "資安", "cloudflare", "nuxt"]
 
 > **更新，9月23日。** 這篇文章發出去以後，我乾脆把Worker去掉了：網站現在以普通檔案的形式提供，CPU的問題也跟著沒了。下面講的是第一次修復的經過，也就是我9月22日做的那些。後續在文章最後。
 
-> **更正，10月18日。** 下面那段說，每個舊網址都會重定向到對應的文章。這是錯的：只有九個做到了。另外42個從10月18日起才有重定向；具體怎麼做的，我寫在[WordPress → Nuxt遷移：我丟了SEO，又是怎麼找回來的](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
+> **更正，10月18日。** 下面那段說，每個舊網址都會重定向到對應的文章。這是錯的：只有九個做到了。另外42個從10月18日起才有重定向；具體怎麼做的，我寫在[WordPress → Nuxt遷移：我丟了SEO，又是怎麼找回來的](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)裡。
 
-這個部落格在WordPress上跑了很久。後來它[搬到了Nuxt](/zh-cn/20241005-on-fait-un-peu-le-menage)，又搬到了[Cloudflare](/zh-cn/20260402-vercel-cloudflare-pages-migration)，而這段時間裡，幾百個舊地址一直留在Google的索引裡、別的網站的連結裡，還有幾位忠實讀者的書籤裡。最近幾週，我終於做了清理：每個舊網址都重定向到對應的文章，而所有屬於WordPress那套機制的東西都返回410，這個響應是告訴Google「這個頁面沒了，別再來要了」（後來它變成了404，文章最後會講）。
+這個部落格在WordPress上跑了很久。後來它[搬到了Nuxt](/zh-tw/20241005-on-fait-un-peu-le-menage)，又搬到了[Cloudflare](/zh-tw/20260402-vercel-cloudflare-pages-migration)，而這段時間裡，幾百個舊地址一直留在Google的索引裡、別的網站的連結裡，還有幾位忠實讀者的書籤裡。最近幾週，我終於做了清理：每個舊網址都重定向到對應的文章，而所有屬於WordPress那套機制的東西都返回410，這個響應是告訴Google「這個頁面沒了，別再來要了」（後來它變成了404，文章最後會講）。
 
 流量回來了，跟著一起來的還有機器人，它們把我的網站推過了Cloudflare Workers的CPU上限。
 
@@ -66,7 +66,7 @@ Upgrade to increase limit
 /google-credentials.json
 ```
 
-這些檔案在這個網站上從來沒有存在過。這些請求來自掃描器，它們在碰到的每個域名上，都去試一遍匆忙的開發者有時候會亂丟的檔案清單：帶密碼的配置檔案、Git倉庫、雲服務的訪問金鑰。當然，還有[WordPress的登入頁](/zh-cn/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，因為WordPress支撐著[將近四成的網站](https://w3techs.com/technologies/details/cm-wordpress){target="_blank" rel="noopener"}，試一試總不吃虧。
+這些檔案在這個網站上從來沒有存在過。這些請求來自掃描器，它們在碰到的每個域名上，都去試一遍匆忙的開發者有時候會亂丟的檔案清單：帶密碼的配置檔案、Git倉庫、雲服務的訪問金鑰。當然，還有[WordPress的登入頁](/zh-tw/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre)，因為WordPress支撐著[將近四成的網站](https://w3techs.com/technologies/details/cm-wordpress){target="_blank" rel="noopener"}，試一試總不吃虧。
 
 這些訪客自稱用的瀏覽器也值得一看：
 

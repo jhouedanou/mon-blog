@@ -36,7 +36,7 @@ XD仍然在[Creative Cloud Pro方案](https://www.adobe.com/creativecloud/whats-
 ### 2. 遇到「你的方案中不提供」的提示怎麼辦
 如果你只訂閱了單個應用（比如Photoshop或Illustrator），或者用的是免費帳戶，Adobe會想辦法攔住你。你有兩個選擇：
 
-* **官方的B計劃**：開通Creative Cloud Pro方案的免費試用。試用期七天，第八天開始扣費，試用結束後你還有14天可以取消並拿到全額退款（[免費試用條款](https://www.adobe.com/creativecloud/free-trial-download.html){target="_blank" rel="noopener"}）。如果你只是為了一個專案用一下，記得設個提醒，在扣款之前取消：在Adobe這邊，[隱藏的取消費用已經引來美國司法部的起訴](/zh-cn/20241212-cher-gens-dadobe)。
+* **官方的B計劃**：開通Creative Cloud Pro方案的免費試用。試用期七天，第八天開始扣費，試用結束後你還有14天可以取消並拿到全額退款（[免費試用條款](https://www.adobe.com/creativecloud/free-trial-download.html){target="_blank" rel="noopener"}）。如果你只是為了一個專案用一下，記得設個提醒，在扣款之前取消：在Adobe這邊，[隱藏的取消費用已經引來美國司法部的起訴](/zh-tw/20241212-cher-gens-dadobe)。
 * **硬來的辦法**：如果按鈕在試用模式下還能點，就從桌面應用強行安裝，然後關掉付費視窗。
 
 下載頁面在這裡：[Adobe XD](https://www.adobe.com/download/xd){target="_blank" rel="noopener"}。
@@ -62,7 +62,7 @@ XD裝好並能執行之後：
 
 ## 我對Figma、Figpea和XD的看法
 
-Adobe的生態系統依然封閉，當你只想快速把一個介面做出來時，有時候真的很折磨人（[我對Adobe的看法已經全說過了](/zh-cn/20241212-cher-gens-dadobe)）。
+Adobe的生態系統依然封閉，當你只想快速把一個介面做出來時，有時候真的很折磨人（[我對Adobe的看法已經全說過了](/zh-tw/20241212-cher-gens-dadobe)）。
 
 要協作、要交接專案，Figma仍然是理性的選擇。
 

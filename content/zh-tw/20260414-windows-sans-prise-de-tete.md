@@ -218,10 +218,10 @@ Windows已經在網上「核實」過，你需要一個微軟帳戶。命令來�
 
 ## 有什麼替代品？
 
-如果Windows 11讓你受不了（可以理解），記住[不用當大鬍子程式設計師也能愛上Mac和Linux](/zh-cn/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)：
+如果Windows 11讓你受不了（可以理解），記住[不用當大鬍子程式設計師也能愛上Mac和Linux](/zh-tw/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)：
 
 - **Windows 10**：本地帳戶，不折騰。2025年10月停止支援，但拿來當測試機沒問題。而且免費。
-- **Linux**（Ubuntu、Fedora、Pop!_OS）：預設就是本地帳戶，免費，零跟蹤，效能更好（在舊筆記本上，[Omarchy讓我的2017款MacBook Pro起死回生](/zh-cn/20261013-retournement-de-veste-omarchy-macbook-pro-2017)）。裝好以後，你甚至可以[克隆你的Ubuntu而不丟資料](/zh-cn/20241029-cloner-ubuntu)。
+- **Linux**（Ubuntu、Fedora、Pop!_OS）：預設就是本地帳戶，免費，零跟蹤，效能更好（在舊筆記本上，[Omarchy讓我的2017款MacBook Pro起死回生](/zh-tw/20261013-retournement-de-veste-omarchy-macbook-pro-2017)）。裝好以後，你甚至可以[克隆你的Ubuntu而不丟資料](/zh-tw/20241029-cloner-ubuntu)。
 - **macOS**：iCloud帳戶可有可無，但是Mac又貴又封閉。
 
 但如果你只能用Windows 11，這些辦法是管用的，首選Rufus。

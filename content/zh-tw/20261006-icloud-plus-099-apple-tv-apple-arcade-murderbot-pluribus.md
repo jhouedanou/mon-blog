@@ -7,7 +7,7 @@ searchIntent: "象牙海岸每月0.99美元的iCloud+套餐現在帶上了Apple 
 tags: ["蘋果", "icloud", "非洲", "科技", "影集"]
 ---
 
-不騙你，我訂iCloud+就是衝著價格去的。每月700非洲法郎，50GB儲存空間，我在[講iCloud和GitHub的那篇文章](/zh-cn/20260925-retrouver-dossier-github-icloud-time-machine)裡說過（就是iCloud把我的倉庫鎖住的那篇，不過那是另一個故事了）。
+不騙你，我訂iCloud+就是衝著價格去的。每月700非洲法郎，50GB儲存空間，我在[講iCloud和GitHub的那篇文章](/zh-tw/20260925-retrouver-dossier-github-icloud-time-machine)裡說過（就是iCloud把我的倉庫鎖住的那篇，不過那是另一個故事了）。
 
 我沒料到的是，從9月中旬開始，在象牙海岸，0.99美元的iCloud+套餐還包含了Apple TV和Apple Arcade，[不額外收費](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/)。現在我最喜歡的兩部劇，《Murderbot》和《Pluribus》，都是在Apple TV上看的。
 
@@ -29,7 +29,7 @@ Apple TV就是以前的Apple TV+，蘋果在[2025年10月去掉了「+」](https
 
 - 如果你之前已經單獨付費訂閱Apple TV或Apple Arcade，蘋果會取消那些訂閱。服務不會中斷，以後就透過iCloud+來用。
 - 完整版Apple Music還是要另外付錢：iCloud+使用者每月2.79美元（家庭版4.49美元）。
-- 看Apple TV不需要蘋果裝置，因為這個應用在智慧電視和遊戲機上也能跑。Apple Arcade就不一樣了，仍然只限iPhone、[iPad](/zh-cn/20250615-ipados26)、Mac和Apple TV 4K。
+- 看Apple TV不需要蘋果裝置，因為這個應用在智慧電視和遊戲機上也能跑。Apple Arcade就不一樣了，仍然只限iPhone、[iPad](/zh-tw/20250615-ipados26)、Mac和Apple TV 4K。
 - 這個優惠覆蓋100多個國家，包括塞內加爾、馬利、摩洛哥和奈及利亞，[這是Appleosophy的說法](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/)。這樣一來，Apple TV在170個國家都能用了。
 
 好笑的是，美國和歐盟國家[不在其中](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/)。在那邊，2025年底光是Apple TV就要[每月12.99美元](https://www.macrumors.com/2025/10/13/apple-tv-plus-rebrand/)。我們這裡，Apple TV、Apple Arcade加50GB儲存空間，只要0.99美元。難得有一次，西非沒有排在隊伍最後。
@@ -60,7 +60,7 @@ Rhea Seehorn（《風騷律師》裡的Kim Wexler）飾演Carol Sturka，一位�
 
 **沒有湊數的東西**。蘋果不會從別的製片廠買電影來填充片庫。2019年上線的時候，蘋果把自己的服務稱為[「第一個全原創的影片訂閱服務」](https://www.apple.com/newsroom/2019/09/apple-tv-launches-november-1-featuring-originals-from-the-worlds-greatest-storytellers/)。片庫比Netflix小，但是每部劇都是為蘋果製作的。
 
-**蘋果虧得起錢**。根據The Information的報道，[Variety轉述](https://variety.com/2025/digital/news/apple-tv-plus-streaming-losses-1-billion-per-year-1236344052/)，2025年Apple TV每年虧損超過10億美元，而每年花在內容上的錢大約是45億美元。蘋果靠iPhone、Mac和服務賺錢。Apple TV的作用是把你留在蘋果這裡，0.99美元的優惠也是同樣的邏輯，這一點我在[蘋果的AI策略：巨人的智慧](/zh-cn/20260326-lasagessedugeant)裡已經寫過。
+**蘋果虧得起錢**。根據The Information的報道，[Variety轉述](https://variety.com/2025/digital/news/apple-tv-plus-streaming-losses-1-billion-per-year-1236344052/)，2025年Apple TV每年虧損超過10億美元，而每年花在內容上的錢大約是45億美元。蘋果靠iPhone、Mac和服務賺錢。Apple TV的作用是把你留在蘋果這裡，0.99美元的優惠也是同樣的邏輯，這一點我在[蘋果的AI策略：巨人的智慧](/zh-tw/20260326-lasagessedugeant)裡已經寫過。
 
 **蘋果給創作者時間**。《Pluribus》一次就預訂了兩季，Vince Gilligan可以安心寫、安心拍，不用怕第一季之後被砍。看看別的平台有多少劇只播一季就被砍掉，你就知道這很重要。
 

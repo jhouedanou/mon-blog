@@ -7,7 +7,7 @@ searchIntent: "怎麼檢查WordPress網站的LiteSpeed快取是否生效，怎�
 tags: ["教學", "系統管理", "wordpress", "開發", "linux"]
 ---
 
-好吧，我是[阿必尚的接案網頁開發者](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}，我的WordPress網站跑在一台裝了[CyberPanel和OpenLiteSpeed](/zh-cn/20260327-cpanel-cyberpanel-migration)的VPS上，用LiteSpeed Cache外掛。為了檢查快取有沒有生效，我對一個頁面執行了 `curl -I`，得到的回答是 `miss`。我以為快取沒用，其實同一個頁面用GET請求時，明明好好地從快取裡出來。
+好吧，我是[阿必尚的接案網頁開發者](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}，我的WordPress網站跑在一台裝了[CyberPanel和OpenLiteSpeed](/zh-tw/20260327-cpanel-cyberpanel-migration)的VPS上，用LiteSpeed Cache外掛。為了檢查快取有沒有生效，我對一個頁面執行了 `curl -I`，得到的回答是 `miss`。我以為快取沒用，其實同一個頁面用GET請求時，明明好好地從快取裡出來。
 
 要檢查LiteSpeed快取，就看真正的GET請求返回的 `x-litespeed-cache` 頭，連續兩次，而且不要登入網站。
 

@@ -31,13 +31,13 @@ summary: "我為什麼離開WordPress（安全漏洞、外掛、臃腫），改�
 接下來的步驟是：
 
 - 加上Open Graph，還有一個分享功能，比如ShareIt；
-- 找一個API來生成文章配圖：*DALL-E*要用的那種銀行卡，在象牙海岸根本辦不到，而Pexels的API不知為什麼總給我一些跟內容毫無關係的圖片，比如拿半裸的女人來給[Djamo那篇文章](/zh-cn/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)配圖。  
+- 找一個API來生成文章配圖：*DALL-E*要用的那種銀行卡，在象牙海岸根本辦不到，而Pexels的API不知為什麼總給我一些跟內容毫無關係的圖片，比如拿半裸的女人來給[Djamo那篇文章](/zh-tw/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret)配圖。  
    *救星大概會是Unsplash*；
 - 解決**設計**的問題：因為沒錯，houedanou.com從來沒有載入得這麼快過，但說實話，它很醜。
 
 很快再見。
 
-後來的故事：[新的純檔案部落格，用Markdown，沒有資料庫](/zh-cn/20241021-pendaison-de-cremaillere)，[從Vercel搬到Cloudflare Pages](/zh-cn/20260402-vercel-cloudflare-pages-migration)，然後是[遷移之後我丟掉的SEO，以及我怎麼把它找回來](/zh-cn/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)。
+後來的故事：[新的純檔案部落格，用Markdown，沒有資料庫](/zh-tw/20241021-pendaison-de-cremaillere)，[從Vercel搬到Cloudflare Pages](/zh-tw/20260402-vercel-cloudflare-pages-migration)，然後是[遷移之後我丟掉的SEO，以及我怎麼把它找回來](/zh-tw/20261018-migration-wordpress-nuxt-referencement-perdu-recupere)。
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)，數字搬家工*

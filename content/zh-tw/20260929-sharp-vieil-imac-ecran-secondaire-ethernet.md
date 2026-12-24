@@ -137,7 +137,7 @@ Sharp預設以**Mirror**模式啟動，兩塊螢幕顯示同一個桌面。
 Sharp很有前途，但要記住這幾點：
 
 - **沒有Wi-Fi。** 必須用網線或雷靂線。
-- **只能Mac對Mac。** 不支援Windows電腦，也不支援iPad。如果是Linux電腦或Wi-Fi連線，看看[OpenDisplay，它能把舊iMac變成Linux電腦或Mac的顯示器](/zh-cn/20261030-opendisplay-vieil-imac-ecran-mac-linux)，代價是文字沒那麼清晰。
+- **只能Mac對Mac。** 不支援Windows電腦，也不支援iPad。如果是Linux電腦或Wi-Fi連線，看看[OpenDisplay，它能把舊iMac變成Linux電腦或Mac的顯示器](/zh-tw/20261030-opendisplay-vieil-imac-ecran-mac-linux)，代價是文字沒那麼清晰。
 - **2012年末以前的iMac受限制。** 它們裝不了macOS Catalina。只有執行macOS 10.13.6（High Sierra）的才能當顯示器，並且要用專用接收端。
 - **Extend模式比較脆弱。** 它依賴蘋果一項沒有公開文件的功能，macOS更新可能會把它弄壞。如果這個模式失敗，Sharp會自己退回Mirror。
 - **不保證5K。** 作者還沒有驗證過這個解析度下的效能。
@@ -148,9 +148,9 @@ Sharp很有前途，但要記住這幾點：
 
 如果你家裡有一台不再用的2012到2020年的iMac，還有一台更新的Mac，Sharp就能用一根網線的錢給你第二塊螢幕。
 
-如果你想救活的是電腦本身，那就[把macOS裝到外接SSD上](/zh-cn/20261014-installer-macos-ssd-externe-imac-2017)，不用拆機，2017年的iMac就又能用了。
+如果你想救活的是電腦本身，那就[把macOS裝到外接SSD上](/zh-tw/20261014-installer-macos-ssd-externe-imac-2017)，不用拆機，2017年的iMac就又能用了。
 
-出門在外，你總不會揹著一台iMac。那就看看我對[便攜雙螢幕顯示器](/zh-cn/20260810-double-moniteur-portable-blackview-dcm6)的評測。
+出門在外，你總不會揹著一台iMac。那就看看我對[便攜雙螢幕顯示器](/zh-tw/20260810-double-moniteur-portable-blackview-dcm6)的評測。
 
 **資料來源：**
 

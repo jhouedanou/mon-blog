@@ -29,7 +29,7 @@ summary: "工作用的iPhone，或者公司車裡的一個AirTag，都能告訴�
 
 不管你是銷售、開發者還是社群經理，僱主給你配裝置是為了讓你工作更高效：一部全新的iPhone，一台飛快的MacBook，有時還有一輛公司車。
 
-這三件套是很好的生產力組合，但也是一張**沉默的感測器網路**，因為這些裝置會記錄你的行程、你的連線和你的習慣。而且iPhone就算鎖了屏，也可能回應NFC終端，[Apple Pay的Visa卡在快捷交通模式下被破解](/zh-cn/20260417-apple-pay-visa-faille-tap-to-pay)就說明了這一點。
+這三件套是很好的生產力組合，但也是一張**沉默的感測器網路**，因為這些裝置會記錄你的行程、你的連線和你的習慣。而且iPhone就算鎖了屏，也可能回應NFC終端，[Apple Pay的Visa卡在快捷交通模式下被破解](/zh-tw/20260417-apple-pay-visa-faille-tap-to-pay)就說明了這一點。
 
 對，車也一樣，尤其是有人在裡面悄悄放了AirTag的時候。名義上，它是用來保護車輛的，但也可以用來盯著你的每一次繞路。不過它沒法一直藏下去，因為一個離開主人、跟著你移動的AirTag，最後會在iPhone上觸發「發現AirTag跟隨你移動」的提醒，Android 6.0或更高版本的手機也會自動提醒你（[Apple支援](https://support.apple.com/en-us/119874){target="_blank" rel="noopener"}）。
 
@@ -39,7 +39,7 @@ summary: "工作用的iPhone，或者公司車裡的一個AirTag，都能告訴�
 
 從技術上說，靠的是三樣東西：
 
-* **AirTag + 「查詢」**：這些技術可以做到[接近即時的定位](/zh-cn/20260730-telephone-perdu-retrouve-abobo-findhub)，由附近的大量iPhone接力傳送。
+* **AirTag + 「查詢」**：這些技術可以做到[接近即時的定位](/zh-tw/20260730-telephone-perdu-retrouve-abobo-findhub)，由附近的大量iPhone接力傳送。
 * **iCloud**：照片、文稿和位置可以自動同步。
 * **帶時間戳的歷史記錄**：每次繞路、每次停留都會被記錄，附上日期和地理位置。
 
@@ -64,7 +64,7 @@ summary: "工作用的iPhone，或者公司車裡的一個AirTag，都能告訴�
 
 **作為員工：**
 * **弄清楚利害關係**：要當作每件工作工具都可能留下你做過什麼的記錄。
-* **把工作和私人生活分開**：[絕對不要混用](/zh-cn/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)。
+* **把工作和私人生活分開**：[絕對不要混用](/zh-tw/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel)。
 * **多問**：別猶豫，去了解一下你的裝置上裝了哪些應用和技術。
 
 **作為僱主：**

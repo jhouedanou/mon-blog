@@ -19,7 +19,7 @@ Shopmeaway Ivoire和Cart'In都能讓你在象牙海岸從亞馬遜下單，用�
 
 Cart'In只對接Amazon.fr。根據象牙海岸通訊社[AIP的一篇報道](https://www.aip.ci/cote-divoire-aip-un-dispositif-facilite-pour-le-commerce-en-ligne-sur-amazon/){target="_blank" rel="noopener"}，你在亞馬遜上挑商品，在Cart'In上付款，顯示的金額包含商品、運費、關稅、增值稅以及象牙海岸境內的派送。Cart'In負責購買、從法國發貨和清關，然後送貨上門或送到自提點。公佈的時效是包裹在法國簽收後走快遞大約15天。
 
-根據[Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}的介紹，這項服務在電腦上透過Chrome或Safari擴充套件使用，或者用Android和iOS應用，不需要亞馬遜帳戶。你可以用行動支付（mobile money）或銀行卡付款，包裹丟失或損壞時，由本地客服補發或退款。如果你想了解行動支付是怎麼和銀行打通的，我在[講西非國家中央銀行（BCEAO）PI-SPI的文章](/zh-cn/20261105-pi-spi-bceao-banque-mobile-money-explique)裡寫過。
+根據[Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}的介紹，這項服務在電腦上透過Chrome或Safari擴充套件使用，或者用Android和iOS應用，不需要亞馬遜帳戶。你可以用行動支付（mobile money）或銀行卡付款，包裹丟失或損壞時，由本地客服補發或退款。如果你想了解行動支付是怎麼和銀行打通的，我在[講西非國家中央銀行（BCEAO）PI-SPI的文章](/zh-tw/20261105-pi-spi-bceao-banque-mobile-money-explique)裡寫過。
 
 ## 我的Shopmeaway Ivoire訂單和承諾的日期
 
@@ -53,7 +53,7 @@ _配送應用在下午1點55分的截圖，騎手和訂單號已打碼。_
 
 對，我知道，海關不是Shopmeaway的錯，我的聯絡人回覆一直很有禮貌，幾乎每條訊息都帶著歉意。我對他沒有任何意見。但一項服務既然顯示了送達日期，就應該瞭解海關需要多久，並且已經把它算進去，否則這個日期對客戶來說毫無意義。
 
-最讓我不舒服的，是什麼訊息都得自己去要。第一條提到延誤的訊息，是在回覆我12月5日的詢問，而從來沒有人告訴我12月6日這個日期已經錯過了。從11月20日到今天，我寫了五次訊息去問訂單到哪裡了，而且在阿必尚常常都是這樣，[一切都在WhatsApp上進行](/zh-cn/20261209-freelance-abidjan-quatre-realites)。
+最讓我不舒服的，是什麼訊息都得自己去要。第一條提到延誤的訊息，是在回覆我12月5日的詢問，而從來沒有人告訴我12月6日這個日期已經錯過了。從11月20日到今天，我寫了五次訊息去問訂單到哪裡了，而且在阿必尚常常都是這樣，[一切都在WhatsApp上進行](/zh-tw/20261209-freelance-abidjan-quatre-realites)。
 
 而在WhatsApp上，負責回覆客戶的人，至少就我的情況來說，回得很慢。12月5日，我上午9點49分發的訊息，下午2點26分才有答覆。12月9日，我傍晚6點15分發的，第二天中午12點24分才有答覆。這個星期六，我等了38分鐘，才知道「正在派送中」，還是不知道幾點。
 
