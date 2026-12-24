@@ -1,4 +1,5 @@
 import COVER_TONES from '~/data/cover-tones.json'
+import { tileImage } from '~/utils/tile-image.js'
 
 // Rythme de la grille, sur 4 colonnes : une grande tuile, des larges, des
 // carrées. `top` : une carrée avec le titre en haut et la photo en bas.
@@ -34,9 +35,11 @@ export function buildTiles(articles) {
   let last = ''
   let wides = 0
   return articles.map((article, i) => {
+    // Une couverture absente du fichier n'a pas encore sa miniature.
+    const small = COVER_TONES[article.image] ? tileImage(article.image) : null
     let tone = COVER_TONES[article.image] || 'marine'
     if (tone === last) tone = NEIGHBOUR[tone]
     last = tone
-    return { article, shape: shapes[i], tone, flip: shapes[i] === 'wide' && Boolean(wides++ % 2) }
+    return { article, small, shape: shapes[i], tone, flip: shapes[i] === 'wide' && Boolean(wides++ % 2) }
   })
 }

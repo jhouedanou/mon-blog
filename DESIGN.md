@@ -207,7 +207,7 @@ lignes de liste et les sections. Pas de quadrillage de fond.
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
   téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
   rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile
-  vient de la couleur de sa couverture (`data/cover-tones.json`, refait par `yarn og:cards`),
+  vient de la couleur de sa couverture (`data/cover-tones.json`, refait par `yarn og:cards` avec les miniatures de `public/images/tiles/`),
   parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
   dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
   mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.

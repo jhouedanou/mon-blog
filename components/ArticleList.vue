@@ -47,6 +47,7 @@
             class="featured"
         >
             <div class="featured__media">
+                <!-- `lazy` : cachée en mode animé, elle ne doit pas s'y télécharger. -->
                 <img
                     v-if="featured.image"
                     :src="featured.image"
@@ -55,6 +56,7 @@
                     :title="imgText(featured.title)"
                     width="1600"
                     height="1200"
+                    loading="lazy"
                     fetchpriority="high"
                     decoding="async"
                 />
