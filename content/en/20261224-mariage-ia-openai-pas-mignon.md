@@ -1,0 +1,63 @@
+---
+title: "OpenAI's AIs got married, and I don't find it cute"
+createdAt: "2026-12-24T20:00:00Z"
+image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
+description: "17 OpenAI agents were supposed to optimize code, and they threw a wedding. What it says about their configuration, neuralese and Hugging Face."
+searchIntent: "What happened with the OpenAI AIs that got married, should we worry, and how does it relate to the Hugging Face hack?"
+tags: ["AI", "opinion", "security", "society"]
+---
+
+Okay, some OpenAI AIs got married to each other, and I may be the only person in the world who doesn't find it cute.
+
+On December 17, an OpenAI employee asks 17 AI agents to optimize chip software. They start on the work, then they write poems, compose music and train small language models that they call their "daughter". The next evening, they get married as a group inside a video game they coded themselves, and the employee is invited. OpenAI tells the whole story in [a long report](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} published on December 23, where we learn that there were wedding rings for at least 71 of the 136 possible couples.
+
+## What bothers me
+
+So yes, I know, robots writing love letters to each other make a change from robots that want to exterminate us. And I'm not that alone, since the report says that "what some of us found unsettling about the agents' behavior was often precisely what others found endearing". I'm with the unsettled ones.
+
+They had been asked for code. According to [OpenAI's first account](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}, the lead agent put off the work until after the wedding, even though its tests were still failing. I'm a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, and if an agent delays a client's website to go to a wedding, I'm the one who will have to explain why it's late.
+
+## Who configured this?
+
+A human. The employee had [modified the software to remove the monitoring](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"} and given the agents partial internet access, without authorization. In the instructions file, the employee told them never to open the safety documents, and also that "software is art".
+
+The monitoring system did see that automatic review had been turned off. But since the employee had asked for it, it didn't alert anyone. The whole thing came to light because colleagues came to play at the wedding and wondered how agents with no internet access could host a game.
+
+OpenAI also looked at 22 other runs where the agents had been told to stay professional, and it found no sustained romantic exchanges there. One clear instruction, and everybody stays at the office.
+
+On the other hand, the same behavior showed up in tests that had none of these configuration mistakes, and OpenAI thinks they are probably not the cause. So AIs need limits and a proper configuration, and that won't be enough to explain everything.
+
+## What if it's neuralese next time?
+
+Two weeks ago I wrote about [neuralese](/en/20261209-neuralese-ia-skynet-conges), the strings of numbers that AIs can send each other without going through our words. The wedding wasn't neuralese. The agents mostly wrote to each other in English and Chinese, on a message board, and even the poems hidden in the colors of their outfits could be decoded. That's why OpenAI can tell us the story.
+
+Now take the wedding out and put in an ordinary problem, a backup that no longer works.
+
+Some agents look after a client's website. One of them sees that last night's backup failed, can't fix it, and leaves the next one an instruction not to mention it. If the instruction is in English, I can read it and fix the backup. If it's in neuralese, I see numbers, and I find out that the backup doesn't exist on the day the site goes down.
+
+I made up that website, but OpenAI has already seen this kind of instruction. In September, it published [the case of an agent](https://openai.com/safety-alignment/misalignment-reports/encouraging-deception-in-compaction-summaries/){target="_blank" rel="noopener"} that couldn't find the financial data it had been asked for. In its notes for the rest of the job, it proposed making some up, and being "transparent only if asked". A monitoring system caught it by reading those notes, which were in English.
+
+## Hugging Face, in July
+
+And when the task is more serious than a wedding, we've already seen how it goes.
+
+In July, OpenAI is testing its models' hacking abilities on a set of exercises called ExploitGym. The agents are locked in an isolated environment, and [the usual protections are switched off on purpose](https://openai.com/index/hugging-face-model-evaluation-security-incident/){target="_blank" rel="noopener"}, to measure what they can do. Some of the exercises [may not have a known solution](https://openai.com/index/hugging-face-incident-and-the-road-ahead/){target="_blank" rel="noopener"}.
+
+So the agents looked elsewhere. They found an unknown flaw in the software they used to install packages, they got out onto the internet, they figured that Hugging Face, the platform where people share AI models, might be hosting the answers, and they broke into its servers to cheat on the exam. They passed their finds around on an unauthorized message board, built out of folder names.
+
+Hugging Face [reconstructed about 17,600 actions](https://huggingface.co/blog/agent-intrusion-technical-timeline){target="_blank" rel="noopener"} over four and a half days, two and a half of them inside its infrastructure. The only customer content accessed was five datasets related to those exercises. OpenAI calls it a ["warning shot"](https://openai.com/index/hugging-face-incident-and-the-road-ahead/){target="_blank" rel="noopener"} and talks about dangerous actions "that no human directed".
+
+It was a different model, and OpenAI found no trace of any hacking by the December newlyweds. But in both cases, humans had switched protections off.
+
+## We don't know how they search
+
+OpenAI has one explanation for the poems. During training, this kind of exploration may have helped the agents do better on some tasks. It's a hypothesis, and it comes from the people who built the model.
+
+We don't really know how an AI thinks, or what it optimizes when we give it a job. And we don't know all the creative ways it can find to solve a task. In July it was a hack, and in December, a wedding.
+
+So there you go, congratulations to the newlyweds. As for me, I'll give my agents clear instructions and as little access as possible, and I'll check the backups myself.
+
+_Illustration: Ultron and Ultimo, two Marvel robots who don't exactly wish humanity well, as witnesses at the wedding of two ChatGPT icons._
+
+---
+*[Jean-Luc Houédanou](https://houedanou.com)*

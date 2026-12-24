@@ -38,6 +38,7 @@ export const OG_CARDS = {
   "/images/articles/lemon-studio.webp": "/og/lemon-studio.jpg",
   "/images/articles/macao.webp": "/og/macao.jpg",
   "/images/articles/maquette-integree-non.webp": "/og/maquette-integree-non.jpg",
+  "/images/articles/mariage-ia-ultron-ultimo-temoins.webp": "/og/mariage-ia-ultron-ultimo-temoins.jpg",
   "/images/articles/menage-image.webp": "/og/menage-image.jpg",
   "/images/articles/metro-abidjan-traaf-viaduc-plateau.webp": "/og/metro-abidjan-traaf-viaduc-plateau.jpg",
   "/images/articles/mockup.webp": "/og/mockup.jpg",
