@@ -8,6 +8,8 @@
     <div v-if="tile.article.image" class="tile__media">
       <img
         :src="tile.article.image"
+        :srcset="tile.small ? `${tile.small} 800w, ${tile.article.image} 1600w` : undefined"
+        :sizes="tile.small ? SIZES[tile.shape] : undefined"
         :alt="alt"
         :title="alt"
         :style="tile.article.imagePosition ? { objectPosition: tile.article.imagePosition } : undefined"
@@ -21,6 +23,10 @@
 
 <script setup>
 import { computed } from 'vue'
+
+// Largeur affichée, comptée large : une photo plus large que sa place est rognée.
+const SQUARE = '(max-width: 760px) 50vw, 25vw'
+const SIZES = { big: '(max-width: 760px) 100vw, 50vw', wide: '(max-width: 760px) 80vw, 40vw', photo: SQUARE, top: SQUARE }
 
 const props = defineProps({
   /** Voir utils/home-grid.js. */

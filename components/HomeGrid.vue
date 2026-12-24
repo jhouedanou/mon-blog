@@ -35,6 +35,8 @@ const tiles = computed(() => buildTiles(props.articles))
   li {
     display: grid;
     aspect-ratio: 1;
+    /* Taille connue d'avance : le navigateur saute les tuiles hors de l'écran. */
+    content-visibility: auto;
   }
 
   .is-big { grid-column: span 2; grid-row: span 2; }

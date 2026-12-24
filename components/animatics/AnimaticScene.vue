@@ -32,10 +32,11 @@ const props = defineProps({
 const label = computed(() => [props.title, ...props.steps, props.extra].filter(Boolean).join(' '))
 
 /** Une phrase courte s'écrit en très grand, une longue garde une taille lisible.
-    Un signe chinois compte double, et un mot long ne doit pas déborder. */
+    Un signe chinois compte double, et un mot long ne doit pas déborder (une
+    capitale est plus large qu'une minuscule). */
 function scale(step) {
   const wide = (step.match(/[\u3000-\u9fff\uff00-\uffef]/g) || []).length
-  const word = Math.max(...step.split(/[\s\u202f\u3000-\u9fff\uff00-\uffef-]+/).map((w) => w.length))
+  const word = Math.max(...step.split(/[\s\u202f\u3000-\u9fff\uff00-\uffef-]+/).map((w) => w.length + (w.match(/[A-Z]/g) || []).length * 0.3))
   return Math.min(1, Math.max(0.44, Math.sqrt(20 / (step.length + wide))), 9.5 / word).toFixed(3)
 }
 const length = computed(() => 180 + props.steps.length * 45)

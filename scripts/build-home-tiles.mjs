@@ -1,9 +1,11 @@
-// Fond de chaque tuile de l'accueil, choisi d'après la couverture du billet :
+// Tuiles de l'accueil : pour chaque couverture, une miniature de 800 px dans
+// public/images/tiles/ et un fond dans data/cover-tones.json. Le fond suit l'image :
 // image claire sur crème, image chaude sur cuivre ou pêche, image sombre ou
-// froide sur nuit ou marine. Écrit data/cover-tones.json. À relancer après
-// l'ajout d'une couverture : node scripts/cover-tones.mjs
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+// froide sur nuit ou marine. À relancer après l'ajout d'une couverture (compris
+// dans `yarn og:cards`).
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import sharp from 'sharp'
+import { tileImage } from '../utils/tile-image.js'
 
 async function tone(path) {
   const pixels = await sharp(path).flatten({ background: '#fff' }).resize(32, 24, { fit: 'cover' }).raw().toBuffer()
@@ -23,9 +25,12 @@ async function tone(path) {
 }
 
 const tones = {}
+mkdirSync('public/images/tiles', { recursive: true })
 for (const file of readdirSync('content/fr').filter((name) => name.endsWith('.md'))) {
   const image = readFileSync(`content/fr/${file}`, 'utf8').match(/^image:\s*"?([^"\n]+)/m)?.[1].trim()
-  if (image && !tones[image] && existsSync(`public${image}`)) tones[image] = await tone(`public${image}`)
+  if (!image || tones[image] || !existsSync(`public${image}`)) continue
+  tones[image] = await tone(`public${image}`)
+  await sharp(`public${image}`).resize({ width: 800, withoutEnlargement: true }).webp({ quality: 68 }).toFile(`public${tileImage(image)}`)
 }
 writeFileSync('data/cover-tones.json', `${JSON.stringify(tones, null, 2)}\n`)
 console.log(`${Object.keys(tones).length} couvertures`, Object.values(tones).reduce((all, name) => ({ ...all, [name]: (all[name] || 0) + 1 }), {}))
