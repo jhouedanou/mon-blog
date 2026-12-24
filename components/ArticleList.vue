@@ -1,4 +1,5 @@
 <template>
+  <div>
     <div class="home">
         <!-- Ouverture courte : le contenu passe avant l'auteur. Le h1 porte le
              nom du site, car c'est son texte qui compte pour Google, pas sa taille. -->
@@ -20,6 +21,25 @@
             </nav>
         </section>
 
+        <div v-if="isSearching && !filteredArticles.length" class="home-empty">
+            <p>{{ $t('noArticles') }}</p>
+            <button type="button" class="btn btn--secondary" @click="searchQuery = ''">{{ $t('clearSearch') }}</button>
+        </div>
+    </div>
+
+    <!-- Mode animé : les mêmes billets en mosaïque. -->
+    <section v-if="mode !== 'classique'" v-show="gridArticles.length" class="home-mosaic when-anime" :aria-label="$t('latestTitle') + ' ' + $t('latestTitleEm')">
+        <HomeGrid
+            :articles="gridArticles"
+            :title-of="(article) => frenchSpacing(article.title, locale)"
+            :date-of="(article) => formatDate(article.createdAt, 'long')"
+            :alt-of="(article) => imgText(article.title)"
+        />
+        <button v-if="gridCount < filteredArticles.length" type="button" class="home-mosaic__more" @click="gridCount += GRID_STEP">{{ $t('loadMore') }}</button>
+    </section>
+
+    <!-- Mode classique : seul montré sans JavaScript. -->
+    <div v-if="mode !== 'anime'" class="home when-classic">
         <!-- Billet à la une : le plus récent, hors recherche, en grande photo. -->
         <NuxtLink
             v-if="featured"
@@ -89,11 +109,6 @@
                 </li>
             </ul>
 
-            <div v-else-if="isSearching" class="home-empty">
-                <p>{{ $t('noArticles') }}</p>
-                <button type="button" class="btn btn--secondary" @click="searchQuery = ''">{{ $t('clearSearch') }}</button>
-            </div>
-
             <template v-if="rows.length">
                 <h2 class="home-list__older">{{ $t('olderArticles') }}</h2>
                 <ul class="row-list">
@@ -115,6 +130,7 @@
             <p v-else-if="!isSearching && listed.length" class="home-end">{{ $t('endOfBlog') }}</p>
         </section>
     </div>
+  </div>
 </template>
 
 <script setup>
@@ -123,15 +139,18 @@ import { useArticleList } from '~/composables/useArticleList.js'
 import { useRoute, useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
+import HomeGrid from '~/components/HomeGrid.vue'
 import SearchBar from '~/components/SearchBar.vue'
 import { getArticleSearchIntent, getArticleSearchText, THEME_DEFINITIONS, localizeTheme } from '~/data/editorial.js'
 import { dateLocale } from '~/utils/i18n.js'
 import { frenchSpacing } from '~/utils/typography.js'
 import { useArticleImageText } from '~/composables/useImageText.js'
+import { useViewMode } from '~/composables/useViewMode.js'
 
 const localePath = useLocalePath()
 const imgText = useArticleImageText()
 const { locale } = useI18n()
+const { mode } = useViewMode()
 const route = useRoute()
 const router = useRouter()
 
@@ -140,6 +159,9 @@ const ITEMS_PER_PAGE = 13
 const CARD_COUNT = 5
 const displayCount = ref(ITEMS_PER_PAGE)
 const searchQuery = ref('')
+// Mosaïque : 30 tuiles, soit deux fois le motif de utils/home-grid.js.
+const GRID_STEP = 30
+const gridCount = ref(GRID_STEP)
 
 const themes = computed(() =>
     THEME_DEFINITIONS.map((theme) => ({ slug: theme.slug, label: localizeTheme(theme, locale.value).label }))
@@ -155,6 +177,8 @@ const filteredArticles = computed(() => {
     const q = searchQuery.value.toLowerCase().trim()
     return articles.value.filter(a => getArticleSearchText(a).includes(q))
 })
+
+const gridArticles = computed(() => filteredArticles.value.slice(0, gridCount.value))
 
 // Hors recherche, le plus récent est à la une ; les cartes prennent la suite.
 const featured = computed(() => (isSearching.value ? null : filteredArticles.value[0] || null))
@@ -189,6 +213,7 @@ function loadMore() {
 
 watch(searchQuery, () => {
     displayCount.value = ITEMS_PER_PAGE
+    gridCount.value = GRID_STEP
 })
 
 // Recherche partageable via `?q=` (cible du SearchAction déclaré dans app.vue).
@@ -245,13 +270,13 @@ function getExcerptText(article, max = 140) {
     return text.length > max ? text.slice(0, max).trimEnd() + '…' : text
 }
 
-function formatDate(createdAt) {
+function formatDate(createdAt, month = 'short') {
     if (createdAt) {
         const date = new Date(createdAt)
         if (isNaN(date.getTime())) return ''
         return new Intl.DateTimeFormat(dateLocale(locale.value), {
-            day: '2-digit',
-            month: 'short',
+            day: month === 'long' ? 'numeric' : '2-digit',
+            month,
             year: 'numeric'
         }).format(date).replace('.', '')
     }
@@ -311,6 +336,28 @@ function formatDate(createdAt) {
     margin-right: 0.5rem;
     font-size: 0.875rem;
     color: var(--text-muted);
+}
+
+/* ==========================================
+   Mosaïque du mode animé : bord à bord, dans les fonds des scènes
+   ========================================== */
+.home-mosaic { background: #0b0e18; }
+
+.home-mosaic__more {
+    display: block;
+    width: 100%;
+    min-height: 6rem;
+    border: 0;
+    background: #c27a5b;
+    color: #1b1420;
+    font-family: var(--font-sans);
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    cursor: pointer;
+
+    &:hover { background: #e0a083; }
+    &:focus-visible { outline: 4px solid #1b1420; outline-offset: -8px; }
 }
 
 /* ==========================================

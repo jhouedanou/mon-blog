@@ -124,6 +124,12 @@ export const PATTERN_REDIRECTS = {
   '/rss/**': '/feed.xml',
   '/comments/feed': '/feed.xml',
   '/index.php': '/',
+  // Ancien tunnel des articles, remplacé par la mosaïque de l'accueil.
+  '/blogvision': '/',
+  '/en/blogvision': '/en',
+  '/zh-cn/blogvision': '/zh-cn',
+  '/zh-tw/blogvision': '/zh-tw',
+  '/zh-hk/blogvision': '/zh-hk',
   // Le français est servi à la racine (/) : /fr n'a pas de page d'accueil.
   '/fr': '/',
   '/fr/': '/',

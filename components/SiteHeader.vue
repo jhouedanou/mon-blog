@@ -26,13 +26,13 @@
              ils vivent dans les actions de l'en-tête et le pied de page. -->
         <a href="/feed.xml" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('rssFeed') }}</a>
         <NuxtLink :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
-        <NuxtLink :to="localePath('/blogvision')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">Blogvision</NuxtLink>
+        <ViewModeToggle v-if="hasModes" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
         <a :href="CV_URL" class="site-header__nav-link site-header__nav-link--mobile site-header__nav-link--external" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="closeMenu">{{ $t('cv') }}</a>
       </nav>
 
       <div class="site-header__actions">
         <NuxtLink :to="localePath('/vr')" class="site-header__mode" :aria-label="$t('vrModeLabel')">{{ $t('vrMode') }}</NuxtLink>
-        <NuxtLink :to="localePath('/blogvision')" class="site-header__mode" :aria-label="$t('blogvisionLabel')">Blogvision</NuxtLink>
+        <ViewModeToggle v-if="hasModes" class="site-header__mode" />
         <button
           type="button"
           class="site-header__icon-btn"
@@ -76,6 +76,7 @@ import { useRoute } from 'vue-router'
 import { useLocalePath } from '#i18n'
 import { servicePath } from '~/utils/i18n.js'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
+import ViewModeToggle from '~/components/ViewModeToggle.vue'
 import { CV_URL } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 
@@ -83,6 +84,9 @@ const localePath = useLocalePath()
 const { locale } = useI18n()
 const route = useRoute()
 const isHome = computed(() => /^\/((en|zh-cn|zh-tw|zh-hk)\/?)?$/.test(route.path))
+
+// Les pages qui existent en deux modes : l'accueil et les billets.
+const hasModes = computed(() => isHome.value || /\/\d{8}-[^/]+\/?$/.test(route.path))
 
 const isDark = ref(true)
 const mobileMenuOpen = ref(false)
@@ -247,6 +251,11 @@ onUnmounted(() => clearInterval(clockTimer))
 }
 
 .site-header__mode {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   min-height: 44px;

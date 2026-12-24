@@ -2,8 +2,7 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { clamp01 } from '~/utils/scene.js'
 
 /**
- * Pilote une scène au défilement, dans la page ou dans le lecteur plein écran
- * (`[data-scene-root]`).
+ * Pilote une scène au défilement de la page.
  *
  * `track` est la piste haute, `stage` le cadre épinglé. La piste reçoit deux
  * variables CSS : --p va de 0 à 1 pendant l'épinglage, --e ouvre et referme le
@@ -18,12 +17,10 @@ export function useScrollScene(onProgress) {
   let frame = 0
   let observer
   let still = false
-  let inPlayer = false
 
   /** Pleine largeur : la colonne de lecture n'est pas centrée dans la page, et
       elle se décale quand le sommaire arrive, après le montage. */
   function measure() {
-    if (inPlayer) return
     const parent = track.value.parentElement.getBoundingClientRect()
     const width = `${document.documentElement.clientWidth}px`
     const marginLeft = `${-parent.left}px`
@@ -37,7 +34,7 @@ export function useScrollScene(onProgress) {
     measure()
     if (still) return
     const box = track.value.getBoundingClientRect()
-    // Lecteur pas encore affiché : l'observateur redessinera à l'ouverture.
+    // Scène pas encore affichée : l'observateur redessinera à son arrivée.
     if (!box.height) return
     const height = stage.value.offsetHeight
     const run = clamp01(-box.top / (box.height - height))
@@ -53,12 +50,10 @@ export function useScrollScene(onProgress) {
   }
 
   const request = () => { frame ||= requestAnimationFrame(draw) }
-  // `capture` : le défilement du lecteur est celui d'un élément, il ne remonte pas.
-  const options = { passive: true, capture: true }
+  const options = { passive: true }
 
   onMounted(() => {
     still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    inPlayer = Boolean(track.value.closest('[data-scene-root]'))
     window.addEventListener('resize', request)
     draw()
     observer = new IntersectionObserver(([entry]) => {

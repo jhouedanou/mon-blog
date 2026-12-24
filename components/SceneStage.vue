@@ -72,13 +72,3 @@ const { track, stage, bleed } = useScrollScene((value) => {
 @media (prefers-reduced-motion: reduce) { @include still; }
 @media (scripting: none) { @include still; }
 </style>
-
-<style lang="scss">
-/* La feuille Blogvision cacherait la scène : elle attend la fin. */
-.bv-sheet {
-  body:has(.scene.is-pinned) & {
-    visibility: hidden;
-    opacity: 0;
-  }
-}
-</style>

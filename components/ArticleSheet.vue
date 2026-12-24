@@ -1,5 +1,5 @@
 <template>
-  <!-- Fiche d'un article, ouverte depuis le mode VR et Blogvision. `<dialog>`
+  <!-- Fiche d'un article, ouverte depuis le mode VR. `<dialog>`
        natif : Échap ferme, le focus reste dans la fenêtre. -->
   <dialog ref="dialogEl" class="sheet" :aria-label="article ? article.title : ''" @close="$emit('close')" @click="onBackdrop">
     <div v-if="article" class="sheet__inner">

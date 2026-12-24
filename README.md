@@ -44,17 +44,14 @@ Le site est sombre par défaut ; le bouton de l'en-tête passe en clair pour la 
   (`icon_names`, ordre alphabétique). `yarn build` vérifie d'abord que chaque
   icône utilisée y figure (`scripts/check-icons.mjs`).
 - Cartes sociales (Open Graph) : après l'ajout d'un billet ou d'une image,
-  lancer `yarn og:cards` et committer `public/og/` et `data/og-cards.js`.
+  lancer `yarn og:cards` et committer `public/og/`, `data/og-cards.js` et `data/cover-tones.json`.
   `yarn build` échoue si l'image d'un billet n'a pas sa carte
   (`scripts/check-og-cards.mjs`).
 
-## Modes VR et Blogvision
+## Mode VR
 
 - `/vr` : les 24 articles les plus récents (par thème) dans une galerie 3D, sur écran ou
   dans un casque. A-Frame 1.6.0 n'est chargé que sur cette page.
-- `/blogvision` : un tunnel d'articles, miniatures à gauche et à droite. On avance à la
-  molette, au doigt ou aux flèches. Avec le réglage « réduire les mouvements », la page
-  affiche une grille simple.
 
 ## Comment démarrer
 

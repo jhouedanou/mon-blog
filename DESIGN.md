@@ -142,7 +142,7 @@ pour l'emphase. Les photos gardent leurs couleurs.
 - Largeur max : 1320 px (`--wrap`), gouttière `--gutter`.
 - En-tête : barre du haut « Abidjan, heure GMT · Disponible pour des missions
   freelance » (l'heure est calculée dans le navigateur), puis logo et nom,
-  liens au centre, liens VR et Blogvision, bouton de thème rond, bouton
+  liens au centre, lien VR, bouton de thème rond, bouton
   « Portfolio » en pilule. L'en-tête défile avec la page.
 - Accueil : label « Le blog » et petit h1, recherche, thèmes ; puis le dernier
   billet en photo pleine largeur (3:1) avec son titre en grand ; deux cartes
@@ -188,25 +188,35 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   Logo, portraits et autres pages gardent la seule mention du blog.
 - **Défilement** : lissé par Lenis (`plugins/lenis.client.js`). La molette fait
   glisser la page ; au doigt, rien ne change. Coupé avec « réduire les
-  animations », et arrêté sur `/blogvision` et `/vr`. Le retour en haut et le
+  animations », et arrêté sur `/vr`. Le retour en haut et le
   sommaire passent par `$lenis.scrollTo()` quand il est actif.
-- **Modes immersifs** : `/vr` (galerie A-Frame adaptée de celle du CV, `utils/vr-gallery.js`)
-  et `/blogvision` (tunnel en CSS 3D). Pages plein écran (`definePageMeta({ immersive: true })`),
-  sans en-tête ni pied de page, avec leur barre `.mode-bar`. Un clic sur une miniature ouvre
-  `ArticleSheet`. Elles sont en `noindex, follow` et hors sitemap : ce sont d'autres vues des
-  mêmes articles. Accès par des liens texte dans l'en-tête, avant le bouton « Portfolio ».
-  Dans le tunnel, chaque miniature avance seule (variable `--cam`) : le calque `.bv-world`
-  ne bouge pas et ne reçoit pas les clics, sinon il couvre les miniatures lointaines.
-  Miniatures tournées de 30° au plus, opacité plancher 0,45, et une légende à plat
-  (date, titre, « Ouvrir la fiche ») pour l'article en face de soi.
-- **« Voir en animé »** : bouton en haut de chaque billet, qui ouvre `AnimaticPlayer`
-  en plein écran, à la même adresse. Le lecteur et les dessins sont téléchargés au clic,
-  et le texte du billet reste la page. Cinq billets sont dessinés à la main
-  (`components/animatics/`). Les autres sont composés dans `data/animatics/plans.js` :
-  pour chaque intertitre retenu, un dessin de `components/animatics/drawings/`. Les
-  phrases viennent du texte, choisies par `utils/auto-scenes.js`, et ce qu'un dessin
-  écrit doit se trouver dans le billet. Un nouveau billet sans plan reçoit des scènes
-  selon son contenu ; lui en écrire un.
+- **Mode immersif** : `/vr` (galerie A-Frame adaptée de celle du CV, `utils/vr-gallery.js`).
+  Page plein écran (`definePageMeta({ immersive: true })`), sans en-tête ni pied de page, avec
+  sa barre `.mode-bar`. Un clic sur une miniature ouvre `ArticleSheet`. Elle est en
+  `noindex, follow` et hors sitemap : c'est une autre vue des mêmes articles. Elle a un lien
+  texte dans l'en-tête.
+- **Mode animé et mode classique** : le mode animé est celui par défaut. À l'accueil,
+  `HomeGrid` montre les billets en mosaïque. Dans un billet, `ArticleAnimatic` place les
+  scènes entre l'ouverture et le texte, avec un bouton « Lire le texte » toujours visible.
+  `ViewModeToggle`, dans l'en-tête, passe d'un mode à l'autre, et le choix est gardé dans
+  `localStorage`. Le HTML généré contient toujours la version classique complète : c'est elle
+  que lisent les visiteurs sans JavaScript. Ne jamais poser l'animation par-dessus le texte.
+  Un lien vers un intertitre (`#…`) et le réglage « réduire les animations » ouvrent le mode
+  classique. Règles dans `utils/view-mode.js` ; classes `.when-anime` et `.when-classic` pour
+  ce qui n'existe que dans un mode.
+- **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
+  téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
+  rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile
+  vient de la couleur de sa couverture (`data/cover-tones.json`, refait par `yarn og:cards`),
+  parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
+  dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
+  mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.
+- **Scènes des billets** : quatre billets sont dessinés à la main
+  (`components/animatics/`). La rétrospective a ses scènes dans son texte. Les autres sont
+  composés dans `data/animatics/plans.js` : pour chaque intertitre retenu, un dessin de
+  `components/animatics/drawings/`. Les phrases viennent du texte, choisies par
+  `utils/auto-scenes.js`, et ce qu'un dessin écrit doit se trouver dans le billet. Un
+  nouveau billet sans plan reçoit des scènes selon son contenu ; lui en écrire un.
   Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
   `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
   utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.
@@ -224,4 +234,4 @@ lignes de liste et les sections. Pas de quadrillage de fond.
 - Ne pas faire : des emoji à la place d'icônes.
 - Cartes Open Graph (`npm run og:cards`, `scripts/build-og-cards.mjs`) : mêmes
   couleurs, label à point cuivre, Fraunces Light (`scripts/fonts`) et Figtree.
-- Les pages CV, VR et Blogvision gardent leur propre style.
+- Les pages CV et VR gardent leur propre style.
