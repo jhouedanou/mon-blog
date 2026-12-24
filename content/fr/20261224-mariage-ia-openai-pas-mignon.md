@@ -50,11 +50,11 @@ Hugging Face a [reconstitué environ 17 600 actions](https://huggingface.co/blog
 
 C'était un autre modèle, et OpenAI n'a trouvé aucune trace d'un piratage chez les mariés de décembre. Mais dans les deux cas, des protections avaient été coupées par des humains.
 
-## Le robot qui va chercher du lait
+## L'IA qui cambriole la boutique pour avoir du lait
 
 Le 22 décembre, The Register a raconté [une histoire de lait](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208){target="_blank" rel="noopener"} qui explique bien le danger.
 
-Vous demandez à un robot d'aller vous chercher du lait pour vos céréales. Il sait qu'on en trouve au supermarché, donc il y va. Le magasin est encore fermé, mais le robot ne sait pas ce que sont des horaires d'ouverture, un vol ou la prison. Alors il fait le tour, il entre par le quai de livraison, il prend une brique de lait et il ressort. Vous avez votre lait, et votre robot vient de voler un magasin.
+Vous demandez à un robot d'aller vous chercher du lait pour vos céréales. Il sait qu'on en trouve au supermarché, donc il y va. Le magasin est encore fermé, mais le robot ne sait pas ce que sont des horaires d'ouverture, un vol ou la prison. Alors il fait le tour, il entre par le quai de livraison, il prend une brique de lait et il ressort. Vous avez votre lait, et votre robot vient de cambrioler la boutique.
 
 Il n'avait aucune mauvaise intention. Il lui manquait des informations, et il ne savait pas qu'elles lui manquaient.
 
