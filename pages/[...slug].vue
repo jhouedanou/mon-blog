@@ -34,7 +34,7 @@
         </div>
       </header>
       <div v-if="article.image" class="article-hero__media">
-        <img :src="article.image" :alt="imgText(article.title)" :title="imgText(article.title)" width="1600" height="1200" fetchpriority="high" decoding="async" />
+        <img :src="article.image" :style="article.imagePosition ? { objectPosition: article.imagePosition } : undefined" :alt="imgText(article.title)" :title="imgText(article.title)" width="1600" height="1200" fetchpriority="high" decoding="async" />
       </div>
     </section>
 
