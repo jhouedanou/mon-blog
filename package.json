@@ -7,7 +7,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "clean": "rm -rf .nuxt .output dist",
-    "og:cards": "node scripts/build-og-cards.mjs"
+    "og:cards": "node scripts/build-og-cards.mjs && node scripts/build-home-tiles.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^2.13.4",

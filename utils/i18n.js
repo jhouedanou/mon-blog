@@ -98,7 +98,7 @@ z=/^(Asia\/(Shanghai|Urumqi|Chongqing|Chungking|Harbin|Kashgar)|PRC)$/.test(h)?'
 var w=(c==='fr'||c==='en')?c:(n.indexOf('fr')===0?'fr':'en');
 var cur=(p==='/en'||p.indexOf('/en/')===0)?'en':'fr';
 var m=/^\/(fr|en)\/(\d{8}[^\/]*)$/.exec(p),t;
-var b=p==='/en'?'/':(p.indexOf('/en/')===0?p.slice(3):p),g=/^\/(tags|themes|themes\/[^\/]+|a-propos|cv|confidentialite|vr|blogvision)$/.test(b)?b:(b.indexOf('/tags/')===0?'/tags':(b==='/'?'':null));
+var b=p==='/en'?'/':(p.indexOf('/en/')===0?p.slice(3):p),g=/^\/(tags|themes|themes\/[^\/]+|a-propos|cv|confidentialite|vr)$/.test(b)?b:(b.indexOf('/tags/')===0?'/tags':(b==='/'?'':null));
 if(z&&((!m&&g!==null)||(m&&${JSON.stringify(untranslatedSlugs)}.indexOf(decodeURIComponent(m[2]).toLowerCase())<0))){go('/'+z+(m?'/'+m[2]:g)+location.search+location.hash);return}
 if(cur===w)return;
 if(m)t='/'+w+'/'+m[2];else if(w==='en')t='/en'+(p==='/'?'':p);else t=p.slice(3)||'/';

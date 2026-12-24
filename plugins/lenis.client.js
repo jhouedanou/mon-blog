@@ -15,7 +15,7 @@ export default defineNuxtPlugin(() => {
     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
   })
 
-  // Blogvision et VR pilotent déjà la molette : Lenis s'arrête sur ces pages.
+  // La page VR pilote déjà la molette : Lenis s'y arrête.
   const router = useRouter()
   const sync = (route) => (route.meta.immersive ? lenis.stop() : lenis.start())
   router.afterEach((to) => {
