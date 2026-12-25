@@ -236,10 +236,12 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
   dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
   mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.
+  Au survol de la souris, une case foncée passe en pêche, une case claire passe en marine, et sa
+  photo s'agrandit un peu.
 - **Scènes des billets** : le dessin de chaque scène vient de `components/animatics/drawings/`
-  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Quatre billets ont aussi
+  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Cinq billets ont aussi
   des dessins faits pour eux, dans `components/animatics/` : mariage des IA, MPK Mini, Jensen
-  Huang et xkcd. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
+  Huang, xkcd et mode Desktop du Pixel. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
   Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
   `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
   utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.

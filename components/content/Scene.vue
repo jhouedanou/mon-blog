@@ -48,6 +48,7 @@ const CUSTOM = {
   mpk: () => import('~/components/animatics/MpkMini.vue'),
   jensen: () => import('~/components/animatics/JensenHuang.vue'),
   friends: () => import('~/components/animatics/InternetFriends.vue'),
+  pixel: () => import('~/components/animatics/PixelDesktop.vue'),
 }
 const AnimaticDrawing = defineAsyncComponent(() => import('~/components/animatics/drawings/AnimaticDrawing.vue'))
 const custom = CUSTOM[props.draw[0]] && defineAsyncComponent(CUSTOM[props.draw[0]])
