@@ -10,10 +10,34 @@ tags: ["tech", "opinion"]
 summary: "Affinity devient gratuit, avec Vecteur, Pixel et Mise en page réunis dans une seule application et un compte Canva. Une alternative à Adobe sans abonnement obligatoire."
 ---
 
+::scene
+---
+draw: ["tag", "gratuit", "payante"]
+steps:
+  - "Affinity vient, une fois de plus, de surprendre tout le monde."
+  - "La suite créative était payante, avec un achat unique et sans abonnement."
+  - "Elle est devenue gratuite, à condition d'avoir un compte Canva."
+  - "Les fonctions d'IA sont réservées aux abonnés Canva Premium."
+  - "Et franchement, c'est une excellente nouvelle."
+---
+::
+
 Affinity vient, une fois de plus, de surprendre tout le monde. Jusqu'à présent, la suite créative était payante, avec un achat unique pour chaque version majeure et sans abonnement, ce qui en faisait une alternative sérieuse à Adobe.
 Mais depuis peu, Affinity est devenue gratuite, à une petite condition : il faut désormais se connecter avec un compte Canva, et les fonctionnalités liées à l'intelligence artificielle, comme la génération d'images, sont réservées aux [abonnés Canva Premium](https://www.affinity.studio/fr_fr).
 
 Et franchement, c'est une excellente nouvelle.
+
+::scene
+---
+draw: ["versus", "Adobe", "Affinity"]
+steps:
+  - "J'ai acheté la version 1, puis la version 2, et pourtant je me réjouis."
+  - "La création graphique se porte mieux quand Adobe n'y règne pas seul."
+  - "Adobe reste une référence, surtout Lightroom pour retoucher mes photos."
+  - "Pour le reste, je préfère Affinity : interface claire, sans abonnement."
+  - "Sans barrière financière, c'est bon pour les créatifs indépendants."
+---
+::
 
 ## Pourquoi Affinity gratuit est une bonne chose
 
@@ -25,6 +49,18 @@ Mais pour tout le reste, Affinity reste mon choix préféré à cause de son int
 
 Le fait que cette suite devienne accessible à tous, sans barrière financière, est une excellente nouvelle pour les créatifs indépendants.
 
+::scene
+---
+draw: ["megaphone", "j'ai payé"]
+steps:
+  - "Tout le monde n'est pas du même avis."
+  - "Certains ont acheté leur licence et veulent garder un accès exclusif."
+  - "D'autres craignent une transition vers un modèle par abonnement."
+  - "Je comprends, mais j'ai testé cette version, appelons-la Affinity 3.0."
+  - "Je trouve que c'est une belle évolution."
+---
+::
+
 ## « Oui, mais j'ai payé, moi »
 
 Il fallait bien que ça arrive, tout le monde n'est pas du même avis.
@@ -32,6 +68,18 @@ Il fallait bien que ça arrive, tout le monde n'est pas du même avis.
 D'un côté, certains utilisateurs estiment qu'ils devraient conserver un accès exclusif puisqu'ils ont acheté leur licence. De l'autre, certains craignent que l'intégration payante des fonctionnalités IA de Canva soit le début d'une transition vers un modèle par abonnement.
 
 Et je comprends ces inquiétudes, mais après avoir testé cette nouvelle version (appelons-la Affinity 3.0), je trouve que c'est une belle évolution.
+
+::scene
+---
+draw: ["layers", "Vecteur", "Mise en page", "Pixel"]
+steps:
+  - "Plus besoin de jongler entre trois logiciels."
+  - "Tout est réuni dans une seule application, en trois espaces de travail."
+  - "Vecteur pour le dessin, Mise en page, et Pixel pour la retouche."
+  - "Tout est fluide, même sur mes anciens MacBook Pro."
+  - "À ceux qui s'indignent d'avoir payé, je n'ai pas grand-chose à répondre."
+---
+::
 
 ## Une suite unifiée, fluide et bien pensée
 
@@ -52,6 +100,19 @@ En quelques minutes, j'avais retrouvé mes repères, sans rien avoir à réappre
 Pour dire vrai, à ceux qui s'indignent parce qu'ils ont payé avant les autres, je n'ai pas grand-chose à répondre. C'est un peu comme les fans de Maître Gims qui affirment être les « vrais » parce qu'ils l'écoutaient découper les instrumentaux à l'époque de Sexion d'Assaut, et refusent de reconnaître son évolution artistique.
 
 (Gims reste, quoi qu'on en dise, un excellent chanteur lyrique.)
+
+::scene
+---
+draw: ["pen", "Affinity 3.0"]
+link: ["Télécharger Affinity", "https://www.affinity.studio/fr_fr"]
+steps:
+  - "Affinity 3.0 est une excellente surprise, une suite créative complète."
+  - "Les outils d'IA sont optionnels, l'expérience reste soignée."
+  - "La philosophie « anti-abonnement » d'origine n'est pas trahie."
+  - "Au lieu de s'en offusquer, autant la télécharger et la tester."
+  - "Depuis le 2 novembre 2026, l'application gratuite existe aussi sur iPad."
+---
+::
 
 ## Faut-il passer à Affinity gratuit ?
 

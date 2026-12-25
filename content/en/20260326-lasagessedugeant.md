@@ -8,7 +8,31 @@ updatedAt: "2026-10-08T12:00:00Z"
 tags: ["tech", "apple", "opinion"]
 ---
 
+::scene
+---
+draw: ["layers", "consolidate", "integrate", "monetise"]
+steps:
+  - "Apple's AI strategy, as I see it."
+  - "Avoid spending billions building what others already do better."
+  - "Sell you the experience of AI rather than the AI itself."
+  - "From the MacBook Neo to the foldable iPhone, the same logic runs."
+  - "Apple no longer chases revolutions: consolidate, integrate, monetise."
+---
+::
+
 Apple's AI strategy, as I see it, is to avoid spending billions building what others already do better, and to sell you the experience of AI rather than the AI itself. The same logic runs everywhere, from the MacBook Neo to the foldable iPhone, since Apple no longer chases revolutions and prefers to consolidate, integrate and monetise.
+
+::scene
+---
+draw: ["laptop", "A18 Pro", "under €700"]
+steps:
+  - "Apple has just launched an entry-level computer, the MacBook Neo."
+  - "No M5 chip, but an A18 Pro, technically a mobile chip."
+  - "At under 700 euros, it leads the buyer to other Apple products."
+  - "The only low-end thing is the price, and it's easily repairable."
+  - "But soldered RAM is unforgivable for a work machine."
+---
+::
 
 ## The MacBook Neo, Apple's entry level
 
@@ -24,6 +48,18 @@ The ecosystem starts right there, before [the first iCloud subscription](/en/202
 
 I'm not the target audience, as we say on the shores of the Ébrié lagoon. My day-to-day is Docker, VS Code, Chrome, and the whole web development ecosystem that runs without trouble on M1 chips or with the fan at full blast on a "gaming PC". But the A18 Pro runs macOS on Apple Silicon architecture, which unexpectedly gives access to iPad apps. LumaFusion, [Koala Sampler](/en/20260822-koala-sampler-gratuit-mac-boom-bap), Lightroom are tools I use regularly, and getting them on a screen bigger than [an iPad Mini](/en/20250615-ipados26) is an advantage I find far from negligible.
 
+::scene
+---
+draw: ["bars", ["Anthropic", 64, "$bn"], ["OpenAI", 110, "$bn"], ["Google", 185, "$bn"], ["Apple", 12.7, "$bn"]]
+steps:
+  - "Anthropic, behind Claude, has raised nearly 64 billion dollars."
+  - "OpenAI announced a 110 billion round, Google up to 185 in spending."
+  - "Apple spent about 12.7 billion in all. It's genius."
+  - "Apple Intelligence is the worst AI on the market, and Apple understood it."
+  - "My prediction: it will cleanly integrate a third-party AI."
+---
+::
+
 ## Apple Intelligence, the worst AI on the market
 
 Let's start with the numbers, because they are huge.
@@ -36,6 +72,18 @@ Apple Intelligence is the worst AI on the market, with off-target answers, laggi
 
 My prediction is that Apple Intelligence in its current form will go join Bixby and Cortana. But unlike Samsung or Microsoft, Apple will not botch its exit. It will cleanly integrate a third-party AI (please, for pity's sake... Claude, or Gemini if need be) with enough iOS on top to make it look native.
 
+::scene
+---
+draw: ["fold", "iPhone"]
+steps:
+  - "Every year, the iPhone keeps an almost identical design."
+  - "The foldable, I don't know when it will arrive, maybe never."
+  - "If it ships, I predict thinner, lighter, with no visible crease."
+  - "Which is everything Samsung has not yet managed to do properly."
+  - "It will be a pure status object, elegant and ruinous to repair."
+---
+::
+
 ## The foldable iPhone, which nobody has seen yet
 
 Let's talk about the plain iPhone first, because it sums up this new-generation Apple. Every year, it's the same routine, with a design almost identical to the previous year, a few millimetres thinner, a few grams lighter, a slightly faster chip, a slightly better camera. People with a two-year-old model feel a little behind, and they take the plunge (except me, because I still have an iPhone 13 Pro that works fine).
@@ -43,6 +91,18 @@ Let's talk about the plain iPhone first, because it sums up this new-generation 
 The foldable is another story. I do not know exactly when it will arrive, maybe soon, maybe never. But if Apple releases [a foldable iPhone](/en/20260911-samsung-tacle-iphone-duo-visibilite), I predict it will be thinner, lighter, and without a visible crease on the screen, which is everything Samsung has not yet managed to do properly. Sure, Oppo delivered a masterclass on the subject, but Oppo does not have Apple's symbolic power.
 
 To come back to the foldable iPhone, it will be a pure status object, symbolically powerful, visually elegant and ruinous to repair.
+
+::scene
+---
+draw: ["number", 48.2, "% margin"]
+steps:
+  - "Apple no longer makes us dream, there is no more 'one more thing'."
+  - "But its annual revenue exceeds 435 billion dollars."
+  - "Honestly, it's reassuring: do this well, not necessarily first."
+  - "Gross margin reached 48.2% last quarter."
+  - "An Apple that delivers is exactly what many users need."
+---
+::
 
 ## Apple no longer makes us dream but it delivers
 

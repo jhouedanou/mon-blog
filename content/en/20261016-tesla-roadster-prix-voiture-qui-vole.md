@@ -7,6 +7,18 @@ searchIntent: "How much does the new Tesla Roadster unveiled in October 2026 cos
 tags: ["tech", "tesla", "electric car"]
 ---
 
+::scene
+---
+draw: ["car", "fly"]
+steps:
+  - "I just watched the unveiling of the new Tesla Roadster."
+  - "It's probably the craziest product demo of the year."
+  - "This car flies."
+  - "I saw it take off, turn in the air and land."
+  - "Its price, on the other hand, is still a mystery."
+---
+::
+
 The unveiling of the new Tesla Roadster, which I just watched, is probably the craziest product demo of the year, and it even beats [the iPhone Duo keynote](/en/20260911-samsung-tacle-iphone-duo-visibilite).
 
 No, it's not AI, unlike [Coca-Cola's Christmas ad](/en/20241220-coca-cola-et-ia).
@@ -15,6 +27,18 @@ This car flies.
 
 I saw it take off, turn in the air and land, and I'm still not over it. Its price, on the other hand, is still a mystery.
 
+::scene
+---
+draw: ["calendar", 2017, 2026]
+steps:
+  - "Tesla announced the new Roadster in November 2017."
+  - "Deliveries were promised for 2020."
+  - "Then nothing, apart from delays."
+  - "On Thursday, October 15, 2026, in Texas, Tesla finally showed it."
+  - "'Whether it works or not', Elon Musk had said. It worked."
+---
+::
+
 ## Nine years of waiting
 
 Tesla announced the new Roadster in November 2017 and deliveries were promised for 2020. Then nothing, apart from delays and unveiling dates pushed back one after another.
@@ -22,6 +46,18 @@ Tesla announced the new Roadster in November 2017 and deliveries were promised f
 And on Thursday, October 15, 2026, in Texas, near Waco, Tesla finally showed it, nine years later.
 
 Elon Musk had talked about "the most exciting, whether it works or not, demo ever of any product". It worked.
+
+::scene
+---
+draw: ["photo", "/images/articles/tesla-roadster-en-vol.webp"]
+steps:
+  - "Okay, not like a plane, since it has no wings."
+  - "It drove up a ramp until it was upside down."
+  - "It launched into the air, spun around, and landed gently."
+  - "It jumped over five Tesla vehicles."
+  - "It owes that to SpaceX thrusters that blow out compressed air."
+---
+::
 
 ## It flies
 
@@ -43,6 +79,18 @@ CNET summed it all up in ten minutes, with real footage (not [AI-generated video
 
 :youtube{video="TWHXrLzUKJc" title="Tesla's Flying Roadster Revealed (CNET)"}
 
+::scene
+---
+draw: ["number", 80, "kilonewtons"]
+steps:
+  - "Tesla said this car 'breaks the laws of physics'."
+  - "It doesn't break them, but it exploits them very well."
+  - "Fans suck out the air and press the car against the road."
+  - "The thrusters add more than 80 kilonewtons, according to Tesla."
+  - "Tesla calls it 'gymnastics'. I call it witchcraft."
+---
+::
+
 ## Suction and thrusters
 
 During the event, Tesla said this car "breaks the laws of physics". It doesn't break them, of course, but it exploits them very well.
@@ -62,6 +110,18 @@ These thrusters also make the stunts in the air possible, because they handle th
 
 **Inside**, there are two seats, a very simple interior and a look inspired by aircraft. The steering wheel isn't mechanically connected to the wheels, everything goes through electronics, and that's called "steer-by-wire".
 
+::scene
+---
+draw: ["photo", "/images/articles/tesla-roadster-desert.webp"]
+steps:
+  - "Tesla offers three versions."
+  - "Performance, the road car. 0 to 60 mph in under 1.6 seconds."
+  - "Thrust, for the track, with thrusters at the back."
+  - "Rocket, the one that flies. Ten thrusters, and under 0.59 seconds."
+  - "These numbers come from Tesla and nobody has checked them yet."
+---
+::
+
 ## Three versions, from "fast" to "rocket"
 
 Tesla offers three versions. The last two add thrusters to the first one.
@@ -75,6 +135,18 @@ The Rocket is invite only and, according to Tesla, it isn't approved for public 
 Tesla also claims more than 300 miles of range and a top speed of more than 230 mph. All these numbers come from Tesla and nobody has checked them yet.
 
 ![A driver in a white suit, helmet in hand, walks toward the new white Tesla Roadster parked in a desert](/images/articles/tesla-roadster-desert.webp)
+
+::scene
+---
+draw: ["tag", "?"]
+steps:
+  - "Tesla gave no price, for any version."
+  - "What we know are the reservations."
+  - "$50,000 for the Performance, about 29 million CFA francs."
+  - "$250,000 for the Thrust. The Rocket is invite only."
+  - "Production is planned for 2028. I wouldn't bet my car on it."
+---
+::
 
 ## So, what about the Tesla Roadster's price?
 
@@ -90,17 +162,53 @@ In 2017, Tesla announced $200,000 for the base version, and $250,000 for the "Fo
 
 Production is planned for 2028, according to Musk. After nine years of delays, I wouldn't bet my car on it, but I want to believe.
 
+::scene
+---
+draw: ["bars", ["2017", 620, "miles"], ["2026", 300, "miles"]]
+steps:
+  - "The 2026 Roadster isn't the one promised in 2017."
+  - "Back then, Tesla announced 620 miles of range and four seats."
+  - "Today, it's more than 300 miles and two seats at most."
+  - "It lost range and seats, but it gained thrusters."
+  - "Honestly, I think that's a good trade."
+---
+::
+
 ## What changed since 2017
 
 The 2026 Roadster isn't the one promised in 2017. Back then, Tesla announced 620 miles of range, four seats and more than 250 mph. Today, it's more than 300 miles, two seats at most and more than 230 mph.
 
 The Roadster lost range and seats, but it gained thrusters, and honestly I think that's a good trade.
 
+::scene
+---
+draw: ["megaphone", "Musk"]
+steps:
+  - "Musk doesn't pretend."
+  - "'If safety is your number one goal, do not buy the Roadster.'"
+  - "He also said Tesla would 'aspire not to kill anyone in this car'."
+  - "The compressed air is stored in carbon fiber tanks."
+  - "The same type as those linked to several SpaceX rocket explosions."
+---
+::
+
 ## Safety is not the priority
 
 Musk doesn't pretend. Before the event, he said on a podcast: "If safety is your number one goal, do not buy the Roadster." He also said Tesla would "aspire not to kill anyone in this car".
 
 The compressed air is also stored in carbon fiber tanks, the same type of tank as those linked to several SpaceX rocket explosions.
+
+::scene
+---
+draw: ["coins", "CFA"]
+steps:
+  - "I'm not the target audience."
+  - "With 29 million CFA francs just to reserve one, very few people are."
+  - "Nine years of delays, no price, promises scaled back."
+  - "And yet I smiled from start to finish. Because this car flies."
+  - "See you in 2028, maybe."
+---
+::
 
 ## My take
 

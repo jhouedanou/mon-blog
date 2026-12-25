@@ -10,10 +10,34 @@ tags: ["tech", "opinion"]
 summary: "Affinity is now free, with Vector, Pixel and Layout in a single app and a Canva account. An alternative to Adobe with no mandatory subscription."
 ---
 
+::scene
+---
+draw: ["tag", "free", "paid"]
+steps:
+  - "Affinity has, once again, surprised everyone."
+  - "The creative suite was paid software, bought once, with no subscription."
+  - "It became free, as long as you sign in with a Canva account."
+  - "The AI features are reserved for Canva premium subscribers."
+  - "And honestly, that's excellent news."
+---
+::
+
 Affinity has, once again, surprised everyone. Until now, the creative suite was paid software, a one-time purchase for each major version, with no subscription, which made it a serious alternative to Adobe.
 But recently, Affinity became free, with one small condition: you now need to sign in with a Canva account, and the AI-related features, such as image generation, are reserved for [Canva premium subscribers](https://www.affinity.studio/).
 
 And honestly, that's excellent news.
+
+::scene
+---
+draw: ["versus", "Adobe", "Affinity"]
+steps:
+  - "I bought version 1, then version 2, and yet I welcome this change."
+  - "Graphic design is better off when Adobe doesn't rule it alone."
+  - "Adobe remains a reference, above all Lightroom for editing my photos."
+  - "For the rest, I prefer Affinity: clear interface, no subscription."
+  - "With no financial barrier, it's great news for independent creatives."
+---
+::
 
 ## Why a free Affinity is a good thing
 
@@ -25,6 +49,18 @@ But for everything else, Affinity remains my favourite choice thanks to its clea
 
 The fact that this suite is becoming accessible to everyone, with no financial barrier, is great news for independent creatives.
 
+::scene
+---
+draw: ["megaphone", "I paid"]
+steps:
+  - "Not everyone agrees."
+  - "Some bought their licence and feel they should keep exclusive access."
+  - "Others fear the start of a transition to a subscription model."
+  - "I understand, but I tested this version, let's call it Affinity 3.0."
+  - "I find it a good step forward."
+---
+::
+
 ## "Yes, but I paid for it"
 
 It was bound to happen, not everyone agrees.
@@ -32,6 +68,18 @@ It was bound to happen, not everyone agrees.
 On one side, some users feel they should keep exclusive access since they bought their licence. On the other, some fear that the paid integration of Canva's AI features is the start of a transition to a subscription model.
 
 And I understand those concerns, but having tested this new version (let's call it Affinity 3.0), I find it a good step forward.
+
+::scene
+---
+draw: ["layers", "Vector", "Layout", "Pixel"]
+steps:
+  - "No more juggling three programs."
+  - "Everything is gathered in a single application, with three workspaces."
+  - "Vector for drawing, Layout for pages, and Pixel for image editing."
+  - "Everything runs smoothly, even on my old MacBook Pros."
+  - "To those outraged because they paid, I don't have much to say."
+---
+::
 
 ## A unified, smooth, well-designed suite
 
@@ -52,6 +100,19 @@ Within a few minutes, I had found my bearings again, without having to relearn a
 To tell the truth, to those who are outraged because they paid before everyone else, I don't have much to say. It's a bit like Maître Gims fans who claim to be the "real" ones because they listened to him chopping up instrumentals back in the Sexion d'Assaut days, and refuse to acknowledge his artistic evolution.
 
 (Gims remains, whatever anyone says, an excellent lyrical singer.)
+
+::scene
+---
+draw: ["pen", "Affinity 3.0"]
+link: ["Download Affinity", "https://www.affinity.studio/"]
+steps:
+  - "Affinity 3.0 is an excellent surprise, a complete creative suite."
+  - "The AI tools are optional, the experience remains polished."
+  - "The original 'anti-subscription' philosophy has not been betrayed."
+  - "Instead of taking offence, you might as well download it and try it."
+  - "Since November 2, 2026, the free app is also available on iPad."
+---
+::
 
 ## Should you switch to the free Affinity?
 

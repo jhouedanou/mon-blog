@@ -7,9 +7,33 @@ searchIntent: "Pourquoi perd-on son référencement après une migration de Word
 tags: ["dev", "tutoriel", "seo", "nuxt", "cloudflare"]
 ---
 
+::scene
+---
+draw: ["curve", "down", "SEO"]
+steps:
+  - "J'ai quitté WordPress pour Nuxt en octobre 2024."
+  - "Je n'avais pas raconté tout le SEO perdu après la migration."
+  - "Le problème principal venait des adresses, plus que de Nuxt."
+  - "Un même billet a changé quatre fois d'URL."
+  - "Pendant près de deux ans, les anciennes adresses ne menaient nulle part."
+---
+::
+
 Ce blog a changé de moteur en octobre 2024. J'ai raconté à l'époque [pourquoi j'ai quitté WordPress pour Nuxt](/fr/20241005-on-fait-un-peu-le-menage), puis [le résultat, un blog sans base de données](/fr/20241021-pendaison-de-cremaillere). Ce que je n'avais pas raconté, c'est tout le SEO perdu après la migration. Je ne l'ai d'ailleurs vraiment compris qu'aujourd'hui, en reprenant l'historique Git du site, commit par commit, et en reconstruisant le site tel qu'il était à différentes dates.
 
 Le problème principal venait des adresses, plus que de Nuxt. Un même billet a changé quatre fois d'URL, et pendant près de deux ans, les anciennes adresses ne menaient nulle part.
+
+::scene
+---
+draw: ["swap", "www"]
+steps:
+  - "Sous WordPress, le blog vivait sur www.houedanou.com."
+  - "Ce sont ces adresses que Google avait indexées."
+  - "Le nouveau site a toujours vécu sur houedanou.com, sans www."
+  - "C'était déjà un changement d'adresse pour tout le site."
+  - "Seuls les derniers billets de l'époque WordPress ont été repris."
+---
+::
 
 ## Ce que Google connaissait avant la migration
 
@@ -22,6 +46,18 @@ https://www.houedanou.com/2022/09/cette-application-nest-pas-disponible-dans-vot
 Ce sont ces adresses que Google avait indexées, et vers elles que pointaient les liens d'autres sites.
 
 Le nouveau site, lui, a toujours vécu sur `houedanou.com`, sans `www`. C'était déjà un changement d'adresse pour tout le site. Et seuls les derniers billets de l'époque WordPress ont été repris sur le nouveau site : le plus ancien billet en ligne aujourd'hui date du 5 septembre 2024.
+
+::scene
+---
+draw: ["layers", "/2024/09/djamo…", "/fr/2024/09/djamo…", "/fr/djamo…", "/fr/20240905-djamo…"]
+steps:
+  - "Avec Nuxt Content, l'emplacement d'un fichier devient son adresse."
+  - "Ranger ses fichiers autrement, c'est donc changer ses adresses."
+  - "Je l'ai fait trois fois."
+  - "Sans redirection, chaque changement crée une nouvelle page pour Google."
+  - "L'ancienne disparaît de l'index, et ses liens ne servent plus à rien."
+---
+::
 
 ## Un billet, quatre adresses
 
@@ -38,6 +74,18 @@ La version anglaise a suivi le même chemin, avec un détour de plus : elle a é
 
 Sans redirection, chaque changement crée une nouvelle page pour Google. Il découvre une adresse qu'il ne connaît pas, l'ancienne disparaît de l'index, et les liens qui pointaient vers l'ancienne ne servent plus à rien.
 
+::scene
+---
+draw: ["browser", "houedanou.com/2024/09/djamo…", "500"]
+steps:
+  - "La réponse a dépendu de l'époque, et aucune n'était la bonne."
+  - "D'octobre 2024 à mars 2026, une erreur 500."
+  - "Ensuite, une page « Article introuvable », servie avec un code 200."
+  - "Google appelle ça un soft 404. Ça a duré cinq mois."
+  - "Pour l'ancien WordPress, sur www, une erreur 522 jusqu'au 18 octobre 2026."
+---
+::
+
 ## Ce que trouvait un visiteur sur une ancienne adresse
 
 La réponse a dépendu de l'époque, et aucune n'était la bonne.
@@ -52,6 +100,18 @@ Quand `robots.txt` répond par une erreur serveur, [Google arrête d'explorer le
 
 **Et pour l'ancien WordPress, sur `www` : une erreur 522, jusqu'au 18 octobre 2026.** `www.houedanou.com` ne redirigeait pas vers `houedanou.com`. Cloudflare recevait la requête et ne trouvait aucun serveur derrière. Tous les vieux liens vers le WordPress tombaient sur cette erreur.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Les adresses étaient le gros du problème."
+  - "En relisant l'historique, j'ai trouvé une série de petits défauts."
+  - "Pas de balise canonical, qui dit à Google l'adresse de référence."
+  - "Trois titres principaux (H1) par article, des aperçus de partage cassés."
+  - "Et une redirection temporaire sur chaque page."
+---
+::
+
 ## Les autres signaux qui manquaient
 
 Les adresses étaient le gros du problème, mais en relisant l'historique, j'ai trouvé une série de petits défauts qui n'aidaient pas :
@@ -61,6 +121,18 @@ Les adresses étaient le gros du problème, mais en relisant l'historique, j'ai 
 - **Des aperçus de partage cassés.** Jusqu'en septembre 2026, l'image de partage était un chemin relatif vers un fichier WebP, un format que X et LinkedIn n'affichent pas.
 - **Une meta description qui posait une question.** De juillet à octobre 2026, le site affichait dans les résultats de recherche le champ `searchIntent` (la question à laquelle répond le billet) au lieu du résumé.
 - **Une redirection temporaire sur chaque page.** D'avril à septembre 2026, Cloudflare répondait par une redirection 307 de `/a-propos` vers `/a-propos/`, alors que la balise canonique déclarait la version sans barre oblique.
+
+::scene
+---
+draw: ["checklist", "adresses en 301", "www redirigé", "un vrai 404", "un sitemap exact"]
+steps:
+  - "51 anciennes adresses redirigent en 301. C'est ce qui compte le plus."
+  - "Depuis le 18 octobre 2026, www redirige vers le domaine sans www."
+  - "Une adresse qui n'a pas d'équivalent doit répondre 404."
+  - "Le sitemap annonce maintenant chaque billet une seule fois."
+  - "Et les balises, une par une. Rien de spectaculaire, mais tout ça manquait."
+---
+::
 
 ## Comment j'ai récupéré mon référencement
 
@@ -111,10 +183,33 @@ Le plan du site annonce maintenant chaque billet une seule fois, avec sa vraie d
 
 Balise canonique sur chaque page, langue déclarée correctement sur les pages anglaises, un seul H1, une description de 120 à 160 caractères pour chaque billet, des images de partage en JPEG de 1200 × 630 pixels. Rien de spectaculaire, mais tout ça manquait.
 
+::scene
+---
+draw: ["folder", "WordPress", "out"]
+steps:
+  - "Les billets de l'époque WordPress ne sont pas sur le nouveau site."
+  - "Leurs adresses n'ont donc nulle part où rediriger."
+  - "Trois billets ont aussi été supprimés en route."
+  - "Leurs adresses répondent 404, et c'est la bonne réponse."
+---
+::
+
 ## Ce que je n'ai pas récupéré
 
 - **Les billets de l'époque WordPress.** Ils ne sont pas sur le nouveau site, donc leurs adresses n'ont nulle part où rediriger. Pour les retrouver, il me faudrait la liste exacte de leurs adresses : un export WordPress, ou les pages en erreur 404 dans la Search Console.
 - **Trois billets supprimés en route** : « Un scam pour voler votre mot de passe », « Les trolls sont des clowns » et « Comment j'ai construit mon site avec Nuxt 3 ». Leurs adresses répondent 404, et c'est la bonne réponse.
+
+::scene
+---
+draw: ["bars", ["SEO", 92], ["Accessibilité", 100], ["Performance", 59]]
+steps:
+  - "J'ai fait un audit du site en ligne le 18 octobre 2026."
+  - "Les 344 adresses du sitemap répondaient toutes en 200."
+  - "Lighthouse donne 92/100 en SEO et 100/100 en accessibilité."
+  - "Mais seulement 59/100 en performance sur l'accueil."
+  - "Les vraies positions ne se lisent que dans la Search Console."
+---
+::
 
 ## Où en est le site aujourd'hui
 
@@ -124,6 +219,18 @@ J'ai fait un audit du site en ligne le 18 octobre 2026. Le détail est dans le d
 - **Ce qui pèse.** Lighthouse, en mobile simulé, donne 92/100 en SEO et 100/100 en accessibilité, mais seulement 59/100 en performance sur l'accueil et 58/100 sur un article. Le plus gros élément visible met 5 à 7 secondes à s'afficher. Une part du retard vient de scripts tiers : Google Tag Manager et la publicité Infolinks bloquent le navigateur pendant 230 à 330 millisecondes.
 - **Ce que je dois surveiller.** Depuis le 13 octobre, le site envoie automatiquement vers la version anglaise les visiteurs dont le navigateur n'est pas en français. Les robots de Google ne sont pas redirigés, l'indexation n'est donc pas touchée. Mais Google [déconseille ce type de redirection](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites){target="_blank" rel="noopener"}, et préfère un simple bouton de choix de langue.
 - **Ce que je n'ai pas encore.** Les vraies positions, requête par requête, ne se lisent que dans la Search Console. Les moteurs de recherche bloquent les requêtes automatiques, et un outil qui cherche depuis les États-Unis ne dit rien des résultats de Google en France ou en Côte d'Ivoire. Le prochain point se fera avec les chiffres de la Search Console : pages en 404, pages exclues, et évolution des clics sur les billets redirigés.
+
+::scene
+---
+draw: ["flow", "ancienne URL", "301", "bon billet"]
+steps:
+  - "Avec Nuxt Content, renommer un fichier, c'est déplacer une page."
+  - "Avant de ranger, renommer ou supprimer, il faut écrire la redirection."
+  - "Si on a oublié, l'historique Git garde chaque ancienne adresse."
+  - "Je referai le point dans quelques semaines, avec la Search Console."
+  - "Si la courbe ne remonte pas, vous en entendrez parler."
+---
+::
 
 ## Ce que j'en retiens
 

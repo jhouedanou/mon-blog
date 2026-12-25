@@ -7,11 +7,35 @@ searchIntent: "Faut-il utiliser WhatsApp pour communiquer au travail, et comment
 tags: ["opinion", "société", "afrique", "productivité"]
 ---
 
+::scene
+---
+draw: ["word", "Non", "x"]
+steps:
+  - "WhatsApp n'est pas un moyen de communication professionnel."
+  - "À Abidjan, c'est pourtant le canal par défaut au travail."
+  - "Un devis, une facture, une réunion déplacée, tout passe par WhatsApp."
+  - "Souvent sur un numéro personnel, et souvent le soir."
+  - "Moi, je refuse."
+---
+::
+
 WhatsApp n'est pas un moyen de communication professionnel.
 
 À Abidjan, c'est pourtant le canal par défaut au travail. Un devis, une maquette à valider, une facture, un accès à un serveur ou une réunion déplacée, tout passe par WhatsApp, souvent sur un numéro personnel et souvent le soir.
 
 Moi, je refuse.
+
+::scene
+---
+draw: ["chat", "Une photo", "Une demande", "Note vocale"]
+steps:
+  - "On ne retrouve rien, ni qui a validé quoi, ni quand."
+  - "Il n'y a plus d'horaires : le message arrive à 22 heures ou le dimanche."
+  - "Les notes vocales font perdre du temps, les groupes noient les décisions."
+  - "Le personnel et le professionnel se mélangent."
+  - "Un message n'est pas une demande. On envoie « Tu as vu ? » et on attend."
+---
+::
 
 ## Pourquoi WhatsApp n'est pas un outil de travail
 
@@ -41,6 +65,17 @@ Vos clients et vos collègues ont accès à votre numéro, à votre photo de pro
 
 Un email oblige à écrire la demande en entier : le contexte, la question, l'échéance. Sur WhatsApp, on envoie « Tu as vu ? » et on attend. Comme avec [la réunion « pour en parler »](/fr/20260326-lareunionpourenparler), on évite de formuler le problème.
 
+::scene
+---
+draw: ["flow", "Dire non", "Email", "Bloquer"]
+steps:
+  - "Je réponds une fois, poliment : pas de sujets professionnels sur ce canal."
+  - "Je reprends la demande par email : le contexte, la demande, l'échéance."
+  - "Si les demandes continuent sur WhatsApp, je bloque le numéro."
+  - "Le sujet a une adresse email, et WhatsApp n'est plus une option."
+---
+::
+
 ## Comment refuser une demande pro sur WhatsApp
 
 Mon approche tient en trois étapes : dire non, envoyer un email, bloquer.
@@ -58,6 +93,18 @@ Je ne laisse pas la demande sans réponse. Je la reprends par email : le context
 ### 3. Bloquer
 
 Si les demandes continuent d'arriver sur WhatsApp malgré le non et l'email, je bloque le numéro. Le sujet a une adresse email et WhatsApp n'est plus une option.
+
+::scene
+---
+draw: ["scale", "WhatsApp", "Email"]
+steps:
+  - "Travailler avec les gens ne me pose pas de problème."
+  - "Je refuse un canal où l'on ne retrouve rien et qui n'a pas d'horaires."
+  - "Il mélange aussi ma vie privée et mon travail."
+  - "L'email fait mieux sur ces trois points."
+  - "Et une adresse email est gratuite."
+---
+::
 
 ## Ce que je refuse
 

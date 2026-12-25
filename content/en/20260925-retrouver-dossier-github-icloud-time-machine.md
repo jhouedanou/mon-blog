@@ -7,6 +7,18 @@ searchIntent: "How to recover a GitHub folder on a Mac that is blocked by iCloud
 tags: ["tutorial", "apple", "macos", "icloud", "git", "dev"]
 ---
 
+::scene
+---
+draw: ["cloud", "iCloud"]
+steps:
+  - "I signed up for iCloud's paid plan, 700 CFA francs a month for 50 GB."
+  - "I turned on iCloud Drive's 'Desktop & Documents Folders' option."
+  - "Then I tried to pull code from a GitHub repo."
+  - "The wheel spins, endlessly, with no update."
+  - "Here's how I got my code folders back with Time Machine."
+---
+::
+
 > **Before we start.** To answer the questions about my new productivity: yes, I do use AI. For several months now, it has been **correcting** my articles, and above all, it fetches the illustration images from Pexels, like the ones in this post. The problem is the misuse of AI. In my case, it saves me from typos and improves the front matter, the block of information at the top of each article (title, date, image, description, tags), since [this blog runs entirely on Markdown files](/en/20241021-pendaison-de-cremaillere). Not to mention that it makes it easier for me to build new features, like the carousels and audio players in [the Koala Sampler article](/en/20260822-koala-sampler-gratuit-mac-boom-bap).
 
 Well, I doubt a competent developer would end up with a Git repo stuck in iCloud Drive, but it's a mistake that can happen even to the most experienced.
@@ -18,6 +30,18 @@ Then I turned on iCloud Drive's "Desktop & Documents Folders" option, which sync
 The problem is that a folder synced by iCloud Drive isn't compatible with Git.
 
 Here's how I got my code folders back with Time Machine.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-duncanoluwaseun-226232.webp"]
+steps:
+  - "GitHub Desktop stores your repositories in Documents/GitHub."
+  - "With the option, it all goes to iCloud, .git and node_modules included."
+  - "Git isn't designed for a folder that another program changes."
+  - "Everything slows down, and the repository can get corrupted."
+  - "Your code already has an online copy, the one you push to GitHub."
+---
+::
 
 ## Why iCloud Drive blocks Git
 
@@ -33,6 +57,17 @@ Your code already has an online copy, the one you push to GitHub, and it doesn't
 
 ![A MacBook Air showing code in an editor](/images/articles/pexels-duncanoluwaseun-226232.webp)
 
+::scene
+---
+draw: ["checklist", "Backup from before", "Disk connected", "Unpushed work"]
+steps:
+  - "You need a Time Machine backup made before you turned the option on."
+  - "The backup disk has to be connected to the Mac."
+  - "Have an idea of what was never pushed to GitHub."
+  - "With no backup, everything you pushed to GitHub is still there."
+---
+::
+
 ## Before you start
 
 - **A Time Machine backup made before you turned on "Desktop & Documents Folders".** It holds your GitHub folder as it was before iCloud.
@@ -40,6 +75,18 @@ Your code already has an online copy, the one you push to GitHub, and it doesn't
 - **An idea of what was never pushed.** Whatever you pushed to GitHub after the backup date comes back with `git pull` (step 5). Commits and changes that were never pushed only exist in the copy left in iCloud: you recover them with Git in step 6.
 
 If you have no Time Machine backup, everything you pushed to GitHub is still there. Turn off "Desktop & Documents Folders" (step 1), then clone your repositories again into a folder outside iCloud (see "So it does not happen again", below).
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-arina-krasnikova-5951748.webp"]
+steps:
+  - "Turn off 'Desktop & Documents Folders', Documents becomes local again."
+  - "Connect the disk and open Time Machine on the Documents folder."
+  - "Go back to a backup from before iCloud, restore the GitHub folder."
+  - "A git pull fetches everything pushed after the backup date."
+  - "Recover unpushed work, then delete the iCloud copy."
+---
+::
 
 ## The 6 steps to recover the GitHub folder with Time Machine
 
@@ -103,6 +150,18 @@ The first line copies the commits from the iCloud copy into a new branch, `recup
 **For changes that were never committed**, copy the files concerned into a separate folder, outside the repository, and compare them with the ones in the restored repository before carrying your changes over. Do the same if Git can't read the iCloud copy.
 
 Once everything works, delete the iCloud copy. You don't need it any more, and it takes up part of your 50 GB. If you make a mistake, iCloud keeps it for another 30 days in **Recently Deleted**, on iCloud.com.
+
+::scene
+---
+draw: ["folder", "~/Developer"]
+steps:
+  - "Keep your code out of the Desktop and Documents."
+  - "A dedicated folder, for example ~/Developer, stays out of iCloud."
+  - "Change GitHub Desktop's clone folder too."
+  - "Keep Time Machine, it's how I got my repositories back."
+  - "And push often, a pushed commit no longer depends on your Mac."
+---
+::
 
 ## So it does not happen again
 

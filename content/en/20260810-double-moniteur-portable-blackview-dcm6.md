@@ -8,13 +8,45 @@ searchIntent: "Should you buy a portable dual monitor for working on the go, and
 tags: ["tech", "productivity", "hardware", "review"]
 ---
 
+::scene
+---
+draw: ["screens", "laptop", "DCM6"]
+steps:
+  - "I can't remember the last time I worked on a single screen."
+  - "On the road, I have a portable dual monitor, the Blackview DCM6."
+  - "My verdict is that it's a niche tool."
+---
+::
+
 I can't remember the last time I worked on a single screen, at home or on the road. And for the road, I got myself a portable dual monitor, the Blackview DCM6. My verdict is that it's a niche tool.
+
+::scene
+---
+draw: ["tiles", "Code", "Browser", "Docs", "Claude"]
+steps:
+  - "When I code, I check how my code renders in the web browser."
+  - "At the same time, I look at docs or the fixes Claude suggests."
+  - "Virtual desktops are no substitute for seeing everything at once."
+  - "Every desktop switch is a tiny break in attention."
+---
+::
 
 ## Why a dual screen?
 
 When I code (and I code often… everywhere… all the time), I need immediate visual feedback, so I can check how my lines of code render in the web browser. 
 
 At the same time, I also need to look at documentation or the fixes Claude suggests, and juggling between macOS "spaces" or Windows "virtual desktops" is no substitute for being able to see everything at once, because with every desktop switch there are tiny breaks in attention.
+
+::scene
+---
+draw: ["layers", "iPad mini", "USB-C monitor", "Large monitor"]
+steps:
+  - "The iPad mini in Sidecar is elegant, but the screen is small."
+  - "A portable USB-C monitor, more surface area, but fragile."
+  - "A large monitor, the best of the three, but not on the go."
+  - "The VR headset, too heavy for more than 15 minutes."
+---
+::
 
 ## My existing solutions (and their limits)
 
@@ -29,6 +61,17 @@ I had 3 solutions until now, each with its share of compromises.
 
 *I also tried the virtual desktop on a VR headset. It's an interesting experience, especially in mixed reality, with the keyboard and mouse recognised and modelled on screen. But there's latency, an unbearable screen-door effect, limited battery life and above all a headset too heavy to be a usable alternative for more than 15 minutes.*
 
+::scene
+---
+draw: ["fold", "dual", "screen"]
+steps:
+  - "A device piqued my curiosity."
+  - "Two screens unfold on either side of the main display."
+  - "A dual-screen desktop setup, but in a portable version."
+  - "I bought a Blackview DCM6. Here's my experience."
+---
+::
+
 ## The portable dual monitor
 
 My curiosity was piqued by a device that takes a different approach: instead of a screen placed *next to* the laptop, it's two screens that unfold on either side of the main display, on a mount fixed to the back of the laptop. 
@@ -36,6 +79,18 @@ My curiosity was piqued by a device that takes a different approach: instead of 
 It looks like a dual-screen desktop setup, but in a portable version.
 
 I bought one (a Blackview DCM6), and here's my experience.
+
+::scene
+---
+draw: ["checklist", "No drivers", "100 W charging", "Same layout", "Thin as an iPad"]
+steps:
+  - "Simple setup, no drivers, but you need two video outputs."
+  - "The 100 W reverse charging lets power pass through the device."
+  - "I can recreate the setup I have at my desk anywhere."
+  - "It's surprisingly thin. Folded, about as thick as an iPad."
+  - "The weight is kept in check, about 1 kg for the whole thing."
+---
+::
 
 ## Advantages
 
@@ -61,6 +116,18 @@ Finally, the hinge is barely a worry: the supplied kickstand takes the weight of
 But above all, it's surprisingly thin. Once the two screens are folded, the whole thing is about as thick as an iPad, which is a plus when you carry it around. The weight is also kept in check, about 1 kg for the whole thing according to [Blackview's product page](https://www.blackview.hk/products/item/dcm6){target="_blank" rel="noopener"}, which remains reasonable to carry alongside an ultraportable.
 
 
+::scene
+---
+draw: ["curve", "down", "1080p"]
+steps:
+  - "Unfolded, it's a laptop with a 41-inch screen."
+  - "The panels don't hold up next to a MacBook."
+  - "But for code, it's fine."
+  - "The most solid criticism: 1080p on 14 inches stings."
+  - "On battery, with two screens to power, you feel it right away."
+---
+::
+
 ## Drawbacks 
 
 First, **the footprint.** Once unfolded, this device turns a laptop into a laptop with a 41-inch screen counting the bezels. Not to mention the cables.
@@ -71,6 +138,18 @@ But for code, it's fine.
 **Resolution.** This is the most solid criticism in my view: 1080p on 14 inches stings when you're coming from a Retina display. Text looks less sharp and, for the same reading comfort, you fit less on screen.
 
 **Battery.** With two screens to power, you feel it right away when you're not plugged in, whatever the health of your battery. So you need to plan for a backup charger, or a USB-C power bank of at least 100 W.
+
+::scene
+---
+draw: ["sides", "gain", "gadget"]
+steps:
+  - "Do you often work away from your usual desks?"
+  - "If you're always at the same desk, don't buy this."
+  - "If you move around regularly, it's better than nothing."
+  - "It's neither a revolution nor a gadget, but a niche tool."
+  - "My need is to see everything at once, without juggling."
+---
+::
 
 ## So, gain or gadget?
 
@@ -85,6 +164,17 @@ The 1080p remains a compromise, one I feel every day. Setting up and packing awa
 So it's neither a revolution nor a gadget, but a niche tool that answers a specific need well. 
 
 Mine is being able to see everything at once, without juggling virtual desktops, and with decent reading comfort.
+
+::scene
+---
+draw: ["pin", "Abidjan"]
+steps:
+  - "Avoid the ones sold on Facebook or shown on TikTok."
+  - "They're sold at high prices and are poor quality."
+  - "In Abidjan, find them at the Samsung market in Treichville."
+  - "Or on Amazon, delivered to Abidjan by a platform like Cart'in."
+---
+::
 
 ## Where to buy it?
 

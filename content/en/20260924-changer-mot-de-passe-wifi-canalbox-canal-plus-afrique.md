@@ -7,6 +7,18 @@ searchIntent: "How to change or update the Wi-Fi password of a Canal+ Afrique Ca
 tags: ["tutorial", "africa", "tech", "security", "canalbox"]
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "A Canal+ Afrique CanalBox comes with a Wi-Fi password under the router."
+  - "Six months later, the cousins, the neighbour and the repairman have it."
+  - "Your speed suffers, and you have no idea who is connected."
+  - "Changing it takes five minutes, with no call to customer service."
+  - "It all happens on my.canalbox.africa, from the box's Wi-Fi."
+---
+::
+
 When a Canal+ Afrique CanalBox gets installed, the technician leaves you with a Wi-Fi password printed on a sticker under the router. That's handy on day one. Six months later, that password has been handed to visiting cousins, to the neighbour "just for one evening", and to that repairman who took a picture of it to "test the connection". Your speed suffers, and you have no idea who is connected.
 
 Changing it takes five minutes, and you don't need to call customer service.
@@ -15,12 +27,35 @@ From a device connected to the box's Wi-Fi, open my.canalbox.africa, log in with
 
 ![A Wi-Fi router on a wooden desk](/images/articles/pexels-userpascal-32698507.webp)
 
+::scene
+---
+draw: ["checklist", "Serial number", "CanalBox Wi-Fi"]
+steps:
+  - "You need the CanalBox serial number."
+  - "It's on the sticker under the router."
+  - "And a device connected to the CanalBox Wi-Fi."
+  - "The interface won't respond over 4G or from another network."
+---
+::
+
 ## Before you start
 
 Two things to have at hand:
 
 - **The CanalBox serial number.** It's on the sticker under the router, usually next to a barcode. Flip the box over and write it down (or take a photo).
 - **A device connected to the CanalBox Wi-Fi.** Phone, tablet or computer, it doesn't matter, but it has to be on *that* network. The management interface won't respond over 4G or from another network.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-christina-morillo-1181208.webp"]
+steps:
+  - "On the box's Wi-Fi, open my.canalbox.africa/login."
+  - "Type the address yourself rather than going through a search result."
+  - "Enter the serial number, that's your login."
+  - "In My box, then Wi-Fi, change the Wi-Fi Passphrase field."
+  - "Click Save, restart the router and reconnect your devices."
+---
+::
 
 ## Change the CanalBox Wi-Fi password in 4 steps
 
@@ -49,6 +84,18 @@ Once logged in, go to the **My box** menu, then to the **Wi-Fi** submenu.
 Type your new password in the **Wi-Fi Passphrase** field. Click **Save**, then restart the router (unplug it, wait ten seconds, plug it back in).
 
 That's it. Every device that was connected is now disconnected, including yours. You'll need to enter the new password on each of them.
+
+::scene
+---
+draw: ["checklist", "Twelve characters", "Not your number", "A phrase", "Written down"]
+steps:
+  - "Twelve characters minimum, a short password can be guessed in minutes."
+  - "Not your phone number, not your date of birth."
+  - "A phrase rather than a word, stronger and easier to remember."
+  - "Write it down in a password manager, not on a sticky note."
+  - "The same Wi-Fi menu also lets you change the network name."
+---
+::
 
 ## A few tips for the new password
 

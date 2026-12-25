@@ -8,7 +8,30 @@ searchIntent: "Comment migrer une infrastructure de cPanel vers CyberPanel et Op
 tags: ["tutoriel", "dev", "afrique"]
 ---
 
+::scene
+---
+draw: ["flow", "cPanel", "CyberPanel"]
+steps:
+  - "Cet article, je ne pensais pas l'écrire un jour."
+  - "J'ai migré toute une infrastructure serveur de cPanel vers CyberPanel."
+  - "La décision s'est prise dans le stress et l'urgence."
+  - "Et dans un contexte géopolitique que personne n'avait vu venir."
+---
+::
+
 Cet article, je ne pensais pas l'écrire un jour. Migrer toute une infrastructure serveur de cPanel vers CyberPanel, c'est tout sauf anodin, et la décision s'est prise dans le stress, l'urgence, et un contexte géopolitique que personne dans le web hosting n'avait vu venir.
+
+::scene
+---
+draw: ["tag", "32 $", "27,25 $"]
+steps:
+  - "Ça fait plus de dix ans que je vis avec cPanel."
+  - "Comptes, domaines, bases de données : tout passait par cette interface."
+  - "Depuis 2019 et la licence par compte, les prix augmentent chaque année."
+  - "Au tarif partenaire, la licence Pro a bondi de 27,25 $ à 32 $, soit 17 %."
+  - "Mais ces augmentations seules ne m'auraient pas fait bouger."
+---
+::
 
 ## Plus de dix ans avec cPanel, et des prix qui montent
 
@@ -17,6 +40,18 @@ Cet article, je ne pensais pas l'écrire un jour. Migrer toute une infrastructur
 Puis, en 2019, cPanel a abandonné son modèle de licence fixe pour un système par compte, et depuis les prix augmentent chaque année. Au tarif partenaire (celui que cPanel facture aux hébergeurs et aux revendeurs de licences), la licence Solo valait 16 $/mois en 2025 et 18 $ en 2026. La licence Pro (jusqu'à 30 comptes) a bondi de 27,25 $ à 32 $, soit une hausse de 17 % en un an ([grille partenaire 2025-2026 détaillée par VPSBG](https://www.vpsbg.eu/blog/cpanel-price-increase-2026){target="_blank" rel="noopener"}). Et au prix public, c'est pire, avec Solo à 29,99 $ et Pro à 53,99 $ ([tarifs officiels cPanel](https://cpanel.net/pricing/){target="_blank" rel="noopener"}), contre 26,99 $ et 46,99 $ en 2025. Quand tu gères plusieurs dizaines de sites, la facture devenait difficile à justifier.
 
 Mais honnêtement, les augmentations de cPanel seules ne m'auraient probablement pas fait bouger. On s'adapte, on ajuste les devis, on grogne un peu et on continue. C'est ce qui s'est passé début 2026 qui m'a fait bouger.
+
+::scene
+---
+draw: ["card", "UEMOA", "no"]
+steps:
+  - "Début janvier 2026, les paiements en ligne par carte UEMOA tombent."
+  - "L'UEMOA, c'est l'Union économique et monétaire ouest-africaine."
+  - "Son groupement interbancaire exige de passer par sa plateforme régionale."
+  - "Visa et Mastercard n'ont pas suivi à temps."
+  - "Impossible de payer la licence cPanel pendant presque un mois."
+---
+::
 
 ## Les cartes UEMOA bloquées
 
@@ -27,6 +62,18 @@ Pour moi, concrètement, il a été impossible de payer la licence cPanel pendan
 Le stress que ça génère quand tu gères les sites de plusieurs clients... je vous laisse imaginer. Chaque matin, tu vérifies que les sites sont encore en ligne. Chaque nuit, tu te demandes si demain la licence sera désactivée et si les sites vont basculer en erreur.
 
 C'est dans ce contexte-là que la décision a été prise, dans l'urgence.
+
+::scene
+---
+draw: ["checklist", "VPS Hostinger", "C'est gratuit", "OpenLiteSpeed", "Interface moderne"]
+steps:
+  - "Le VPS Hostinger était un serveur costaud : 8 vCPU, 32 Go de RAM."
+  - "Restait le panneau de contrôle. CyberPanel s'est imposé : il est gratuit."
+  - "Il embarque OpenLiteSpeed, qui fait la différence côté performance."
+  - "Son interface est moderne et légère."
+  - "Après 10 ans de cPanel, il est plus intuitif qu'on ne le pense."
+---
+::
 
 ## La migration de WHM/cPanel vers CyberPanel + OpenLiteSpeed
 
@@ -39,6 +86,18 @@ Le VPS était déjà sur Hostinger, un serveur costaud avec 8 vCPU, 32 Go de RAM
 **Deuxièmement, il embarque OpenLiteSpeed nativement.** Pas besoin d'empiler Apache + Nginx + Engintron comme sur cPanel. OpenLiteSpeed est intégré dès l'installation, et c'est lui qui fait la différence côté performance.
 
 **Troisièmement, l'interface est moderne et légère.** Après 10 ans de cPanel, on s'attend à un choc, mais CyberPanel est plus intuitif qu'on ne le pense. La gestion des sites, des bases de données, des certificats SSL, tout est là. (Un certificat s'y émet en quelques clics, j'en donne le chemin dans [mon guide pour changer le nom de domaine d'une boutique PrestaShop](/fr/20260331-migrer-prestashop-nouveau-nom-de-domaine).)
+
+::scene
+---
+draw: ["speed", "TTFB 820 ms", "TTFB 170 ms"]
+steps:
+  - "On a mesuré sur un site WordPress avec le thème Newspaper."
+  - "Avant, le TTFB (Time To First Byte) était d'environ 820 ms."
+  - "Après, il est d'environ 170 ms, soit presque 80 % de moins."
+  - "OpenLiteSpeed n'explique pas tout : le cache, Redis et le DNS comptent."
+  - "Moins de couches, donc moins de latence."
+---
+::
 
 ## Le gain de vitesse en chiffres
 
@@ -82,6 +141,18 @@ Client → Cloudflare CDN → Nginx (Engintron) → Apache → PHP-FPM + OPcache
 
 **Moins de couches, donc moins de latence.**
 
+::scene
+---
+draw: ["browser", "CyberPanel", "503"]
+steps:
+  - "Tout ne s'est pas passé en douceur."
+  - "Au premier contact avec CyberPanel, le site affiche une erreur 503."
+  - "Avec PHP 8.4, ionCube Loader bloquait tout : aucune page ne se chargeait."
+  - "La migration des emails est le point le plus douloureux."
+  - "La doc en français n'existe pas, c'est aussi pour ça que j'écris."
+---
+::
+
 ## Les difficultés
 
 Tout ne s'est pas passé en douceur. Voici ce qui m'a posé problème :
@@ -110,6 +181,17 @@ La communauté CyberPanel est anglophone. Quand tu es à Abidjan à 21h passées
 
 La fonctionnalité de sauvegarde automatique de CyberPanel m'a accueilli avec un joli message d'erreur : *« Invalid SSH key: SSH public key must start with a valid key type »*. La clé SSH générée n'était pas au bon format. Un détail, mais le genre de détail qui te fait perdre une heure quand tu es déjà sous pression.
 
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Dépendre d'outils propriétaires américains est un risque systémique."
+  - "Un conflit entre un régulateur et deux réseaux de cartes peut te bloquer."
+  - "Il faut un plan B, et ce plan B, c'est l'open source."
+  - "Personne ne peut te couper l'accès parce que ta carte ne passe plus."
+---
+::
+
 ## Ce que j'ai appris
 
 Cette migration forcée m'a appris que, dans notre métier en Afrique de l'Ouest, **notre dépendance aux outils propriétaires américains est un risque systémique.**
@@ -117,6 +199,18 @@ Cette migration forcée m'a appris que, dans notre métier en Afrique de l'Ouest
 Quand un conflit entre un régulateur régional et deux réseaux de cartes américains peut t'empêcher de payer ta licence serveur pendant un mois, quand la suspension des paiements Visa/Mastercard en zone UEMOA peut bloquer ton activité du jour au lendemain, il faut avoir un plan B. Et ce plan B, c'est l'open source.
 
 CyberPanel et OpenLiteSpeed ne sont pas parfaits, mais ils sont gratuits, performants, et **personne ne peut te couper l'accès parce que ta carte bancaire ne passe plus.**
+
+::scene
+---
+draw: ["checklist", "Serveur de test", "Ligne de commande", "Cloudflare devant", "Deux semaines"]
+steps:
+  - "Faites-le d'abord sur un serveur de test, un VPS à 10 $ par mois."
+  - "Maîtrisez la ligne de commande, c'est en SSH que ça se résout."
+  - "Gardez Cloudflare devant, pour le cache, le SSL et la protection DDoS."
+  - "Prévoyez deux semaines minimum."
+  - "Documentez tout, chaque commande et chaque fix."
+---
+::
 
 ## Recommandations pour ceux qui hésitent
 
@@ -131,6 +225,18 @@ Si vous gérez des serveurs en Afrique francophone et que vous envisagez la migr
 **Prévoyez deux semaines minimum.** Entre la migration des sites, la configuration DNS, les tests, la migration des emails et les inévitables bugs, c'est le minimum réaliste.
 
 **Documentez tout.** Chaque commande, chaque modification de fichier de config, chaque fix. Vous me remercierez la prochaine fois qu'un socket refusera de démarrer à 21h un jeudi soir.
+
+::scene
+---
+draw: ["flower"]
+steps:
+  - "Cette migration n'était pas dans mes plans, et le stress a été réel."
+  - "Aujourd'hui, le TTFB est divisé par cinq, avec zéro frais de licence."
+  - "Je ne dépends plus des systèmes de paiement internationaux."
+  - "Je ne regrette rien."
+  - "La souveraineté numérique, en Afrique, commence par le choix de ses outils."
+---
+::
 
 ## Conclusion
 

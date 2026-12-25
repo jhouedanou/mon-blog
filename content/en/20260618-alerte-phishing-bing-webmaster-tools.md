@@ -8,11 +8,35 @@ searchIntent: "How to recognise a fake Bing Webmaster Tools page before handing 
 tags: [security, seo, phishing, warning]
 ---
 
+::scene
+---
+draw: ["search", "bing webmaster tools", "Sponsored link"]
+steps:
+  - "Usually, on this blog, I joke around, but not this time."
+  - "This morning, I searched for 'bing webmaster tools' on Google."
+  - "The first result is a sponsored link."
+  - "It doesn't belong to Microsoft."
+  - "It's a phishing page, and a well-made one."
+---
+::
+
 Usually, on this blog, I joke around, but not this time, because a Bing Webmaster Tools phishing page sits at the top of Google.
 
 This morning, I searched for "bing webmaster tools" on Google. It's a query I run often for my clients' work. The first result, a sponsored link placed above all the organic results, doesn't belong to Microsoft.
 
 It's a phishing page, and a well-made one.
+
+::scene
+---
+draw: ["photo", "/images/hazars.jpg"]
+steps:
+  - "The address, camp.recettee.com, has nothing to do with Microsoft."
+  - "Yet the page faithfully copies the Bing Webmaster Tools page."
+  - "The trap is two sign-in buttons, Microsoft and Google."
+  - "The real site also accepts Google, so the buttons prove nothing."
+  - "Whichever button you pick, the attacker gets your credentials."
+---
+::
 
 ## What the fake Bing Webmaster Tools page reveals
 
@@ -29,6 +53,18 @@ I'd gladly have put up a video, but I lost my old blog's search ranking after pu
 
 ![Screenshot of the fake Bing Webmaster Tools page](/images/hazars.jpg)
 
+::scene
+---
+draw: ["hook", "A single account"]
+steps:
+  - "This phishing targets web professionals."
+  - "Their account controls indexing and Google Ads."
+  - "A single compromised account is enough to deindex a site."
+  - "With several client sites, every client is exposed at once."
+  - "Most worrying, the attacker paid Google Ads to take the top spot."
+---
+::
+
 ## Why this attack is particularly dangerous
 
 This phishing targets web professionals: webmasters, SEO consultants, agencies managing sites for clients.
@@ -44,11 +80,35 @@ Compromising a single one of these accounts is enough to deindex a site, hijack 
 
 What worries me most is that the attacker paid Google Ads to get ahead of Microsoft's official site. That's how *malvertising* works: buy a keyword to occupy the top spot, betting that most people click the first link without checking the URL.
 
+::scene
+---
+draw: ["browser", "bing.com/webmasters"]
+steps:
+  - "Always check the URL."
+  - "The official address is bing.com/webmasters."
+  - "If the domain is neither microsoft.com nor bing.com, close the tab."
+  - "Don't trust the buttons, only the domain can be trusted."
+  - "Never sign in through a sponsored result, use a bookmark."
+---
+::
+
 ## How to spot Bing Webmaster Tools phishing
 
 - **Always check the URL.** The official address is `bing.com/webmasters`. If the domain is neither `microsoft.com` nor `bing.com`, close the tab. `camp.recettee.com` has never hosted a Microsoft service.
 - **Don't trust the sign-in buttons.** Bing Webmaster Tools accepts Microsoft, Google and Facebook accounts, so a phishing page can display exactly the same options. Only the domain in the address bar can be trusted.
 - **Never sign in through a sponsored result.** For any service that asks for a password (Search Console, Bing, your bank, your host), type the address by hand or use a bookmark you saved yourself. Ignore the ads. Same reflex for emails: I took apart a [fake $358.25 Zoho renewal email](/en/20260831-faux-mail-renouvellement-zoho-358-dollars) that uses the same tricks.
+
+::scene
+---
+draw: ["checklist", "Password", "MFA", "Active sessions", "Access and spend"]
+steps:
+  - "Change your Microsoft or Google password immediately."
+  - "Turn on two-factor authentication (MFA)."
+  - "Revoke active sessions and review the connected apps."
+  - "Check Search Console, Bing Webmaster Tools and Google Ads."
+  - "Report the ad to Google, and the site as phishing."
+---
+::
 
 ## What to do if you already entered your credentials
 
@@ -60,6 +120,17 @@ If you've already entered your credentials, act fast:
 - Check Search Console, Bing Webmaster Tools and Google Ads for any access, site or spend you don't recognise;
 - If a WordPress site you manage has changed behind your back, [check the logs to find out how the attacker got in](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre);
 - Report the ad to Google and report the site as a phishing attempt.
+
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "We spend our days hardening servers."
+  - "Yet one click on a sponsored result is enough to compromise everything."
+  - "Check your tabs, warn your colleagues."
+  - "Get into the habit of checking the URL before you click."
+---
+::
 
 ## Before you click
 

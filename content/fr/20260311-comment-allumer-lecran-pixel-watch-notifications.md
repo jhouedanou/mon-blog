@@ -10,11 +10,35 @@ tags: ["tech", "tutoriel"]
 summary: "Comment afficher automatiquement les notifications sur l'écran de votre Pixel Watch sans lever le poignet."
 ---
 
+::scene
+---
+draw: ["swap", "Oraimo", "Pixel"]
+steps:
+  - "Le mois passé, mon compagnon de poignet était une Oraimo Watch Nova."
+  - "Son suivi des pas et de la fréquence cardiaque n'est pas très précis."
+  - "J'ai choisi la Pixel Watch de Google, qui intègre l'app de fitness Fitbit."
+  - "Par défaut, elle n'allume pas son écran à l'arrivée d'une notification."
+  - "L'application Wear Notification Helper corrige ça."
+---
+::
+
 Par défaut, la Pixel Watch n'allume pas son écran à l'arrivée d'une notification. Pour allumer l'écran à chaque notification, il faut installer l'application **Wear Notification Helper** sur le téléphone **et** sur la montre, puis choisir les applications dont les notifications doivent réveiller l'écran.
 
 Le mois passé, mon compagnon de poignet était une Oraimo Watch Nova (j'en parlais dans mon [comparatif Infinix Watch 3 vs Oraimo Nova AM](/fr/20251225-infinix-ou-oraimo)). C'est un excellent rapport qualité-prix, avec un bel écran OLED aux couleurs vives et une autonomie respectable. Mais elle a un défaut plus ou moins majeur, du moins pour moi qui ai [développé ma propre app de fitness](/fr/20250508-project-fat-loss) : le suivi des pas, la mesure de la fréquence cardiaque ainsi que l'estimation de l'effort fourni pendant le sport ne sont pas très précis.
 
 C'est la raison pour laquelle j'ai choisi la Pixel Watch. Cette montre conçue par Google intègre nativement l'application de fitness Fitbit et mesure avec beaucoup plus d'exactitude le nombre de pas, l'effort cardiaque, le temps de récupération, ainsi que plusieurs autres statistiques qui permettent d'en savoir plus sur sa forme et sa condition physique. En plus d'être une très belle montre.
+
+::scene
+---
+draw: ["watch", "off"]
+steps:
+  - "Je viens d'un monde où chaque notification allume l'écran de la montre."
+  - "Sur la Pixel Watch, une montre pourtant premium, ce n'est pas le cas."
+  - "Par défaut, une notification sur Wear OS active simplement Tilt to Wake."
+  - "Ce geste oblige à tourner le poignet pour lire la notification."
+  - "Je n'aime pas devoir faire un geste pour consulter une notification."
+---
+::
 
 ## Pourquoi les notifications n'allument pas l'écran de la Pixel Watch
 
@@ -28,6 +52,19 @@ J'aurais aimé qu'il existe un moyen de configurer ce comportement.
 J'active presque toujours **Always On Display**, afin de ne pas être limité à l'utilisation du Tilt to Wake.
 
 Je n'aime pas devoir faire un geste pour consulter une notification, d'autant plus que le réveil automatique de l'écran fonctionne mieux sur [certaines autres montres intelligentes que j'ai utilisées](/fr/20251225-infinix-ou-oraimo) que sur la Pixel Watch.
+
+::scene
+---
+draw: ["checklist", "Sur le téléphone", "Sur la montre", "Les permissions", "Les applications"]
+link: ["Installer l'application", "https://play.google.com/store/apps/details?id=org.freepoc.wearnotificationhelper"]
+steps:
+  - "Installez Wear Notification Helper sur le téléphone Android."
+  - "Installez-la aussi sur la montre."
+  - "Accordez les permissions demandées."
+  - "Sélectionnez les applications dont les notifications réveillent l'écran."
+  - "Si vous le voulez, personnalisez les alertes pour chaque application."
+---
+::
 
 ## Allumer l'écran à chaque notification avec Wear Notification Helper
 
@@ -49,6 +86,19 @@ Heureusement, l'application Wear Notification Helper corrige facilement ce compo
 Le développeur a publié un [tutoriel vidéo où les notifications s'affichent dès leur arrivée sur une Pixel Watch](https://www.youtube.com/watch?v=CH0tF4hLB-w).
 
 Cela permet de recréer un comportement beaucoup plus proche de celui que l'on retrouve sur d'autres montres connectées.
+
+::scene
+---
+draw: ["browser", "www.freepoc.org"]
+link: ["Voir ses applications", "https://play.google.com/store/apps/developer?id=Malcolm+Bryant"]
+steps:
+  - "Wear Notification Helper est développée par Malcolm Bryant."
+  - "C'est un développeur indépendant, derrière le site Freepoc."
+  - "Il publie depuis des années des applications pour Android et Wear OS."
+  - "Il a aussi publié Wear Reminder 2, Wear Battery Monitor et Wear Installer."
+  - "Elles sont généralement légères et gratuites."
+---
+::
 
 ## À propos du développeur et de ses applications
 

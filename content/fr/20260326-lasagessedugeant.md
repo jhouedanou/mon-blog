@@ -8,7 +8,31 @@ updatedAt: "2026-10-08T12:00:00Z"
 tags: ["tech", "apple", "opinion"]
 ---
 
+::scene
+---
+draw: ["layers", "consolider", "intégrer", "monétiser"]
+steps:
+  - "La stratégie IA d'Apple, telle que je la vois."
+  - "Ne pas dépenser des milliards pour ce que d'autres font déjà mieux."
+  - "Vous vendre l'expérience de l'IA plutôt que l'IA elle-même."
+  - "Du MacBook Neo à l'iPhone pliable, c'est la même logique."
+  - "Apple ne cherche plus la révolution : consolider, intégrer, monétiser."
+---
+::
+
 La stratégie IA d'Apple, telle que je la vois, consiste à ne pas dépenser des milliards pour construire ce que d'autres font déjà mieux, et à vous vendre l'expérience de l'IA plutôt que l'IA elle-même. C'est la même logique partout, du MacBook Neo à l'iPhone pliable, puisqu'Apple ne cherche plus la révolution et préfère consolider, intégrer et monétiser.
+
+::scene
+---
+draw: ["laptop", "A18 Pro", "moins de 700 €"]
+steps:
+  - "Apple vient de lancer un ordinateur d'entrée de gamme, le MacBook Neo."
+  - "Pas de puce M5, mais une A18 Pro, techniquement une puce mobile."
+  - "À moins de 700 euros, il amène l'acheteur vers d'autres produits Apple."
+  - "Il n'a de bas de gamme que le prix, et il est facilement réparable."
+  - "Mais la RAM soudée est impardonnable pour un ordinateur de travail."
+---
+::
 
 ## Le MacBook Neo, l'entrée de gamme d'Apple
 
@@ -24,6 +48,18 @@ L'écosystème commence là, avant même [le premier abonnement iCloud](/fr/2026
 
 Je ne suis pas le public cible, comme on dit sur les bords de la lagune Ébrié. Mon quotidien, c'est Docker, VS Code, Chrome, et tout l'écosystème du développement web qui tourne sans problème sur les puces M1 ou avec un ventilateur à fond sur un « PC Gamer ». Mais la A18 Pro fait tourner macOS sur architecture Apple Silicon, ce qui donne accès, de façon inattendue, aux applications iPad. LumaFusion, [Koala Sampler](/fr/20260822-koala-sampler-gratuit-mac-boom-bap), Lightroom sont des outils que j'utilise régulièrement, et les retrouver sur un écran plus grand qu'[un iPad Mini](/fr/20250615-ipados26), c'est un avantage que je trouve non négligeable.
 
+::scene
+---
+draw: ["bars", ["Anthropic", 64, "Md $"], ["OpenAI", 110, "Md $"], ["Google", 185, "Md $"], ["Apple", 12.7, "Md $"]]
+steps:
+  - "Anthropic, derrière Claude, a levé près de 64 milliards de dollars."
+  - "OpenAI annonce un tour de 110 milliards, Google jusqu'à 185 de dépenses."
+  - "Apple a mis environ 12,7 milliards en tout. C'est du génie."
+  - "Apple Intelligence est la moins bonne IA du marché, et Apple l'a compris."
+  - "Ma prédiction : elle intégrera proprement une IA tierce."
+---
+::
+
 ## Apple Intelligence, la moins bonne IA du marché
 
 Commençons par les chiffres, parce qu'ils sont énormes.
@@ -36,6 +72,18 @@ Apple Intelligence est la moins bonne IA du marché, avec des réponses à côt�
 
 Ma prédiction est qu'Apple Intelligence dans sa forme actuelle ira rejoindre Bixby et Cortana. Mais contrairement à Samsung ou Microsoft, Apple ne ratera pas sa sortie. Elle intégrera proprement une IA tierce (de grâce, par pitié... Claude ou Gemini à la rigueur), avec ce qu'il faut d'iOS par-dessus pour que ça ressemble à du natif.
 
+::scene
+---
+draw: ["fold", "iPhone"]
+steps:
+  - "Chaque année, l'iPhone garde un design quasi identique."
+  - "Le pliable, je ne sais pas quand il arrivera, peut-être jamais."
+  - "S'il sort, je prédis qu'il sera plus fin, plus léger, sans pli visible."
+  - "Soit tout ce que Samsung n'a pas encore réussi à faire proprement."
+  - "Ce sera un pur objet de statut, élégant et ruineux à réparer."
+---
+::
+
 ## L'iPhone pliable, qu'on n'a pas encore vu
 
 Parlons d'abord de l'iPhone tout court, parce qu'il résume bien cette Apple nouvelle génération. Chaque année, c'est la même mécanique, avec un design quasi identique à l'année précédente, quelques millimètres de moins, quelques grammes en moins, une puce un peu plus rapide, une caméra un peu meilleure. Les utilisateurs d'il y a deux ans se sentent légèrement en retard et franchissent le pas (sauf moi, car j'ai toujours un iPhone 13 Pro qui fonctionne bien).
@@ -43,6 +91,18 @@ Parlons d'abord de l'iPhone tout court, parce qu'il résume bien cette Apple nou
 Le pliable, lui, est une autre histoire. Je ne sais pas exactement quand il arrivera, peut-être bientôt, peut-être jamais. Mais si Apple sort [un iPhone pliable](/fr/20260911-samsung-tacle-iphone-duo-visibilite), je prédis qu'il sera plus fin, plus léger, et sans pli visible sur l'écran, soit tout ce que Samsung n'a pas encore réussi à faire proprement. Certes Oppo a délivré une masterclass sur la question, mais Oppo n'a pas le pouvoir symbolique d'Apple.
 
 Pour revenir à l'iPhone pliable, ce sera un pur objet de statut, puissant symboliquement, élégant visuellement et ruineux à réparer.
+
+::scene
+---
+draw: ["number", 48.2, "% de marge"]
+steps:
+  - "Apple ne fait plus rêver comme avant, plus de « one more thing »."
+  - "Mais son chiffre d'affaires annuel dépasse les 435 milliards de dollars."
+  - "Franchement, c'est rassurant : faire ça bien, pas forcément en premier."
+  - "La marge brute a atteint 48,2 % au dernier trimestre."
+  - "Une Apple qui délivre, c'est ce dont beaucoup d'utilisateurs ont besoin."
+---
+::
 
 ## Apple ne fait plus rêver mais elle délivre
 

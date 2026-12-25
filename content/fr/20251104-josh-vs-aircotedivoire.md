@@ -8,19 +8,65 @@ searchIntent: "Qui est responsable dans la controverse entre Josh Cahill et Air 
 tags: ["afrique", "opinion"]
 summary: "Josh Cahill accuse Air Côte d'Ivoire d'arnaque après un déclassement. Il oublie un détail : son billet à moitié prix acheté sur Booking.com. Les torts sont partagés."
 ---
+
+::scene
+---
+draw: ["sides", "Josh", "ACI"]
+steps:
+  - "Un mot avant la polémique entre Josh Cahill et Air Côte d'Ivoire."
+  - "Je n'ai aucune allégeance particulière envers Air Côte d'Ivoire."
+  - "Je suis aussi un grand fan de ton travail, Josh."
+  - "Cette analyse part de ce respect pour les deux parties."
+---
+::
+
 Un mot de l'auteur avant de parler de la polémique entre Josh Cahill et Air Côte d'Ivoire.  
 Je n'ai aucune allégeance particulière envers Air Côte d'Ivoire.  
 Je suis aussi un grand fan de ton travail, Josh. Je suis ta chaîne depuis des années et j'apprécie sincèrement la transparence et le souci du détail que tu apportes à tes critiques de vols. 
 
 Cette analyse part de ce respect pour les deux parties.
 
+::scene
+---
+draw: ["megaphone", "polémique"]
+steps:
+  - "Josh Cahill est un vlogueur aviation reconnu."
+  - "Il a publié une vidéo sur ses aventures avec Air Côte d'Ivoire."
+  - "Elle a déclenché une sacrée polémique en ligne."
+  - "Josh n'a pas mâché ses mots sur la compagnie ivoirienne."
+---
+::
+
 ## Josh Cahill rencontre Air Côte d'Ivoire (et c'est le drame)
 
 Josh Cahill, vlogueur aviation reconnu, a récemment publié [une vidéo](https://onemileatatime.com/news/youtuber-accuses-air-cote-divoire-scam-called-out-government){target="_blank" rel="noopener"} racontant ses dernières aventures avec Air Côte d'Ivoire. Cette vidéo a déclenché une sacrée polémique en ligne, avec des réactions passionnées chez les fans comme chez les détracteurs. Il faut dire que Josh n'a pas mâché ses mots sur son expérience avec la compagnie ivoirienne.
 
+::scene
+---
+draw: ["swap", "affaires", "économie"]
+steps:
+  - "Voilà ce qu'il a déclaré après une série de désagréments."
+  - "Il s'était préparé mentalement à voyager en classe affaires."
+  - "À l'enregistrement, il s'est retrouvé en économie."
+  - "Le personnel au sol ne lui a donné aucune explication claire."
+---
+::
+
 ## C'est une ARNAQUE.
 
 Voilà ce qu'il a déclaré après une série de désagréments avant et pendant son vol. Les problèmes ont commencé à l'enregistrement, où JC a eu une mauvaise surprise : lui qui s'était préparé mentalement à voyager en classe affaires s'est retrouvé en économie, sans explication claire du personnel au sol.
+
+::scene
+---
+draw: ["tag", "982 €", "2 200 €"]
+steps:
+  - "Son billet en classe affaires était à 982 €."
+  - "C'est anormalement bas. Le tarif habituel tourne autour de 2 200-2 300 €."
+  - "Un agent au sol l'a dit : ça arrive souvent avec Booking.com."
+  - "Josh n'en dit rien. C'est peut-être un oubli, mais il est de taille."
+  - "Omettre ce fait fausse le récit et cible injustement la compagnie."
+---
+::
 
 ## Booking.com, le détail qui change l'altitude du débat
 
@@ -35,6 +81,18 @@ C'est peut-être un oubli, mais il est de taille.
 Pour un voyageur aussi expérimenté (plus de 800 vols), cette omission interroge. Les professionnels du voyage savent que les réservations passées par les agences de voyage en ligne peuvent provoquer des turbulences de gestion que seul l'intermédiaire peut résoudre. Taire ce détail, c'est publier une critique incomplète.
 
 Si vous réservez via un tiers, les problèmes viennent souvent de cet intermédiaire plutôt que de la compagnie elle-même. Omettre ce fait fausse le récit et cible injustement la compagnie.
+
+::scene
+---
+draw: ["plane", "A330-900 Neo"]
+steps:
+  - "Air Côte d'Ivoire s'est redressée en vol et a surclassé Josh."
+  - "Mais le service a été moins convaincant sur le vol retour."
+  - "Ensuite, ni explication officielle, ni excuses, ni remboursement."
+  - "Bloquer Josh sur Instagram a rendu la situation délicate."
+  - "Josh, lui, parle de « ségrégation » pour des incidents plutôt mineurs."
+---
+::
 
 ## Un redressement en altitude, suivi d'un atterrissage improvisé
 
@@ -64,6 +122,18 @@ Dans sa vidéo, JC emploie des termes particulièrement forts comme « ségréga
 
 Des accusations aussi graves sont-elles justifiées pour ces incidents-là ? La question reste en circuit d'attente, mais ce vocabulaire attise la polémique.
 
+::scene
+---
+draw: ["book", "leçon de vol"]
+steps:
+  - "Des malentendus des deux côtés ont créé une tempête médiatique."
+  - "Ça peut arriver à toute compagnie, surtout lors d'un vol inaugural."
+  - "Avec près d'un million d'abonnés, les mots d'un influenceur pèsent lourd."
+  - "Avec plus d'expérience, Air Côte d'Ivoire naviguera plus sereinement."
+  - "Les deux parties ont de la marge pour progresser."
+---
+::
+
 ## La leçon de vol
 
 Cette affaire montre comment une succession de malentendus des deux côtés peut créer [une tempête médiatique](/fr/20250115-l-histoire-danne) là où un peu de professionnalisme et de bonne foi aurait permis un vol sans encombre.
@@ -75,6 +145,16 @@ Pour un influenceur, omettre une information importante, même sans le vouloir, 
 Je suis convaincu qu'avec un peu plus d'expérience et un service après-vente mieux structuré, Air Côte d'Ivoire naviguera plus sereinement dans le ciel concurrentiel du long-courrier. Les compagnies africaines ont toute leur place sur la scène internationale, et cet incident n'est qu'une leçon de vol parmi d'autres.
 
 Les deux parties ont de la marge pour progresser : l'une en excellence opérationnelle et en relation client, l'autre en exhaustivité journalistique.
+
+::scene
+---
+draw: ["chat", "maudia", "ton b####", "Bon vol"]
+steps:
+  - "Josh, habitue-toi à lire « maudia » (maudit) dans tes commentaires."
+  - "La culture internet ouest-africaine exprime son mécontentement à sa façon."
+  - "Bon vol, et que ta prochaine aventure africaine se passe plus en douceur."
+---
+::
 
 ## Un dernier mot
 

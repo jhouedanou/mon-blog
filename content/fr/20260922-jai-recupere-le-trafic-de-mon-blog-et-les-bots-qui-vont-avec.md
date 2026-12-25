@@ -8,6 +8,18 @@ searchIntent: "Pourquoi un site sur Cloudflare Workers dépasse-t-il la limite d
 tags: ["dev", "tutoriel", "sécurité", "cloudflare", "nuxt"]
 ---
 
+::scene
+---
+draw: ["flow", "WordPress", "Nuxt", "Cloudflare"]
+steps:
+  - "Ce blog a longtemps tourné sous WordPress."
+  - "Depuis, il est passé à Nuxt, puis chez Cloudflare."
+  - "Des centaines d'anciennes adresses sont restées dans l'index de Google."
+  - "J'ai fini par faire le ménage, et le trafic est revenu."
+  - "Avec lui, des bots qui poussaient mon site au-delà de la limite CPU."
+---
+::
+
 > **Mise à jour du 23 septembre.** Depuis la publication de ce billet, j'ai carrément supprimé le Worker : le site est maintenant servi comme de simples fichiers, et le problème de CPU est parti avec lui. Ce qui suit raconte la première parade, telle que je l'avais mise en place le 22 septembre. La suite est en fin d'article.
 
 > **Correction du 18 octobre.** Le paragraphe ci-dessous affirme que chaque ancienne URL redirige vers le bon article. C'était faux : seules neuf l'étaient. Les 42 autres le sont depuis le 18 octobre, je raconte comment dans [Migration WordPress → Nuxt : j'ai perdu mon référencement, voici comment je l'ai récupéré](/fr/20261018-migration-wordpress-nuxt-referencement-perdu-recupere).
@@ -15,6 +27,18 @@ tags: ["dev", "tutoriel", "sécurité", "cloudflare", "nuxt"]
 Ce blog a longtemps tourné sous WordPress. Depuis, il est [passé à Nuxt](/fr/20241005-on-fait-un-peu-le-menage), puis [chez Cloudflare](/fr/20260402-vercel-cloudflare-pages-migration), et pendant tout ce temps des centaines d'anciennes adresses sont restées dans l'index de Google, dans des liens d'autres sites et dans les favoris de quelques lecteurs fidèles. Ces dernières semaines, j'ai fini par faire le ménage : chaque ancienne URL redirige vers le bon article, et tout ce qui appartenait à la mécanique WordPress répondait 410, la réponse qui dit à Google « cette page n'existe plus, arrête de la demander » (c'est devenu une 404 depuis, j'y reviens à la fin).
 
 Le trafic est revenu, et avec lui des bots qui poussaient mon site au-delà de la limite CPU de Cloudflare Workers.
+
+::scene
+---
+draw: ["mail", "Cloudflare"]
+steps:
+  - "Un matin, un courriel de Cloudflare dans ma boîte."
+  - "La limite CPU a été dépassée au moins 100 fois en 24 heures."
+  - "Le site était servi par un Worker, un petit programme chez Cloudflare."
+  - "Le plan gratuit lui accorde 10 millisecondes par requête."
+  - "Au-delà, Cloudflare coupe et renvoie une erreur au visiteur."
+---
+::
 
 ## Le courriel de Cloudflare sur la limite CPU
 
@@ -30,6 +54,18 @@ Ce site était alors servi par un Worker Cloudflare, un petit programme qui tour
 La quasi-totalité de mes pages est générée à l'avance au moment du déploiement, et servie comme de simples fichiers, sans jamais réveiller le Worker. Il n'aurait donc dû tourner que pour quelques cas rares : le flux RSS, le plan du site, et les adresses qui ne correspondent à aucun fichier.
 
 C'est ce dernier point qui m'a mis sur la piste.
+
+::scene
+---
+draw: ["photo"]
+steps:
+  - "Soixante-deux pour cent des requêtes du Worker finissaient coupées."
+  - "Sur le graphique, l'orange, c'est ce qui a été coupé."
+  - "On me demandait /.git/HEAD, /wp-login.php ou /.aws/credentials."
+  - "Aucun de ces fichiers n'a jamais existé sur ce site."
+  - "Des scanners cherchent les mots de passe qu'on laisse traîner."
+---
+::
 
 ## Ce que disent les analytics
 
@@ -81,6 +117,18 @@ Internet Explorer 10 n'existe plus depuis dix ans. Et « More Firefox 1.0 user a
 
 Côté géographie, les États-Unis, l'Allemagne, Singapour et la Chine arrivaient loin devant la France et la Côte d'Ivoire, qui sont pourtant, et de loin, là où vivent les gens qui me lisent.
 
+::scene
+---
+draw: ["server", "full", "741 Ko"]
+steps:
+  - "Un fichier introuvable, ça devrait coûter presque rien."
+  - "Sauf que Nuxt rend la page d'erreur, avec trois articles suggérés."
+  - "Ce rendu pesait 741 Ko et dépassait à lui seul les 10 millisecondes."
+  - "Chaque sonde réveillait le Worker, qui se faisait couper au milieu."
+  - "Cloudflare finissait par couper aussi des requêtes légitimes."
+---
+::
+
 ## Pourquoi ça coûtait si cher
 
 Un fichier introuvable, ça devrait coûter presque rien. Sauf que mon site est construit avec Nuxt, et que quand une adresse ne correspond à aucun article, Nuxt fait ce qu'on lui a demandé de faire et rend la page d'erreur, une belle page avec la mise en page du site, les traductions et les trois derniers articles suggérés au lecteur perdu. Pour produire ces trois suggestions, il charge la liste complète des articles.
@@ -88,6 +136,19 @@ Un fichier introuvable, ça devrait coûter presque rien. Sauf que mon site est 
 Tout ça pour un robot qui cherchait `/postgres/.env` et qui ne lira jamais la réponse.
 
 Le rendu de cette page pesait 741 Ko, et il dépassait à lui seul le budget de 10 millisecondes. Chaque sonde d'un scanner réveillait donc le Worker, qui commençait à rendre une page d'erreur, et se faisait couper au milieu. Plus grave, quand le Worker enchaîne les dépassements, Cloudflare finit par couper aussi des requêtes légitimes. Dans les analytics, j'ai trouvé des erreurs 522 sur la page d'accueil, donc des lecteurs pénalisés parce que des robots cherchaient un WordPress qui n'est plus là.
+
+::scene
+---
+draw: ["bots", "WAF"]
+link: ["Voir les règles WAF", "https://github.com/jhouedanou/mon-blog/blob/master/docs/cloudflare-waf.md"]
+steps:
+  - "D'abord, ne plus rendre une page pour qui ne la regardera pas."
+  - "Les sondes de scanners recevaient un 404 de quatorze octets."
+  - "Le plus efficace, ce sont trois règles de pare-feu en amont du site."
+  - "Chemins de scanners, faux navigateurs, collecteurs de données."
+  - "Enfin, robots.txt interdit /wp-login.php aux robots polis."
+---
+::
 
 ## Ce que j'ai changé
 
@@ -127,6 +188,17 @@ Le langage de ces règles n'a pas d'expressions régulières sur le plan gratuit
 
 Enfin, `robots.txt` interdit désormais explicitement `/wp-admin/`, `/wp-login.php` et les autres. Ça ne change rien pour les scanners, qui ne le lisent pas, mais ça évite aux robots respectueux de revenir vérifier tous les mois si WordPress est réapparu.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Sur un plan gratuit, le budget se compte en millisecondes."
+  - "Avant d'accuser son code, mieux vaut regarder qui consomme ce budget."
+  - "Chez moi, c'étaient les scanners."
+  - "Les redirections leur ont montré que le domaine répondait."
+---
+::
+
 ## Et maintenant ?
 
 Sur un plan gratuit, le budget se compte en millisecondes plutôt qu'en euros, et avant d'accuser son propre code, mieux vaut regarder qui consomme ce budget, et chez moi c'étaient les scanners.
@@ -134,6 +206,18 @@ Sur un plan gratuit, le budget se compte en millisecondes plutôt qu'en euros, e
 Les redirections ont bien ramené les visiteurs qui arrivaient par les anciennes adresses. Elles ont aussi montré aux scanners que le domaine répondait, ce qui les a encouragés à insister. Avec le recul, la solution était plus simple que tout ce qui précède, puisqu'un blog dont toutes les pages sont générées à l'avance n'a pas besoin d'un programme pour les servir. C'est l'objet de la mise à jour ci-dessous.
 
 Je referai le point sur les compteurs dans quelques jours. Si l'orange du graphique n'est pas retombé à zéro, vous en entendrez parler 🙂
+
+::scene
+---
+draw: ["swap", "Worker", "fichiers"]
+steps:
+  - "Le lendemain, Cloudflare m'a renvoyé le même courriel."
+  - "Je me suis demandé à quoi servait ce Worker."
+  - "Il ne servait pas à grand-chose, toutes les pages sont déjà générées."
+  - "Le site est maintenant un ensemble de fichiers statiques."
+  - "Cloudflare les sert sans limite de CPU sur le plan gratuit."
+---
+::
 
 ## Mise à jour du 23 septembre : plus de Worker du tout
 

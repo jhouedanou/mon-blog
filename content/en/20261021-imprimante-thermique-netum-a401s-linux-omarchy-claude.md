@@ -7,6 +7,18 @@ searchIntent: "How do you print from Linux to a driverless Bluetooth A4 thermal 
 tags: ["linux", "omarchy", "AI", "vibe coding", "hardware", "open-source", "dev"]
 ---
 
+::scene
+---
+draw: ["robot", "Claude"]
+steps:
+  - "Ryan Doyle sent Claude his smart TV's listing."
+  - "The AI walked him through it, and his TV has no more ads."
+  - "TechCrunch says 'dumb again'. I'd rather say he made it smarter."
+  - "Maybe Claude could get my NETUM printer working on Linux."
+  - "It prints, and as a bonus I have a widget."
+---
+::
+
 A few days ago, while my NETUM A401S thermal printer still didn't work on Linux, Ryan Doyle shared a funny experiment on X. He sent Claude his smart TV's listing with one question, "Can you hack this?", and the AI walked him through it step by step. He has no more ads or forced apps, and he has a faster interface and the screensaver of his choice ([TechCrunch](https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/){target="_blank" rel="noopener"}).
 
 The internet says he "vibe coded" his TV, and TechCrunch talks about making smart TVs "dumb again". I'd rather say he made it smarter, because a TV that only obeys its owner finally deserves the word *smart*.
@@ -17,6 +29,18 @@ That gave me an idea. In [my review of Omarchy on the 2017 MacBook Pro](/en/2026
 
 I promised to tell you whether it would print. It prints. Claude found what was wrong and fixed it, and as a bonus, I have a widget.
 
+::scene
+---
+draw: ["phone", "ScanPrint", "A401S"]
+steps:
+  - "NETUM's A401S is a small portable A4 thermal printer."
+  - "No ink, a battery, Bluetooth and an Android app called ScanPrint."
+  - "From the phone, everything works."
+  - "From my 2017 MacBook Pro on Omarchy, a Linux distribution, nothing."
+  - "There is no driver, so we had to find the protocol it uses."
+---
+::
+
 ## A NETUM A401S that only worked with Android
 
 The printer is an **A401S** sold by NETUM, a small portable A4 thermal printer, with no ink, a battery, Bluetooth and an Android app called **ScanPrint**. From the phone, everything works.
@@ -24,6 +48,19 @@ The printer is an **A401S** sold by NETUM, a small portable A4 thermal printer, 
 From my 2017 MacBook Pro running Omarchy, nothing. In the previous post, I reassured myself that the CUPS print service comes preinstalled, but you still need a driver. And there is no driver, nothing in CUPS, and the documentation boils down to "download the app".
 
 An Android TV can be driven with the debugging tool Google built in, but my printer has nothing like that, and we had to find the protocol it uses.
+
+::scene
+---
+draw: ["swap", "ESC/POS", "CPCL"]
+link: ["See jadx", "https://github.com/skylot/jadx"]
+steps:
+  - "I handed the problem to Claude Code, in the terminal."
+  - "We started with ESC/POS, the language of receipt printers."
+  - "Two beeps, but not a single printed line."
+  - "We decompiled the ScanPrint app with jadx: the language is CPCL."
+  - "So what blocked printing was the language."
+---
+::
 
 ## Claude investigates
 
@@ -107,6 +144,18 @@ And the answer:
 
 That confirms the original manufacturer, Zjiang, and finally explains the beeps, since according to the app's code, `printerStatus: 6` means **low battery**, and it was at 14%. So what blocked printing was the language.
 
+::scene
+---
+draw: ["printer", "Linux"]
+steps:
+  - "With the right format, the test band finally comes out."
+  - "A full A4 page follows."
+  - "One problem, it takes 4 minutes to send an uncompressed page."
+  - "The app compresses its bands, and Linux ships the same algorithm."
+  - "A test band then shrinks to 8 KB, sent in 3 seconds."
+---
+::
+
 ## The first page printed from Linux
 
 With the right format, the test band finally comes out, and the printer confirms:
@@ -125,6 +174,18 @@ lib.lzo1x_1_compress(src, len(src), dst, ctypes.byref(dst_len), workmem)
 ```
 
 A test band then shrinks from several dozen KB to **8 KB, sent in 3 seconds**.
+
+::scene
+---
+draw: ["terminal", "a401s-print --status", "a401s-print rapport.pdf", "a401s-print --json"]
+steps:
+  - "a401s-print is a Python script with no packages to install."
+  - "It finds the printer on its own, converts PDFs and sends them."
+  - "The printer also has its icon in Omarchy's top bar."
+  - "A click opens a panel: status, battery, file picker."
+  - "It only queries it when the panel opens, as it beeps on every connection."
+---
+::
 
 ## As a bonus, a command and a widget
 
@@ -153,12 +214,36 @@ The widget only queries the printer **when the panel opens**, because each reque
 
 The code (the command, the widget and the protocol description) is MIT-licensed. If you have an A403S or an LT-D80S, the app treats them like the A401S, so they should work as is. I'd love to hear how it goes.
 
+::scene
+---
+draw: ["checklist", "Low battery", "BLE: false lead", "The app's name", "Don't touch"]
+steps:
+  - "The beeps signaled the connection, then a low battery."
+  - "Bluetooth Low Energy (BLE) was a false lead."
+  - "The app's name beats any amount of random guessing."
+  - "Don't touch what you don't understand."
+  - "TechCrunch quotes someone who says they bricked their TV with Claude."
+---
+::
+
 ## What I take away from it
 
 - **The beeps signaled the connection, then a low battery.** Reading the printer's status would have saved time, but first we had to know the command.
 - **BLE was a false lead.** The serial port was the right one from the first attempt, it was missing the right language.
 - **The app's name beats any amount of random guessing.** Once the APK was decompiled, the whole protocol fit in about a hundred lines of Java.
 - **Don't touch what you don't understand.** The `ff80` channel, the one for the Bluetooth module's AT commands, could have been used to rename the module or mess it up. We only sent read requests there, and left it alone as soon as we understood what it was. On the TV side, not everyone was that careful, and TechCrunch quotes someone who says they bricked their Android TV with Claude.
+
+::scene
+---
+draw: ["flow", "Zorin OS", "Zorin again", "Omarchy"]
+steps:
+  - "A distro hopper switches Linux distributions very often."
+  - "I was one: Zorin OS, Zorin again, then Omarchy."
+  - "I think those days ended today."
+  - "My printer had no driver on any distribution, and it prints anyway."
+  - "When the driver doesn't exist, you have to write it."
+---
+::
 
 ## My distro-hopping days are over
 
@@ -167,6 +252,18 @@ A distro hopper is someone who switches Linux distributions very often, always l
 I think my distro-hopping days ended today.
 
 Omarchy isn't perfect, you've read about my struggles with the Magic Mouse and external displays. But a distro hopper's hope is often that the next distribution will have the right driver, while my printer had no driver on any distribution, and it prints anyway, from my desktop's bar. When the driver doesn't exist, there's no point switching distributions to find it, you have to write it.
+
+::scene
+---
+draw: ["penguin"]
+steps:
+  - "For me, Linux never tells you \"that's not supported\"."
+  - "Everything was already there, documented and open."
+  - "Claude did the research, and Linux provided the tools."
+  - "My printer still only understands CPCL."
+  - "But now Linux can send it."
+---
+::
 
 ## The power of Linux
 

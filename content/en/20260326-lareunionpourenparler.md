@@ -7,11 +7,34 @@ searchIntent: "How to avoid useless meetings and turn a \"let's talk about it\" 
 tags: ["opinion", "society"]
 ---
 
+::scene
+---
+draw: ["meeting", "?"]
+steps:
+  - "In many teams, there is a very common disease: the useless meeting."
+  - "I don't mean the 'crisis meeting' or the 'kickoff'."
+  - "That one comes from ego and lack of arguments."
+  - "It shows up when they run into technical reality."
+---
+::
+
 In many teams, there is a very common disease, the useless meeting.
 
 I don't mean the "crisis meeting" or the "kickoff".
 
 That one only shows up when ego and lack of arguments, carefully cultivated by an education system that rewards regurgitation, run into [technical reality](/en/20260707-je-suis-encore-vivant).
+
+::scene
+---
+draw: ["chat", "a request", "an analysis", "a call?"]
+steps:
+  - "It starts with a big request, made with full confidence."
+  - "In response, you send a technical analysis."
+  - "The vague reply: 'Can we do a call to talk about it?'"
+  - "Translated: no counter-argument, only a conviction."
+  - "Our education system trains people to regurgitate and to dodge debate."
+---
+::
 
 ## The "let's talk about it" meeting
 
@@ -42,10 +65,34 @@ The useless meeting is a consequence of this lack of training.
 
 So a meeting gets called, because the meeting, at least, gives the illusion of seriousness without requiring any of its substance.
 
+::scene
+---
+draw: ["mail", "writing"]
+steps:
+  - "Avoid accepting yet another meeting that will lead nowhere."
+  - "You have already proposed a reasoned and documented solution."
+  - "Nothing productive will come out of that meeting, I guarantee it."
+  - "Ask the other person to put their concerns in writing."
+  - "That is a healthy basis for continuing the conversation."
+---
+::
+
 ## How do you avoid a useless meeting?
 
 At that moment, you have to avoid accepting yet another meeting that will lead nowhere, because you have already proposed a reasoned and documented solution. Nothing productive will come out of that meeting, I guarantee it.
 Be pragmatic, and ask the other person to put their concerns in writing. That is a healthy basis for continuing the conversation.
+
+::scene
+---
+draw: ["word", "Yes"]
+steps:
+  - "Yes, but only by insisting."
+  - "Insist to help the person articulate what is bothering them."
+  - "If the written answer never comes, then no meeting."
+  - "A useful meeting starts with a useful sentence."
+  - "If you hold it anyway: 10 minutes max and a single question."
+---
+::
 
 ## And did it work in your case?
 

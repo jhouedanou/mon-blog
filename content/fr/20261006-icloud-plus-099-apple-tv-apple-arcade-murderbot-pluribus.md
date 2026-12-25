@@ -7,11 +7,35 @@ searchIntent: "Que contient l'abonnement iCloud+ à 0,99 dollar par mois en Côt
 tags: ["apple", "icloud", "afrique", "tech", "séries"]
 ---
 
+::scene
+---
+draw: ["cloud", "iCloud+"]
+steps:
+  - "Je ne vais pas mentir, j'ai pris iCloud+ pour le prix."
+  - "700 FCFA par mois pour 50 Go de stockage."
+  - "Depuis la mi-septembre, en Côte d'Ivoire, il inclut Apple TV et Arcade."
+  - "Sur Apple TV, je regarde mes séries préférées, Murderbot et Pluribus."
+  - "Apple TV, c'est bien."
+---
+::
+
 Je ne vais pas mentir, j'ai pris iCloud+ pour le prix. 700 FCFA par mois pour 50 Go de stockage, je l'ai déjà raconté dans [mon article sur iCloud et GitHub](/fr/20260925-retrouver-dossier-github-icloud-time-machine) (celui où iCloud a bloqué mes dépôts, mais c'est une autre histoire).
 
 Ce que je n'avais pas vu venir, c'est que depuis la mi-septembre, en Côte d'Ivoire, iCloud+ à 0,99 dollar inclut aussi Apple TV et Apple Arcade, [sans rien payer de plus](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/). Et c'est sur Apple TV que je regarde aujourd'hui mes deux séries préférées, *Murderbot* et *Pluribus*.
 
 Apple TV, c'est bien.
+
+::scene
+---
+draw: ["layers", "50 Go", "Apple TV", "Apple Arcade", "Music Select", "Partage familial"]
+steps:
+  - "Pour 0,99 dollar par mois, on a 50 Go de stockage iCloud."
+  - "Apple TV, avec les séries et les films produits par Apple."
+  - "Apple Arcade, des radios Apple Music Select et le Partage familial."
+  - "Aux États-Unis, Apple TV seul coûtait 12,99 dollars par mois fin 2025."
+  - "Pour une fois, l'Afrique de l'Ouest n'est pas servie en dernier."
+---
+::
 
 ## Ce que contient iCloud+ à 0,99 dollar
 
@@ -33,6 +57,18 @@ Ce qu'il faut savoir avant de foncer, d'après [l'annonce d'Apple](https://www.a
 - L'offre arrive dans plus de 100 pays, dont le Sénégal, le Mali, le Maroc et le Nigeria [selon Appleosophy](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/). Avec elle, Apple TV devient disponible dans 170 pays.
 
 Et le plus drôle, c'est que les États-Unis et les pays de l'Union européenne [ne sont pas concernés](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/). Là-bas, Apple TV seul coûtait [12,99 dollars par mois](https://www.macrumors.com/2025/10/13/apple-tv-plus-rebrand/) fin 2025. Nous, on a Apple TV, Apple Arcade et 50 Go de stockage pour 0,99 dollar. Pour une fois, l'Afrique de l'Ouest n'est pas servie en dernier.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-gustavo-fring-7155738.webp"]
+steps:
+  - "Dans Murderbot, un androïde de sécurité a piraté son module de contrôle."
+  - "Il pourrait devenir un tueur, mais il préfère regarder des séries."
+  - "Je me suis senti un peu visé."
+  - "Pluribus, c'est Vince Gilligan, le créateur de Breaking Bad."
+  - "Un virus fait de l'humanité un seul esprit collectif, sauf Carol."
+---
+::
 
 ## Mes deux séries préférées sur Apple TV
 
@@ -56,6 +92,18 @@ La série compte neuf épisodes, sortis à partir du 7 novembre 2025. Apple avai
 
 ![Un homme regarde la télévision sur son canapé, une tasse à la main](/images/articles/pexels-gustavo-fring-7155738.webp)
 
+::scene
+---
+draw: ["cinema", "Apple TV"]
+steps:
+  - "Pas de remplissage, chaque série a été produite pour Apple."
+  - "En 2025, Apple TV perdait plus d'un milliard de dollars par an."
+  - "Apple peut se le permettre, Apple TV sert à vous garder chez Apple."
+  - "Apple laisse du temps aux créateurs, deux saisons d'un coup pour Pluribus."
+  - "La science-fiction est le point fort de la maison."
+---
+::
+
 ## Pourquoi Apple TV est bien
 
 **Pas de remplissage.** Apple ne remplit pas son catalogue avec des films rachetés à d'autres studios. À son lancement en 2019, Apple présentait son service comme [« le premier service d'abonnement vidéo entièrement original »](https://www.apple.com/newsroom/2019/09/apple-tv-launches-november-1-featuring-originals-from-the-worlds-greatest-storytellers/). Le catalogue est plus petit que celui de Netflix, mais chaque série a été produite pour Apple.
@@ -65,6 +113,16 @@ La série compte neuf épisodes, sortis à partir du 7 novembre 2025. Apple avai
 **Apple laisse du temps aux créateurs.** Pour *Pluribus*, deux saisons ont été commandées d'un coup, et Vince Gilligan a pu écrire et tourner sans craindre une annulation après la saison 1. Quand on voit le nombre de séries arrêtées net après une seule saison sur d'autres plateformes, ça compte.
 
 **La science-fiction est le point fort de la maison.** *Murderbot* et *Pluribus* partent chacune d'une idée simple : un robot de sécurité qui préfère les séries aux humains, une humanité heureuse à une femme près. Apple TV a aussi *Silo*, *Fondation* et *For All Mankind*. Je ne les ai pas encore vues, donc je n'en dirai pas plus.
+
+::scene
+---
+draw: ["versus", "Stockage", "Séries"]
+steps:
+  - "Je suis venu pour le stockage à 0,99 dollar par mois."
+  - "Je reste pour Murderbot et Pluribus."
+  - "La prochaine sur la liste, c'est Severance."
+---
+::
 
 ## Bref
 

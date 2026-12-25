@@ -7,11 +7,35 @@ searchIntent: "Should you use WhatsApp for work communication, and how do you tu
 tags: ["opinion", "society", "africa", "productivity"]
 ---
 
+::scene
+---
+draw: ["word", "No", "x"]
+steps:
+  - "WhatsApp is not a professional communication tool."
+  - "In Abidjan, though, it's the default channel for work."
+  - "A quote, an invoice, a rescheduled meeting, all through WhatsApp."
+  - "Often on a personal number, and often in the evening."
+  - "I refuse."
+---
+::
+
 WhatsApp is not a professional communication tool.
 
 In Abidjan, though, it's the default channel for work. A quote, a mockup to approve, an invoice, access to a server or a rescheduled meeting, everything goes through WhatsApp, often on a personal number and often in the evening.
 
 I refuse.
+
+::scene
+---
+draw: ["chat", "A photo", "A request", "Voice note"]
+steps:
+  - "You can't find anything, not who approved what, nor when."
+  - "No more working hours: the message arrives at 10 p.m. or on a Sunday."
+  - "Voice notes waste the receiver's time, groups drown decisions."
+  - "Personal and professional get mixed up."
+  - "A message is not a request. People send 'Did you see?' and wait."
+---
+::
 
 ## Why WhatsApp is not a work tool
 
@@ -41,6 +65,17 @@ Your clients and colleagues can see your number, your profile picture and your s
 
 An email forces you to write the whole request: the context, the question, the deadline. On WhatsApp, people send "Did you see?" and wait. As with [the useless "let's talk about it" meeting](/en/20260326-lareunionpourenparler), you avoid stating the problem.
 
+::scene
+---
+draw: ["flow", "Say no", "Email", "Block"]
+steps:
+  - "I reply once, politely: I don't handle work matters on this channel."
+  - "I restate it by email: the context, what is asked, the deadline."
+  - "If requests keep coming in on WhatsApp, I block the number."
+  - "The topic has an email address, and WhatsApp is no longer an option."
+---
+::
+
 ## How to turn down work requests on WhatsApp
 
 My approach comes down to three steps: say no, send an email, block.
@@ -58,6 +93,18 @@ I don't leave the request unanswered. I restate it by email: the context, what i
 ### 3. Block
 
 If requests keep coming in on WhatsApp despite the no and the email, I block the number. The topic has an email address and WhatsApp is no longer an option.
+
+::scene
+---
+draw: ["scale", "WhatsApp", "Email"]
+steps:
+  - "Working with people is not a problem for me."
+  - "I refuse a channel where you can't find anything, with no working hours."
+  - "It also mixes my private life with my work."
+  - "Email does better on all three counts."
+  - "And an email address is free."
+---
+::
 
 ## What I refuse
 
