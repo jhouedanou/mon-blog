@@ -10,7 +10,28 @@ tags: ["tutoriel", "dev", "tech"]
 summary: "Un tutoriel pas à pas pour cloner Ubuntu vers un SSD plus grand : repérer les disques, cloner avec dd, agrandir la partition et faire les vérifications."
 ---
 
+::scene
+---
+draw: ["number", 256, "Go"]
+steps:
+  - "Le SSD de votre Ubuntu affiche « espace disque insuffisant »."
+  - "Il est temps de le cloner vers un SSD plus grand avec dd."
+  - "Sans rien réinstaller."
+  - "Dans mon cas, je passe à un SSD de 256 Go."
+---
+::
+
 Quand le SSD de votre ordinateur sous Ubuntu commence à tousser et que les messages « espace disque insuffisant » deviennent la notification la plus fréquente, il est temps de cloner Ubuntu vers un SSD plus grand avec `dd`, sans rien réinstaller. Dans mon cas, passer à un SSD de 256 Go va me permettre de respirer un peu (et à mon HP Pro x2 aussi).
+
+::scene
+---
+draw: ["checklist", "Nouveau SSD", "Ubuntu fonctionnel", "Clé USB bootable", "30 minutes"]
+steps:
+  - "Un nouveau SSD et votre Ubuntu actuel fonctionnel."
+  - "Une clé USB bootable, au cas où."
+  - "Et 30 minutes de votre temps, plus le temps du café."
+---
+::
 
 ## Ce dont vous aurez besoin
 
@@ -18,6 +39,18 @@ Quand le SSD de votre ordinateur sous Ubuntu commence à tousser et que les mess
 - Votre Ubuntu actuel fonctionnel
 - Une clé USB bootable (au cas où)
 - 30 minutes de votre temps (plus le temps du café)
+
+::scene
+---
+draw: ["disk", "sda", "sdb"]
+steps:
+  - "sudo fdisk -l identifie les disques : ici /dev/sda et /dev/sdb."
+  - "Le script clone-ubuntu.sh copie tout avec dd."
+  - "Puis il agrandit la partition, après un e2fsck -f."
+  - "Lancez-le plutôt depuis une session live, la clé USB bootable."
+  - "Vérifiez que la partition utilise tout l'espace disponible."
+---
+::
 
 ## Cloner Ubuntu vers un SSD plus grand, étape par étape
 
@@ -105,6 +138,18 @@ sudo fdisk -l
 ```
 
 Vérifiez que la nouvelle partition utilise bien tout l'espace disponible.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Vérifiez les noms des disques : il ne faut pas se tromper."
+  - "J'ai fait une sauvegarde avant, même si je fais confiance au script."
+  - "Si le disque source a des erreurs de lecture, prenez ddrescue."
+  - "dd copie aussi les UUID des partitions."
+  - "Débranchez l'ancien disque avant de redémarrer sur le nouveau."
+---
+::
 
 ## Points importants avant de cloner
 

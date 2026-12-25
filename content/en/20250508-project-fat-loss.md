@@ -9,6 +9,17 @@ tags: ["dev", "lifestyle"]
 summary: "Why and how I built my own weight loss tracker app between client projects. It's in beta and the design is still a work in progress."
 ---
 
+::scene
+---
+draw: ["laptop", "Project", "Fat Loss"]
+steps:
+  - "Years of neglecting my health in favour of this 'job'."
+  - "All-nighters on Visual Studio Code, never-ending client projects."
+  - "It got me chronic fatigue."
+  - "So I coded a solution: Project Fat Loss."
+---
+::
+
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/YsrERv9PeGg" title="Project Fat Loss, a fitness app (YouTube video)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 **OK, you can laugh… but after years of neglecting my health in favour of this "job"**, I decided to take matters into my own hands. With a weight loss tracker app I coded myself.
@@ -22,11 +33,33 @@ It got me chronic fatigue, fitness at rock bottom, and an unpleasant feeling of 
 So I did what I do best, **code a solution.**  
 Welcome to *Project Fat Loss*.
 
+::scene
+---
+draw: ["phone", "Project Fat Loss"]
+link: ["See Project Fat Loss", "https://jhouedanou.github.io/projectfatloss/"]
+steps:
+  - "A Project Fat Loss demo is online."
+  - "I designed this application as a personal tool."
+  - "Simple but functional."
+---
+::
+
 ## A weight loss tracker app for getting back on track
 
 👉 [Check out the Project Fat Loss demo](https://jhouedanou.github.io/projectfatloss/){target="_blank" rel="noopener"}
 
 I designed this application as a personal tool, simple but functional. Here's what it offers today:
+
+::scene
+---
+draw: ["curve", "down", "0.5 kg"]
+steps:
+  - "A PWA: you install it on your phone without going through a store."
+  - "You log your weight and see the trend on a chart."
+  - "Every completed session is saved."
+  - "The base programme aims at about 0.5 kg lost per week."
+---
+::
 
 ## Current features
 
@@ -37,10 +70,31 @@ I designed this application as a personal tool, simple but functional. Here's wh
 - **🏋️ Fully customisable training programme**: you can pick whichever exercises you want, according to your preferences and goals!
 The base programme is designed to make you lose about 0.5 kg per week while eating normally. You're free to change, add or swap exercises as you like so your training stays motivating and suited to your pace.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "The app works, but it still has its little flaws."
+  - "You can click the 'Finish' button several times."
+  - "That throws off the number of sets recorded. It's on my list."
+---
+::
+
 ## Still in beta (and it shows)
 
 The app works, but it still has its little flaws.  
 The most annoying one is that **you can click the "Finish" button several times, which throws off the number of sets recorded**. It's a known bug, it's on my list, and a fix is coming.
+
+::scene
+---
+draw: ["pen", "design"]
+link: ["See DinoR Calorie Counter", "https://dinor-calorie-counter-alt.vercel.app/"]
+steps:
+  - "It's a long way from what I did for DinoR Calorie Counter."
+  - "For now, the design is functional, sometimes slightly rough."
+  - "I'm working on it: the interface will be more polished and smoother."
+---
+::
 
 ## And the design, shall we talk about it?
 

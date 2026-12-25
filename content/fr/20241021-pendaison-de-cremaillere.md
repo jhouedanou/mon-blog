@@ -8,7 +8,29 @@ searchIntent: "Que change un blog sans base de données ni plugins, écrit en Ma
 tags: ["dev"]
 ---
 
+::scene
+---
+draw: ["house", "Blog"]
+steps:
+  - "Mon tout nouveau blog est configuré."
+  - "Un blog sans base de données, écrit en Markdown."
+  - "Et je dois dire que ça fait du bien."
+---
+::
+
 Je viens de terminer la configuration de mon tout nouveau blog, [celui pour lequel j’ai quitté WordPress](/fr/20241005-on-fait-un-peu-le-menage) : un blog sans base de données, écrit en Markdown. Et je dois dire... ça fait du bien ! Un grand merci à Matt Mullenweg, qui m’a sans le savoir donné le coup de pouce nécessaire pour me lancer.
+
+::scene
+---
+draw: ["swap", "WordPress", "Nuxt 3"]
+steps:
+  - "J'ai abandonné WordPress pour Nuxt 3."
+  - "Nuxt génère le site rapidement."
+  - "Plus de base de données ni de plugin à gérer."
+  - "Les correctifs se déploient via Git."
+  - "Mais surtout, rédiger en Markdown, c'est juste génial."
+---
+::
 
 ## Ce que change un blog sans base de données
 

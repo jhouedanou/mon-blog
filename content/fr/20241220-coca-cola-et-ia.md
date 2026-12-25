@@ -10,9 +10,31 @@ tags: ["tech", "opinion"]
 summary: "Coca-Cola a fait polémique avec sa première pub de Noël générée par IA. Les images étaient imparfaites, mais tout le monde en a parlé, et la marque est restée associée aux fêtes."
 ---
 
+::scene
+---
+draw: ["noel", "Coca-Cola"]
+steps:
+  - "Les publicités de Noël de Coca-Cola sont une tradition."
+  - "Comme le KFC du 24 décembre au Japon."
+  - "Cette année, la marque y ajoute de l'intelligence artificielle."
+---
+::
+
 Tout comme le KFC du 24 décembre au Japon ou la sauce pistache du jour de l'An sur les bords de la Lagune Ébrié, les publicités féériques de Coca-Cola pendant la période des fêtes sont une tradition incontournable.
 Cette année, la marque a décidé d'ajouter de l'intelligence artificielle à sa magie de Noël.
 :youtube{video="8m0Y-GisSeM" title="Coca-Cola Holidays Are Coming"}
+
+::scene
+---
+draw: ["megaphone", "Coca-Cola"]
+steps:
+  - "« Holidays Are Coming » est une publicité générée par IA."
+  - "Le public n'a pas adhéré, et les réseaux sociaux se sont enflammés."
+  - "Mais vous parlez de Coca-Cola, que vous aimiez ou non."
+  - "La stratégie a donc fonctionné."
+  - "Moi, je préfère les anciens spots."
+---
+::
 
 ## Pourquoi la pub IA de Coca-Cola a marché malgré les critiques
 
