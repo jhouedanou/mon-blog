@@ -8,6 +8,18 @@ searchIntent: "Comment migrer un projet Nuxt de Vercel vers Cloudflare Pages pou
 tags: ["tutoriel", "dev", "afrique"]
 ---
 
+::scene
+---
+draw: ["flow", "Vercel", "Cloudflare"]
+steps:
+  - "Vous lancez votre petit projet perso sur Vercel, tout va bien."
+  - "Jusqu'à votre première facture."
+  - "Voici comment j'ai migré ce blog Nuxt vers Cloudflare Pages."
+  - "Jusqu'à une facture d'hébergement de 0 FCFA."
+  - "Si je dois choisir mes outils, autant que ce soit gratuit, et bon."
+---
+::
+
 Vous lancez votre petit projet perso sur Vercel, tout va bien… jusqu'à votre première facture.
 
 Moi aussi, j'ai connu ça, et voici comment j'ai migré ce blog Nuxt de Vercel vers Cloudflare Pages, jusqu'à une facture d'hébergement de 0 FCFA.
@@ -19,6 +31,18 @@ Sauf qu'après [ma migration forcée de cPanel vers CyberPanel](/fr/20260327-cpa
 C'est comme ça que j'ai découvert qu'on n'avait pas vraiment besoin de payer pour avoir du hosting qui déménage.
 
 ---
+
+::scene
+---
+draw: ["server", "full", "100 Go"]
+steps:
+  - "Vercel, c'est très confortable."
+  - "Mais le tier gratuit, c'est 100 Go de bande passante par mois."
+  - "Au-delà, c'est le plus souvent 30 jours d'attente, ou Pro à 20 $ par mois."
+  - "Je dois héberger plusieurs projets perso, et l'addition s'accumule."
+  - "Vercel n'est pas mauvais, mais il est fait pour les startups financées."
+---
+::
 
 ## Le problème avec Vercel (et pourquoi je dois bouger)
 
@@ -36,6 +60,18 @@ Sachant que je dois héberger plusieurs projets perso (incluant ce blog, [passé
 Vercel n'est pas mauvais, mais il est fait pour les startups financées plus que pour les développeurs africains qui veulent garder leur indépendance.
 
 ---
+
+::scene
+---
+draw: ["checklist", "Bande passante", "SSR complet", "CDN très rapide", "100 000 requêtes"]
+steps:
+  - "Bande passante illimitée, contre 100 Go par mois chez Vercel."
+  - "SSR complet, avec des edge functions gratuites."
+  - "Un CDN très rapide, donc moins de latence pour nos utilisateurs locaux."
+  - "100 000 requêtes par jour, et mon blog en a consommé 492 le premier jour."
+  - "Pour ce que je fais, c'est le meilleur rapport qualité/prix gratuit."
+---
+::
 
 ## Pourquoi Cloudflare Pages ?
 
@@ -87,6 +123,19 @@ Cloudflare ne facture rien pour pointer un domaine personnalisé. Vous gardez vo
 C'est gratos.
 
 ---
+
+::scene
+---
+draw: ["terminal", "preset: 'cloudflare-pages'", "wrangler.toml", "npx wrangler deploy"]
+link: ["Voir Cloudflare Pages", "https://pages.cloudflare.com"]
+steps:
+  - "Dans la config Nuxt, passez le preset Nitro à cloudflare-pages."
+  - "Créez un wrangler.toml, selon que le projet est Pages ou Workers."
+  - "Connectez votre repo GitHub et indiquez la commande de build."
+  - "Pointez votre domaine, de préférence avec les nameservers Cloudflare."
+  - "L'option CNAME ne marche que pour un sous-domaine comme www."
+---
+::
 
 ## Comment j'ai migré de Vercel vers Cloudflare Pages (et comment le faire)
 
@@ -157,6 +206,18 @@ Vous pouvez garder vos DNS chez GoDaddy et juste ajouter un CNAME, ou tout bascu
 Attention, l'option B ne marche que pour un sous-domaine comme `www`, sur un projet Pages. Un domaine nu (`exemple.com`) exige les nameservers de Cloudflare ([domaines personnalisés de Pages](https://developers.cloudflare.com/pages/configuration/custom-domains/){target="_blank" rel="noopener"}), et le domaine personnalisé d'un projet Workers, une zone active chez Cloudflare ([Custom Domains de Workers](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/){target="_blank" rel="noopener"}). Dans ces deux cas, c'est l'option A.
 
 ---
+
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Configurez toutes vos variables d'environnement dans le dashboard."
+  - "Cloudflare utilise _redirects ou _headers au lieu de vercel.json."
+  - "Le wrangler.toml m'a coûté des heures à tourner en rond."
+  - "Quatre erreurs de déploiement pour en arriver à un echo."
+  - "Ne vous battez pas avec le formulaire du dashboard, il va gagner."
+---
+::
 
 ## Les pièges (parce qu'il y en a toujours)
 
@@ -267,6 +328,18 @@ Assurez-vous que Cloudflare a les bonnes permissions sur votre repo. Si votre bu
 
 ---
 
+::scene
+---
+draw: ["versus", "Vercel", "Cloudflare"]
+steps:
+  - "Le coût reste à 0 $, mais la bande passante devient illimitée."
+  - "1 million de requêtes par mois chez Vercel, 100 000 par jour ici."
+  - "Le setup est moins facile, 4 erreurs et un echo plus tard."
+  - "J'y gagne zéro stress financier."
+  - "Les performances sont identiques ou meilleures."
+---
+::
+
 ## Ce que j'ai gagné en passant de Vercel à Cloudflare Pages
 
 | Métrique | Vercel | Cloudflare |
@@ -285,6 +358,17 @@ J'y gagne zéro stress financier, pour des performances identiques ou meilleures
 
 ---
 
+::scene
+---
+draw: ["layers", "GitHub Pages", "Netlify", "Render", "Cloudflare"]
+steps:
+  - "GitHub Pages est gratuit, mais statique uniquement, sans SSR."
+  - "Netlify est solide, avec un SSR complet et 300 crédits gratuits."
+  - "Render est gratuit, mais le service « dort » après inactivité."
+  - "Face à ces trois-là, Cloudflare Pages gagne à chaque fois."
+---
+::
+
 ## Et les autres alternatives gratuites à Vercel ?
 
 Pour être exhaustif :
@@ -296,6 +380,18 @@ Pour être exhaustif :
 Mais face à ces trois-là, Cloudflare Pages gagne à chaque fois.
 
 ---
+
+::scene
+---
+draw: ["speed", "4 erreurs", "120 ms"]
+steps:
+  - "Mon après-midi du 2 avril 2026, dans l'ordre : quatre erreurs, un echo."
+  - "Cloudflare, votre formulaire de configuration de build est cassé."
+  - "Une fois configuré, ça donne un TTFB d'environ 120 ms et 0 FCFA de facture."
+  - "Les outils gratuits et open source font le travail."
+  - "Pour un développeur africain, un outil gratuit qui marche n'a pas de prix."
+---
+::
 
 ## Le moment où j'ai réalisé que c'était bon
 

@@ -7,17 +7,60 @@ searchIntent: "Quelles difficultés prévoir quand on travaille comme développe
 tags: ["afrique", "dev", "vibe coding", "opinion"]
 ---
 
+::scene
+---
+draw: ["pin", "Abidjan"]
+steps:
+  - "Bon, je suis développeur web freelance à Abidjan."
+  - "Si vous voulez vous lancer ici, il y a quatre réalités à prévoir."
+---
+::
+
 Bon, je suis [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, et si vous voulez vous lancer ici, il y a quatre réalités à prévoir.
 
 ![Une tour d'Abidjan sous un ciel nuageux, derrière des palmiers et le toit d'un bâtiment bas](/images/articles/pexels-abidjan-tour-16940721.webp)
+
+::scene
+---
+draw: ["bulb"]
+steps:
+  - "La CIE, la Compagnie ivoirienne d'électricité, vous en veut."
+  - "Votre fournisseur internet aussi."
+  - "Le courant est coupé, internet pareil."
+  - "Le client attend quand même sa livraison."
+  - "Il faudra prévoir cela, dans votre matériel comme dans vos délais."
+---
+::
 
 ## La CIE et internet vous en veulent
 
 La [CIE](https://www.cie.ci/){target="_blank" rel="noopener"}, la Compagnie ivoirienne d'électricité, vous en veut, et votre fournisseur internet aussi. Le courant est coupé, internet pareil, et le client attend quand même sa livraison. Il faudra prévoir cela, dans votre matériel comme dans les délais que vous annoncez.
 
+::scene
+---
+draw: ["coins", "paiements"]
+steps:
+  - "Conservez vos e-mails."
+  - "Ce sont eux qui prouvent ce qui a été demandé et accepté."
+  - "Et ne livrez qu'après avoir été payé."
+---
+::
+
 ## Les paiements sont aléatoires
 
 Les paiements sont aléatoires. Conservez vos e-mails, parce que ce sont eux qui prouvent ce qui a été demandé et accepté, et ne livrez qu'après avoir été payé.
+
+::scene
+---
+draw: ["chat", "Page d'accueil", "La liste ?", ""]
+steps:
+  - "Un client, que j'appellerai Marc, voulait refaire sa page d'accueil."
+  - "Tout s'est passé sur WhatsApp."
+  - "Je lui demande la liste des points à corriger. Pas de réponse."
+  - "Au total, plusieurs mois pour une page d'accueil."
+  - "Sur WhatsApp, rien ne garde la trace de ce qui a été validé."
+---
+::
 
 ## Évitez WhatsApp et posez des limites
 
@@ -32,6 +75,19 @@ Pas de réponse.
 Trois semaines après, les demandes reprennent, une par une. Je renvoie ma demande de liste, et j'obtiens une réponse vague.
 
 Au total, plusieurs mois pour une page d'accueil, avec plusieurs intervenants, de nombreux allers-retours, et jamais la liste de ce qu'il fallait changer. Sur WhatsApp, les demandes arrivent en petits messages, à 23 h comme à 8 h, et rien ne garde la trace de ce qui a été validé.
+
+::scene
+---
+draw: ["terminal", "npx skills add pbakaus/impeccable", "--skill impeccable -a claude-code -y"]
+link: ["Voir Impeccable", "https://github.com/pbakaus/impeccable"]
+steps:
+  - "Votre concurrence produit vite, et pas toujours bien."
+  - "Soit vous codez à l'ancienne, soit vous utilisez l'IA intelligemment."
+  - "Avec des skills, des dossiers d'instructions à installer dans Claude Code."
+  - "Impeccable, de Paul Bakaus, retire le « slop » des interfaces."
+  - "Si vous cherchez un développeur web freelance à Abidjan, j'ai vécu tout ça."
+---
+::
 
 ## Tout le monde vibe code
 

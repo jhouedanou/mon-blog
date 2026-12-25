@@ -7,9 +7,33 @@ searchIntent: "Comment sécuriser l'admin WordPress (wp-admin) après un piratag
 tags: ["tutoriel", "wordpress", "sécurité", "dev"]
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "Trouver par où le pirate est entré dans un site WordPress ne suffit pas."
+  - "Il faut aussi vérifier qu'il ne reste pas d'autres portes."
+  - "Trois restent souvent ouvertes."
+  - "Un wp-admin sans double authentification, des fichiers Duplicator oubliés."
+  - "Et le plugin WP File Manager encore installé."
+---
+::
+
 En octobre, j'expliquais comment [trouver par où le pirate est entré dans un site WordPress](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), et je promettais un billet sur la suite, parce que trouver la porte ne suffit pas, il faut aussi vérifier qu'il n'en reste pas d'autres. Trois restent souvent ouvertes : un wp-admin sans double authentification, des fichiers Duplicator oubliés sur le serveur et le plugin WP File Manager encore installé.
 
 Voici la checklist, commandes comprises.
+
+::scene
+---
+draw: ["checklist", "Double authentification", "Comptes et sessions", "Fichiers Duplicator", "WP File Manager", "wp-login.php", "Éditeur de fichiers"]
+steps:
+  - "Activer la double authentification pour chaque administrateur."
+  - "Supprimer les comptes en trop et les fichiers de Duplicator."
+  - "Désinstaller WP File Manager, réserver wp-login.php à vos adresses IP."
+  - "Couper l'éditeur de fichiers depuis l'administration."
+  - "Les commandes wp se lancent sans plugins ni thème."
+---
+::
 
 ## La checklist
 
@@ -25,6 +49,19 @@ Comme dans le billet précédent, les commandes `wp` se lancent sans plugins ni 
 ```bash
 wp() { command wp --path=/var/www/monsite --skip-plugins --skip-themes "$@"; }
 ```
+
+::scene
+---
+draw: ["terminal", "wp plugin install two-factor --activate", "AUCUNE 2FA"]
+link: ["Voir Two Factor", "https://wordpress.org/plugins/two-factor/"]
+steps:
+  - "Elle ferme la porte même quand le mot de passe est connu."
+  - "Le plus simple est le plugin Two Factor."
+  - "Par contre, installer le plugin ne protège personne."
+  - "Chaque utilisateur doit l'activer dans son profil."
+  - "Un administrateur en « AUCUNE 2FA » la configure ou perd son rôle."
+---
+::
 
 ## 1. La double authentification, pour de vrai
 
@@ -46,6 +83,18 @@ done
 
 Un administrateur qui affiche « AUCUNE 2FA » garde la porte ouverte pour tout le monde. Soit il la configure aujourd'hui, soit il perd le rôle Administrateur. Et pensez aux codes de secours, parce qu'un rédacteur qui change de téléphone sans les avoir gardés ne pourra plus se connecter.
 
+::scene
+---
+draw: ["clean", "admins"]
+steps:
+  - "C'est le ménage de base, mais je le refais à chaque fois."
+  - "Listez les administrateurs, avec leur date de création."
+  - "Un compte créé le jour de l'attaque est supprimé."
+  - "Le rédacteur qui a le rôle Administrateur repasse Éditeur."
+  - "Puis wp config shuffle-salts déconnecte tout le monde, pirate compris."
+---
+::
+
 ## 2. Moins d'administrateurs, plus aucune session
 
 Ça, c'est le ménage de base, mais je le refais à chaque fois. Listez les administrateurs, avec leur date de création :
@@ -66,6 +115,18 @@ Puis on déconnecte tout le monde, pirate compris, en changeant les clés secrè
 ```bash
 wp config shuffle-salts
 ```
+
+::scene
+---
+draw: ["folder", "Duplicator", "out"]
+steps:
+  - "Duplicator crée une archive de tout le site et un fichier installer.php."
+  - "Sans nettoyage, ils restent à la racine, accessibles à n'importe qui."
+  - "En février 2020, plus de 60 000 tentatives de télécharger wp-config.php."
+  - "Cherchez les restes, puis regardez dans les logs si quelqu'un est passé."
+  - "Ensuite, on supprime, et on vérifie que installer.php répond bien 404."
+---
+::
 
 ## 3. Les fichiers Duplicator oubliés
 
@@ -100,6 +161,18 @@ curl -s -o /dev/null -w '%{http_code}\n' https://votresite.com/installer.php
 
 Si le site n'a plus de migration prévue, désinstallez aussi Duplicator. Les archives de `backups-dup-lite`, si vous voulez les garder, vont sur votre ordinateur ou sur un stockage externe, pas dans un dossier du site.
 
+::scene
+---
+draw: ["swap", "WP File Manager", "SFTP"]
+steps:
+  - "WP File Manager ajoute un explorateur de fichiers dans l'administration."
+  - "Tout compte administrateur, pirate compris, peut envoyer des fichiers PHP."
+  - "Faille exploitée en septembre 2020. Il était sur plus de 700 000 sites."
+  - "Désinstallez-le. SFTP ou SSH font le même travail."
+  - "Faites de même pour les autres gestionnaires de fichiers."
+---
+::
+
 ## 4. WP File Manager, à désinstaller
 
 [WP File Manager](https://wordpress.org/plugins/wp-file-manager/){target="_blank" rel="noopener"} ajoute un explorateur de fichiers dans l'administration. C'est pratique quand on n'a pas de FTP, mais ça veut dire que n'importe quel compte administrateur, y compris celui d'un pirate, peut lire, modifier et envoyer des fichiers PHP sur le serveur, sans passer par aucun des réglages de WordPress.
@@ -120,6 +193,18 @@ wp plugin deactivate wp-file-manager && wp plugin delete wp-file-manager
 ```
 
 Faites de même pour les autres gestionnaires de fichiers et les plugins qui permettent d'éditer du code depuis l'administration.
+
+::scene
+---
+draw: ["browser", "wp-login.php", "403"]
+steps:
+  - "Si vos adresses IP ne changent pas, fermez wp-login.php au reste du monde."
+  - "Ne fermez pas tout /wp-admin/ : admin-ajax.php sert aussi aux visiteurs."
+  - "Testez depuis une autre connexion que la page répond bien 403."
+  - "Si votre IP change tout le temps, comme en 4G, oubliez cette étape."
+  - "Bloquez xmlrpc.php seulement si aucun service ne s'en sert."
+---
+::
 
 ## 5. Réserver la page de connexion
 
@@ -146,6 +231,18 @@ Si votre IP change tout le temps, comme avec une connexion 4G, oubliez cette ét
 
 Pour `xmlrpc.php`, bloquez-le seulement si aucun service ne s'en sert, comme l'application mobile WordPress ou Jetpack.
 
+::scene
+---
+draw: ["terminal", "define( 'DISALLOW_FILE_EDIT', true );"]
+steps:
+  - "Le pirate avait installé son propre plugin depuis l'administration."
+  - "Dans wp-config.php, DISALLOW_FILE_EDIT désactive l'éditeur de fichiers."
+  - "DISALLOW_FILE_MODS bloque aussi l'installation de plugins."
+  - "Les mises à jour se font alors en SSH."
+  - "Ces réglages ne concernent pas un gestionnaire de fichiers déjà installé."
+---
+::
+
 ## 6. Plus de code depuis l'administration
 
 C'était la fin du billet précédent, et je le remets dans la liste parce que sur le site du billet précédent, le pirate a installé son propre plugin depuis l'administration. Dans `wp-config.php`, au minimum :
@@ -155,6 +252,18 @@ define( 'DISALLOW_FILE_EDIT', true );
 ```
 
 Ça désactive l'éditeur de fichiers des plugins et des thèmes. Pour aller plus loin, `DISALLOW_FILE_MODS` bloque aussi l'installation et la mise à jour des plugins depuis l'administration, avec la contrepartie que les mises à jour se font alors en SSH. Attention, ces réglages ne concernent que les outils de WordPress, et pas un gestionnaire de fichiers déjà installé, d'où l'étape 4.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Aucune de ces trois portes ne demande un pirate de génie."
+  - "Une migration sans nettoyage, un plugin oublié, un simple mot de passe."
+  - "Les robots qui tournent sur tous les sites WordPress font le reste."
+  - "Donc voilà, cette checklist, je la passe sur chaque site qu'on me confie."
+  - "Piraté ou pas."
+---
+::
 
 ## Ce que j'en retiens
 

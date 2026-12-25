@@ -8,6 +8,18 @@ updatedAt: "2026-11-08T12:00:00Z"
 tags: ["sécurité", "Apple Pay", "Visa", "NFC", "iPhone", "faille de sécurité"]
 ---
 
+::scene
+---
+draw: ["number", 1000, "£"]
+steps:
+  - "La faille Apple Pay / Visa a été démontrée en laboratoire, et publiée."
+  - "Des chercheurs de Birmingham et de Surrey ont débité un iPhone verrouillé."
+  - "Sans aucune interaction de son propriétaire."
+  - "Pour n'importe quel montant, 1 000 £ dans leur démonstration."
+  - "La recherche date de 2021, mais la leçon tient toujours."
+---
+::
+
 La faille Apple Pay / Visa paraît invraisemblable, et pourtant elle a été démontrée dans un laboratoire universitaire, documentée, publiée, et elle concerne très probablement le téléphone qui est dans votre poche en ce moment.
 
 Des chercheurs de l'université de Birmingham et de Surrey ont démontré qu'il est possible de **débiter un iPhone verrouillé, pour n'importe quel montant** (1 000 £ dans leur démonstration), sans aucune interaction de son propriétaire, en exploitant une combinaison de failles dans Apple Pay et les protocoles de transaction Visa.
@@ -19,6 +31,17 @@ Regarder la démonstration complète (anglais)
 
 ---
 
+::scene
+---
+draw: ["metro", "Express"]
+steps:
+  - "Le mode Express Transit d'Apple Pay a été conçu pour les transports."
+  - "L'iPhone verrouillé paie au tourniquet du métro, sans Face ID ni code."
+  - "Le problème, c'est que ce mode désactive les protections habituelles."
+  - "N'importe quel terminal NFC peut se faire passer pour un tourniquet."
+---
+::
+
 ## Le mode Express Transit, pratique mais dangereux
 
 Pour comprendre l'attaque, il faut d'abord comprendre le mode **Express Transit** d'Apple Pay.
@@ -28,6 +51,18 @@ Ce mode a été conçu pour les transports en commun : vous passez votre iPhone 
 Le problème, c'est que ce mode désactive volontairement les protections habituelles, et n'importe quel terminal NFC peut, en émettant le bon signal, _faire croire à l'iPhone qu'il est en face d'un tourniquet de métro_.
 
 ---
+
+::scene
+---
+draw: ["flow", "Interception", "iPhone", "Terminal"]
+steps:
+  - "Tout passe par les chercheurs, avec deux appareils NFC du commerce."
+  - "Un signal imite un terminal de transport, et le verrou disparaît."
+  - "L'iPhone croit qu'il valide un trajet à 2 $."
+  - "Quelques bits manipulés font croire au terminal que le porteur a validé."
+  - "Le terminal approuve un achat, disons 10 000 $, et l'argent part."
+---
+::
 
 ## La faille Apple Pay Visa en trois actes
 
@@ -51,6 +86,18 @@ Le téléphone a dit oui parce qu'il croyait payer un bus, le terminal a dit oui
 
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "Mastercard impose des signatures numériques sur ses transactions en ligne."
+  - "Si vous changez un bit, la transaction est rejetée."
+  - "Visa ne mandate pas cette couche pour les transactions retail en ligne."
+  - "Ses données ne sont pas « scellées » de bout en bout de la même façon."
+  - "Visa a fait là un choix architectural, et son code n'a pas de bug."
+---
+::
+
 ## Pourquoi Visa et pas Mastercard ?
 
 **Mastercard** impose une **cryptographie asymétrique** (signatures numériques) sur ses transactions en ligne. Concrètement, les données signées cryptographiquement ne peuvent pas être modifiées en transit sans que la falsification soit détectée. Si vous changez un bit, la signature devient invalide, la transaction est rejetée.
@@ -60,6 +107,18 @@ Le téléphone a dit oui parce qu'il croyait payer un bus, le terminal a dit oui
 Visa a fait là un choix architectural qui sacrifie une couche de sécurité au profit de la simplicité et de la compatibilité, et son code n'a pas de bug.
 
 ---
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "L'iPhone fait confiance à l'étiquette « petite valeur transit »."
+  - "Il ne vérifie pas le montant numérique réel."
+  - "Les téléphones Samsung, et Android en général, vérifient le montant."
+  - "Si le terminal dit « transit » pour 10 000 $, le téléphone rejette."
+  - "Apple a fait un choix différent, et c'est ce choix que l'attaque exploite."
+---
+::
 
 ## Pourquoi les téléphones Android ne sont pas touchés ?
 
@@ -71,6 +130,17 @@ Apple a fait un choix différent, probablement pour des raisons de compatibilit�
 
 ---
 
+::scene
+---
+draw: ["sides", "Visa", "Apple"]
+steps:
+  - "Visa répond que cette fraude est difficile à mettre à l'échelle."
+  - "Visa rappelle sa politique de responsabilité zéro, vous êtes remboursé."
+  - "Apple, de son côté, a rejeté la responsabilité sur Visa."
+  - "Les chercheurs maintiennent que la faille est réelle et exploitable."
+---
+::
+
 ## La position de Visa et d'Apple
 
 Visa a répondu que ce type de fraude est **[difficile à mettre à l'échelle dans le monde réel](https://www.macrumors.com/2021/09/30/apple-pay-visa-express-transit-hack-iphone/){target="_blank" rel="noopener"}** : il faut être physiquement proche de la victime, avoir du matériel spécialisé, et coordonner l'attaque en temps réel. Visa rappelle également sa politique de **responsabilité zéro** : si vous êtes victime d'une fraude de ce type, vous êtes remboursé.
@@ -80,6 +150,18 @@ Apple, de son côté, a rejeté la responsabilité sur Visa. Pour Apple, il s'ag
 Les chercheurs, eux, maintiennent que la faille est réelle et exploitable, même si elle n'est pas triviale à industrialiser.
 
 ---
+
+::scene
+---
+draw: ["checklist", "Express désactivé", "Pas de carte Visa", "Mode Perdu"]
+steps:
+  - "Désactivez le mode Express Transit, dans Cartes et Apple Pay."
+  - "Ou n'associez pas de carte Visa au slot Express Transit."
+  - "Utilisez une carte Mastercard à la place, ou une carte de transport."
+  - "iPhone perdu ou volé, activez le mode Perdu et appelez votre banque."
+  - "Un débit suspect se vérifie sur le relevé de votre banque."
+---
+::
 
 ## Comment se protéger concrètement ?
 
@@ -95,6 +177,18 @@ Et si l'iPhone est perdu ou volé, les chercheurs conseillent d'activer le mode 
 Dans tous les cas, un débit suspect se vérifie sur le relevé de votre banque, jamais auprès d'un numéro reçu par mail : c'est tout le piège du [faux mail de renouvellement Zoho](/fr/20260831-faux-mail-renouvellement-zoho-358-dollars).
 
 ---
+
+::scene
+---
+draw: ["card", "Visa"]
+steps:
+  - "Ce qui me frappe, c'est la tension permanente entre commodité et sécurité."
+  - "Express Transit est pratique, et Visa est accepté partout."
+  - "Mais ce sont ces avantages qui ouvrent la faille."
+  - "La solution se trouve dans vos réglages."
+  - "Mais la plupart des utilisateurs ignorent cette surface d'attaque."
+---
+::
 
 ## Ce que ça dit de notre rapport à la sécurité
 

@@ -7,11 +7,35 @@ searchIntent: "Was Cloudflare hacked in December 2026? Where did the rumor come 
 tags: ["opinion", "security", "cloudflare", "crypto"]
 ---
 
+::scene
+---
+draw: ["radar", "no"]
+steps:
+  - "Part of X is convinced that Cloudflare got hacked."
+  - "This blog is hosted on Cloudflare, and my VPN, WARP, is Cloudflare's."
+  - "So before panicking, I checked."
+  - "I found no evidence of a hack."
+  - "But crypto accounts hold a grudge against its CEO since bitcoin dropped."
+---
+::
+
 Okay, since last night, part of X has been convinced that Cloudflare got hacked. This blog is hosted on Cloudflare, several of my projects run on Cloudflare Workers and my VPN is WARP, Cloudflare's VPN, so before panicking, I checked.
 
 I found no evidence of a hack. What I did find was a lot of crypto accounts holding a grudge against Cloudflare's CEO since bitcoin dropped last week.
 
 ![A gold bitcoin coin lying on a phone that shows a red price chart](/images/articles/pexels-karolina-grabowska-5980888.webp)
+
+::scene
+---
+draw: ["curve", "down", "14%"]
+steps:
+  - "On December 2, the NSA says some cryptography in use is impacted."
+  - "That same evening, Cloudflare's CEO wrote on X 'Do not ignore this.'"
+  - "Bitcoin relies on elliptic curves, which Prince says are affected."
+  - "The next morning it had lost as much as 14%."
+  - "On December 8, Prince went at it again."
+---
+::
 
 ## It starts with a post by Matthew Prince
 
@@ -23,6 +47,18 @@ Bitcoin relies on elliptic curves, and the next morning it had lost as much as 1
 
 And on December 8, Prince went at it again. Under a post about bitcoin and quantum computing, he added "And it won't even require a quantum computer it turns out…", [according to IBTimes](https://www.ibtimes.co.uk/cloudflare-hack-rumours-bitcoin-cryptography-warnings-1837652){target="_blank" rel="noopener"}.
 
+::scene
+---
+draw: ["feed", "rumors", "breached", "5 code reds", "Apple"]
+steps:
+  - "Calle, a crypto developer, is 'hearing credible rumors'."
+  - "The MDBitcoin account claims Cloudflare was 'breached by AI'."
+  - "A 'senior engineer at Cloudflare' posts about 5 internal code reds."
+  - "An hour later, it says it is 'just passing that on'."
+  - "During the night, Apple has an outage, and on X people blame Cloudflare."
+---
+::
+
 ## How the rumor grew
 
 That same day, at 5:30 p.m. Abidjan time, which is also UTC, Calle, a crypto developer known on X as @callebtc, wrote that he was "hearing credible rumors" of "existential vulnerabilities" in Cloudflare's systems. His post passed a million views, [according to The Bay Area Brief](https://thebayareabrief.com/articles/cloudflare-matthew-prince-bitcoin-vagueposting-crypto-backlash-fake-breach-rumors-stock-dec-9-2026){target="_blank" rel="noopener"}. Less than three hours later, the MDBitcoin account claimed in all caps that Cloudflare had been "breached by AI".
@@ -33,11 +69,35 @@ During the night, Apple was the one having problems. From 12:37 a.m., its status
 
 To top it off, Changpeng Zhao, the founder of Binance, replied to one of the code red posts with "Their CEO was worried about bitcoin…" and a laughing emoji, then posted a list of alternatives to Cloudflare. The French account Cyberattaque.org [summed up the frenzy well](https://x.com/CyberattaqueOrg/status/2130700342258020506){target="_blank" rel="noopener"} this afternoon.
 
+::scene
+---
+draw: ["server", "ok", "normally"]
+steps:
+  - "Cloudflare settled for one sentence, it is 'operating normally'."
+  - "Its status page shows no security incident."
+  - "The stock lost as much as 5.7% before Wall Street opened."
+  - "When Cloudflare has a real problem, it says so on its blog."
+  - "I find it hard to believe it would hide a hack."
+---
+::
+
 ## What Cloudflare says
 
 Cloudflare settled for one sentence. A spokesperson told Investing.com that the company is "operating normally", and the status page shows no security incident, only routine incidents and scheduled maintenance. The stock, on the other hand, lost as much as 5.7% before Wall Street opened this Wednesday, and it was still down about 3% in the morning, according to The Motley Fool.
 
 And when Cloudflare has a real problem, it says so. On November 18, 2025, when [its network went down for several hours](https://blog.cloudflare.com/18-november-2025-outage/){target="_blank" rel="noopener"}, Cloudflare published a detailed write-up on its blog. On October 26, it even disclosed [a data exposure in Workers AI](https://blog.cloudflare.com/kv-cache-exposure-remediation/){target="_blank" rel="noopener"} itself, where 155 responses from one model contained other customers' data. I find it hard to believe that a company that publishes this kind of mistake would hide a hack in which internet traffic was being decrypted, as Calle claimed without showing anything.
+
+::scene
+---
+draw: ["mask", "senior engineer"]
+steps:
+  - "So yes, I know, Matthew Prince was asking for it."
+  - "The crypto accounts invented an incident, and a witness nobody can find."
+  - "And someone is bound to move their site in the middle of the night."
+  - "A move leaves marks."
+  - "Bitcoiners say 'Don't trust, verify'. They trusted."
+---
+::
 
 ## Why it annoys me
 
@@ -50,6 +110,17 @@ And this rumor doesn't only affect traders. If Cloudflare really had been hacked
 A move leaves marks. In the spring, when this blog [went from Vercel to Cloudflare](/en/20260402-vercel-cloudflare-pages-migration) and its URLs changed, it took me five months to notice that [the old ones were no longer redirected](/en/20261018-migration-wordpress-nuxt-referencement-perdu-recupere). So a move made in the middle of the night, on the word of an anonymous account, I'd rather not imagine.
 
 And then there's the bitcoiners' motto, "Don't trust, verify". Last night, they trusted an account none of them could verify.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "So there you go, I'm not moving anything."
+  - "The blog stays on Cloudflare, so do my projects, and WARP stays on."
+  - "If Cloudflare ever really gets hacked, I'll read about it on its blog."
+  - "The 'senior engineers', I'll leave to the bitcoiners."
+---
+::
 
 ## I'm not moving anything
 
