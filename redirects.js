@@ -151,7 +151,9 @@ for (const code of ['zh-cn', 'zh-tw', 'zh-hk']) {
     [`/${code}/cv`]: '/cv',
     [`/${code}/confidentialite`]: '/confidentialite',
     [`/${code}/vr`]: '/vr',
-    [`/${code}/**`]: '/fr/:splat',
+    // Un billet commence par sa date (20…). Pas de `/**` ici : sur Cloudflare,
+    // il passait devant les règles précises des pages et des étiquettes.
+    [`/${code}/20*`]: '/fr/20:splat',
   })
 }
 
