@@ -178,7 +178,8 @@ const { playing } = player;
 watch(view, () => player.stop());
 // Après la dernière scène : le texte, depuis son début.
 async function toFullText() {
-  await choose("texte");
+  await choose("texte", -1);
+  window.scrollTo(0, 0);
   toText();
 }
 provide("scene-article", article.value);

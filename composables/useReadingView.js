@@ -19,23 +19,33 @@ export function useReadingView() {
     document.documentElement.setAttribute('data-reading', value)
   }
 
-  /** Change d'affichage en restant à la même partie du billet. */
-  async function choose(value) {
+  /** Change d'affichage en restant à la même partie du billet, ou va à la partie
+      `at` (son rang, 0 pour l'ouverture ; -1 : ne pas défiler). */
+  async function choose(value, at) {
     if (view.value === value) return
     const slots = [...document.querySelectorAll('.article-content .scene-slot')]
     // Juste après chaque scène vient l'intertitre de sa partie.
     const texts = slots.map((slot) => slot.nextElementSibling)
-    const part = lastPassed(view.value === 'animation' ? slots : texts)
+    const part = at ?? lastPassed(view.value === 'animation' ? slots : texts)
     try { localStorage.setItem(READING_VIEW_KEY, value) } catch {}
     apply(value)
     window.gtag?.('event', 'reading_view', { view: value })
     if (part < 0) return
     await nextTick()
     const target = value === 'animation' ? slots[part] : texts[part]
-    const top = Math.round(target.getBoundingClientRect().top + window.scrollY + (value === 'animation' ? 2 : -96))
-    $lenis?.resize()
-    if ($lenis) $lenis.scrollTo(top, { immediate: true, force: true })
-    else window.scrollTo(0, top)
+    const offset = value === 'animation' ? 2 : -96
+    const go = (y) => {
+      $lenis?.resize()
+      if ($lenis) $lenis.scrollTo(y, { immediate: true, force: true })
+      else window.scrollTo(0, y)
+    }
+    const place = () => go(Math.round(target.getBoundingClientRect().top + window.scrollY + offset))
+    // La page vient de changer de hauteur : le navigateur corrige encore son
+    // défilement, et une mesure faite maintenant serait fausse. On repart du haut,
+    // et on se replace une fois la page dessinée.
+    go(0)
+    place()
+    requestAnimationFrame(() => requestAnimationFrame(place))
   }
 
   const swap = () => choose(view.value === 'animation' ? 'texte' : 'animation')
