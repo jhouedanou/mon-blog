@@ -30,7 +30,8 @@ de titre et une bonne ligne de sommaire.
 ## Le plan
 
 1. Une **scène d'ouverture**, en tête du texte, avant le premier paragraphe : de quoi on parle
-   (qui, quoi, quand). Elle n'a pas de titre.
+   (qui, quoi, quand). Elle n'a pas de titre. La miniature est déjà sur le premier écran, à côté
+   du titre : la scène d'ouverture prend un dessin ou une autre image, pas `["photo"]` seul.
 2. Une **scène par partie**, posée juste avant son intertitre `##`. Son titre est cet intertitre.
 3. Pas de scène pour « Sources » ni pour la FAQ.
 
@@ -103,8 +104,14 @@ La bibliothèque (`components/animatics/drawings/`) :
   stars radar feed bulb basket flower jacket penguin`
 - idées : `robot vectors word chip shrink wave noel gears book sides photo`
 
-Avant d'utiliser un dessin, lire son code : les mots qu'il affiche (`a[0]`, `a[1]`) et ses
-moments (`s(0.35, 0.6)` : entre 35 % et 60 % de la scène).
+Avant d'utiliser un dessin, lire sa fiche dans [`dessins.md`](dessins.md) : ce qu'il montre,
+les mots qu'il affiche (`a[0]`, `a[1]`), ceux qu'il exige, leur longueur, et ses moments
+(« 0,35 à 0,6 » : entre 35 % et 60 % de la scène). Un dessin ajouté ou changé : mettre sa fiche
+à jour.
+
+Les mots du dessin suivent la règle des phrases : ils viennent du billet, chiffres compris, et
+ils sont écrits dans la langue du billet (« Go » en français, « GB » en anglais). Varier les
+dessins dans un même billet.
 
 **Caler le dessin sur les phrases.** Le dessin avance de 0 à 1 pendant les phrases : avec 5
 phrases, la troisième occupe 0,4 à 0,6. Ce que le dessin montre à ce moment doit être ce que
@@ -126,8 +133,9 @@ marche et qu'elle mène au bon endroit.
 ## Vérifier
 
 1. `node scripts/check-scenes.mjs` (lancé aussi par `yarn build`) : place des blocs, nombre et
-   longueur des phrases, français et anglais alignés, dessins connus, images présentes,
-   chiffres et liens présents dans le billet.
+   longueur des phrases, français et anglais alignés, dessins connus avec les mots qu'ils
+   exigent, images présentes, chiffres et liens présents dans le billet.
+   `node scripts/check-scenes.mjs <bout du nom>` ne vérifie qu'un billet.
 2. Regarder chaque scène dans le navigateur (`npx nuxt dev`), sur ordinateur et sur
    téléphone : aucune phrase coupée, le dessin dit la même chose que la phrase.
 3. Essayer la lecture automatique, le sommaire, « Lire sans animations », et le réglage
