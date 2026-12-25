@@ -1,7 +1,7 @@
 <template>
   <div class="article-wrapper" v-if="article">
     <ClientOnly>
-      <ReadingBar :key="article._path" :title="article.title" />
+      <ReadingBar :key="article._path" :title="article.title" :scenes="hasScenes" />
     </ClientOnly>
 
     <section class="article-hero" :class="{ 'article-hero--full': !article.image, 'article-hero--scenes': hasScenes && article.image }">
@@ -18,12 +18,11 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
-        <!-- Billet au nouveau modèle : ses scènes sont dans le texte (blocs ::scene). -->
-        <p v-if="hasScenes" class="article-header__modes">
-          <button type="button" class="btn btn--primary when-anime article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
-          <button type="button" class="btn btn--secondary when-anime" @click="toggle">{{ $t('readPlain') }}</button>
-          <button type="button" class="btn btn--secondary when-classic" @click="toggle"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
-        </p>
+        <!-- Le lecteur choisit : le texte, ou les scènes seules (blocs ::scene). -->
+        <div v-if="hasScenes" class="article-header__modes">
+          <ReadingSwitch />
+          <button v-if="view === 'animation'" type="button" class="btn btn--secondary article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
+        </div>
         <p v-else-if="hasAnimatic" class="article-header__modes">
           <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
           <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
@@ -66,6 +65,7 @@
         <!-- Hors de .article-content : la typographie du billet (liens soulignés,
              paragraphes, titres) ne doit pas déteindre sur ces blocs. -->
         <div class="article-after">
+          <p v-if="hasScenes && view === 'animation'" class="article-after__view"><button type="button" class="btn btn--primary" @click="toFullText">{{ $t('readFullText') }}</button></p>
           <div class="social-share">
             <p class="social-share__label">{{ $t('share') }}</p>
             <div class="sharethis-inline-share-buttons"></div>
@@ -122,7 +122,7 @@ import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
 import { useJump } from "~/composables/useJump.js";
 import { useScenePlayer } from "~/composables/useScenePlayer.js";
-import { useViewMode } from "~/composables/useViewMode.js";
+import { useReadingView } from "~/composables/useReadingView.js";
 import { isAnimatedInText } from "~/data/animatics/index.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
@@ -177,8 +177,8 @@ const { data: allArticles } = await useAsyncData(`all-articles-${locale.value}`,
 );
 
 // Nouveau modèle : le billet porte ses scènes dans son texte (blocs `::scene`,
-// components/content/Scene.vue). Il suit alors le mode animé ou classique du site.
-const { mode, toggle } = useViewMode();
+// components/content/Scene.vue). Le lecteur choisit entre le texte et l'animation.
+const { view, choose } = useReadingView();
 const nodeText = (node) => (node.type === "text" ? node.value : (node.children || []).map(nodeText).join(""));
 // Une scène annonce la partie qui la suit : son titre est l'intertitre placé juste
 // après le bloc. La scène d'ouverture, en tête du billet, n'en a pas.
@@ -192,7 +192,12 @@ const chapters = computed(() => {
 const hasScenes = computed(() => chapters.value.length > 0);
 const player = useScenePlayer();
 const { playing } = player;
-watch(mode, () => player.stop());
+watch(view, () => player.stop());
+// Après la dernière scène : le texte, depuis son début.
+async function toFullText() {
+  await choose("texte");
+  toText();
+}
 provide("scene-article", article.value);
 provide("scene-counter", { value: 0 });
 provide("scene-player", { ...player, chapters });
@@ -475,6 +480,17 @@ function capitalize(text) {
     .article-header__tags,
     .article-header__themes { order: 2; }
   }
+}
+
+/* Texte ou animation, jamais les deux : l'animation cache le texte, son résumé et
+   son sommaire. Les scènes se suivent alors sans rien entre elles. */
+html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
+  .article-summary,
+  :deep(.toc) { display: none; }
+
+  .article-content :deep(> div > *:not(.scene-slot)) { display: none; }
+  .article-content { margin: 0; padding: 0; }
+  .article-after__view { padding-top: 3rem; text-align: center; }
 }
 
 /* Article header */

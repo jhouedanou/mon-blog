@@ -11,7 +11,8 @@ description: |
 
 L'animation d'un billet est un résumé en motion design : des scènes plein écran qui avancent
 au défilement, faites avec la bibliothèque d'animations du blog. Ce n'est pas une vidéo, et on
-n'en fabrique pas. Le texte complet du billet reste dans la page, sous chaque scène.
+n'en fabrique pas. Le lecteur choisit entre « Texte » et « Animation » : les scènes se suivent
+seules, sans le texte du billet. Elles doivent donc se comprendre sans lui.
 
 Le mot d'ordre de l'auteur est la **cohérence** : les scènes suivent le plan du billet, disent
 ce que dit le billet, et le dessin montre ce que dit la phrase.
@@ -22,7 +23,7 @@ Ne pas l'écrire dans le billet :
 
 - la **carte de titre** de chaque partie : l'intertitre en grand, avec son numéro (« 02 / 06 ») ;
 - le **sommaire** dans chaque scène : la liste des parties, celle en cours, la barre d'avancement ;
-- la **lecture automatique**, le bouton « Lire sans animations », les fonds qui alternent.
+- la **lecture automatique**, le choix « Texte | Animation », les fonds qui alternent.
 
 Le site les tire des intertitres `##` du billet. Un intertitre clair fait donc une bonne carte
 de titre et une bonne ligne de sommaire.
@@ -138,7 +139,7 @@ marche et qu'elle mène au bon endroit.
    `node scripts/check-scenes.mjs <bout du nom>` ne vérifie qu'un billet.
 2. Regarder chaque scène dans le navigateur (`npx nuxt dev`), sur ordinateur et sur
    téléphone : aucune phrase coupée, le dessin dit la même chose que la phrase.
-3. Essayer la lecture automatique, le sommaire, « Lire sans animations », et le réglage
+3. Essayer la lecture automatique, le sommaire, « Lire le texte », et le réglage
    « réduire les animations » du système.
 
 Exemple complet : `content/fr/20261224-mariage-ia-openai-pas-mignon.md`.
