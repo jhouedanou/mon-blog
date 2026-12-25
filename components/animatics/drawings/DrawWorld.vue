@@ -95,8 +95,8 @@
 
   <!-- Étoiles : note sur un maximum. -->
   <g v-else-if="name === 'stars'">
-    <defs><clipPath id="an-stars"><rect x="0" y="0" :width="(600 * props.args[0] * s(0.1, 0.7)) / props.args[1]" height="600" /></clipPath></defs>
-    <path v-for="k in 2" :key="k" :class="k === 1 ? 's' : 'h'" :clip-path="k === 2 ? 'url(#an-stars)' : undefined" :d="stars" />
+    <defs><clipPath :id="starsId"><rect x="0" y="0" :width="(600 * props.args[0] * s(0.1, 0.7)) / props.args[1]" height="600" /></clipPath></defs>
+    <path v-for="k in 2" :key="k" :class="k === 1 ? 's' : 'h'" :clip-path="k === 2 ? `url(#${starsId})` : undefined" :d="stars" />
     <text class="f" x="300" y="500" font-size="150">{{ a[0] }}/{{ a[1] }}</text>
   </g>
 
@@ -162,6 +162,9 @@ import { lerp, segment } from '~/utils/scene.js'
 
 const props = defineProps(drawingProps)
 const { a, s, pop, fit, beat } = useDrawing(props)
+
+// Un masque par dessin : deux notes dans le même billet ne se partagent pas le leur.
+const starsId = `an-stars-${Math.random().toString(36).slice(2, 8)}`
 
 // Dates : on tourne les pages une par une, ou toutes les années en 24 pages au plus.
 const turned = computed(() => segment(props.p, 0.12, 0.75))
