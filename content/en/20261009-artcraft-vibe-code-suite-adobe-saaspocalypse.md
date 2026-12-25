@@ -1,6 +1,7 @@
 ---
 title: "ArtCraft: Someone Vibe Coded the Adobe Suite"
 createdAt: "2026-10-09T18:00:00Z"
+updatedAt: "2026-12-25T00:00:00Z"
 image: "/images/articles/artcraft-photocraft.webp"
 description: "ArtCraft, the open-source Adobe suite built with Claude, remakes Photoshop, Lightroom and Premiere in Rust for Windows, Mac and Linux. What works, what doesn't."
 searchIntent: "What is ArtCraft (PhotoCraft, LightCraft, FilmCraft), the AI-built open-source Adobe clones, and can they replace Photoshop or Lightroom?"
@@ -14,7 +15,7 @@ steps:
   - "In April, I wrote that vibe coding was the Bronny James of code."
   - "Six months later, someone vibe coded the Adobe suite."
   - "It's open source, and it's called ArtCraft."
-  - "All seven apps are there, from Photoshop to Acrobat."
+  - "All seven Adobe apps are there. The website now lists eighteen apps."
   - "This weekend, I'm trying ArtCraft."
 ---
 ::
@@ -59,6 +60,8 @@ The wildest part is the timeline. The PhotoCraft, LightCraft, FilmCraft, VectorC
 LightCraft's roadmap gives the number: four to six AI agents working in parallel completed the app's first fourteen milestones in about 25 active hours. The same document is clear that, by effort, LightCraft is only 20 to 35% of the way to a complete Lightroom.
 
 And it doesn't stop at Adobe. On October 7, [the same team](https://github.com/storytold){target="_blank" rel="noopener"} opened repositories for Word (WordCraft), Excel (GridCraft), PowerPoint (DeckCraft), Pro Tools (SoundCraft) and an AutoCAD-style drafting app (CADCraft).
+
+As of December 25, 2026, [the ArtCraft website](https://getartcraft.com/apps){target="_blank" rel="noopener"} shows eighteen apps. Five are in early alpha, the other thirteen in development. The new ones include AniCraft for 2D animation, FigCraft for interface design and TextureCraft for painting 3D textures.
 
 ::scene
 ---
@@ -121,7 +124,7 @@ steps:
 
 What makes me happy is that ArtCraft runs on all three systems.
 
-PhotoCraft installs on macOS as a universal build for Apple silicon and Intel, signed and notarized by Apple, on Windows, in x64, ARM and all the way down to 32-bit, and on Linux, as an AppImage, a .deb, an .rpm or a Flatpak. There's also a FreeBSD build, and according to the ArtCraft website, six of the seven apps run in the browser.
+PhotoCraft installs on macOS as a universal build for Apple silicon and Intel, signed and notarized by Apple, on Windows, in x64, ARM and all the way down to 32-bit, and on Linux, as an AppImage, a .deb, an .rpm or a Flatpak. There's also a FreeBSD build, and according to the ArtCraft website, sixteen of the eighteen apps run in the browser.
 
 Adobe has never released Photoshop or Lightroom for Linux. And Affinity, which I love, still has no official Linux version, and you have to rely on [Wine-based workarounds](https://www.omgubuntu.co.uk/2026/01/run-affinity-linux-ubuntu-appimage){target="_blank" rel="noopener"}.
 
@@ -249,6 +252,8 @@ In early February, plug-ins for Claude sent software stocks tumbling, and in ear
 - US Department of Justice, [$150 million settlement with Adobe](https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online){target="_blank" rel="noopener"}, March 2026
 
 _Cover screenshot: PhotoCraft (MIT or Apache-2.0 license), showing [The Great Wave off Kanagawa](https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg){target="_blank" rel="noopener"} by Hokusai, in the public domain._
+
+*Update, December 25, 2026: ArtCraft has gone from seven to eighteen apps, sixteen of them in the browser ([official list](https://getartcraft.com/apps){target="_blank" rel="noopener"}). The table and the tests are still those of October 9.*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com), on Affinity since version 1*
