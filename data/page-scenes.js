@@ -67,8 +67,8 @@ export const PRIVACY_SCENES = [
     title: 'Cookies et stockage local',
     draw: ['folder', 'Réglages'],
     steps: [
-      'Votre thème et votre langue sont gardés en mémoire.',
-      'Ces réglages restent sur votre appareil.',
+      'Votre thème, votre langue et votre affichage sont mémorisés.',
+      'Ces réglages sont gardés sur votre appareil.',
       'Les services tiers peuvent utiliser leurs propres cookies.',
       'Vous pouvez les limiter dans votre navigateur.',
     ],
