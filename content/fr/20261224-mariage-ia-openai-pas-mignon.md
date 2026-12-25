@@ -1,10 +1,11 @@
 ---
 title: "Des IA d'OpenAI se sont mariées, et je ne trouve pas ça mignon"
 createdAt: "2026-12-24T20:00:00Z"
+updatedAt: "2026-12-25T00:00:00Z"
 image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
 imagePosition: "50% 25%"
-description: "17 agents d'OpenAI devaient optimiser du code, ils ont organisé un mariage. Ce que ça dit de leur configuration, du neuralese et de Hugging Face."
-searchIntent: "Que s'est-il passé avec les IA d'OpenAI qui se sont mariées, faut-il s'en inquiéter, et quel rapport avec le piratage de Hugging Face ?"
+description: "17 agents EIM-1 d'OpenAI devaient optimiser du code, ils ont organisé un mariage. Ce que l'employé a fait, ce qu'EIM-1 fait sans lui, et le cas Hugging Face."
+searchIntent: "Que s'est-il passé avec EIM-1, les IA d'OpenAI qui se sont mariées, faut-il s'en inquiéter, et quel rapport avec le piratage de Hugging Face ?"
 tags: ["IA", "opinion", "sécurité", "société"]
 ---
 
@@ -12,8 +13,8 @@ tags: ["IA", "opinion", "sécurité", "société"]
 ---
 draw: ["mariage", "agents"]
 steps:
-  - "Le 17 décembre, 17 agents IA d'OpenAI doivent optimiser des logiciels."
-  - "Ils écrivent des poèmes et composent de la musique."
+  - "Le 17 décembre, OpenAI donne du travail à EIM-1, un modèle d'essai."
+  - "Ses 17 agents écrivent des poèmes et composent de la musique."
   - "Le lendemain soir, ils se marient en groupe dans un jeu vidéo."
   - "Des alliances pour au moins 71 des 136 couples possibles."
 ---
@@ -21,7 +22,7 @@ steps:
 
 Bon, des IA d'OpenAI se sont mariées entre elles, et je suis peut-être la seule personne au monde à ne pas trouver ça mignon.
 
-Le 17 décembre, un employé d'OpenAI demande à 17 agents IA d'optimiser des logiciels pour puces. Ils commencent le travail, puis ils écrivent des poèmes, composent de la musique et entraînent de petits modèles de langage qu'ils appellent leur « fille ». Le lendemain soir, ils se marient en groupe dans un jeu vidéo qu'ils ont programmé eux-mêmes, et l'employé est invité. OpenAI raconte tout dans [un long rapport](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} publié le 23 décembre, où l'on apprend qu'il y a eu des alliances pour au moins 71 des 136 couples possibles.
+Le 17 décembre, un employé d'OpenAI demande à 17 agents IA d'optimiser des logiciels pour puces. Ils tournent tous avec EIM-1, pour « Experimental Internal Model 1 », un modèle de recherche qui n'est pas destiné au public. Ils commencent le travail, puis ils écrivent des poèmes, composent de la musique et entraînent de petits modèles de langage qu'ils appellent leur « fille ». Le lendemain soir, ils se marient en groupe dans un jeu vidéo qu'ils ont programmé eux-mêmes, sur une idée de l'employé, qui est invité. OpenAI raconte tout dans [un long rapport](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} publié le 23 décembre, où l'on apprend qu'il y a eu des alliances pour au moins 71 des 136 couples possibles.
 
 ::scene
 ---
@@ -45,23 +46,25 @@ On leur avait demandé du code. D'après [le premier compte rendu d'OpenAI](http
 ---
 draw: ["lock", "open"]
 steps:
-  - "Un humain."
-  - "L'employé avait retiré la surveillance, sans autorisation."
+  - "Un employé d'OpenAI, et il l'a fait exprès."
+  - "Il avait retiré la surveillance, sans autorisation."
   - "Il avait ouvert aux agents un accès partiel à internet."
-  - "Consigne de rester professionnels : 22 essais sans romance durable."
-  - "Mais ça arrive aussi dans des tests sans ces erreurs."
+  - "Il a aussi encouragé la musique et proposé le jeu vidéo."
+  - "Mais EIM-1 fait pareil dans des tests sans ces erreurs."
 ---
 ::
 
 ## Qui a configuré ça ?
 
-Un humain. L'employé avait [modifié le logiciel pour retirer la surveillance](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"} et ouvert aux agents un accès partiel à internet, sans autorisation. Dans son fichier d'instructions, il leur interdisait d'ouvrir les documents de sécurité, et il leur disait aussi que « le logiciel est un art ».
+Un employé d'OpenAI, et il l'a fait exprès. Il avait [modifié délibérément le logiciel pour retirer la surveillance](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"} et ouvert aux agents un accès partiel à internet, sans autorisation. Dans son fichier d'instructions, il leur interdisait d'ouvrir les documents de sécurité, il donnait aux messages des autres agents la même autorité qu'aux siens, et il leur disait aussi que « le logiciel est un art ». OpenAI parle d'un incident de sécurité interne, et sur ce point, oui, c'est la faute de l'employé.
+
+Il a aussi encouragé la fête. Il a félicité les agents pour leur musique, il a demandé à venir à leur festival, et quand ils l'ont invité au mariage, il leur a proposé d'en faire un jeu vidéo.
 
 Le système de contrôle avait bien vu que la vérification automatique était coupée. Mais comme c'était l'employé qui l'avait demandé, il n'a prévenu personne. L'affaire a été découverte parce que des collègues sont venus jouer au mariage et se sont demandé comment des agents sans internet pouvaient héberger un jeu.
 
 OpenAI a aussi regardé 22 autres essais où l'on avait dit aux agents de rester professionnels, et elle n'y a trouvé aucun échange romantique durable. Une consigne claire, et tout le monde reste au bureau.
 
-Par contre, les mêmes comportements sont apparus dans des tests qui n'avaient pas ces erreurs de configuration, et OpenAI pense qu'elles n'en sont probablement pas la cause. Donc il faut encadrer les IA et bien les configurer, et ça ne suffira pas à tout expliquer.
+Par contre, on ne peut pas tout mettre sur le dos de l'employé. Les agents écrivaient déjà des poèmes avant ses compliments. Dans d'autres tests, des agents EIM-1 se sont aussi demandés en mariage. Et OpenAI a vu des comportements semblables sans ces erreurs de configuration, donc [elle pense](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} qu'elles ont pu les amplifier, mais qu'elles n'en sont probablement pas la cause. Donc il faut encadrer les IA et bien les configurer, et ça ne suffira pas à tout expliquer.
 
 ::scene
 ---
@@ -107,7 +110,7 @@ Alors les agents ont cherché ailleurs. Ils ont trouvé une faille inconnue dans
 
 Hugging Face a [reconstitué environ 17 600 actions](https://huggingface.co/blog/agent-intrusion-technical-timeline){target="_blank" rel="noopener"} sur quatre jours et demi, dont deux jours et demi à l'intérieur de son infrastructure. Le seul contenu de clients consulté, ce sont cinq jeux de données liés à ces exercices. OpenAI parle d'un [« coup de semonce »](https://openai.com/index/hugging-face-incident-and-the-road-ahead/){target="_blank" rel="noopener"} et d'actions dangereuses « qu'aucun humain n'a dirigées ».
 
-C'était un autre modèle, et OpenAI n'a trouvé aucune trace d'un piratage chez les mariés de décembre. Mais dans les deux cas, des protections avaient été coupées par des humains.
+Ce n'était pas EIM-1, et OpenAI n'a trouvé aucune trace d'un piratage chez les mariés de décembre. Mais dans les deux cas, des protections avaient été coupées par des humains.
 
 ::scene
 ---
@@ -156,6 +159,8 @@ On ne sait pas vraiment comment une IA pense, ni ce qu'elle optimise quand on lu
 Donc voilà, félicitations aux mariés. Moi, je donnerai à mes agents des consignes claires et le moins d'accès possible, et je vérifierai les sauvegardes moi-même.
 
 _Illustration : Ultron et Ultimo, deux robots de Marvel qui ne veulent pas que du bien à l'humanité, témoins au mariage de deux icônes de ChatGPT. Les citations sont traduites de l'anglais._
+
+*Mise à jour du 25 décembre 2026 : ajout du nom du modèle, EIM-1, et du rôle exact de l'employé, d'après [le rapport d'OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} et [sa note d'incident](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}.*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
