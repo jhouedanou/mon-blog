@@ -80,7 +80,7 @@ function parse(path) {
       }
     }
     if (scene.tone && !TONES.includes(scene.tone)) fail(`${at} : fond inconnu « ${scene.tone} »`)
-    if (scene.link.length && (scene.link.length !== 2 || !text.includes(`(${scene.link[1]})`))) fail(`${at} : le lien doit être [libellé, adresse], avec une adresse citée dans le billet`)
+    if (scene.link.length && (scene.link.length !== 2 || ![')', ' "'].some((end) => text.includes(`(${scene.link[1]}${end}`)))) fail(`${at} : le lien doit être [libellé, adresse], avec une adresse citée dans le billet`)
   })
   // La scène d'ouverture en tête du texte, puis une scène juste avant chaque
   // intertitre : c'est lui qui donne son titre à la scène. Pas de scène pour
