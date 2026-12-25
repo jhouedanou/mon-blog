@@ -158,6 +158,8 @@ const length = computed(() => sceneLength(phases.value))
   height: 100%;
   min-height: 0;
   display: grid;
+  /* Rangée fixe : une image haute s'y réduit au lieu de dépasser. */
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   /* Un dessin peut dépasser en haut et en bas, jamais sur le texte. */
   clip-path: inset(-100vh 0);
