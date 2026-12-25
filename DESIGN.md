@@ -207,7 +207,7 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   texte dans l'en-tête.
 - **Mode animé et mode classique** : sur tout le site. Le mode animé est celui par
   défaut : en-tête et pied de page en grille, `HomeGrid` qui montre les billets en mosaïque,
-  scènes dans les billets. `ViewModeToggle`, dans l'en-tête de chaque page, passe
+  `ViewModeToggle`, dans l'en-tête de chaque page, passe
   d'un mode à l'autre, et le choix est gardé dans `localStorage`. Le HTML généré contient
   toujours la version classique complète : c'est elle que lisent les visiteurs sans
   JavaScript. Le réglage « réduire les animations » ouvre le mode classique. Règles dans
@@ -215,14 +215,18 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   dans un mode. Un composant qui a deux versions rend la grille avec
   `v-if="mode !== 'classique'"` et `.when-anime`, la classique avec `v-if="mode !== 'anime'"`
   et `.when-classic`.
-- **Billet avec scènes** (le modèle, skill `scenes-billet`) : les scènes sont écrites dans le
-  billet, en blocs `::scene` (`components/content/Scene.vue`). Une scène d'ouverture en tête du
-  texte, puis une scène avant chaque intertitre : sa carte de titre, 2 à 5 phrases courtes et
-  un dessin, puis le texte complet de la partie en dessous. Premier écran : le titre à gauche,
-  la miniature à droite. Chaque scène porte le sommaire (`SceneOutline` : la liste des parties
-  à gauche sur grand écran, une barre et un bouton sur téléphone) et la lecture automatique
-  (`useScenePlayer`), qui ne démarre qu'au clic. « Lire sans animations » passe en mode
-  classique. Le HTML généré ne contient que le texte et des emplacements vides.
+- **Billet avec scènes** (le modèle, skill `scenes-billet`) : deux affichages séparés, le texte
+  ou l'animation, jamais mélangés. Le lecteur choisit avec `ReadingSwitch` (« Texte |
+  Animation »), sous le titre. Le texte est affiché par défaut, et le choix est gardé dans
+  `localStorage` pour les billets suivants (`useReadingView`, attribut `data-reading`). On
+  change aussi pendant la lecture, dans la barre du haut et dans chaque scène, en restant à la
+  même partie. Ce choix ne dépend pas du mode du site (grille ou classique).
+  Les scènes sont écrites dans le billet, en blocs `::scene` (`components/content/Scene.vue`) :
+  une en tête du texte, puis une avant chaque intertitre, avec sa carte de titre, 2 à 5 phrases
+  courtes et un dessin. En animation, elles se suivent sans texte entre elles. Chacune porte
+  le sommaire (`SceneOutline`) et la lecture automatique (`useScenePlayer`), qui ne démarre
+  qu'au clic. Un lien vers un intertitre ouvre toujours le texte. Le HTML généré ne contient
+  que le texte et des emplacements vides.
 - **Billet sans scènes dans son texte** (l'ancien système, en attendant) : il s'ouvre sur son
   texte. Le bouton « Voir en animé » de son en-tête fait venir les scènes entre l'ouverture et
   le texte (`ArticleAnimatic`), avec un bouton « Lire le texte » toujours visible. Ne jamais
