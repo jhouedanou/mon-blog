@@ -1,5 +1,5 @@
 ---
-title: "Is the Google Pixel's desktop mode any good? It's gold, but Claude is tired"
+title: "Is the Google Pixel's desktop mode any good? It's gold, but it runs hot"
 createdAt: "2026-12-25T13:00:00Z"
 image: "/images/articles/pexels-google-pixel-9-32218867.webp"
 imagePosition: "50% 72%"
@@ -95,6 +95,7 @@ steps:
   - "Others have been complaining since the November update."
   - "Some apps open on the phone's screen."
   - "You have to double-click to move them to the external screen."
+  - "To help out, it's worth gold. For coding, I'm keeping my computer."
 ---
 ::
 
@@ -104,25 +105,7 @@ The taskbar has bugs too. I'm not the only one, since [users have been complaini
 
 And some apps open on the phone's screen, and you have to double-click to move them to the external screen.
 
-::scene
----
-draw: ["photo", "/images/articles/claude-fatigue.webp"]
-steps:
-  - "Since last night, it has been turning the blog's posts into animations."
-  - "I used every possible reset of my quota."
-  - "I'm almost satisfied."
-  - "To help out over the holidays, desktop mode is worth gold."
-  - "For coding, I'm keeping my computer."
----
-::
-
-## And Claude is tired
-
-![A robot with a grey face, red eyes with dark circles, and the Claude logo on its forehead, sitting in a car](/images/articles/claude-fatigue.webp)
-
-Since last night, I've had it go back over this blog's posts to turn them into animations, like [the one about the AI wedding](/en/20261224-mariage-ia-openai-pas-mignon). It's a big job, I used every possible reset of my quota, and I'm almost satisfied.
-
-So there you go, to help out over the holidays, desktop mode is worth its weight in gold. For coding, I'm keeping my computer. And Claude still has this post to animate.
+So there you go, to help out over the holidays, desktop mode is worth its weight in gold. For coding, I'm keeping my computer.
 
 _Cover photo: [Richard L](https://www.pexels.com/photo/32218867/){target="_blank" rel="noopener"}, on Pexels._
 
