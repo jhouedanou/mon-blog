@@ -7,12 +7,15 @@
         <p class="themes-index__lede">{{ $t('themesLede') }}</p>
       </header>
 
-      <nav class="themes-index__grid" :aria-label="$t('themesNavLabel')">
+      <PageScenes :scenes="themeScenes(locale, localePath)" listed />
+
+      <nav class="themes-index__grid" data-part :aria-label="$t('themesNavLabel')">
         <NuxtLink
           v-for="(theme, index) in themes"
           :key="theme.slug"
           :to="localePath(`/themes/${theme.slug}`)"
           class="theme-index-card"
+          data-part
           :class="{ 'theme-index-card--featured': index === 0 }"
         >
           <span class="theme-index-card__number">0{{ index + 1 }}</span>
@@ -35,6 +38,8 @@
 import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
 import { THEME_DEFINITIONS, localizeTheme } from '~/data/editorial.js'
+import PageScenes from '~/components/PageScenes.vue'
+import { themeScenes } from '~/data/page-scenes.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { collectionPageLd } from '~/utils/schema.js'
 import { canonicalUrl } from '~/utils/site.js'

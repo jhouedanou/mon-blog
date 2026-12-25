@@ -50,7 +50,9 @@
         </div>
       </header>
 
-      <div class="cv-grid">
+      <PageScenes :scenes="CV_SCENES[lang]" />
+
+      <div class="cv-grid page-text" data-part>
         <div class="cv-main">
           <section class="cv-section" :aria-labelledby="`cv-${lang}-profile`">
             <h2 :id="`cv-${lang}-profile`" class="cv-section__title">{{ l.profile }}</h2>
@@ -59,7 +61,7 @@
             </div>
           </section>
 
-          <section class="cv-section" :aria-labelledby="`cv-${lang}-experience`">
+          <section class="cv-section" :aria-labelledby="`cv-${lang}-experience`" data-part>
             <h2 :id="`cv-${lang}-experience`" class="cv-section__title">{{ l.experience }}</h2>
             <ol class="cv-experience">
               <li v-for="(job, i) in experience" :key="i" class="cv-experience__item">
@@ -94,7 +96,7 @@
             </ul>
           </section>
 
-          <section class="cv-section" :aria-labelledby="`cv-${lang}-education`">
+          <section class="cv-section" :aria-labelledby="`cv-${lang}-education`" data-part>
             <h2 :id="`cv-${lang}-education`" class="cv-section__title">{{ l.education }}</h2>
             <ol class="cv-education">
               <li v-for="(ed, i) in education" :key="i">
@@ -107,7 +109,7 @@
             </ol>
           </section>
 
-          <section class="cv-section" :aria-labelledby="`cv-${lang}-skills`">
+          <section class="cv-section" :aria-labelledby="`cv-${lang}-skills`" data-part>
             <h2 :id="`cv-${lang}-skills`" class="cv-section__title">{{ l.skills }}</h2>
             <div class="cv-skills">
               <div v-for="(cat, i) in skills" :key="i" class="cv-skills__group">
@@ -125,7 +127,7 @@
             </div>
           </section>
 
-          <section class="cv-section" :aria-labelledby="`cv-${lang}-projects`">
+          <section class="cv-section" :aria-labelledby="`cv-${lang}-projects`" data-part>
             <h2 :id="`cv-${lang}-projects`" class="cv-section__title">{{ l.projects }}</h2>
             <ul class="cv-projects" role="list">
               <li v-for="(p, i) in projects" :key="i" class="cv-project">
@@ -145,7 +147,7 @@
           </section>
         </div>
 
-        <aside class="cv-side" :aria-label="lang === 'fr' ? 'Coordonnées' : 'Contact details'">
+        <aside class="cv-side" data-part :aria-label="lang === 'fr' ? 'Coordonnées' : 'Contact details'">
           <section class="cv-side__section">
             <h2 class="cv-side__title">{{ l.contact }}</h2>
             <ul class="cv-contact" role="list">
@@ -199,6 +201,8 @@ import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
 import { ref, computed, onMounted } from 'vue'
+import PageScenes from '~/components/PageScenes.vue'
+import { CV_SCENES } from '~/data/page-scenes.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl, PERSON_ID, PERSON_URL, AUTHOR_JOB_TITLE } from '~/utils/site.js'
