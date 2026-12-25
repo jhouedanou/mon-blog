@@ -384,7 +384,11 @@ watch(() => route.path, () => { open.value = false })
     max-height: calc(100dvh - 64px);
     overflow-y: auto;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Le menu remplit l'écran : les deux rangées de liens prennent la place libre. */
+    grid-template-rows: 1fr 1fr;
+    grid-auto-rows: auto;
     gap: 0;
+    min-height: calc(100dvh - 64px);
     background: var(--nuit);
 
     &.is-open { display: grid; }
@@ -482,7 +486,10 @@ watch(() => route.path, () => { open.value = false })
 
 /* Tablette : les quatre liens sur une ligne, comme les colonnes de la mosaïque. */
 @media screen and (min-width: 761px) and (max-width: 1279px) {
-  .grid-header__nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid-header__nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: 1fr;
+  }
 
   .grid-header__link {
     min-height: 140px;
@@ -495,5 +502,28 @@ watch(() => route.path, () => { open.value = false })
     &:nth-child(8) { background: var(--marine); }
     &:nth-child(9) { background: var(--nuit); }
   }
+}
+
+/* Téléphone : le nom doit rester entier à côté des langues et du bouton de menu. */
+@media screen and (max-width: 480px) {
+  .grid-header__brand {
+    gap: 0.5rem;
+    padding: 0 0.75rem;
+  }
+
+  .grid-header__tools { padding: 0 0.25rem; }
+  .grid-header__name { font-size: 0.9375rem; }
+}
+
+@media screen and (max-width: 374px) {
+  .grid-header__name { font-size: 0.875rem; }
+}
+
+/* Très petit écran : le nom passe sur deux lignes, sans l'heure. */
+@media screen and (max-width: 359px) {
+  .grid-header__name { white-space: normal; }
+  .grid-header__clock { display: none; }
+  /* « Thématiques » garde sa marge dans une tuile de 160 px. */
+  .grid-header__link { font-size: 1.375rem; }
 }
 </style>
