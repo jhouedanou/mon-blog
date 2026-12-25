@@ -112,7 +112,7 @@ Visa made an architectural choice here that trades a layer of security for simpl
 ---
 draw: ["shield"]
 steps:
-  - "The iPhone trusts the 'low value transit' label."
+  - "The iPhone trusts a reader that calls itself 'transit'."
   - "It doesn't check the actual numeric amount."
   - "Samsung phones, and Android in general, check the amount."
   - "If a terminal says 'transit' for $10,000, the phone rejects it."
@@ -122,7 +122,7 @@ steps:
 
 ## Why aren't Android phones affected?
 
-The flaw on the iPhone side comes from a specific behaviour: the iPhone trusts the "low value transit" label sent by the terminal **without checking the actual numeric amount**.
+The flaw on the iPhone side comes from a specific behaviour: the iPhone trusts a reader that presents itself as a transit terminal, **without checking the actual numeric amount**.
 
 Samsung phones (and Android in general) **check the transaction amount** independently. If a terminal says "transit" but the amount is $10,000, the phone rejects the transaction.
 

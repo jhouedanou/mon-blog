@@ -92,18 +92,18 @@ steps:
 
 ## Installing caveman mode in Claude Code
 
-A single line is enough. The script detects every installed agent and drops the skill for each one. It needs Node.js 22.13+ and is safe to run again. The commands below are pinned to version 4.1.0, released on November 8, 2026, the one on the [official install page](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md) at the time of this update. Check there for the latest version number.
+A single line is enough. The script detects every installed agent and drops the skill for each one. It needs Node.js 22.13+ and is safe to run again. The commands below are pinned to version 5.1.0, the one on the [official install page](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md) at the time of this update. Check there for the latest version number.
 
 ### macOS, Linux, WSL, Git Bash
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.sh | bash
 ```
 
 ### Windows (PowerShell 5.1+)
 
 ```powershell
-irm https://raw.githubusercontent.com/JuliusBrussee/caveman/v4.1.0/install.ps1 | iex
+irm https://raw.githubusercontent.com/JuliusBrussee/caveman/v5.1.0/install.ps1 | iex
 ```
 
 Allow about 30 seconds, and agents that are not installed are skipped. To see first what the script would do, without writing anything, replace `| bash` with `| bash -s -- --dry-run`.
@@ -308,6 +308,8 @@ Link: [github.com/JuliusBrussee/caveman](https://github.com/JuliusBrussee/cavema
 *Updated October 8, 2026: new install commands (Node.js 22.13+, pinned versions), levels reduced to `/caveman`, `/ultracave` and `/megacave`, updated commands and license (Apache-2.0), and new benchmarks (the "75%" in the title is the May 2026 promise, not a current measurement), based on the project's [README](https://github.com/JuliusBrussee/caveman), [install page](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md) and [licensing file](https://github.com/JuliusBrussee/caveman/blob/main/LICENSING.md).*
 
 *Updated November 8, 2026: commands pinned to version 4.1.0, new CLI (`npx @caveman-ai/cli@latest`) and its six "rocks", CLI telemetry, the cost of the skill's rules, cavemem and cavekit frozen, based on the project's [README](https://github.com/JuliusBrussee/caveman){target="_blank" rel="noopener"} and [install page](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md){target="_blank" rel="noopener"}; added JetBrains' independent measurement. Correction: the May table compares Caveman with Claude given no instruction, not with the "Answer concisely" instruction. The title no longer quotes a percentage.*
+
+*Updated December 25, 2026: install commands pinned to version 5.1.0, based on the project's [install page](https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md).*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com), less blah-blah, more code. Ooga booga, tiny bill.*

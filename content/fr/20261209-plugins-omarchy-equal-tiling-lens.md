@@ -172,7 +172,7 @@ end
 -- fathom: end
 ```
 
-Hyprland recharge sa configuration dès que le fichier est enregistré. Il faut Omarchy 4.0 ou plus récent, avec Hyprland 0.56 configuré en Lua, ce qu'Omarchy fait par défaut. La version actuelle est la 0.3.6, sous licence MIT.
+Hyprland recharge sa configuration dès que le fichier est enregistré. Il faut Omarchy 4.0 ou plus récent, avec Hyprland 0.56 configuré en Lua, ce qu'Omarchy fait par défaut. La version actuelle est la 0.3.7, sous licence MIT.
 
 ::scene
 ---

@@ -172,7 +172,7 @@ end
 -- fathom: end
 ```
 
-Hyprland reloads its config as soon as you save the file. You need Omarchy 4.0 or newer, with Hyprland 0.56 configured in Lua, which is Omarchy's default. The current version is 0.3.6, under the MIT license.
+Hyprland reloads its config as soon as you save the file. You need Omarchy 4.0 or newer, with Hyprland 0.56 configured in Lua, which is Omarchy's default. The current version is 0.3.7, under the MIT license.
 
 ::scene
 ---

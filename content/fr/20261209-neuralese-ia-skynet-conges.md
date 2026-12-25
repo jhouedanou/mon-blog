@@ -34,7 +34,7 @@ steps:
   - "Le 8 décembre, Brad Smith publie « AI safety can't wait »."
   - "Les IA commencent à communiquer dans un langage incompris des humains."
   - "Des modèles raisonnent en interne, sans montrer leurs étapes."
-  - "Il demande au Congrès américain une loi d'ici la mi-2027."
+  - "Il demande au Congrès américain une loi au premier semestre 2027."
   - "Il ne dit pas quelles IA parlent neuralese, ni depuis quand."
 ---
 ::
@@ -43,7 +43,7 @@ steps:
 
 Le 8 décembre, Brad Smith a publié sur le blog de Microsoft un texte intitulé « [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/){target="_blank" rel="noopener"} », la sécurité de l'IA ne peut pas attendre. Il y écrit que les IA « commencent à communiquer entre elles dans un langage que les humains ne comprennent pas, appelé neuralese ». Il ajoute que « les laboratoires de pointe approchent du moment où les systèmes d'IA pourront s'améliorer eux-mêmes, automatiquement et sans guidage humain », et que ces laboratoires développent des modèles qui raisonnent de plus en plus en interne, sans montrer les étapes de leur raisonnement, ce qui rend leurs déductions difficiles à surveiller.
 
-Il demande au Congrès américain une loi sur la sécurité de l'IA d'ici la mi-2027. Par contre, il ne dit pas quelles IA parlent neuralese, ni depuis quand.
+Il demande au Congrès américain une loi sur la sécurité de l'IA au premier semestre 2027. Par contre, il ne dit pas quelles IA parlent neuralese, ni depuis quand.
 
 ::scene
 ---
