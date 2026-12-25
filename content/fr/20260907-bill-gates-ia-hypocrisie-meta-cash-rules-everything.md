@@ -8,6 +8,18 @@ searchIntent: "Que propose Bill Gates dans son mémo sur l'IA d'août 2026, pour
 tags: ["tech", "opinion", "IA", "société"]
 ---
 
+::scene
+---
+draw: ["megaphone", "aucun plan"]
+steps:
+  - "Fin août, Bill Gates publie un mémo de 6 000 mots sur l'IA."
+  - "L'éternel optimiste de la tech sonne l'alarme."
+  - "Il propose une taxe sur les tokens d'IA et une sur les robots."
+  - "Sur le fond, je ne peux pas lui donner tort."
+  - "Mais j'ai une réserve sur celui qui l'écrit."
+---
+::
+
 Fin août, Bill Gates a publié [un mémo de 6 000 mots sur l'intelligence artificielle](https://www.axios.com/2026/08/26/bill-gates-sounds-the-alarm-on-an-ai-transition). Le ton a surpris tout le monde. L'éternel optimiste de la tech sonne l'alarme et écrit que l'IA avance plus vite que les gouvernements, qu'elle va bousculer les cols blancs comme les cols bleus, qu'elle ouvre des [risques cyber](/fr/20260926-apocalypse-ia-nucleaire-distributeurs-internet) et biologiques inédits, et qu'« il n'y a aucun plan pour entrer dans l'ère de l'IA ».
 
 Sa formule, reprise partout, dit que l'IA sera « le plus grand égalisateur jamais inventé, ou la pire source d'injustice ».
@@ -18,6 +30,18 @@ Sur le fond, je ne peux pas lui donner tort, et je le dis sans ironie, ce mémo 
 
 Mais j'ai une réserve sur celui qui l'écrit.
 
+::scene
+---
+draw: ["calendar", 1976, 2005]
+steps:
+  - "Dès 1976, Gates écrit aux bidouilleurs que partager du code, c'est du vol."
+  - "Sa Microsoft adopte un standard ouvert, puis étouffe la concurrence."
+  - "Elle traitait Linux comme une menace à neutraliser."
+  - "En 2005, il traite la culture libre de « communistes des temps modernes »."
+  - "Trente ans contre le partage, et le voici qui défend le bien commun."
+---
+::
+
 ## Le passif
 
 Pour les plus jeunes, Bill Gates est l'homme qui, dès 1976, écrivait sa fameuse [« lettre ouverte aux hobbyistes »](https://digibarn.com/collections/newsletters/homebrew/V2_01/gatesletter.html){target="_blank" rel="noopener"} pour expliquer aux bidouilleurs que partager du code, c'était du vol.
@@ -27,6 +51,18 @@ C'est le patron de la Microsoft des années 90 et 2000, celle de la doctrine « 
 C'est aussi l'homme qui, en 2005, qualifiait les défenseurs de la culture libre de [« communistes des temps modernes »](https://www.theregister.com/2005/01/07/gates_on_ip_commies/){target="_blank" rel="noopener"}, quatre ans après que Steve Ballmer, alors PDG de Microsoft, avait [comparé Linux à un cancer](https://www.theregister.com/2001/06/02/ballmer_linux_is_a_cancer/){target="_blank" rel="noopener"}.
 
 Pendant trente ans, tout ce qui ressemblait à du partage, à de l'ouverture, à une technologie qu'on ne pouvait pas facturer à l'unité, a été combattu par cet homme et son entreprise avec une énergie remarquable. Et le voici aujourd'hui qui défend le bien commun, inquiet que la technologie aille trop vite, trop loin, sans garde-fous, entre les mains de quelques entreprises trop puissantes.
+
+::scene
+---
+draw: ["jacket", "Gates"]
+steps:
+  - "Je trouve cette position hypocrite."
+  - "Il réclame des freins après avoir mené sa révolution sans frein."
+  - "Microsoft, dont il reste actionnaire, finance OpenAI et vend de l'IA."
+  - "D'abord on casse tout, ensuite on encaisse, enfin on devient sage."
+  - "Gates a au moins la décence d'attendre d'être à la retraite."
+---
+::
 
 ## Une position hypocrite, et habituelle
 
@@ -39,6 +75,18 @@ Mais il va falloir s'y habituer, parce que c'est le cycle normal de la fortune t
 C'est la trajectoire de tous les barons de l'industrie depuis Carnegie et Rockefeller. Le repenti a toujours plus de crédibilité que la victime, parce qu'il a les moyens de se faire entendre.
 
 À sa décharge, Gates a au moins la décence d'attendre d'être à la retraite. D'autres font leur conversion en plein exercice.
+
+::scene
+---
+draw: ["bars", ["mars", 375, "M$"], ["août", 567, "M$"]]
+steps:
+  - "En janvier 2025, Zuckerberg revient à la « liberté d'expression »."
+  - "En mars 2026, un jury condamne Meta à 375 millions de dollars."
+  - "En août, 567 millions de plus, soit plus de 940 millions au total."
+  - "Meta nuisait à la santé mentale des enfants, le savait et l'a dissimulé."
+  - "Sa conversion, comme celle de Gates, arrive après l'encaissement."
+---
+::
 
 ## La conversion de Meta en plein exercice
 
@@ -54,6 +102,17 @@ Et pendant qu'un tribunal listait les dégâts, l'entreprise expliquait au monde
 
 J'écrivais déjà [à propos de la campagne « oui à l'excision »](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique) que les plateformes ne distinguent pas l'approbation de la colère, qu'elles voient de l'engagement et qu'elles poussent. Les dérives font partie du modèle, et un jury du Nouveau-Mexique vient de le dire avec des chiffres.
 
+::scene
+---
+draw: ["sides", "le fond", "l'auteur"]
+steps:
+  - "On peut applaudir le fond du mémo sans acheter la posture."
+  - "Taxer les tokens et financer la reconversion sont des pistes sérieuses."
+  - "Celui qui appelle à la prudence écrasait ses concurrents hier."
+  - "Écoutez l'argument, et gardez un œil sur l'auteur."
+---
+::
+
 ## Ce qu'on peut tirer du mémo de Bill Gates
 
 On peut applaudir le fond du mémo de Gates sans acheter la posture. Taxer les tokens, financer la reconversion et ralentir la fuite hors du travail humain sont des pistes sérieuses, et elles méritent d'être discutées ici aussi, où l'IA va frapper des économies qui n'ont pas de filets de sécurité du tout.
@@ -61,6 +120,17 @@ On peut applaudir le fond du mémo de Gates sans acheter la posture. Taxer les t
 Il faut toutefois se souvenir de qui parle. Celui qui appelle à la prudence aujourd'hui écrasait ses concurrents hier, et son mémo ne changera rien à ce que Microsoft fera demain. Écoutez l'argument, et gardez un œil sur l'auteur.
 
 Et ne vous attendez pas à ce que ça change. Les conversions tardives des puissants relèvent moins de la morale que de la gestion de patrimoine, puisqu'on protège ce qu'on a gagné en encadrant ceux qui viennent après.
+
+::scene
+---
+draw: ["coins", "C.R.E.A.M."]
+steps:
+  - "Method Man, du Wu-Tang Clan, avait tout résumé en 1993."
+  - "Cash Rules Everything Around Me."
+  - "Gates a raison sur l'IA et Meta a été condamné."
+  - "Dans les deux cas l'argent paie les dégâts, les mémos et la sagesse."
+---
+::
 
 ## Cash Rules Everything Around Me
 
