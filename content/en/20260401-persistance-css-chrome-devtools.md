@@ -8,9 +8,33 @@ searchIntent: "How to make CSS changes persistent in Chrome DevTools with Local 
 tags: ["tutorial", "dev"]
 ---
 
+::scene
+---
+draw: ["laptop", "Chrome", "DevTools"]
+steps:
+  - "Everything you change in DevTools disappears on the next refresh."
+  - "Two features let you keep CSS changes after a refresh."
+  - "Local Overrides keep a local copy of a site's files."
+  - "Workspaces write directly to your project's files."
+  - "You need an up-to-date Chrome and, for phase 2, a project served locally."
+---
+::
+
 By default, everything you change in Chrome DevTools disappears on the next refresh. Two features let you keep CSS changes after a refresh: **Local Overrides**, which keep a local copy of a site's files and inject it back on every load, and **Workspaces**, which write directly to your project's files.
 
 **Prerequisites**: an up-to-date Google Chrome and, for phase 2, a project served locally (for example on `http://localhost:3000`).
+
+::scene
+---
+draw: ["photo", "/images/articles/dev/03.webp"]
+steps:
+  - "In Sources, then Overrides, pick an empty folder and click Allow."
+  - "Change the body rule in Elements, the page turns light blue."
+  - "The small purple dot confirms Chrome is using a local copy."
+  - "Refresh with F5, the background stays light blue."
+  - "A rule that comes from a style tag in the HTML isn't saved."
+---
+::
 
 ## Phase 1: Keep CSS changes after a refresh with Local Overrides
 
@@ -44,6 +68,18 @@ Refresh the page (F5): the background stays light blue, because Chrome injected 
 
 One limit to know about: if the CSS rule comes from a `<style>` tag in the HTML file, DevTools doesn't save the change made in the Styles pane ([Chrome documentation](https://developer.chrome.com/docs/devtools/overrides)). In that case, edit the HTML in the **Sources** tab.
 
+::scene
+---
+draw: ["photo", "/images/articles/dev/05.webp"]
+steps:
+  - "Workspaces let you edit your local project directly, live in Chrome."
+  - "In Sources, on the Workspace tab, add your project folder."
+  - "Change the colour of the h1 in style.css, from Chrome."
+  - "As long as you don't hit Ctrl+S, nothing is written to disk."
+  - "As soon as you save, VS Code shows the new version."
+---
+::
+
 ## Phase 2: Workspaces, integrating DevTools and VS Code (advanced)
 
 Workspaces let you edit your local project directly, live in Chrome. With modern frameworks (Vue, Nuxt), though, it takes a more advanced workflow (Vite, Webpack). That's the case for this blog, which [moved from WordPress to Nuxt](/en/20241005-on-fait-un-peu-le-menage) to become [a flat-file blog with no database](/en/20241021-pendaison-de-cremaillere).
@@ -68,10 +104,31 @@ As long as you don't hit `CTRL+S` (save) in Chrome DevTools, nothing is written 
 
 ---
 
+::scene
+---
+draw: ["checklist", "Source Maps", "Plain CSS/SCSS"]
+steps:
+  - "With Nuxt or Vite, persistence often relies on Source Maps."
+  - "Make sure your bundler generates the .map files."
+  - "CSS-in-JS and dynamically computed styles may not map cleanly."
+  - "When testing persistence, stick to plain CSS/SCSS."
+---
+::
+
 ## Technical notes and limits
 
 - **Source Maps**: in a modern workflow (Nuxt, Vite), persistence often relies on the presence of Source Maps. Make sure your bundler generates the `.map` files to keep the mapping between source code and executed code.
 - **HMR / CSS-in-JS**: some transformations (CSS-in-JS, dynamically computed styles) may not map cleanly. When testing persistence, stick to plain CSS/SCSS.
+
+::scene
+---
+draw: ["layers", "Local Overrides", "Workspaces"]
+steps:
+  - "Local Overrides for quick debugging."
+  - "Workspaces for active development."
+  - "DevTools can also simulate other screen sizes."
+---
+::
 
 ## Conclusion
 

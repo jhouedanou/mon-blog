@@ -7,17 +7,60 @@ searchIntent: "What problems should you plan for when you work as a freelance we
 tags: ["africa", "dev", "vibe coding", "opinion"]
 ---
 
+::scene
+---
+draw: ["pin", "Abidjan"]
+steps:
+  - "Okay, I'm a freelance web developer in Abidjan."
+  - "If you want to start out here, there are four realities to plan for."
+---
+::
+
 Okay, I'm a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, and if you want to start out here, there are four realities to plan for.
 
 ![A tower in Abidjan under a cloudy sky, behind palm trees and the roof of a low building](/images/articles/pexels-abidjan-tour-16940721.webp)
+
+::scene
+---
+draw: ["bulb"]
+steps:
+  - "The CIE, Côte d'Ivoire's electricity company, has it in for you."
+  - "So does your internet provider."
+  - "The power goes out, the internet too."
+  - "The client still expects the delivery."
+  - "You'll have to plan for it, in your equipment and in your deadlines."
+---
+::
 
 ## The CIE and the internet have it in for you
 
 The [CIE](https://www.cie.ci/){target="_blank" rel="noopener"}, Côte d'Ivoire's electricity company, has it in for you, and so does your internet provider. The power goes out, the internet too, and the client still expects the delivery. You'll have to plan for it, in your equipment and in the deadlines you give.
 
+::scene
+---
+draw: ["coins", "payments"]
+steps:
+  - "Keep your emails."
+  - "They are what proves what was asked for and agreed."
+  - "And only deliver once you've been paid."
+---
+::
+
 ## Payments are unpredictable
 
 Payments are unpredictable. Keep your emails, because they are what proves what was asked for and agreed, and only deliver once you've been paid.
+
+::scene
+---
+draw: ["chat", "Home page", "The list?", ""]
+steps:
+  - "A client, I'll call him Marc, wanted to redo his company's home page."
+  - "Everything happened on WhatsApp."
+  - "I ask him for the list of things to fix. No answer."
+  - "In the end, several months for one home page."
+  - "On WhatsApp, nothing keeps track of what was approved."
+---
+::
 
 ## Avoid WhatsApp and set limits
 
@@ -32,6 +75,19 @@ No answer.
 Three weeks later, the requests start again, one at a time. I send my request for the list again, and I get a vague answer.
 
 In the end, several months for one home page, with several people involved, many rounds of back and forth, and never the list of what had to change. On WhatsApp, requests come in as short messages, at 11 p.m. as well as 8 a.m., and nothing keeps track of what was approved.
+
+::scene
+---
+draw: ["terminal", "npx skills add pbakaus/impeccable", "--skill impeccable -a claude-code -y"]
+link: ["See Impeccable", "https://github.com/pbakaus/impeccable"]
+steps:
+  - "Your competition produces fast, and not always well."
+  - "Either you code the old way, or you use AI intelligently."
+  - "With skills, folders of instructions to install in Claude Code."
+  - "Impeccable, by Paul Bakaus, removes the slop from interfaces."
+  - "If you need a freelance web developer in Abidjan, I've been through it."
+---
+::
 
 ## Everyone is vibe coding
 

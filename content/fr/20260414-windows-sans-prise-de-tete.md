@@ -8,11 +8,35 @@ searchIntent: "Comment installer Windows 11 avec un compte local sans créer de 
 tags: ["tutoriel", "windows", "sysadmin"]
 ---
 
+::scene
+---
+draw: ["swap", "Microsoft", "local"]
+steps:
+  - "Windows 11 vous demande impérativement un compte Microsoft."
+  - "S'en passer reste possible en novembre 2026."
+  - "La voie la plus sûre est une clé USB préparée avec Rufus."
+  - "Rufus crée le compte local d'avance."
+  - "Les commandes à taper, elles, marchent ou non selon votre build."
+---
+::
+
 Si vous venez de formater une machine, Windows 11 vous demande impérativement un compte Microsoft, et en 2026 créer un utilisateur local est devenu compliqué. Installer Windows 11 sans compte Microsoft reste possible en novembre 2026, et la voie la plus sûre est une clé USB préparée avec Rufus, qui crée le compte local d'avance. Les commandes à taper pendant l'installation, elles, marchent ou non selon votre build.
 
 > **Avertissement** : cet article contient des quantités déraisonnables de frustration contre les interfaces cassées, au moins deux commandes cryptiques, et la découverte que « coupure internet » était la moitié de la réponse à votre problème depuis le départ.
 
 ---
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "C'est écrit noir sur blanc : il faut internet et un compte Microsoft."
+  - "Les anciennes astuces ne marchent plus."
+  - "L'email factice est rejeté, et le lien « En savoir plus » a été bouché."
+  - "C'est du business, un utilisateur connecté est un utilisateur tracé."
+  - "Windows 11 est fait pour ceux qui acceptent de vivre dans le cloud."
+---
+::
 
 ## Microsoft impose le compte en ligne
 
@@ -32,6 +56,19 @@ Mais parfois, vous avez besoin d'une machine qui fonctionne localement, une Surf
 Microsoft n'est pas méchant, mais Windows 11 est fait pour les entreprises et les utilisateurs qui acceptent de vivre dans le cloud, et pas pour les développeurs africains qui veulent garder leur indépendance informatique.
 
 ---
+
+::scene
+---
+draw: ["terminal", "OOBE\\BYPASSNRO", "ipconfig /release"]
+link: ["Télécharger Rufus", "https://rufus.ie/"]
+steps:
+  - "OOBE\\BYPASSNRO se lance avant de connecter l'ordinateur au réseau."
+  - "Mais Microsoft a retiré ce script des builds récentes."
+  - "Couper internet avec ipconfig /release ne suffit plus à lui seul."
+  - "Avec Rufus, c'est la case « Créer un compte local » qui compte."
+  - "Sur Windows 11 Pro, il reste la jonction à un domaine."
+---
+::
 
 ## Les solutions pour installer Windows 11 sans compte Microsoft, classées par facilité
 
@@ -133,6 +170,18 @@ Réservé à Pro : Windows 11 Famille ne sait pas rejoindre un domaine.
 
 ---
 
+::scene
+---
+draw: ["wifi", "cut"]
+steps:
+  - "Une fois connecté au WiFi, OOBE\\BYPASSNRO ne marchera plus."
+  - "La commande arrive trop tard, et couper internet ne suffira pas seul."
+  - "Si Windows redémarre sans connexion, c'est normal, tapez ipconfig /renew."
+  - "Le compte Microsoft se convertit en compte local après coup."
+  - "« Impossible de se connecter au serveur de sécurité », c'est l'objectif."
+---
+::
+
 ## Les pièges
 
 ### 1. **La connexion réseau avant `OOBE\BYPASSNRO`**
@@ -173,6 +222,18 @@ Les solutions 1 ou 2 doivent donc être appliquées **avant** d'avoir créé un 
 
 ---
 
+::scene
+---
+draw: ["scale", "OOBE", "Rufus"]
+steps:
+  - "OOBE\\BYPASSNRO se lance avant le réseau, et dépend de la build."
+  - "Couper internet ne marche qu'avec BypassNRO ou Rufus."
+  - "L'email créatif est bloqué sur les builds récentes."
+  - "Rufus, avant l'installation, est la solution la plus sûre."
+  - "La jonction à un domaine, c'est sur Pro uniquement."
+---
+::
+
 ## Tableau récapitulatif
 
 | Solution | Timing | Difficulté | Fiabilité | Stress level |
@@ -184,6 +245,18 @@ Les solutions 1 ou 2 doivent donc être appliquées **avant** d'avoir créé un 
 | Domaine (Pro) | Pendant le setup | ⭐⭐ | Pro uniquement | Faible, si vous avez Pro |
 
 ---
+
+::scene
+---
+draw: ["flow", "Langue", "WiFi", "Trop tard"]
+steps:
+  - "Vous démarrez Windows 11 sur une Surface achetée d'occasion."
+  - "Vous cliquez sur Suivant, et vous vous connectez au WiFi par automatisme."
+  - "Écran de création de compte Microsoft, et aucun « compte local »."
+  - "Vous tapez OOBE\\BYPASSNRO, ça ne marche pas, trop tard."
+  - "Il reste le compte Microsoft converti après coup, ou une clé Rufus."
+---
+::
 
 ## Le scénario typique (celui que vous vivez probablement)
 
@@ -204,6 +277,18 @@ Les solutions 1 ou 2 doivent donc être appliquées **avant** d'avoir créé un 
 
 ---
 
+::scene
+---
+draw: ["cloud", "Microsoft"]
+steps:
+  - "Un compte Microsoft, ce sont des données synchro, donc du profilage."
+  - "Les comptes cloud sont plus faciles à surveiller et à verrouiller."
+  - "Et Windows 11 Home pousse très dur les comptes Microsoft."
+  - "Microsoft a le droit de favoriser son écosystème."
+  - "Mais vous avez aussi le droit de vouloir une machine locale."
+---
+::
+
 ## Pourquoi Microsoft fait ça
 
 Pour trois raisons :
@@ -215,6 +300,18 @@ Pour trois raisons :
 Microsoft a le droit de favoriser son écosystème, mais vous avez aussi le droit de vouloir une machine locale.
 
 ---
+
+::scene
+---
+draw: ["penguin", "beard"]
+steps:
+  - "Windows 11 vous frustre, et c'est compréhensible."
+  - "Pas besoin d'être dev ou barbu pour aimer Mac et Linux."
+  - "Windows 10 garde des comptes locaux sans tracas, pour une machine de test."
+  - "Linux a des comptes locaux par défaut, gratuit, zéro tracking."
+  - "Et si vous devez passer par Windows 11, ces solutions fonctionnent."
+---
+::
 
 ## Et les alternatives ?
 
@@ -228,6 +325,17 @@ Mais si vous êtes obligé de passer par Windows 11, ces solutions fonctionnent,
 
 ---
 
+::scene
+---
+draw: ["checklist", "Clé Rufus", "OOBE\\BYPASSNRO", "ipconfig /release"]
+steps:
+  - "Préparez votre clé avec Rufus et l'option « Créer un compte local »."
+  - "À défaut, lancez OOBE\\BYPASSNRO avant de vous connecter au WiFi."
+  - "Puis coupez internet avec ipconfig /release."
+  - "C'est pas élégant, mais ça marche."
+---
+::
+
 ## Résumé en une phrase
 
 **Préparez votre clé avec Rufus et l'option « Créer un compte local » ; à défaut, avant de vous connecter au WiFi, lancez `OOBE\BYPASSNRO`, puis coupez internet avec `ipconfig /release` et relancez la création de compte.**
@@ -235,6 +343,17 @@ Mais si vous êtes obligé de passer par Windows 11, ces solutions fonctionnent,
 C'est pas élégant et c'est pas ce qu'on attendait en 2026, mais ça marche, et pour quelqu'un qui vient de recevoir une Surface refurbisée, une vieille machine de test ou une VM qui refuse de collaborer, c'est inestimable.
 
 ---
+
+::scene
+---
+draw: ["disk", "ISO", "USB"]
+link: ["Télécharger Rufus", "https://rufus.ie/"]
+steps:
+  - "Rufus, le meilleur outil de création de clés USB."
+  - "Un compte local se crée après coup dans Comptes, Autres utilisateurs."
+  - "Un compte Microsoft se supprime dans Comptes, Vos infos."
+---
+::
 
 ## Pour aller plus loin
 

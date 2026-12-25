@@ -8,11 +8,35 @@ searchIntent: "How to install Windows 11 with a local account without creating a
 tags: ["tutorial", "windows", "sysadmin"]
 ---
 
+::scene
+---
+draw: ["swap", "Microsoft", "local"]
+steps:
+  - "Windows 11 insists on a Microsoft account."
+  - "Doing without one is still possible in November 2026."
+  - "The safest route is a USB stick prepared with Rufus."
+  - "Rufus creates the local account in advance."
+  - "The commands you type during setup work or not depending on your build."
+---
+::
+
 If you've just formatted a machine, Windows 11 insists on a Microsoft account, and in 2026 creating a local user has become complicated. Installing Windows 11 without a Microsoft account is still possible in November 2026, and the safest route is a USB stick prepared with Rufus, which creates the local account in advance. The commands you type during setup work or not depending on your build.
 
 > **Warning**: this article contains unreasonable quantities of frustration with broken interfaces, at least two cryptic commands, and the discovery that "cut the internet" was half the answer to your problem all along.
 
 ---
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "It's in black and white: you need internet and a Microsoft account."
+  - "The old tricks no longer work."
+  - "The fake email gets rejected, and the 'Learn more' link was plugged."
+  - "It's business, a signed-in user is a tracked user."
+  - "Windows 11 is built for users who agree to live in the cloud."
+---
+::
 
 ## Microsoft requires the online account
 
@@ -32,6 +56,19 @@ But sometimes you need a machine that works locally, a second-hand Surface, a te
 Microsoft isn't evil, but Windows 11 is built for businesses and for users who agree to live in the cloud, and not for African developers who want to keep their computing independence.
 
 ---
+
+::scene
+---
+draw: ["terminal", "OOBE\\BYPASSNRO", "ipconfig /release"]
+link: ["Download Rufus", "https://rufus.ie/"]
+steps:
+  - "Run OOBE\\BYPASSNRO before connecting the computer to the network."
+  - "But Microsoft removed that script from recent builds."
+  - "Cutting the internet with ipconfig /release is no longer enough alone."
+  - "With Rufus, the 'Create a local account' box is the one that matters."
+  - "On Windows 11 Pro, there is still domain join."
+---
+::
 
 ## The solutions for installing Windows 11 without a Microsoft account, ranked by ease
 
@@ -133,6 +170,18 @@ Pro only: Windows 11 Home cannot join a domain.
 
 ---
 
+::scene
+---
+draw: ["wifi", "cut"]
+steps:
+  - "Once you are connected to WiFi, OOBE\\BYPASSNRO will no longer work."
+  - "The command comes too late, and cutting the internet won't be enough."
+  - "If Windows reboots with no connection, it's normal, type ipconfig /renew."
+  - "The Microsoft account can be switched to a local account afterwards."
+  - "'Cannot connect to the security server', and that is the goal."
+---
+::
+
 ## The traps
 
 ### 1. **The network connection before `OOBE\BYPASSNRO`**
@@ -173,6 +222,18 @@ That means there is no internet connection, and that is the goal. If BypassNRO t
 
 ---
 
+::scene
+---
+draw: ["scale", "OOBE", "Rufus"]
+steps:
+  - "OOBE\\BYPASSNRO runs before the network, and depends on the build."
+  - "Cutting the internet only works with BypassNRO or Rufus."
+  - "The creative email is blocked on recent builds."
+  - "Rufus, before the install, is the safest solution."
+  - "Domain join is for Pro only."
+---
+::
+
 ## Summary table
 
 | Solution | Timing | Difficulty | Reliability | Stress level |
@@ -184,6 +245,18 @@ That means there is no internet connection, and that is the goal. If BypassNRO t
 | Domain join (Pro) | During setup | ⭐⭐ | Pro only | Low, if you have Pro |
 
 ---
+
+::scene
+---
+draw: ["flow", "Language", "WiFi", "Too late"]
+steps:
+  - "You boot Windows 11 on a second-hand Surface."
+  - "You click Next, and you connect to WiFi out of habit."
+  - "Microsoft account creation screen, and no 'local account' anywhere."
+  - "You type OOBE\\BYPASSNRO, it does not work, too late."
+  - "What's left: switch the Microsoft account afterwards, or a Rufus stick."
+---
+::
 
 ## The typical scenario (the one you are probably living through)
 
@@ -204,6 +277,18 @@ That means there is no internet connection, and that is the goal. If BypassNRO t
 
 ---
 
+::scene
+---
+draw: ["cloud", "Microsoft"]
+steps:
+  - "A Microsoft account means synced data, so profiling."
+  - "Cloud accounts are easier to monitor and lock down."
+  - "And Windows 11 Home pushes Microsoft accounts very hard."
+  - "Microsoft has the right to favour its ecosystem."
+  - "But you also have the right to want a local machine."
+---
+::
+
 ## Why Microsoft does this
 
 For three reasons:
@@ -215,6 +300,18 @@ For three reasons:
 Microsoft has the right to favour its ecosystem, but you also have the right to want a local machine.
 
 ---
+
+::scene
+---
+draw: ["penguin", "beard"]
+steps:
+  - "Windows 11 frustrates you, which is understandable."
+  - "You don't need to be a bearded dev to love Mac and Linux."
+  - "Windows 10 has local accounts with no hassle, fine for a test machine."
+  - "Linux has local accounts by default, free, zero tracking."
+  - "And if you are stuck with Windows 11, these solutions work."
+---
+::
 
 ## What about the alternatives?
 
@@ -228,6 +325,17 @@ But if you are stuck with Windows 11, these solutions work, Rufus first.
 
 ---
 
+::scene
+---
+draw: ["checklist", "Rufus stick", "OOBE\\BYPASSNRO", "ipconfig /release"]
+steps:
+  - "Prepare your stick with Rufus and the 'Create a local account' option."
+  - "Failing that, run OOBE\\BYPASSNRO before connecting to WiFi."
+  - "Then cut the internet with ipconfig /release."
+  - "It's not elegant, but it works."
+---
+::
+
 ## One-sentence summary
 
 **Prepare your stick with Rufus and the "Create a local account" option; failing that, before connecting to WiFi, run `OOBE\BYPASSNRO`, then cut the internet with `ipconfig /release` and restart the account creation.**
@@ -235,6 +343,17 @@ But if you are stuck with Windows 11, these solutions work, Rufus first.
 It's not elegant and it's not what we expected in 2026, but it works, and for someone who has just received a refurbished Surface, an old test machine or a VM that refuses to cooperate, it's priceless.
 
 ---
+
+::scene
+---
+draw: ["disk", "ISO", "USB"]
+link: ["Download Rufus", "https://rufus.ie/"]
+steps:
+  - "Rufus, the best USB stick creation tool."
+  - "Create a local account afterwards in Accounts, Other users."
+  - "Remove a Microsoft account in Accounts, Your info."
+---
+::
 
 ## Further reading
 

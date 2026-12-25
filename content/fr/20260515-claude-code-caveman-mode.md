@@ -8,6 +8,18 @@ searchIntent: "Comment réduire la consommation de tokens de Claude Code avec le
 tags: ["tutoriel", "dev", "ia"]
 ---
 
+::scene
+---
+draw: ["robot", "Mouth small."]
+steps:
+  - "Vous payez Claude au token, et Claude est bavard."
+  - "Julius Brussee en a eu marre et il a sorti Caveman."
+  - "Ce plugin force Claude Code à parler comme un homme des cavernes."
+  - "En mai 2026, le README annonçait 65 % d'output tokens en moins."
+  - "Les mesures plus récentes sont nettement plus modestes."
+---
+::
+
 > *Why use many token when few do trick.*
 
 Le mode caveman de Claude Code part du constat que vous payez Claude au token et que Claude est bavard. Il vous explique, il reformule, il vous complimente, et il vous prépare une introduction soignée avant de poser deux lignes de code utiles.
@@ -17,6 +29,17 @@ Julius Brussee en a eu marre et il a sorti [Caveman](https://github.com/JuliusBr
 Sur 10 prompts réels, le README du projet annonçait en mai 2026 **65 % d'output tokens en moins** en moyenne, jusqu'à 87 % sur les longues explications, avec une précision technique de 100 %. Les mesures plus récentes sont nettement plus modestes (voir plus bas).
 
 ---
+
+::scene
+---
+draw: ["shrink", "72 %"]
+steps:
+  - "Claude normal explique un re-render React en 69 tokens."
+  - "Caveman Claude le dit en 19 tokens."
+  - "« Inline object prop = new ref = re-render. Wrap in useMemo. »"
+  - "C'est la même correction, avec environ 72 % de tokens en moins."
+---
+::
 
 ## Avant / Après
 
@@ -32,6 +55,18 @@ C'est la même correction, avec environ 72 % de tokens en moins.
 
 ---
 
+::scene
+---
+draw: ["folder", "agent"]
+steps:
+  - "Caveman dépose un fichier skill dans l'agent."
+  - "Ce skill lui dit : pas de remplissage, pas de politesse cérémonieuse."
+  - "Fragments autorisés, code et chemins préservés au byte près."
+  - "Un hook fait parler Claude Code en Caveman dès le premier message."
+  - "Sur certains benchmarks, la concision améliore la précision de 26 points."
+---
+::
+
 ## Comment fonctionne le mode caveman
 
 Caveman dépose un fichier *skill* dans l'agent. Ce skill lui dit : pas de remplissage, pas de politesse cérémonieuse, fragments autorisés, code et chemins préservés au byte près.
@@ -41,6 +76,19 @@ Sur Claude Code en particulier, un hook écrit un petit fichier-drapeau à chaqu
 Fait amusant, un papier de mars 2026 ([*Brevity Constraints Reverse Performance Hierarchies in Language Models*](https://arxiv.org/abs/2604.00025)) a montré que contraindre les gros modèles à la concision améliore la précision de 26 points sur certains benchmarks.
 
 ---
+
+::scene
+---
+draw: ["terminal", "npx @caveman-ai/cli@latest", "/caveman", "[CAVEMAN]"]
+link: ["Voir la page d'installation", "https://github.com/JuliusBrussee/caveman/blob/main/INSTALL.md"]
+steps:
+  - "Une seule ligne suffit, avec Node.js 22.13+ et environ 30 secondes."
+  - "Depuis la version 4.0, npx @caveman-ai/cli@latest installe aussi le CLI."
+  - "Pour déclencher, tapez /caveman ou dites « talk like caveman »."
+  - "Pour vérifier, la statusline de Claude Code affiche [CAVEMAN]."
+  - "Vérifiez le numéro de version le plus récent sur la page d'installation."
+---
+::
 
 ## Installer le mode caveman dans Claude Code
 
@@ -94,6 +142,17 @@ Il repère vos agents et vos connexions, affiche ce qu'il va changer et attend q
 
 ---
 
+::scene
+---
+draw: ["flow", "/caveman", "/ultracave", "/megacave"]
+steps:
+  - "Trois intensités : /caveman, c'est le Caveman par défaut, en fragments."
+  - "/ultracave est télégraphique, mots-clés uniquement."
+  - "/megacave répond en chinois classique, encore plus court."
+  - "/caveman status affiche le mode actif."
+---
+::
+
 ## Les niveaux de grunt
 
 Caveman propose trois intensités, à choisir selon votre tolérance :
@@ -107,6 +166,18 @@ Caveman propose trois intensités, à choisir selon votre tolérance :
 Changement à la volée : `/caveman ultra`. Les anciens niveaux `lite` et `full` ont été fondus dans `/caveman`. `/caveman status` affiche le mode actif. Pour choisir le mode de départ des nouvelles sessions, mettez `{"defaultMode": "ultracave"}` dans `~/.config/caveman/config.json`.
 
 ---
+
+::scene
+---
+draw: ["terminal", "/caveman-commit", "/caveman-review", "/caveman-stats", "/caveman-compress"]
+steps:
+  - "/caveman-commit écrit des messages Conventional Commit."
+  - "/caveman-review commente les PR en une ligne."
+  - "/caveman-stats donne la consommation réelle de tokens de la session."
+  - "/caveman-compress réécrit un fichier mémoire comme CLAUDE.md."
+  - "De 23 à 49 % de tokens en moins selon le fichier, à chaque session."
+---
+::
 
 ## Les commandes utiles
 
@@ -124,6 +195,18 @@ Changement à la volée : `/caveman ultra`. Les anciens niveaux `lite` et `full`
 Claude Code affiche aussi un badge dans la statusline avec le mode actif : `[CAVEMAN]`, `[ULTRACAVE]` ou `[MEGACAVE]`.
 
 ---
+
+::scene
+---
+draw: ["bars", ["README de mai", 65, "%"], ["/caveman", 3, "%"], ["JetBrains", 8.5, "%"]]
+steps:
+  - "Sur 10 prompts, le README de mai 2026 mesurait 65 % d'output en moins."
+  - "Ce tableau comparait Caveman à Claude sans consigne particulière."
+  - "Face à la consigne « Answer concisely », /caveman ne retire plus que 3 %."
+  - "Les nouveaux modèles savent déjà être concis."
+  - "JetBrains, sur 86 tâches réelles, mesure environ 8,5 % d'output en moins."
+---
+::
 
 ## Combien de tokens le mode caveman fait-il économiser ?
 
@@ -151,6 +234,18 @@ Une mesure indépendante va dans le même sens : sur 86 tâches réelles dans Cl
 
 ---
 
+::scene
+---
+draw: ["chip", "Brain"]
+steps:
+  - "La voix caveman ne touche que les output tokens."
+  - "Claude réfléchit autant qu'avant et parle moins."
+  - "Le gain principal, c'est la lisibilité et la vitesse."
+  - "L'économie a un coût, les règles pèsent environ 1 160 tokens d'entrée."
+  - "Le CLI envoie des statistiques d'usage, coupez avec caveman telemetry off."
+---
+::
+
 ## Ce qu'il faut savoir
 
 La voix caveman (le skill) ne touche **que les output tokens**. Les tokens de raisonnement (*thinking*) restent intacts, donc Claude réfléchit autant qu'avant et parle moins. Le gain principal, c'est la lisibilité et la vitesse (~3× plus rapide à lire). L'économie d'argent vient en plus, et elle a un coût, parce que les règles du skill pèsent environ 1 160 tokens d'entrée, et si vous payez à la requête (GitHub Copilot), des réponses plus courtes n'économisent rien.
@@ -160,6 +255,18 @@ Le CLI de la version 4 va plus loin et compresse aussi ce que l'agent **lit** (v
 Activation automatique en début de session : Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI, opencode et quelques autres (intégré). Windsurf, Cline et Copilot dans VS Code : ajoutez `--with-init` à l'install pour avoir des rule files toujours actifs. Les autres agents se déclenchent au coup par coup avec `/caveman` (`$caveman` dans Codex sans le hook).
 
 ---
+
+::scene
+---
+draw: ["checklist", "Say less", "Read less", "Auto", "Blocks", "Waste fixes", "Browse"]
+steps:
+  - "Depuis la version 4.0, tout tient dans un seul outil, en six « rocks »."
+  - "Say less est la voix caveman, Read less compresse ce que le modèle lit."
+  - "Auto choisit le modèle et l'effort, Blocks garde les scripts de l'agent."
+  - "Waste fixes repère où partent vos tokens, Browse compresse les pages web."
+  - "caveman status montre ce qui est actif, caveman off browse coupe un rock."
+---
+::
 
 ## Caveman 4 : six « rocks » en une installation
 
@@ -175,6 +282,19 @@ Julius pousse une philosophie : *l'agent fait plus avec moins.* Depuis la versio
 `caveman status` montre ce qui est actif, `caveman off browse` coupe un rock. cavemem (la mémoire partagée entre agents) et cavekit (la boucle de build spec-driven), présentés à part en mai, sont désormais gelés, et leur développement continue dans le dépôt caveman. Six rock. One install. That it.
 
 ---
+
+::scene
+---
+draw: ["swap", "bla-bla", "code"]
+link: ["Voir Caveman", "https://github.com/JuliusBrussee/caveman"]
+steps:
+  - "Si vous trouvez les réponses interminables, installez Caveman."
+  - "L'installation prend une ligne et 30 secondes."
+  - "Les réponses raccourcissent, même si l'économie de tokens reste modeste."
+  - "Les explications restent justes, sans les fioritures."
+  - "Relisez-les quand même, pousser sans relire est la limite du vibe coding."
+---
+::
 
 ## Verdict
 
