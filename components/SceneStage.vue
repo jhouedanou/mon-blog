@@ -3,8 +3,10 @@
        Le HTML généré montre l'état final (--p: 1), lisible sans JavaScript et
        avec les animations réduites. Le parent donne --length, la hauteur. -->
   <div ref="track" class="scene" :class="`scene--${tone}`" :style="bleed">
-    <div ref="stage" class="scene__stage" role="img" :aria-label="label">
-      <slot :p="p" />
+    <div ref="stage" class="scene__stage">
+      <div class="scene__art" role="img" :aria-label="label"><slot :p="p" /></div>
+      <!-- Ce qui se clique (un lien) reste hors de l'image. -->
+      <slot name="actions" />
     </div>
   </div>
 </template>
@@ -61,6 +63,11 @@ const { track, stage, bleed } = useScrollScene((value) => {
   background: var(--bg);
   color: var(--fg);
   clip-path: inset(calc((1 - var(--e)) * 12%) calc((1 - var(--e)) * 22%) round calc((1 - var(--e)) * 80px));
+}
+
+.scene__art {
+  position: absolute;
+  inset: 0;
 }
 
 /* Sans animation : une carte simple, à l'état final. */

@@ -4,7 +4,7 @@
       <ReadingBar :key="article._path" :title="article.title" />
     </ClientOnly>
 
-    <section class="article-hero" :class="{ 'article-hero--full': !article.image }">
+    <section class="article-hero" :class="{ 'article-hero--full': !article.image, 'article-hero--scenes': hasScenes && article.image }">
       <header class="article-header">
         <span v-if="articleTags.length" class="label article-header__label">{{ capitalize(articleTags[0]) }}</span>
         <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
@@ -18,7 +18,13 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
-        <p v-if="hasAnimatic" class="article-header__modes">
+        <!-- Billet au nouveau modèle : ses scènes sont dans le texte (blocs ::scene). -->
+        <p v-if="hasScenes" class="article-header__modes">
+          <button type="button" class="btn btn--primary when-anime article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
+          <button type="button" class="btn btn--secondary when-anime" @click="toggle">{{ $t('readPlain') }}</button>
+          <button type="button" class="btn btn--secondary when-classic" @click="toggle"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
+        </p>
+        <p v-else-if="hasAnimatic" class="article-header__modes">
           <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
           <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
         </p>
@@ -98,7 +104,7 @@
 import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
-import { onMounted, watch, computed, nextTick, ref } from "vue";
+import { onMounted, watch, computed, nextTick, provide, ref } from "vue";
 import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
 import ArticleAnimatic from "~/components/ArticleAnimatic.vue";
 import DisqusComments from "~/components/DisqusComments.vue";
@@ -115,6 +121,8 @@ import { frenchSpacing } from "~/utils/typography.js";
 import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
 import { useJump } from "~/composables/useJump.js";
+import { useScenePlayer } from "~/composables/useScenePlayer.js";
+import { useViewMode } from "~/composables/useViewMode.js";
 import { isAnimatedInText } from "~/data/animatics/index.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
@@ -172,6 +180,28 @@ if (!article.value) {
 const { data: allArticles } = await useAsyncData(`all-articles-${locale.value}`, () =>
   queryContent(locale.value).only(ARTICLE_LIST_FIELDS).sort({ createdAt: -1 }).find()
 );
+
+// Nouveau modèle : le billet porte ses scènes dans son texte (blocs `::scene`,
+// components/content/Scene.vue). Il suit alors le mode animé ou classique du site.
+const { mode, toggle } = useViewMode();
+const nodeText = (node) => (node.type === "text" ? node.value : (node.children || []).map(nodeText).join(""));
+// Une scène annonce la partie qui la suit : son titre est l'intertitre placé juste
+// après le bloc. La scène d'ouverture, en tête du billet, n'en a pas.
+const chapters = computed(() => {
+  const nodes = (article.value.body?.children || []).filter((node) => node.type === "element");
+  const titles = nodes.flatMap((node, i) => (node.tag === "scene" ? [nodes[i + 1]?.tag === "h2" ? frenchSpacing(nodeText(nodes[i + 1]), locale.value) : ""] : []));
+  const total = String(titles.filter(Boolean).length).padStart(2, "0");
+  let n = 0;
+  return titles.map((title) => ({ title, number: title ? String(++n).padStart(2, "0") : "", total }));
+});
+const hasScenes = computed(() => chapters.value.length > 0);
+useState("article-scenes", () => false).value = hasScenes.value;
+const player = useScenePlayer();
+const { playing } = player;
+watch(mode, () => player.stop());
+provide("scene-article", article.value);
+provide("scene-counter", { value: 0 });
+provide("scene-player", { ...player, chapters });
 
 // Implémentation partagée avec ArticleList (voir utils/reading.js) ; `words`
 // alimente aussi `wordCount` et `timeRequired` du BlogPosting.
@@ -410,6 +440,49 @@ function capitalize(text) {
   }
 }
 
+/* Billet avec scènes, en mode animé : le premier écran. Titre à gauche,
+   miniature à droite, puis le texte complet en dessous. */
+@media screen and (min-width: 901px) {
+  html[data-mode='anime'] .article-hero--scenes {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: clamp(2rem, 4vw, 4.5rem);
+    align-items: center;
+    min-height: calc(100svh - var(--header-h) - 2.5rem);
+
+    .article-hero__media {
+      margin-top: 0;
+
+      img {
+        aspect-ratio: auto;
+        height: min(calc(100svh - var(--header-h) - 9rem), 42rem);
+      }
+    }
+
+    .article-header__title { font-size: clamp(2.4rem, 4.3vw, 4.4rem); }
+  }
+}
+
+/* Écran étroit : pas de place pour deux colonnes. La miniature remonte sous les
+   boutons, avant les étiquettes, pour rester dans le premier écran. */
+@media screen and (max-width: 900px) {
+  html[data-mode='anime'] .article-hero--scenes {
+    display: flex;
+    flex-direction: column;
+
+    .article-header { display: contents; }
+    .article-header__label { align-self: flex-start; }
+
+    .article-hero__media {
+      order: 1;
+      margin: 0.25rem 0 1.5rem;
+    }
+
+    .article-header__tags,
+    .article-header__themes { order: 2; }
+  }
+}
+
 /* Article header */
 .article-header {
   max-width: 1040px;
@@ -459,7 +532,15 @@ function capitalize(text) {
 }
 
 .article-header__modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
   margin: 0 0 1.25rem;
+}
+
+/* La lecture automatique fait défiler la page : pas pour qui a demandé moins d'animations. */
+@media (prefers-reduced-motion: reduce) {
+  .article-header__play { display: none; }
 }
 
 .article-header__tags {
@@ -739,8 +820,8 @@ function capitalize(text) {
     border: 1px solid var(--border-color);
   }
 
-  :deep(.table-wrapper),
-  :deep(div:has(> table)) {
+  /* Posé par components/content/ProseTable.vue autour de chaque tableau. */
+  :deep(.table-wrapper) {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     margin: 2rem 0;
