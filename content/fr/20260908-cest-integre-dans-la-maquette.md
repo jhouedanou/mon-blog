@@ -8,6 +8,18 @@ searchIntent: "Comment vérifier un livrable de handoff annoncé comme terminé,
 tags: ["gestion de projet", "développement", "handoff", "méthode", "opinion"]
 ---
 
+::scene
+---
+draw: ["chat", "huit manques", "c'est intégré"]
+steps:
+  - "Je récupère un dossier de handoff, j'ai neuf jours pour livrer."
+  - "Après une première lecture, je liste huit manques."
+  - "Deux jours plus tard, on m'annonce quatre points corrigés."
+  - "La maquette intégrerait le bandeau cookies et le consentement."
+  - "Parfait, me dis-je. Sauf que non."
+---
+::
+
 Il y a des phrases qui devraient nous faire tendre l'oreille, comme « Fais-moi confiance », « ça prend deux minutes », ou « on peut faire un call pour en parler ? ». Depuis la semaine dernière, j'ai ajouté « c'est intégré » à ma liste. Un livrable de handoff annoncé comme terminé, ça se vérifie.
 
 Je récupère un dossier de handoff pour un projet client, avec cahier des charges, matrice de scoring, maquettes HTML, design system, kit graphique et plan de tracking. Le pack a l'air sérieux, il a même une table des matières, et j'ai neuf jours pour livrer.
@@ -15,6 +27,18 @@ Je récupère un dossier de handoff pour un projet client, avec cahier des charg
 Après une première lecture, je liste huit manques. La réponse arrive deux jours plus tard, sur un ton de mission accomplie : quatre points corrigés, la maquette intègre désormais la politique de confidentialité, les mentions légales, le bandeau cookies et le consentement dans les formulaires.
 
 Parfait, me dis-je. Sauf que non.
+
+::scene
+---
+draw: ["terminal", "grep -n -i -E \"cookie\" *.dc.html"]
+steps:
+  - "Avant d'ouvrir un éditeur, j'ouvre un terminal."
+  - "Un grep sur les maquettes, puis une deuxième passe, plus large."
+  - "Les deux pages légales sont en pied de page, et rien d'autre."
+  - "Aucun bandeau cookies ni aucune case de consentement."
+  - "Deux points sur quatre. Je renvoie le constat avec les numéros de ligne."
+---
+::
 
 ## Vérifier un livrable de handoff en trente secondes
 
@@ -36,6 +60,18 @@ Un seul résultat, et c'est un interrupteur d'administration : « Autoriser l'ex
 
 Deux points sur quatre, donc. J'ai renvoyé le constat avec les numéros de ligne et les noms de planches. C'est fou comme un numéro de ligne coupe court aux débats, parce qu'on ne peut pas faire un call pour en parler avec `grep`.
 
+::scene
+---
+draw: ["clock"]
+steps:
+  - "Deux écrans manquants, ça se rattrape en une journée, peut-être deux."
+  - "Avant, quand on me disait « c'est fait », j'intégrais."
+  - "Maintenant j'ouvre les fichiers, à chaque annonce."
+  - "Ce temps-là, personne ne l'a chiffré."
+  - "Une seule annonce non vérifiée m'a coûté la confiance."
+---
+::
+
 ## Le coût d'une annonce non vérifiée
 
 Deux écrans manquants, ça se rattrape en une journée, peut-être deux. Ce qui coûte, c'est ce qui change après.
@@ -43,6 +79,18 @@ Deux écrans manquants, ça se rattrape en une journée, peut-être deux. Ce qui
 Avant, quand on me disait « c'est fait », j'intégrais. Maintenant j'ouvre les fichiers, à chaque annonce, même quand on me dit « c'est vraiment fait cette fois ». Ce temps-là, personne ne l'a chiffré, il n'apparaît dans aucun planning, aucun devis, aucune ligne Excel, et il est désormais permanent sur ce projet.
 
 Une seule annonce non vérifiée m'a coûté la confiance, bien plus que les deux écrans, et la confiance fait gagner un temps qu'on ne remplace par rien.
+
+::scene
+---
+draw: ["layers", "lots de retours", "contenus", "validation", "zone DNS", "secret"]
+steps:
+  - "Des lots de retours, c'est refaire l'intégration trois fois."
+  - "Contenus non finalisés. J'envoie le fichier vide avec la demande."
+  - "Validation sans délai. Demandez quarante-huit heures ouvrées."
+  - "Pas d'accès DNS. Proposez une délégation NS du seul sous-domaine."
+  - "Un jeton d'API posé dans le Drive partagé est compromis."
+---
+::
 
 ## Cinq pièges de projet web servis en une semaine
 
@@ -82,6 +130,18 @@ Dans le pack consolidé, on m'annonce que le jeton de l'API Conversions a été 
 
 Un jeton d'API n'est pas une donnée de projet. Il ne se transmet pas dans un livrable, il ne se stocke pas à côté du cahier des charges, et une fois qu'il y est passé, il est à considérer comme compromis. Demandez sa régénération et un canal séparé, sans drame, mais par écrit.
 
+::scene
+---
+draw: ["swap", "analyse", "dates"]
+steps:
+  - "J'ai longtemps répondu par de l'analyse. Personne ne lisait mes mails."
+  - "En retour, « on peut faire un call pour en parler ? »."
+  - "Ce qui marche, ce sont des dépendances et des dates."
+  - "Ce qui est bloqué et par quoi, ce qui est reçu et quand."
+  - "Tout par écrit, dans un canal visible par tout le monde."
+---
+::
+
 ## Des dépendances et des dates
 
 Sur ce genre de dossier, j'ai longtemps répondu par de l'analyse, avec des mails argumentés, précis, avec des titres, des puces et des annexes, qui expliquaient pourquoi telle chose bloquait telle autre. Personne ne les lisait. En retour, j'avais droit au grand classique : « Je ne vois pas trop, on peut faire un call pour en parler ? ». J'ai déjà consacré [un article entier à cette réunion « pour en parler »](/fr/20260326-lareunionpourenparler), qui ressemble à « c'est intégré », puisque dans les deux cas on préfère l'oral parce qu'à l'écrit, on peut vérifier.
@@ -95,6 +155,18 @@ Ce qui marche, ce sont des dépendances et des dates, et c'est plus court et moi
 Ça se lit comme un fait et non comme un reproche, donc ça ne se discute pas.
 
 Et surtout, tout par écrit, dans un canal visible par tout le monde, sans [message privé sur WhatsApp](/fr/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel) ni ailleurs sur les sujets qui engagent une date, parce que le jour où l'échéance saute, la seule chose qui vous protège, c'est un historique daté que personne ne peut réécrire.
+
+::scene
+---
+draw: ["checklist", "vérifier", "gabarit vide", "fenêtre chiffrée", "dépendances, dates"]
+steps:
+  - "Je vérifie chaque annonce dans les fichiers avant d'intégrer."
+  - "J'envoie le gabarit vide avec la demande."
+  - "Je demande une fenêtre de validation chiffrée."
+  - "Je réponds en dépendances et en dates, jamais en call."
+  - "Un livrable annoncé n'est pas un livrable reçu."
+---
+::
 
 ## Ce que je fais maintenant, systématiquement
 

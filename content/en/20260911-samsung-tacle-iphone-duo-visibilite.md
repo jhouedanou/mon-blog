@@ -7,7 +7,30 @@ searchIntent: "Why Samsung mocked the iPhone Duo on X during the Apple keynote, 
 tags: ["apple", "samsung", "marketing", "smartphones", "social media"]
 ---
 
+::scene
+---
+draw: ["versus", "Apple", "Samsung"]
+steps:
+  - "I followed the Apple event with half an eye, for the iPhone Duo."
+  - "The most entertaining part was happening on X."
+  - "The Samsung Mobile US account mocked Apple live."
+  - "For the entire presentation."
+---
+::
+
 I followed this week's Apple event with half an eye, mainly to see the iPhone Duo: in my previous post, I explained [how to test whether a site is responsive on it](/en/20260911-site-responsive-iphone-duo). But the most entertaining part was happening on X, where the Samsung Mobile US account spent the entire presentation mocking Apple and its iPhone Duo live.
+
+::scene
+---
+draw: ["photo", "/images/articles/yeahno.jpeg"]
+steps:
+  - "Half a dozen messages in an hour. The theme, Apple copies."
+  - "'Let us know when you're done reheating our leftovers.'"
+  - "Apple arrives on foldables seven years after the first Galaxy Fold."
+  - "Samsung has sold them since 2019 and is on its eighth generation."
+  - "On the merits, the Korean manufacturer isn't wrong."
+---
+::
 
 ## How Samsung mocked the iPhone Duo on X
 
@@ -16,6 +39,18 @@ The account published half a dozen messages in an hour, all on the same theme: A
 ![Screenshot of the Samsung Mobile US tweets published during the Apple keynote](/images/articles/yeahno.jpeg)
 
 Granted, it's fair game, and Samsung has a long history of this kind of thing. We all remember the ads mocking the iPhone's missing headphone jack, before Samsung dropped it too. On the merits, the Korean manufacturer isn't wrong, since it has been selling foldable phones since 2019 and is on its eighth generation. Apple shows up with a first model, and that first model looks a lot like a Galaxy Z Fold.
+
+::scene
+---
+draw: ["photo", "/images/articles/tim-cook-temu.png"]
+steps:
+  - "Samsung also released a video."
+  - "A white-haired man poses with a folded Galaxy in hand."
+  - "Behind him, his name in giant letters, Tim Cook."
+  - "He's a lookalike who, we're told, really is called Tim Cook."
+  - "It looks like a knock-off keynote. It's deliberate, and pretty funny."
+---
+::
 
 ## The Tim Cook lookalike
 
@@ -29,6 +64,18 @@ The result looks like a knock-off Apple keynote, the kind of thing you'd expect 
 
 If the player doesn't show up, [the post is here](https://x.com/WorkaholicDavid/status/2098266268965253486).
 
+::scene
+---
+draw: ["megaphone", "Samsung"]
+steps:
+  - "The first tweet got 612,000 views, most of the others over 100,000."
+  - "All it cost was a community manager and some bad faith."
+  - "Samsung had nothing to announce that night."
+  - "It grabbed part of the attention that was going to Apple."
+  - "And it reminds everyone that the Galaxy Fold exists."
+---
+::
+
 ## Who benefits from the joke?
 
 I paused for a moment on the numbers under the tweets: 612,000 views for the first one, over 100,000 for most of the others. For a brand account on the night of an Apple keynote, that's enormous, and all it cost them was [a community manager](/en/20250605-facebook-nest-pas-un-grin) and a good dose of bad faith.
@@ -37,11 +84,35 @@ The whole tech world was watching Apple that night. Samsung had nothing to annou
 
 What's more, by repeating that Apple copies the Galaxy Fold, Samsung reminds everyone that the Galaxy Fold exists, that it has been around for a long time, and that the foldable format is no longer a fragile gadget reserved for the curious. The Galaxy Z Fold 8 has in fact found a good compromise between the flip model and the book format, lighter and easier to handle day to day. So Samsung has a good shot at staying the market leader while Apple takes its first steps.
 
+::scene
+---
+draw: ["fold", "Apple", "Samsung"]
+steps:
+  - "There is one point the tweets forget."
+  - "The iPhone Duo's foldable OLED screen is made by Samsung Display."
+  - "Every iPhone Duo sold puts money into Samsung's coffers."
+  - "If it's a failure, the Galaxy Fold remains number one in foldables."
+  - "If it's a success, Samsung pockets its share on every screen."
+---
+::
+
 ## The iPhone Duo's screen comes from Samsung
 
 There is one point the tweets forget to mention, though. The iPhone Duo's foldable OLED screen, the most expensive and most complicated part of the phone, is made by Samsung Display. So every iPhone Duo sold puts money into the South Korean group's coffers, as [Phonandroid](https://www.phonandroid.com/pourquoi-chaque-iphone-duo-vendu-par-apple-fait-la-fortune-de-samsung.html) explains.
 
 So Samsung Mobile mocks a product whose every sale delights Samsung Display. Both entities belong to the same group, and I wouldn't be surprised if, in Seoul, the situation is seen as rather comfortable, because if the iPhone Duo is a failure, the Galaxy Fold remains number one in foldables, and if it's a success, Samsung still pockets its share on every screen.
+
+::scene
+---
+draw: ["tag", "iPhone Duo"]
+steps:
+  - "I don't have an opinion on the phone itself yet."
+  - "It's a first model, and it's expensive."
+  - "The Apple method is to arrive late and convince the general public."
+  - "Samsung will then have advertised the category."
+  - "And it will sell the screens. It's not the one with the most to lose."
+---
+::
 
 ## And what about the iPhone Duo in all this?
 
