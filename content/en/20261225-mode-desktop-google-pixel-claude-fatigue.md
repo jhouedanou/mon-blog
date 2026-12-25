@@ -21,6 +21,8 @@ steps:
 
 Okay, it's the end-of-year holidays, and I wanted to move around more while staying available to sort out management emergencies. So I tried the desktop mode on my Google Pixel 9, which shows a desktop with windows when you plug the phone into a screen.
 
+Don't count too much on Alt+Tab, though. [Google does list this shortcut](https://support.google.com/android/answer/16928875?hl=en){target="_blank" rel="noopener"} for switching between windows, but [for some users](https://www.androidpolice.com/android-17-november-update-leaving-pixel-cameras-completely-unusable/){target="_blank" rel="noopener"}, it has stopped working since the November update.
+
 ::scene
 ---
 draw: ["checklist", "Google Pixel 9", "Keyboard and mouse", "External screen"]
@@ -129,6 +131,8 @@ _Cover photo: [Richard L](https://www.pexels.com/photo/32218867/){target="_blank
 **Sources:**
 
 - [Android 16 QPR3: Google brings native desktop mode to Pixel 8 and newer](https://www.heise.de/en/news/Android-16-QPR3-Google-brings-native-desktop-mode-to-Pixel-8-and-newer-11198649.html){target="_blank" rel="noopener"}, heise online, March 4, 2026
+- [Multitask with desktop windowing & connected displays on Android](https://support.google.com/android/answer/16928875?hl=en){target="_blank" rel="noopener"}, Google Help
+- [Android 17's November update is leaving Pixel cameras completely unusable](https://www.androidpolice.com/android-17-november-update-leaving-pixel-cameras-completely-unusable/){target="_blank" rel="noopener"}, Android Police, November 17, 2026
 - [Google admits Tensor overheating is the #1 reason for Pixel returns](https://9to5google.com/2024/11/08/google-tensor-pixel-overheating-leaked-documents/){target="_blank" rel="noopener"}, 9to5Google, November 8, 2024
 - [Android Desktop Mode turns your phone into a PC, just not a good one](https://www.androidpolice.com/desktop-mode-not-a-pc/){target="_blank" rel="noopener"}, Android Police, March 29, 2026
 - [Pixel's November update is breaking AOD, lock screen, and notifications for some users](https://www.androidauthority.com/pixel-november-2026-update-bugs-3734840/){target="_blank" rel="noopener"}, Android Authority, November 2026
