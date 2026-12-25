@@ -1,5 +1,5 @@
 ---
-title: "Que vaut le mode Desktop du Google Pixel ? De l'or, mais Claude est fatigué"
+title: "Que vaut le mode Desktop du Google Pixel ? De l'or, mais il chauffe"
 createdAt: "2026-12-25T13:00:00Z"
 image: "/images/articles/pexels-google-pixel-9-32218867.webp"
 imagePosition: "50% 72%"
@@ -97,6 +97,7 @@ steps:
   - "D'autres s'en plaignent depuis la mise à jour de novembre."
   - "Certaines applications s'ouvrent sur l'écran du téléphone."
   - "Il faut double-cliquer pour les faire passer sur l'écran externe."
+  - "Pour dépanner, ça vaut de l'or. Pour coder, je garde mon ordinateur."
 ---
 ::
 
@@ -106,25 +107,7 @@ La barre des tâches bugue aussi. Je ne suis pas le seul, puisque [des utilisate
 
 Et certaines applications s'ouvrent sur l'écran du téléphone, il faut double-cliquer pour les faire passer sur l'écran externe.
 
-::scene
----
-draw: ["photo", "/images/articles/claude-fatigue.webp"]
-steps:
-  - "Depuis hier soir, il transforme les articles du blog en animations."
-  - "J'ai utilisé toutes les réinitialisations possibles de mon quota."
-  - "Je suis presque satisfait."
-  - "Pour dépanner pendant les fêtes, le mode Desktop vaut de l'or."
-  - "Pour coder, je garde mon ordinateur."
----
-::
-
-## Et Claude est fatigué
-
-![Un robot au visage gris, les yeux rouges et cernés, avec le logo de Claude sur le front, assis dans une voiture](/images/articles/claude-fatigue.webp)
-
-Depuis hier soir, je lui fais reprendre les articles de ce blog pour en faire des animations, comme [celle du mariage des IA](/fr/20261224-mariage-ia-openai-pas-mignon). C'est un gros chantier, j'ai utilisé toutes les réinitialisations possibles de mon quota, et je suis presque satisfait.
-
-Donc voilà, pour dépanner pendant les fêtes, le mode Desktop vaut de l'or. Pour coder, je garde mon ordinateur. Et Claude a encore ce billet à animer.
+Donc voilà, pour dépanner pendant les fêtes, le mode Desktop vaut de l'or. Pour coder, je garde mon ordinateur.
 
 _Photo de couverture : [Richard L](https://www.pexels.com/photo/32218867/){target="_blank" rel="noopener"}, sur Pexels._
 

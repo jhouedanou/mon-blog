@@ -86,8 +86,6 @@ Et j'ai le [MistGlide](https://ci.oraimo.com/product/oraimo-mistglide-multi-surf
 
 J'ai aussi la brosse à dents électrique [Oraimo MagniSonic](https://oraimo.com/en/product/sonic-power-ultimate-ease-magnisonic){target="_blank" rel="noopener"}, très efficace. Et même des vêtements : les t-shirts NanoShield, qui résistent aux taches, et les claquettes [CrestFrom](https://ci.oraimo.com/product/oraimo-crestfrom-ergonomic-anti-skid-slipper-ohds-003){target="_blank" rel="noopener"}, très inspirées des Yeezy Foam Runner et très confortables. Les t-shirts coûtent 7 000 FCFA. Ils sont confortables, et je n'ai eu aucun problème de taille.
 
-<!-- À AJOUTER : photo du t-shirt NanoShield et du polo EcoLuxe. -->
-
 ![Brosse à dents électrique Oraimo MagniSonic, noire et fine, avec une tête aux poils blancs et verts](/images/articles/oraimo-magnisonic.webp)
 
 ![Claquettes Oraimo CrestFrom noires, à la semelle sculptée en vagues](/images/articles/oraimo-crestfrom.webp)
