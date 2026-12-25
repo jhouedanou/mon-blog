@@ -202,7 +202,7 @@ useSeo({
 .about-header__title {
   font-family: var(--font-display);
   font-size: clamp(2.25rem, 5vw, 3.4rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   letter-spacing: -0.04em;
   color: var(--text-primary);
   margin: 0 0 0.75rem 0;
@@ -241,7 +241,7 @@ useSeo({
   h2 {
     font-family: var(--font-display);
     font-size: clamp(1.7rem, 3vw, 2.2rem);
-    font-weight: 600;
+    font-weight: var(--weight-title);
     letter-spacing: -0.035em;
     color: var(--text-primary);
     margin: 0 0 1.25rem 0;
@@ -290,7 +290,7 @@ useSeo({
   h3 {
     font-family: var(--font-display);
     font-size: 1.15rem;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: -0.025em;
     color: var(--text-primary);
     margin: 0 0 0.5rem 0;

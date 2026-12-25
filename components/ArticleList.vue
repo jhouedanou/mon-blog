@@ -575,7 +575,7 @@ function formatDate(createdAt, month = 'short') {
 
 .row__title {
     font-family: var(--font-display);
-    font-weight: 300;
+    font-weight: var(--weight-title);
     font-size: 1.5rem;
     line-height: 1.2;
     letter-spacing: -0.015em;

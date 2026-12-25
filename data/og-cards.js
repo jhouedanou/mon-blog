@@ -55,6 +55,7 @@ export const OG_CARDS = {
   "/images/articles/pexels-cottonbro-4631077.webp": "/og/pexels-cottonbro-4631077.jpg",
   "/images/articles/pexels-darlene-alderson-7970821.webp": "/og/pexels-darlene-alderson-7970821.jpg",
   "/images/articles/pexels-eglise-tableau-annonces-2641998.webp": "/og/pexels-eglise-tableau-annonces-2641998.jpg",
+  "/images/articles/pexels-google-pixel-9-32218867.webp": "/og/pexels-google-pixel-9-32218867.jpg",
   "/images/articles/pexels-imadclicks-19022728.webp": "/og/pexels-imadclicks-19022728.jpg",
   "/images/articles/pexels-jakubzerdzicki-28973296.webp": "/og/pexels-jakubzerdzicki-28973296.jpg",
   "/images/articles/pexels-jibarofoto-2148222.webp": "/og/pexels-jibarofoto-2148222.jpg",

@@ -169,7 +169,7 @@ useSeo(() => ({
   margin: 0 0 1.25rem;
   font-family: var(--font-display);
   font-size: clamp(2.7rem, 7vw, 5.4rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   line-height: 0.98;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -202,7 +202,7 @@ useSeo(() => ({
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.8rem;
-  font-weight: 600;
+  font-weight: var(--weight-title);
   color: var(--text-primary);
 }
 
@@ -268,7 +268,7 @@ useSeo(() => ({
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.45rem;
-  font-weight: 300;
+  font-weight: var(--weight-title);
   line-height: 1.2;
   letter-spacing: -0.01em;
   color: var(--text-primary);

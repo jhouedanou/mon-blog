@@ -56,8 +56,8 @@ th:not([align]) {
 }
 
 /* Design system : aligné sur le portfolio (portfolio.houedanou.com).
-   Fond presque noir, crème et cuivre, titres en Fraunces fin, texte et
-   labels en Figtree, labels précédés d'un point cuivre, boutons en pilule,
+   Fond presque noir, crème et cuivre, titres en Figtree très gras,
+   texte et labels en Figtree, labels précédés d'un point cuivre, boutons en pilule,
    grandes photos aux coins arrondis. Le détail est dans DESIGN.md. */
 
 /* Thème sombre : le défaut, comme sur le CV. Sans JavaScript,
@@ -156,10 +156,11 @@ html[data-theme="light"] {
 
 /* Typography */
 :root {
-  /* Comme le portfolio : Fraunces fin pour les titres, Figtree pour le
-     reste. `--font-mono` (anciens labels de données) vaut maintenant Figtree ;
+  /* Figtree partout, comme les cartes de l'accueil : très gras pour les titres,
+     normal pour le texte. `--font-mono` (anciens labels de données) vaut maintenant Figtree ;
      seul le code des billets reste en monospace, via `--font-code`. */
-  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-display: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --weight-title: 900;
   --font-sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-brand: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -208,9 +209,8 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-optical-sizing: auto;
   color: var(--text-primary);
-  font-weight: 300;
+  font-weight: var(--weight-title);
   letter-spacing: -0.02em;
   text-wrap: balance;
 

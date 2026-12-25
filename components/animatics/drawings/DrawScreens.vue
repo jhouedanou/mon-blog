@@ -25,7 +25,7 @@
     <rect class="f" x="0" y="80" width="600" height="440" rx="24" />
     <g v-for="(t, i) in tiles" :key="i">
       <rect :class="['h', 'b', 's', 'b'][i]" :x="t[0]" :y="t[1]" :width="Math.max(0, t[2])" :height="Math.max(0, t[3])" rx="12" />
-      <text v-if="a[i]" :class="i ? 'f' : 'o'" :x="t[0] + t[2] / 2" :y="t[1] + t[3] / 2 + 12" :font-size="fit(a[i], Math.max(1, t[2] - 30), 44)" :opacity="t[2] > 120 ? 1 : 0">{{ a[i] }}</text>
+      <text v-if="a[i]" :class="i ? 'f' : 'o'" :x="t[0] + t[2] / 2" :y="t[1] + t[3] / 2 + 12" :font-size="fit(a[i], Math.max(1, t[2] - 30), 44)" :opacity="t[2] > 120 && t[3] > 70 ? 1 : 0">{{ a[i] }}</text>
     </g>
   </g>
 

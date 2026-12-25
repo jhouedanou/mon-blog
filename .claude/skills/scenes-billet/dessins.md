@@ -2,7 +2,7 @@
 
 Référence pour choisir un dessin et ses mots sans relire le code. Elle décrit les 77 dessins de
 `components/animatics/drawings/`, dans l'ordre de `FAMILIES` (`AnimaticDrawing.vue`), puis le
-dessins faits main (`mariage`, `mpk`, `jensen`, `friends`). Tout vient du code. Ce qui n'a pas pu être tranché à la lecture est
+dessins faits main (`mariage`, `mpk`, `jensen`, `friends`, `pixel`). Tout vient du code. Ce qui n'a pas pu être tranché à la lecture est
 marqué « à vérifier ».
 
 ## Comment lire cette page
@@ -1157,3 +1157,36 @@ les appelle par `["friends", "modem"]`, `["friends", "platforms"]`, `["friends",
 - **Fond** : `nuit`. Les autres conviennent.
 - **Pour** : la toile de confiance. Ex. : « Vous signez la clé des gens que vous connaissez. »
   (0,2 à 0,4), « Ils signent celle des gens qu'ils connaissent. » (0,4 à 0,6)
+
+## Le dessin `pixel`
+
+`components/animatics/PixelDesktop.vue`, déclaré dans `CUSTOM` (`components/content/Scene.vue`).
+Trois dessins faits pour le billet `20261225-mode-desktop-google-pixel-claude-fatigue`. On les
+appelle par `["pixel", "desktop"]`, `["pixel", "heat"]` ou `["pixel", "apps"]`.
+
+- Le second mot choisit le dessin. Il n'y a pas d'autre argument : aucun mot à passer.
+- Aucun texte ni chiffre dans les dessins : ils servent dans les deux langues, et ils conviennent
+  à un autre billet sur un téléphone branché à un écran.
+
+### `desktop`
+
+- **Montre** : un téléphone qui vibre avec une alerte, puis un écran externe qui arrive à gauche.
+  Un câble les relie, et trois fenêtres s'ouvrent sur l'écran.
+- **Moments** : 0 à 0,12, le téléphone monte ; 0,25 à 0,42, l'alerte ; 0,46 à 0,68, l'écran arrive ;
+  0,74 à 0,82, le câble ; 0,82 à 0,99, les fenêtres.
+- **Pour** : un téléphone qui sert d'ordinateur. Réglé pour quatre phrases.
+
+### `heat`
+
+- **Montre** : un téléphone et une batterie. La batterie se vide, puis l'écran du téléphone prend la
+  couleur d'accent, le thermomètre monte et des ondes de chaleur sortent.
+- **Moments** : 0,02 à 0,2, la batterie descend ; 0,2 à 0,38, la chauffe monte, et elle reste.
+- **Pour** : un appareil qui chauffe et se décharge. Réglé pour cinq phrases.
+
+### `apps`
+
+- **Montre** : un écran externe et un téléphone. La barre des tâches de l'écran clignote et
+  disparaît. Une application s'ouvre sur le téléphone, un double-clic l'envoie sur l'écran.
+- **Moments** : 0,03 à 0,46, la barre des tâches bugue ; 0,52 à 0,6, l'application s'ouvre ; 0,78 et
+  0,82, les deux clics ; 0,86 à 0,95, elle passe sur l'écran.
+- **Pour** : un bogue d'affichage entre deux écrans. Réglé pour quatre phrases.
