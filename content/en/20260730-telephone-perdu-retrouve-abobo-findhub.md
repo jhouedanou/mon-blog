@@ -8,6 +8,18 @@ searchIntent: "How to find a lost phone in Abidjan with Find Hub, the Google ser
 tags: ["africa", "society", "opinion", "security", "tech"]
 ---
 
+::scene
+---
+draw: ["pin", "Abobo"]
+steps:
+  - "It all starts with a broken electric window."
+  - "In the Yango, I get in the back, and one of my phones stays there."
+  - "I open Find Hub, Google's new 'Find My Device'."
+  - "And there's the blue dot, sitting quietly... in Abobo."
+  - "An honest lady did the rest."
+---
+::
+
 Google's Find Hub located my lost phone in Abobo. An honest lady did the rest.
 
 It all starts with a broken electric window.
@@ -22,11 +34,33 @@ Once I get near the Lycée Français, I realise that one of my phones, a CMF Pho
 
 Out of developer reflex, I grab another phone and open **[Find Hub](https://www.google.com/android/find)** (Google's new "Find My Device"). And there's the blue dot, sitting quietly... in Abobo, behind the new CHU. For once, [location tracking](/en/20250705-cherscommerciaux) is working for me.
 
+::scene
+---
+draw: ["word", "No"]
+steps:
+  - "I know what you're thinking, and I'm going to stop you right there."
+  - "No, I won't trot out the clichés about Abobo, the neighbourhood."
+  - "Not everyone in Abobo is what Abidjan gossip likes to say."
+  - "Keep that in mind, the end of the story will confirm it."
+---
+::
+
 ## The Abobo aside (because it has to be said)
 
 I know exactly what you're thinking, and I'm going to stop you right there.
 
 No, I'm not going to trot out the clichés about Abobo, the neighbourhood, its residents, because not everyone in Abobo is what Abidjan gossip likes to say. Keep that in mind, the end of the story will confirm it better than any speech.
+
+::scene
+---
+draw: ["phone", "Authenticator", "Ecobank", "Notifications"]
+steps:
+  - "Now the panic. Inside, Authenticator, my two-factor logins."
+  - "Ecobank, Djamo and Wave, so the money."
+  - "And above all, all the notifications, including the bank's."
+  - "On the way home, the car throws up a big STOP, ABS cable failure."
+---
+::
 
 ## The longest night
 
@@ -37,6 +71,18 @@ Now for the panic, which is less about the phone than about what's inside it:
 - And above all **ALL the notifications**, including the bank's.
 
 And on the way home, the car throws up a big STOP related to an ABS cable failure, so a serious breakdown. Thank you, life.
+
+::scene
+---
+draw: ["chat", "How are you?", "Meh.", "Your phone?"]
+steps:
+  - "By morning, I was already grieving, and the other phone rings."
+  - "It's Mr Houédanou Senior, my father."
+  - "'Did you lose your phone?' A lady found it in a Yango."
+  - "My lock screen message reads 'Please contact me at...'."
+  - "Followed by the number of Casa Houédanou. Effective and cheap."
+---
+::
 
 ## The next day, I was already grieving
 
@@ -55,6 +101,18 @@ I should say that on all my phones, the lock screen message reads: "Please conta
 
 The system proved itself the time I lost another phone, so I'm keeping it, because it's effective and cheap.
 
+::scene
+---
+draw: ["number", 11200, "FCFA"]
+steps:
+  - "I'm in Riviera Triangle and the phone is in Abobo."
+  - "With all of Abidjan between the two."
+  - "Cost of the trip: 5,600 FCFA."
+  - "There and back: 11,200 FCFA."
+  - "Find Hub put the dot 'within two streets'. In Abobo, that matters."
+---
+::
+
 ## The logistics (and the bill)
 
 I'm in Riviera Triangle and the phone is in Abobo, with all of Abidjan between the two.
@@ -64,6 +122,17 @@ I'm in Riviera Triangle and the phone is in Abobo, with all of Abidjan between t
 
 Find Hub put the dot "within two streets". Except that two streets, in Abobo, matter. After asking around and making a phone call, it wasn't exactly there, and I had to head for the Container junction.
 
+::scene
+---
+draw: ["flower"]
+steps:
+  - "A very kind lady hands me back the phone, with no haggling."
+  - "She did insist that I unlock it, to check it was mine."
+  - "I returned the favour. Honesty can't be repaid."
+  - "So much for Abobo and your two-bit clichés."
+---
+::
+
 ## The golden lady
 
 And here's the ending I promised you. A very kind lady hands me back the phone, with no fuss, no haggling, no "so what about my cut".
@@ -71,6 +140,19 @@ And here's the ending I promised you. A very kind lady hands me back the phone, 
 She did insist that I unlock the phone to check it really was mine. I did, and she gave me my phone back. I returned the favour, of course, even though honesty can't be repaid.
 
 **So much for Abobo and your two-bit clichés.**
+
+::scene
+---
+draw: ["book", "Three lessons"]
+link: ["See Find Hub", "https://www.google.com/android/find"]
+steps:
+  - "Three lessons, free of charge, learned for 11,200 FCFA."
+  - "Find Hub is good, but it's not precise."
+  - "It puts you in the right neighbourhood, you still have to find the door."
+  - "Don't act like the boss, don't sit in the back of the Yango."
+  - "The 'get out properly' reflex has to be yours."
+---
+::
 
 ## What I take away from the lost phone and Find Hub
 

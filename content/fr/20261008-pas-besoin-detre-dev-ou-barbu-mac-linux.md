@@ -7,11 +7,35 @@ searchIntent: "Faut-il être développeur pour utiliser un Mac ou Linux au quoti
 tags: ["opinion", "apple", "macos", "linux", "open-source"]
 ---
 
+::scene
+---
+draw: ["penguin", "beard"]
+steps:
+  - "Un cliché a la vie dure : Mac ou Linux, c'est pour les spécialistes."
+  - "Linux, ce serait pour les barbus en sweat à capuche."
+  - "Je suis développeur, c'est vrai, et je suis également barbu."
+  - "Mais j'aime ces deux systèmes parce qu'ils me laissent travailler."
+  - "Voici ce qui marche, et ce qui fâche."
+---
+::
+
 Il y a un cliché qui a la vie dure, selon lequel Mac ou Linux, c'est pour les spécialistes. Le Mac, ce serait pour les graphistes et les développeurs, et Linux, pour les barbus en sweat à capuche qui tapent des lignes vertes sur fond noir.
 
 Je suis développeur, c'est vrai, et je suis également barbu. Mais si j'aime ces deux systèmes, c'est pour une raison beaucoup plus bête, ils me laissent travailler.
 
 Voici ce qui marche, et ce qui fâche.
+
+::scene
+---
+draw: ["laptop", "Mac", "Apple Silicon"]
+steps:
+  - "Sur un Mac Apple Silicon, on soulève l'écran et on travaille."
+  - "Pour les mises à jour, c'est vous qui décidez."
+  - "macOS embarque déjà sa protection, et elle ne vous demande rien."
+  - "Mais on ne colle jamais une commande parce qu'une page web le demande."
+  - "Pour installer une app, on la glisse dans le dossier Applications."
+---
+::
 
 ## Sur Mac, ça démarre et tu travailles
 
@@ -45,6 +69,19 @@ Depuis l'App Store, il suffit d'un clic. En dehors, on ouvre le fichier téléch
 
 Par contre, la Corbeille ne nettoie pas tout, parce que certaines apps laissent des fichiers derrière elles. Pour ça, il existe des outils gratuits, comme [PureMac](/fr/20260718-puremac-nettoyeur-mac-gratuit-open-source) ou [MacSai et Mole](/fr/20260901-macsai-mole-alternatives-gratuites-cleanmymac).
 
+::scene
+---
+draw: ["checklist", "gratuit", "ressemble à Windows", "logiciels Windows", "2 Go de mémoire"]
+link: ["Voir Zorin OS", "https://zorin.com/os/"]
+steps:
+  - "Pour débuter, je conseille Zorin OS, un Linux gratuit en version Core."
+  - "Son interface ressemble à Windows dès l'installation."
+  - "La plupart des logiciels Windows s'installent d'un double-clic."
+  - "2 Go de mémoire suffisent pour l'installer."
+  - "Et si un jour vous voulez coder, Linux est fait pour ça."
+---
+::
+
 ## Linux, sans être un spécialiste
 
 ### Zorin OS, le Linux qui ressemble à ce que vous connaissez
@@ -70,6 +107,18 @@ Sur ce point, Linux est imbattable. Tout se change : l'apparence, le bureau, le 
 … alors Linux est fait pour ça. Linux fait tourner 62,7 % des sites web dont on connaît le système ([W3Techs](https://w3techs.com/technologies/details/os-linux){target="_blank" rel="noopener"}) et la totalité des 500 superordinateurs les plus puissants du monde depuis 2017 ([TOP500](https://www.top500.org/statistics/details/osfam/1/){target="_blank" rel="noopener"}). Même Microsoft a fini par intégrer un vrai Linux dans Windows, avec WSL, et l'a passé en open source en 2025 ([Microsoft](https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/){target="_blank" rel="noopener"}), et si l'ennemi d'hier s'y met, c'est que l'outil est bon.
 
 Apprendre Linux sur son ordinateur de tous les jours, c'est apprendre l'environnement sur lequel tourne une bonne partie d'internet. Et pour aller plus loin dans la personnalisation, il y a [Omarchy, que je boycottais pourtant](/fr/20261008-omarchy-dhh-homme-dotfiles) et que j'ai fini par installer sur mon vieux MacBook.
+
+::scene
+---
+draw: ["tag", "599 $"]
+steps:
+  - "Le Mac est cher, et le reproche est mérité."
+  - "Le moins cher, le MacBook Neo, est sorti à 599 dollars."
+  - "Un Mac dure plus longtemps qu'Apple ne veut bien le soutenir."
+  - "Depuis macOS 27, j'ai l'impression que mon MacBook M1 est plus lent."
+  - "Sous Linux, le Wi-Fi de beaucoup de MacBook n'est pas activé d'office."
+---
+::
 
 ## Ce qui fâche
 
@@ -104,6 +153,18 @@ J'ai installé Zorin OS sur un MacBook. Tout s'est bien passé… jusqu'au momen
 La solution existe, il faut brancher un câble Ethernet, ou partager la connexion de son téléphone en USB, puis ouvrir l'outil **Pilotes additionnels**. Le forum de Zorin est rempli de MacBook dans ce cas ([forum Zorin](https://forum.zorin.com/t/wi-fi-not-working-on-macbook-no-wi-fi-adapter-found/60470){target="_blank" rel="noopener"}). Mais quand on débute, c'est exactement le genre de blocage qui fait abandonner.
 
 Le Wi-Fi n'est pas le seul piège. Les cartes graphiques NVIDIA demandent souvent un pilote à part ([Ubuntu](https://ubuntu.com/server/docs/how-to/graphics/install-nvidia-drivers/){target="_blank" rel="noopener"}), et beaucoup de lecteurs d'empreintes digitales ne sont pas reconnus ([fprint](https://fprint.freedesktop.org/supported-devices.html){target="_blank" rel="noopener"}). Avant d'installer Linux sur une machine, une recherche « nom de l'ordinateur + Linux » vous évitera des surprises.
+
+::scene
+---
+draw: ["sides", "Mac", "Linux"]
+steps:
+  - "Si vous en avez les moyens, prenez un Mac. Il ne vous demande rien."
+  - "Pour un système gratuit sur une vieille machine, essayez Linux."
+  - "Il faut accepter de bricoler un peu au début."
+  - "Commencez par Zorin OS, sur une clé USB, sans rien effacer."
+  - "La barbe n'a jamais été obligatoire."
+---
+::
 
 ## Alors, Mac ou Linux ?
 

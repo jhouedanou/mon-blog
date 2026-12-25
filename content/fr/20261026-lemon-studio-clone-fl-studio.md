@@ -8,9 +8,32 @@ searchIntent: "Que vaut Lemon Studio, le clone gratuit et open source de FL Stud
 tags: ["opinion", "musique", "IA", "open-source", "vibe coding"]
 ---
 
+::scene
+---
+draw: ["wave", "Lemon Studio"]
+steps:
+  - "Je vous parlais d'ArtCraft, la suite Adobe refaite avec Claude."
+  - "Cette fois, c'est le logiciel de musique FL Studio qui a son clone gratuit."
+  - "Il est open source et s'appelle Lemon Studio."
+  - "Je l'ai testé, et mon verdict est en fin de billet."
+---
+::
+
 Début octobre, je vous parlais d'[ArtCraft, la suite Adobe refaite avec Claude](/fr/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). Cette fois, c'est FL Studio qui a son clone gratuit et open source, et il s'appelle Lemon Studio.
 
 _Mise à jour du 28 octobre 2026 : je l'ai testé. Mon verdict est en fin de billet._
+
+::scene
+---
+draw: ["photo", "/images/articles/lemon-studio.webp"]
+steps:
+  - "Lemon Studio est un logiciel de musique gratuit et open source."
+  - "Il est écrit en Rust et vise Windows, macOS et Linux."
+  - "Son interface reprend celle de FL Studio."
+  - "D'après sa documentation, il ouvre les projets FL Studio et les VST3."
+  - "De nombreux commits sont co-signés par Claude."
+---
+::
 
 ## Lemon Studio, c'est quoi ?
 
@@ -26,11 +49,34 @@ Comme pour ArtCraft, de nombreux commits sur GitHub sont co-signés par Claude.
 
 Le projet n'a aucun lien avec Image-Line, l'éditeur de FL Studio, et sa documentation le précise.
 
+::scene
+---
+draw: ["basket", "pre-alpha"]
+steps:
+  - "D'après ce que j'en ai vu, ça fonctionne couci-couça."
+  - "Le projet le dit lui-même : « Lemon Studio is pre-alpha software. »"
+  - "Pas de version à télécharger, il faut compiler le code source."
+  - "Si j'étais un peu moins noyé de travail, je l'essaierais bien."
+---
+::
+
 ## Ça marche couci-couça
 
 D'après ce que j'en ai vu, ça fonctionne couci-couça, et le projet le dit lui-même : « Lemon Studio is pre-alpha software. » Plusieurs fonctions sont incomplètes, et il n'y a pas de version à télécharger, il faut compiler le logiciel depuis le code source.
 
 Si j'étais un peu moins noyé de travail, je l'essaierais bien.
+
+::scene
+---
+draw: ["disk", "FL Studio", "Lemon"]
+steps:
+  - "Je ne sais pas si j'aime la direction que prend l'industrie."
+  - "On prend un logiciel connu et on le refait avec l'IA."
+  - "L'auteur de Lemon Studio demande que son code n'aille pas dans ArtCraft."
+  - "Celui qui clone FL Studio ne veut pas qu'on reprenne son clone."
+  - "Tout le monde copie tout le monde, et personne ne veut être copié."
+---
+::
 
 ## Mais ça ne me botte plus tant que ça
 
@@ -41,6 +87,18 @@ Fin septembre, c'était la suite Adobe, et aujourd'hui c'est FL Studio. Le sché
 Dans sa documentation, l'auteur de Lemon Studio demande que son code ne soit pas repris dans ArtCraft, en précisant que c'est une demande et non une condition de la licence. Celui qui clone FL Studio ne veut pas qu'on reprenne son clone.
 
 Je comprends sa demande, mais elle montre que quand copier devient facile, tout le monde copie tout le monde, et personne ne veut être copié.
+
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "Les barrières du développement logiciel peuvent tomber."
+  - "Seul avec Claude, on refait un logiciel construit pendant des années."
+  - "C'est une bonne nouvelle pour ceux qui n'ont pas les moyens."
+  - "Mais si tout le monde peut tout refaire, refaire ne suffit plus."
+  - "L'IA rend la copie facile, mais pas la qualité ni l'originalité."
+---
+::
 
 ## Les barrières du développement tombent
 
@@ -55,12 +113,36 @@ Mais si tout le monde peut tout refaire, refaire ne suffit plus. Il faudra miser
 
 L'IA rend la copie facile, mais pas la qualité ni l'originalité. C'est mon avis.
 
+::scene
+---
+draw: ["versus", "Lemon", "FL Studio"]
+steps:
+  - "J'ai fini par trouver le temps d'essayer Lemon Studio."
+  - "Il est très loin de FL Studio."
+  - "Les VST3 ne fonctionnent pas chez moi."
+  - "Mon plug-in favori, le RX1200, plante dès que j'édite un sample."
+---
+::
+
 ## Je l'ai testé (mise à jour du 28 octobre)
 
 J'ai fini par trouver le temps d'essayer Lemon Studio, et il est très loin de FL Studio.
 
 - **Les VST3 ne fonctionnent pas chez moi.** La documentation les annonce pourtant comme utilisables.
 - **Mon plug-in favori plante.** Le RX1200 d'Inphonik, une émulation du sampleur SP-1200, plante dès que j'édite un sample.
+
+::scene
+---
+draw: ["pads", "MorningDAW"]
+link: ["Télécharger MorningDAW", "https://www.morningdaw.com/"]
+steps:
+  - "Regardez plutôt MorningDAW, de Mattias et Nicklas Holmgren."
+  - "Il est gratuit, sans période d'essai, sur macOS, Windows et Linux."
+  - "Lui aussi a l'air vibe codé, certes."
+  - "Mais il est original et ne copie pas un logiciel existant."
+  - "Il a des menus circulaires, un tracker et ses propres synthés."
+---
+::
 
 ## MorningDAW, si vous cherchez un logiciel de musique gratuit
 

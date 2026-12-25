@@ -8,6 +8,18 @@ searchIntent: "Comment installer Adobe XD en 2026 (formule Creative Cloud Pro ou
 tags: ["tutoriel", "design", "adobe", "figma"]
 ---
 
+::scene
+---
+draw: ["laptop", "Adobe XD", "Creative Cloud"]
+steps:
+  - "Vous devez intégrer une maquette Adobe XD, en 2026. Oui, je sais."
+  - "Bonne nouvelle, on peut encore installer Adobe XD."
+  - "Il faut Creative Cloud et la formule Pro, ou son essai gratuit."
+  - "Le web recommande Figma, ou Figpea, une visionneuse gratuite."
+  - "Avec un client qui attend, ce n'est pas toujours aussi fluide."
+---
+::
+
 Vous devez intégrer une maquette qu'un contact vous a envoyée sur Adobe XD, en 2026. Oui, je sais.
 
 Bonne nouvelle, on peut encore installer Adobe XD en 2026. Il faut passer par l'application Creative Cloud et avoir la formule Creative Cloud Pro (l'ex-« Tout Creative Cloud »), ou son essai gratuit.
@@ -15,6 +27,18 @@ Bonne nouvelle, on peut encore installer Adobe XD en 2026. Il faut passer par l'
 La recommandation officielle du web, c'est souvent « utilise Figma » ou « ouvre ça dans [editor.figpea.com](https://editor.figpea.com/){target="_blank" rel="noopener"} », une visionneuse gratuite de fichiers XD et PSD. Sur le papier, c’est beau, mais quand vous avez un client qui attend un livrable et des calques complexes à inspecter, ce n'est pas toujours aussi fluide.
 
 ---
+
+::scene
+---
+draw: ["word", "Oui"]
+steps:
+  - "Oui, mais pour une durée qu'Adobe ne précise pas."
+  - "Sa FAQ le dit, XD est « toujours en mode de maintenance »."
+  - "Plus de nouvelles fonctionnalités, seulement des corrections."
+  - "Adobe promet un préavis important avant la fin du support."
+  - "Il reste dans la formule Pro, sur macOS et Windows seulement."
+---
+::
 
 ## Adobe XD est-il encore disponible en 2026 ?
 
@@ -25,6 +49,19 @@ XD figure toujours dans la liste des applications de [la formule Creative Cloud 
 Puisque Adobe a placé XD en mode maintenance perpétuelle, voici la méthode réaliste pour les gens qui veulent juste bosser, livrer, et passer à autre chose.
 
 ---
+
+::scene
+---
+draw: ["checklist", "Creative Cloud", "Essai gratuit", "Mettre un rappel", "Ouvrir, exporter"]
+link: ["Télécharger Adobe XD", "https://www.adobe.com/download/xd"]
+steps:
+  - "Pas d'installeur indépendant, il faut passer par Creative Cloud."
+  - "Sans la formule Pro, activez l'essai gratuit de sept jours."
+  - "Mettez un rappel pour résilier avant le prélèvement."
+  - "Ouvrez le fichier .xd et exportez immédiatement les ressources."
+  - "Puis fermez l'application et préparez votre transition."
+---
+::
 
 ## Installer Adobe XD en 2026, étape par étape
 
@@ -51,6 +88,18 @@ Si vous croisez encore un designer qui impose XD aujourd'hui, pas besoin de l'ag
 
 ---
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Sur un compte tout neuf, il faut parfois attendre 24 à 48 heures."
+  - "Passé ce délai, contactez le service client d'Adobe."
+  - "Autre cas, de gros blocs de pixels décalés."
+  - "XD demande une carte graphique récente avec des pilotes à jour."
+  - "Mettez-les à jour avant d'accuser votre fichier."
+---
+::
+
 ## XD n'apparaît pas ou s'affiche mal : dépannage
 
 D'après la [FAQ d'Adobe XD](https://helpx.adobe.com/fr/xd/desktop/introduction/faq.html){target="_blank" rel="noopener"} :
@@ -59,6 +108,17 @@ D'après la [FAQ d'Adobe XD](https://helpx.adobe.com/fr/xd/desktop/introduction/
 * **De gros blocs de pixels décalés dans les plans de travail :** XD demande une carte graphique récente avec des pilotes à jour. Mettez-les à jour avant d'accuser votre fichier.
 
 ---
+
+::scene
+---
+draw: ["scale", "XD", "Figma"]
+steps:
+  - "L'écosystème Adobe reste fermé et parfois pénible."
+  - "Figma reste le choix rationnel pour collaborer et transmettre un projet."
+  - "Adobe XD, c'est désormais du legacy."
+  - "On l'ouvre parce qu'on y est forcé."
+---
+::
 
 ## Mon avis sur Figma, Figpea et XD
 
@@ -69,6 +129,17 @@ Figma reste le choix rationnel pour collaborer et transmettre un projet.
 Adobe XD, c'est désormais du legacy, qu'on ouvre parce qu'on y est forcé.
 
 ---
+
+::scene
+---
+draw: ["flow", "Fichier XD", "Livrer", "Figma"]
+steps:
+  - "Si vous devez ouvrir un fichier XD, faites-le."
+  - "Livrez, encaissez."
+  - "Puis proposez une migration complète vers Figma dès le prochain sprint."
+  - "Le but est de finir le projet. Le débat d'outils peut attendre."
+---
+::
 
 ## Après le fichier XD, passez à Figma
 

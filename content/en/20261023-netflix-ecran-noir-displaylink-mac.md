@@ -8,7 +8,31 @@ searchIntent: "How do I watch Netflix on a Mac connected to a DisplayLink dock w
 tags: ["tutorial", "apple", "macos", "hardware", "tech"]
 ---
 
+::scene
+---
+draw: ["blackout", "Netflix"]
+steps:
+  - "On a Mac, one screen connected through DisplayLink is enough."
+  - "Netflix shows a black screen, with sound."
+  - "You can turn off hardware acceleration in Chrome or Edge."
+  - "Or disconnect the DisplayLink screens for the length of the movie."
+  - "Or use a native video output: the HDMI 2 port on the CM555 dock."
+---
+::
+
 On a Mac, Netflix shows a black screen, with sound, as soon as a screen is connected through DisplayLink. Three fixes: turn off hardware acceleration in Chrome or Edge, switch browsers or disconnect the DisplayLink screens for the length of the movie, or plug the screen into a native video output. On the Ugreen CM555 dock, the native output is the **HDMI 2** port.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-pixabay-461461.webp"]
+steps:
+  - "At home, I work on an M1 MacBook, the base model."
+  - "It only handles one external display, and I have two."
+  - "To connect both, I use a Ugreen CM555 dock."
+  - "Its DisplayLink software sends the picture over the USB cable."
+  - "For coding, everything is fine, but not for Netflix."
+---
+::
 
 ## My hardware
 
@@ -27,6 +51,18 @@ To connect both, I use a **Ugreen CM555** dock (model 90325, also sold as the Re
 
 For coding, everything is fine, but not for Netflix.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "The video starts, the sound plays, but the picture stays black."
+  - "One DisplayLink screen can block it everywhere, even on the Mac's own."
+  - "Its software copies the screen's picture, then sends it over USB."
+  - "But Netflix videos are copy-protected."
+  - "So you get a black rectangle instead."
+---
+::
+
 ## Netflix black screen, with sound but no picture
 
 With a DisplayLink screen connected, the video starts, the sound plays, but the picture stays black. DisplayLink acknowledges this in [its documentation](https://support.displaylink.com/knowledgebase/articles/830301-content-protected-video-does-not-play-on-mac-while){target="_blank" rel="noopener"}. Netflix isn't alone, since Disney+, Amazon Prime Video, HBO, YouTube TV, Udemy and iTunes are affected too.
@@ -36,6 +72,18 @@ The most annoying part is that, according to DisplayLink, **as soon as one Displ
 That's because a DisplayLink screen isn't connected to the graphics card. The software copies the screen's picture, then sends it over USB. That's why macOS asks you to give it the "Screen Recording" permission ([Deux Ordis](https://deuxordis.xyz/blog/displaylink-mac-autorisations/){target="_blank" rel="noopener"}, in French). But Netflix videos are copy-protected, so they don't go through that path and you get a black rectangle instead.
 
 Netflix's own help pages don't mention DisplayLink. For a black screen with sound on a Mac, they advise updating your browser or switching to another one, and point out that AirPlay, screen mirroring and Sidecar are no longer supported ([Netflix Help](https://help.netflix.com/en/node/11634){target="_blank" rel="noopener"}).
+
+::scene
+---
+draw: ["checklist", "Chrome or Edge", "Settings", "System", "Acceleration", "Cmd + Q"]
+steps:
+  - "This fix works in Chrome and Edge, not in Safari or Firefox."
+  - "Go to Settings, then System."
+  - "Turn off graphics acceleration, or hardware acceleration."
+  - "Quit the browser completely with Cmd + Q, then open it again."
+  - "If Chrome gets slow, turn the option back on after the movie."
+---
+::
 
 ## Fix 1: turn off hardware acceleration (Chrome or Edge)
 
@@ -51,6 +99,17 @@ Don't skip step 5. On the [DisplayLink forum](https://www.displaylink.org/forum/
 
 Good to know: without acceleration, the processor does all of the browser's graphics work. If Chrome gets slow, turn the option back on after the movie.
 
+::scene
+---
+draw: ["laptop", "Netflix", "Mac's screen"]
+steps:
+  - "DisplayLink also suggests trying another browser."
+  - "Or disconnecting all DisplayLink screens for the length of the movie."
+  - "You then watch the video on the Mac's built-in screen."
+  - "No need to touch the cables: quit DisplayLink Manager."
+---
+::
+
 ## Fix 2: switch browsers or watch on the Mac's screen
 
 DisplayLink also offers two simple options ([DisplayLink support](https://support.displaylink.com/knowledgebase/articles/830301-content-protected-video-does-not-play-on-mac-while){target="_blank" rel="noopener"}):
@@ -59,6 +118,18 @@ DisplayLink also offers two simple options ([DisplayLink support](https://suppor
 - **Temporarily disconnect all DisplayLink screens** for the length of the movie, and watch the video on the Mac's built-in screen.
 
 Tip: no need to touch the cables. DisplayLink screens only work while DisplayLink Manager is running. Quit it from its icon in the menu bar, and the DisplayLink screens go dark. Open it again after the movie.
+
+::scene
+---
+draw: ["screens", "HDMI 1", "HDMI 2"]
+steps:
+  - "To watch on a big screen, you need a native video output."
+  - "On the Ugreen CM555 dock, it's the HDMI 2 port, marked 8K."
+  - "The HDMI 1 port and the DisplayPort go through DisplayLink."
+  - "A base M1 Mac has only one native output."
+  - "The other screen can still get in the way: quit DisplayLink Manager."
+---
+::
 
 ## Fix 3: plug the screen into a native video output
 
@@ -76,6 +147,17 @@ Two limits:
 - **The other screen can still get in the way.** According to DisplayLink, a connected DisplayLink screen can block video on every screen. If the picture stays black on the HDMI 2 screen, quit DisplayLink Manager for the length of the movie, or use fix 1.
 
 To find out which screen is on the native port, quit DisplayLink Manager. The screen that stays on is the one plugged into the native port.
+
+::scene
+---
+draw: ["flow", "Acceleration", "Browser", "Native output"]
+steps:
+  - "Turning off hardware acceleration doesn't work in Safari or Firefox."
+  - "Quitting DisplayLink Manager makes its screen go dark during the movie."
+  - "There is only one native output on a base M1 Mac."
+  - "The Mac's screen is not enough while a DisplayLink screen stays connected."
+---
+::
 
 ## The three fixes in a table
 

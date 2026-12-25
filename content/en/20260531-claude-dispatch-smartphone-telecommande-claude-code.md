@@ -8,6 +8,18 @@ searchIntent: "How to control a Claude Code session from a smartphone with Remot
 tags: ["claude-code", "tools", "productivity", "development"]
 ---
 
+::scene
+---
+draw: ["phone", "Bug in prod", "A client", "Meeting"]
+steps:
+  - "Your smartphone becomes the remote for Claude Code."
+  - "You have to leave, but your code can't wait."
+  - "A bug in prod, a client calling back, a meeting in 20 minutes."
+  - "I go home, switch on the MacBook and let Claude Code run."
+  - "I owe it to Remote Control, which I loosely called Dispatch."
+---
+::
+
 With Claude Code Remote Control, your smartphone becomes the remote for a Claude Code session running on your computer.
 
 There are days when you have to leave, but your code can't wait.
@@ -18,9 +30,33 @@ You could resign yourself to it, call it "office life" and grumble your way thro
 
 I owe this workflow to Remote Control, the Claude Code feature I loosely called Dispatch in the first version of this post. Dispatch proper is its equivalent on the Cowork side, in the Claude Desktop app ([MacStories tried it](https://www.macstories.net/stories/hands-on-with-claude-dispatch-for-cowork/)). The principle of [Remote Control](https://code.claude.com/docs/en/remote-control) is to turn your smartphone into a remote control for your active Claude Code session.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Your code stays on your computer, and so does Claude Code."
+  - "Your phone shows your terminal over an encrypted link."
+  - "No inbound ports open, messages travel over HTTPS."
+  - "You see what Claude is doing, you approve or reject."
+  - "The session transcript, though, is stored by Anthropic."
+---
+::
+
 ## What Claude Code Remote Control does
 
 Your code stays on your computer and Claude Code runs there too. Your phone shows your terminal over an encrypted link: you see what Claude is doing, you write to it, you approve or reject its actions. Your machine opens no inbound ports, it reaches the Anthropic API over HTTPS, and messages travel that way, encrypted with TLS. The session transcript (your messages, Claude's replies, its actions) is stored on Anthropic's servers to stay in sync across your devices; execution and files stay on your computer ([Remote Control documentation](https://code.claude.com/docs/en/remote-control#connection-and-security){target="_blank" rel="noopener"}).
+
+::scene
+---
+draw: ["sides", "Remote", "Dispatch"]
+steps:
+  - "Both are driven from the Claude app on your phone."
+  - "With Remote Control, you pick up a session that is already open."
+  - "With Dispatch, you send a task, Claude decides how to handle it."
+  - "To carry on with work in progress, use Remote Control."
+  - "To hand off a task as you leave, use Dispatch."
+---
+::
 
 ## Choosing between Remote Control and Dispatch
 
@@ -34,6 +70,17 @@ Both are driven from the Claude app on your phone, and in both cases Claude work
 | Plans | Pro, Max, Ultra, Team, Enterprise | Pro, Max, Ultra (not Team or Enterprise) |
 
 To carry on with work in progress, use Remote Control. To hand off a task as you leave, use Dispatch.
+
+::scene
+---
+draw: ["terminal", "claude", "/login", "/rc"]
+steps:
+  - "Open Claude Code in your terminal."
+  - "Sign in with your claude.ai account."
+  - "Type /rc. Claude Code generates a secure link and a QR code."
+  - "Scan the QR code, or open the Claude app and tap Code."
+---
+::
 
 ## Turn on Remote Control in 3 steps
 
@@ -60,6 +107,18 @@ To start a session you can drive remotely straight away, run `claude --remote-co
 **3. Connect your phone**: scan the QR code, or open the official Claude app on iOS or Android, tap **Code** in the navigation and find the matching session in the list. It's marked with a computer icon and a green dot when it's online. If you don't have the app yet, type `/mobile` in Claude Code, which shows a QR code that opens the right app store.
 
 That's it. Your session can now be driven from your phone.
+
+::scene
+---
+draw: ["checklist", "Computer stays on", "You approve", "Plan required", "Notifications"]
+steps:
+  - "Your computer has to stay on. If it sleeps, the session pauses."
+  - "It's not an autonomous agent. By default, you approve."
+  - "Pro, Max, Ultra, Team or Enterprise plan required. No API key."
+  - "Turn on notifications, the requests arrive on your phone."
+  - "I write first, Claude Code fixes afterwards, and I stay in control."
+---
+::
 
 ## What to know before diving in
 

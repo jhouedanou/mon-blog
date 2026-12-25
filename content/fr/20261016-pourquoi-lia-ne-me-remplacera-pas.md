@@ -7,7 +7,29 @@ searchIntent: "L'IA va-t-elle remplacer les développeurs ? Retour d'expérience
 tags: ["IA", "développement", "opinion", "linux", "omarchy"]
 ---
 
+::scene
+---
+draw: ["word", "IA"]
+steps:
+  - "L'IA va-t-elle remplacer les développeurs ?"
+  - "Moi, en tout cas, elle ne me remplacera pas."
+  - "Mais avant de dire pourquoi, il faut dire ce qu'elle est."
+---
+::
+
 L'IA va-t-elle remplacer les développeurs ? Moi, en tout cas, elle ne me remplacera pas. Mais avant de dire pourquoi, il faut dire ce qu'elle est.
+
+::scene
+---
+draw: ["robot", "mot après mot"]
+steps:
+  - "Claude, ChatGPT et Gemini sont des modèles de langage."
+  - "Ils calculent la suite la plus probable, mot après mot."
+  - "Comme ils ont presque tout lu, ils répondent souvent juste."
+  - "Mais un modèle de langage ne sait pas ce que vous voulez."
+  - "Quand il se trompe, il a l'air aussi sûr de lui que quand il a raison."
+---
+::
 
 ## L'IA, c'est quoi ?
 
@@ -19,6 +41,18 @@ Ils ne font que ça, mais comme ils ont presque tout lu, ils répondent souvent 
 
 Mais un modèle de langage ne sait pas ce que vous voulez, il donne ce qui ressemble le plus à votre demande. Il ne connaît pas votre client, votre serveur ou votre projet, sauf si vous lui expliquez, et quand il se trompe, il a l'air aussi sûr de lui que quand il a raison.
 
+::scene
+---
+draw: ["swap", "Copilot", "Claude"]
+steps:
+  - "Pendant longtemps, je ne voulais pas de l'IA."
+  - "À GitHub Copilot, Cursor ou Windsurf, je disais non merci."
+  - "J'avais peur qu'elle me rende mauvais et fasse le travail à ma place."
+  - "Puis j'ai essayé Claude, en gardant la main sur le code."
+  - "Mais je refusais de lui confier une application entière."
+---
+::
+
 ## J'étais réfractaire
 
 Pendant longtemps, je ne voulais pas de l'IA, et à GitHub Copilot, Cursor ou Windsurf, je disais non merci.
@@ -28,6 +62,18 @@ J'avais peur qu'elle me rende mauvais et qu'elle fasse le travail à ma place, p
 Puis j'ai essayé Claude. Je lui posais des questions précises, je m'en servais pour le debug, je gardais la main sur le code, et ça marchait bien.
 
 Mais je refusais de lui confier une application entière, et [le vibe coding](/fr/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite), je le regardais de loin et j'en pensais tout le mal possible.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-gabby-k-5200784.webp"]
+steps:
+  - "Je ne vais pas mentir, je m'en sers tous les jours."
+  - "Pour ma nièce, je prépare ses guides de révision avec l'IA."
+  - "Pour le debug, je colle le message d'erreur et on cherche ensemble."
+  - "Pour les tâches pénibles, comme reformuler un mail délicat."
+  - "L'IA le fait, je vérifie, et je passe à autre chose."
+---
+::
 
 ## L'IA est utile
 
@@ -41,6 +87,18 @@ Je ne vais pas mentir, je m'en sers tous les jours.
 
 ![Une écolière fait ses devoirs à une table, à côté d'un réveil](/images/articles/pexels-gabby-k-5200784.webp)
 
+::scene
+---
+draw: ["photo", "/images/articles/pexels-realtoughcandy-11034131.webp"]
+steps:
+  - "Et puis il y a Omarchy, la distribution Linux de DHH."
+  - "Je n'ai jamais été aussi heureux sous Linux."
+  - "Linux n'est pas devenu plus simple, mais Claude résout tous mes problèmes."
+  - "Avant, un bug sous Linux, c'était une soirée perdue."
+  - "Maintenant, c'est souvent réglé en quelques minutes."
+---
+::
+
 ## Linux avec Omarchy et Claude
 
 Et puis il y a Omarchy, la distribution Linux de DHH, que j'ai [installée sur mon vieux MacBook Pro de 2017](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017). Oui, après avoir [juré que je ne toucherais pas à Omarchy](/fr/20261008-omarchy-dhh-homme-dotfiles), je sais.
@@ -50,6 +108,18 @@ Je n'ai jamais été aussi heureux sous Linux, ce que des années de forums n'av
 Avant, un bug sous Linux, c'était une soirée perdue, alors que maintenant je colle le message d'erreur dans le terminal et c'est souvent réglé en quelques minutes.
 
 ![Un autocollant de Tux, la mascotte de Linux, posé sur un bac à glaçons](/images/articles/pexels-realtoughcandy-11034131.webp)
+
+::scene
+---
+draw: ["sides", "IA", "moi"]
+steps:
+  - "Le code, l'IA l'écrit vite. Ce qui coûte cher, c'est le reste."
+  - "Savoir ce qu'on veut construire, vérifier, être là quand ça casse."
+  - "L'IA me rend plus rapide sans me remplacer."
+  - "Le développeur qui risque sa place, c'est celui qui refuse l'IA."
+  - "J'en sais quelque chose, c'était moi."
+---
+::
 
 ## Alors, l'IA va-t-elle remplacer les développeurs ?
 
@@ -66,7 +136,7 @@ Un jour, une IA saura peut-être décider quoi construire, dire non à un client
 
 En attendant, l'IA me rend plus rapide sans me remplacer, et le développeur qui risque sa place, c'est celui qui refuse l'IA. J'en sais quelque chose, c'était moi.
 
-_Photos : [Tara Winstead](https://www.pexels.com/@tara-winstead/){target="_blank" rel="noopener"}, [Julio Lopez](https://www.pexels.com/@julio-lopez-75309646/){target="_blank" rel="noopener"}, [Monstera Production](https://www.pexels.com/@gabby-k/){target="_blank" rel="noopener"} et [RealToughCandy.com](https://www.pexels.com/@realtoughcandy/){target="_blank" rel="noopener"}, sur Pexels._
+_Photos : [Tara Winstead](https://www.pexels.com/@tara-winstead/){target="_blank" rel="noopener"}, [Monstera Production](https://www.pexels.com/@gabby-k/){target="_blank" rel="noopener"} et [RealToughCandy.com](https://www.pexels.com/@realtoughcandy/){target="_blank" rel="noopener"}, sur Pexels._
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com), ancien réfractaire, pas encore remplacé*

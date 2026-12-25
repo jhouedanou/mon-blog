@@ -8,11 +8,34 @@ searchIntent: "PureMac est-il un bon nettoyeur Mac gratuit et open source, sans 
 tags: ["macOS", "open-source", "nettoyeur", "PureMac", "logiciel gratuit", "Homebrew"]
 ---
 
+::scene
+---
+draw: ["clean", "256 Go"]
+steps:
+  - "Apple vend des SSD soudés, souvent limités à 256 Go."
+  - "Caches, logs et restes d'applis y prennent beaucoup de place."
+  - "La plupart des gens se tournent vers des applis comme CleanMyMac."
+  - "Le souci, c'est l'abonnement payant et la télémétrie."
+  - "J'ai donc testé une alternative gratuite et open source, PureMac."
+---
+::
+
 Si tu cherches un nettoyeur Mac gratuit et open source, c'est sans doute que tu as un Mac récent (Air, Mac mini, MacBook Pro d'entrée de gamme) et que tu connais le problème : Apple vend des disques SSD soudés, non extensibles, souvent limités à 256 Go. Chaque gigaoctet compte donc, et les fichiers cache, logs et restes d'applications désinstallées finissent par prendre beaucoup de place.
 
 Pour régler ça, la plupart des gens se tournent vers des applis comme CleanMyMac. Le souci, c'est l'abonnement payant, la télémétrie activée par défaut et des alertes du style « 47 Go de fichiers dangereux détectés ! » qui te font paniquer pour rien. J'ai donc testé une alternative, PureMac.
 
 ---
+
+::scene
+---
+draw: ["laptop", "PureMac", "open-source"]
+steps:
+  - "PureMac est un désinstalleur et nettoyeur macOS gratuit."
+  - "Pas d'abonnement, pas de compte à créer, pas de télémétrie."
+  - "Il est open-source, et l'appli ne « phone home » jamais."
+  - "Le code est public, tu peux vérifier toi-même ce qu'elle fait."
+---
+::
 
 ## C'est quoi, PureMac ?
 
@@ -21,6 +44,18 @@ PureMac est un désinstalleur et nettoyeur macOS gratuit et open-source, sous li
 Le code est public, donc si tu es développeur (ou juste curieux : [pas besoin d'être dev pour aimer Mac et Linux](/fr/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux)), tu peux vérifier toi-même ce que l'appli fait avant de supprimer quoi que ce soit.
 
 ---
+
+::scene
+---
+draw: ["terminal", "brew install --cask puremac"]
+link: ["Télécharger PureMac", "https://github.com/momenbasel/PureMac/releases/latest"]
+steps:
+  - "Le plus simple, c'est Homebrew, dans le terminal."
+  - "Sinon, télécharge le .dmg depuis la page Releases sur GitHub."
+  - "Il est signé et notarisé par Apple, sans avertissement Gatekeeper."
+  - "Tu peux aussi compiler toi-même depuis les sources."
+---
+::
 
 ## Installer PureMac
 
@@ -47,6 +82,18 @@ open build/Build/Products/Release/PureMac.app
 
 ---
 
+::scene
+---
+draw: ["checklist", "Désinstalleur", "Fichiers orphelins", "Caches Node", "Corbeille macOS"]
+steps:
+  - "Il désinstalle une appli et traque les fichiers qu'elle a laissés."
+  - "Il repère les fichiers orphelins d'applis déjà supprimées."
+  - "Il vide les caches système et ceux de npm, yarn et pnpm."
+  - "Désinstallation, orphelins et doublons passent par la Corbeille."
+  - "Le reste peut supprimer définitivement, relis bien ta sélection."
+---
+::
+
 ## Ce que ce nettoyeur Mac gratuit fait concrètement
 
 - **Désinstalleur d'applis** : quand tu supprimes une appli, PureMac traque tous les fichiers qu'elle a laissés (préférences, cache, containers, logs) grâce à un moteur de correspondance en 10 niveaux.
@@ -60,6 +107,18 @@ Attention : seules la désinstallation d'applis, la suppression des fichiers orp
 Autre point honnête, l'appli n'essaie pas de « libérer l'espace purgeable », contrairement à d'autres nettoyeurs. Cet espace est géré par macOS lui-même et aucune appli tierce ne peut le libérer de façon fiable. PureMac te le montre, sans le compter comme « à supprimer ».
 
 ---
+
+::scene
+---
+draw: ["versus", "CleanMyMac", "PureMac"]
+steps:
+  - "PureMac est gratuit, CleanMyMac est à 40 $+/an, sur abonnement."
+  - "PureMac n'a aucune télémétrie, CleanMyMac en a."
+  - "Les deux font à peu près le même travail de nettoyage."
+  - "L'écart se joue sur la confiance."
+  - "Même accès complet au disque, mais seul PureMac montre son code."
+---
+::
 
 ## Comparatif PureMac vs CleanMyMac
 
@@ -78,11 +137,33 @@ Les deux font à peu près le même travail de nettoyage, et l'écart se joue su
 
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "PureMac a besoin de l'accès complet au disque."
+  - "Sans cette permission, une partie du nettoyage reste hors de portée."
+  - "L'onboarding au premier lancement t'accompagne pour l'activer."
+  - "Si ça bloque, l'appli ouvre elle-même les réglages système."
+---
+::
+
 ## Les permissions demandées
 
 PureMac a besoin de l'accès complet au disque (Full Disk Access) pour lire les dossiers protégés par macOS (Mail, Safari, containers d'applis). Sans cette permission, une partie des catégories de nettoyage et des containers d'applis reste hors de portée. L'onboarding au premier lancement t'accompagne pour l'activer, et si ça bloque, l'appli ouvre elle-même les réglages système et relance automatiquement le nettoyage une fois la permission accordée.
 
 ---
+
+::scene
+---
+draw: ["tag", "gratuit", "abonnement"]
+steps:
+  - "Je gère des serveurs et plusieurs machines au quotidien."
+  - "Ni abonnement ni confiance aveugle, c'est exactement ce qu'il faut."
+  - "MacSai et Mole sont deux autres alternatives gratuites."
+  - "Si tu veux tester, brew install --cask puremac."
+---
+::
 
 ## Mon avis
 

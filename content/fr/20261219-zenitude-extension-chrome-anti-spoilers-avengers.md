@@ -7,7 +7,30 @@ searchIntent: "Comment éviter les spoilers d'Avengers: Doomsday et de Secret Wa
 tags: ["tech", "cinéma", "marvel", "afrique"]
 ---
 
+::scene
+---
+draw: ["cinema", "Doomsday"]
+steps:
+  - "Je suis allé voir Avengers: Doomsday au cinéma."
+  - "Ce que je ne vous ai pas raconté, c'est la séance."
+  - "J'avais décidé de ne plus jamais aller au cinéma avec des Abidjanais."
+  - "La séance m'a rappelé pourquoi."
+---
+::
+
 Bon, je suis allé voir Avengers: Doomsday au cinéma, et je vous ai déjà dit [ce que je pense du film](/fr/20261219-avengers-doomsday-critique-pas-catastrophe). Ce que je ne vous ai pas raconté, c'est la séance, qui m'a rappelé pourquoi, après Matrix Revolutions et Black Panther: Wakanda Forever, j'avais décidé de ne plus jamais aller au cinéma avec des Abidjanais.
+
+::scene
+---
+draw: ["megaphone", "tout spoiler"]
+steps:
+  - "J'avais acheté mon billet en ligne pour éviter la cohue et la file."
+  - "Et j'avais choisi ma place pour éviter les voisins."
+  - "C'était sans compter sur le « je vais tout spoiler à l'avance »."
+  - "Ou sur la voisine de derrière qui donne des coups de pied."
+  - "Ou sur la meuf assise à côté de vous, avec quatre rangées vides."
+---
+::
 
 ## J'avais pourtant tout prévu
 
@@ -15,11 +38,35 @@ Cette fois, j'avais mis toutes les chances de mon côté. J'avais acheté mon bi
 
 C'était sans compter sur le « je suis là pour impressionner ma petite amie, donc je vais tout spoiler à l'avance ». Ou sur la voisine de derrière qui donne des coups de pied dans le siège. Ou sur la meuf qui vient s'asseoir à côté de vous alors qu'elle a quatre rangées vides.
 
+::scene
+---
+draw: ["feed", "spoiler"]
+steps:
+  - "Une application ne peut pas réparer la bonne éducation."
+  - "Contre les coups de pied et la voisine collée, je n'ai rien."
+  - "Par contre, le spoiler ne reste pas dans la salle."
+  - "Vous le retrouvez sur Internet, dans un titre ou un commentaire."
+  - "Donc j'ai fait une extension Chrome, et je l'ai appelée Zenitude."
+---
+::
+
 ## Ce qu'une appli peut faire
 
 Je sais qu'une application ne peut pas réparer la bonne éducation, donc contre les coups de pied et la voisine collée, je n'ai rien. Là, il faut changer de place, si c'est possible. Par contre, le spoiler ne reste pas dans la salle. Vous le retrouvez sur Internet, dans un titre de vidéo ou dans un commentaire, et là, je peux faire quelque chose pour ceux qui le souhaitent.
 
 Donc, en tant que [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, j'ai fait une extension Chrome, et je l'ai appelée Zenitude.
+
+::scene
+---
+draw: ["photo", "/images/articles/zenitude-spoilers-masques.webp"]
+steps:
+  - "Zenitude part d'une liste de mots-clés, comme Avengers ou Secret Wars."
+  - "Sur tous les sites, elle floute chaque bloc qui en contient un."
+  - "Vous changez la liste, et elle sert pour une série ou un match."
+  - "Elle n'envoie aucune donnée, tout reste dans votre navigateur."
+  - "Elle ne voit pas un spoiler dans une image ou une vidéo."
+---
+::
 
 ## Comment Zenitude masque les spoilers
 
@@ -33,6 +80,18 @@ Comme tout part de la liste, vous pouvez la changer. Vous ouvrez les réglages, 
 
 Alors oui, je sais, elle a une limite. Elle lit le texte de la page, donc elle ne voit pas un spoiler écrit dans une image ou dit dans une vidéo. C'est pour ça que sur les sites de vidéo comme YouTube, dès qu'elle détecte un spoiler, elle ouvre une petite fenêtre qui vous propose de flouter toute la page, et elle met la vidéo en pause si vous acceptez.
 
+::scene
+---
+draw: ["photo", "/images/articles/zenitude-ou-regarder-cote-divoire.webp"]
+steps:
+  - "Chez vous, il faut encore savoir où trouver les films légalement."
+  - "J'ai donc ajouté à Zenitude un onglet « Où regarder »."
+  - "Vous choisissez votre pays parmi les 54 pays africains."
+  - "Pour la Côte d'Ivoire, JustWatch ne recense aucune offre."
+  - "JustWatch ne voit pas tout. Vérifiez aussi dans votre pays."
+---
+::
+
 ## Et pour regarder les Marvel chez soi
 
 Masquer les spoilers ne règle pas le problème de la salle. Si, comme moi, vous préférez finalement regarder les films chez vous, il faut encore savoir où les trouver légalement, et c'était déjà mon seul reproche dans le billet sur Doomsday : le film dépend de Disney+, alors que Disney+ est inaccessible chez nous.
@@ -44,6 +103,19 @@ J'ai donc ajouté à Zenitude un onglet « Où regarder ». Vous choisissez votr
 Le résultat confirme ce que j'écrivais. J'ai relevé les données le 19 décembre 2026, et pour la Côte d'Ivoire, JustWatch ne recense aucune offre pour ces sept titres, alors qu'en Afrique du Sud et en Égypte, Loki est sur Disney+. Pour 25 pays, dont le Bénin et le Togo, JustWatch n'a pas de page du tout.
 
 Par contre, JustWatch ne voit pas tout. Disney+ a été [lancé au Maroc en juin 2022](https://press.disneyplus.com/news/disney-plus-sets-dates-for-summer-2022-launches){target="_blank" rel="noopener"}, et le relevé n'affiche pourtant aucune offre pour le Maroc. Vérifiez donc aussi auprès des services disponibles dans votre pays.
+
+::scene
+---
+draw: ["checklist", "Le dossier GitHub", "chrome://extensions", "Mode développeur", "Charger l'extension"]
+link: ["Télécharger Zenitude", "https://github.com/jhouedanou/zenitude"]
+steps:
+  - "Zenitude n'est pas sur le Chrome Web Store. Le code est sur GitHub."
+  - "Vous téléchargez le dossier et vous ouvrez chrome://extensions."
+  - "Vous activez le mode développeur et chargez l'extension non empaquetée."
+  - "Donc voilà, pour le spoiler, il y a maintenant Zenitude."
+  - "Pour la voisine de derrière, je cherche encore."
+---
+::
 
 ## Comment l'installer
 

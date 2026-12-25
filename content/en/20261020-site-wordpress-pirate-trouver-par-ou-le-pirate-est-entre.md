@@ -8,9 +8,33 @@ searchIntent: "My WordPress site was hacked: what should I do first, and how do 
 tags: ["tutorial", "wordpress", "security", "development"]
 ---
 
+::scene
+---
+draw: ["folder", "logs"]
+steps:
+  - "On a hacked WordPress site, copy the logs before you clean anything."
+  - "Then look for the way in."
+  - "Otherwise the attacker will come back the same way."
+  - "On a site I had to get back on its feet, I found a guessed password."
+  - "Then a plugin the attacker installed from the dashboard."
+---
+::
+
 On a hacked WordPress site, before you clean anything, copy the server logs. Then look for the way in: a burst of `POST /wp-login.php` followed by a successful login means the password was guessed; an `upload-plugin` right after means the attacker installed their own plugin from the dashboard. Until you know how they got in, they'll come back the same way, even after a clean restore.
 
 That's exactly what I found on a site I had to get back on its feet. Here's the method, commands included.
+
+::scene
+---
+draw: ["swap", "Delete", "Copy"]
+steps:
+  - "The first instinct is to delete everything and restore a backup."
+  - "That's the best way to erase the evidence."
+  - "First copy the logs, then archive the hacked site."
+  - "Change the passwords, then find the way in."
+  - "Only then, clean up or restore."
+---
+::
 
 ## What to do first when a WordPress site is hacked
 
@@ -47,6 +71,18 @@ wp user update <username> --prompt=user_pass
 
 `wp config shuffle-salts` changes the secret keys in `wp-config.php`, which makes every login cookie invalid, the attacker's included. `--prompt=user_pass` asks for the new password without leaving it in your shell history. Repeat for every administrator account.
 
+::scene
+---
+draw: ["terminal", "203.0.113.45", "[12/Aug/2026:03:14:07]", "POST /wp-login.php", "200"]
+steps:
+  - "WordPress doesn't record login attempts."
+  - "The evidence lives in the web server's access log."
+  - "Without SSH, download the raw logs from the control panel."
+  - "Each line gives the IP, the date, the request and a response code."
+  - "That code is what we're after."
+---
+::
+
 ## Where to find the server logs
 
 WordPress doesn't record login attempts. It only keeps open sessions, with the date, IP address and browser, in the database (more on that below). The rest of the evidence lives in the web server's access log, which records every request: IP address, date, page requested, response code.
@@ -68,6 +104,18 @@ A log line looks like this (the common "combined" format):
 ```
 
 In order: the IP, the date, the request, then the **response code** (`200` here). That code is what we're after.
+
+::scene
+---
+draw: ["browser", "wp-login.php", "302"]
+steps:
+  - "Wrong password, and the login page wp-login.php answers 200."
+  - "Right password, and it answers 302, a redirect."
+  - "A brute-force attack leaves hundreds of 200s, then one 302."
+  - "Many failures, then a success: the password was guessed."
+  - "A success with no failures, and the attacker already had it."
+---
+::
 
 ## Lead 1: a guessed admin password
 
@@ -109,6 +157,18 @@ wp user session list <username> --fields=login_time,ip,ua
 - **A burst on `xmlrpc.php`, then a single `302` on `wp-login.php`**: same thing. The password was found through `xmlrpc.php`, then used on the login page, which is why it shows no failures.
 - **A success with no failures anywhere, from an unknown IP**: the attacker already had the password, through one reused elsewhere, a phishing email, or spyware on an editor's computer. That's the [fake Zoho renewal email](/en/20260831-faux-mail-renouvellement-zoho-358-dollars) scenario, where the attacker asks for the password instead of guessing it.
 
+::scene
+---
+draw: ["terminal", "POST /wp-admin/update.php", "?action=upload-plugin"]
+steps:
+  - "Once an administrator, the attacker doesn't need a vulnerability."
+  - "WordPress gives them a button to upload a plugin."
+  - "They send a ZIP file, and their code runs on the server."
+  - "In the logs, look for an upload-plugin nobody on the team made."
+  - "A plugin nobody installed is suspicious, even if called 'security'."
+---
+::
+
 ## Lead 2: a malicious plugin uploaded via wp-admin
 
 Once they're an administrator, the attacker doesn't need a vulnerability, because WordPress gives them a button, **Plugins > Add New > Upload Plugin**. They send a ZIP file, WordPress installs it, and the attacker's code runs on the server. That upload goes through a specific address, and the activation that follows gives away the plugin's folder name:
@@ -142,6 +202,17 @@ zgrep -h '/wp-content/plugins/PLUGIN-NAME/' ~/investigation/logs/*
 
 Don't trust the name. A malicious plugin often picks a reassuring one, close to a well-known caching, security or SEO plugin. A plugin nobody installed is suspicious, even if it's called "security".
 
+::scene
+---
+draw: ["flow", "Username", "Password", "Plugin"]
+steps:
+  - "You have one or two IP addresses: pull out everything they did."
+  - "The username lookup, the password attempts, the login."
+  - "Then the plugin upload and the calls to its PHP file."
+  - "The time of each step tells you which backup predates the attack."
+---
+::
+
 ## Rebuild the timeline
 
 You now have one or two IP addresses. Pull out everything they did, in order:
@@ -162,6 +233,18 @@ wp user list --role=administrator --fields=ID,user_login,user_email,user_registe
 ```
 
 If an account was created on the day of the attack, with an address nobody recognizes, write it down, then delete it.
+
+::scene
+---
+draw: ["bug"]
+link: ["See WP-CLI", "https://wp-cli.org/"]
+steps:
+  - "No suspicious 302 and no upload: the attacker got in somewhere else."
+  - "Plugin vulnerability, stolen FTP or SSH access, infected neighbor site."
+  - "The WP-CLI tool compares the files against the originals."
+  - "If nobody knows where a plugin came from, it may be the culprit."
+---
+::
 
 ## If the logs show neither
 
@@ -184,6 +267,18 @@ wp plugin verify-checksums --all
 
 A plugin WP-CLI can't find checksums for isn't in the official directory. If it's a premium or custom plugin, compare it by hand against a fresh copy from the vendor. If nobody knows where it came from, you may have found the culprit.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Finding the way in is useless if you leave it open."
+  - "Long, unique passwords, plus two-factor authentication."
+  - "Fewer administrators, and no more plugin installs from the dashboard."
+  - "Limit login attempts."
+  - "First check nothing is left behind, like a second admin account."
+---
+::
+
 ## Close the door
 
 Finding the way in is useless if you leave it open. For a guessed password and a plugin uploaded through wp-admin, the minimum:
@@ -201,6 +296,18 @@ In return, automatic updates stop too, security updates included. They then go t
 - **Limit login attempts**, and block `xmlrpc.php` if nothing uses it (mobile app, Jetpack).
 
 These settings only help if you've first checked that nothing is left behind: a forgotten plugin, a second admin account, or a script that recreates the backdoor. That will be the subject of an upcoming post.
+
+::scene
+---
+draw: ["bots"]
+steps:
+  - "On that site, no unknown vulnerability and no genius hacker."
+  - "The password was guessed, and WordPress did the rest."
+  - "Everything was in the logs, if you read them before wiping."
+  - "The bots try the same addresses on every site."
+  - "So no site is too small to get hacked."
+---
+::
 
 ## What I take away from it
 

@@ -9,6 +9,18 @@ tags: ["society", "africa", "opinion"]
 summary: "A community manager in the book trade who posts as if he were at the grin, among friends and with no filter. A company's social media accounts call for more care and respect."
 ---
 
+::scene
+---
+draw: ["chat", "everything", "and nothing", "no filter"]
+steps:
+  - "A grin is an informal group of friends."
+  - "You argue about everything and nothing, often without filter."
+  - "Social media is not a grin."
+  - "You expect rigour and respect from a community manager."
+  - "Certain professionals have forgotten these basics."
+---
+::
+
 **Hello.**
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/XBmb1g9j3Ac" title="When a Community Manager mistakes social media for the Grin (YouTube video)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -19,6 +31,17 @@ Thinking rigorously, respecting others, weighing your words: these are qualities
 
 Yet sometimes you get the feeling that certain professionals have forgotten these basics.
 
+::scene
+---
+draw: ["photo", "/images/articles/bescherelle/01.webp"]
+steps:
+  - "He is a community manager in the Ivorian book trade."
+  - "He thought it wise to comment on how well women master French."
+  - "His 'solution' was to hand out a Bescherelle grammar guide."
+  - "This reaction mixes arrogance with shaky grammar."
+---
+::
+
 ## A dismaying step backwards
 
 Recently, the community manager of a well-known player in the Ivorian book trade thought it wise to comment on how well women master the French language, in a manner that was, to put it mildly... clumsy.
@@ -28,6 +51,18 @@ His "solution" was to hand out a Bescherelle grammar guide, with a dash of sarca
 ![Sexist comment from the community manager about women and iPhones](/images/articles/bescherelle/01.webp)
 
 On top of the open contempt, this reaction mixes arrogance with shaky grammar.
+
+::scene
+---
+draw: ["swap", "illettrés", "illettrées"]
+steps:
+  - "He writes « tête d'illettrés », heads of illiterates, about women."
+  - "The word is masculine plural, while the subject is feminine."
+  - "The correct form would be « tête d'illettrées »."
+  - "He also writes 'what they are serving us', as if serving a coffee."
+  - "You cannot correct others while forgetting basic agreement rules."
+---
+::
 
 ## If you want to correct people, you'd better be flawless
 
@@ -49,6 +84,18 @@ A few observations:
 
 So what was meant as a critique of other people's French backfires on its author, because you cannot [correct others' grammar](/en/20250326-lhistoire-de-gregoire) while forgetting basic agreement rules. Above all, it is never appropriate to pass such a sweeping judgement, let alone in a contemptuous tone, when you're addressing a wide and potentially young audience from an institutional page.
 
+::scene
+---
+draw: ["photo", "/images/articles/bescherelle/03.webp"]
+steps:
+  - "A community manager is supposed to promote an institution."
+  - "He uses the page to settle personal scores."
+  - "With sexist clichés and reckless judgements."
+  - "It's a way of thinking borrowed from the codes of the manosphere."
+  - "Next logical step: ban women from libraries on Friday evenings."
+---
+::
+
 ## The irony of the critic's stance
 
 The community manager is supposed to promote an institution and carry cultural messages, and he uses the page to settle personal scores, with sexist clichés and reckless judgements.
@@ -65,6 +112,18 @@ For those not yet familiar with that peculiar universe, I've already explored th
 (*Two years later, it hasn't aged a bit.*)
 
 Next logical step: ban women from libraries on Friday evenings, or only let them into the "romance" and "self-help" shelves on the right for "the girls who dream", with political essays and *The 48 Laws of Power* on the left for "the real thinkers", the alpha males.
+
+::scene
+---
+draw: ["photo", "/images/articles/bescherelle/00.webp"]
+steps:
+  - "This post is a call for professionalism and respect."
+  - "The bookshop issued a firm clarification, which I applaud."
+  - "It was just one CM, poorly trained or poorly supervised."
+  - "Ladies, be yourselves."
+  - "That's what bothers some people, and that's a good thing."
+---
+::
 
 ## A call to do better
 
