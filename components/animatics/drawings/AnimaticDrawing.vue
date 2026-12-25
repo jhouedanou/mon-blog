@@ -1,5 +1,5 @@
 <template>
-  <!-- Un dessin animé par son nom : voir data/animatics/plans.js. -->
+  <!-- Un dessin animé par son nom : voir .claude/skills/scenes-billet/dessins.md. -->
   <svg class="drawing" viewBox="0 0 600 600" aria-hidden="true"><component :is="family" :name="name" :args="args" :p="p" /></svg>
 </template>
 

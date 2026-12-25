@@ -144,7 +144,7 @@ i18n: {
         // Ajouter ici le nom de toute nouvelle icône utilisée dans un template.
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_downward,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,pause,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
+          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,pause,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
         },
         { rel: 'apple-touch-icon', sizes: '57x57', href: '/apple-icon-57x57.png' },
         { rel: 'apple-touch-icon', sizes: '60x60', href: '/apple-icon-60x60.png' },
@@ -207,8 +207,8 @@ i18n: {
     ...buildRedirectRouteRules(301),
   },
   hooks: {
-    // Scènes des billets : sans ça, Nuxt précharge celles de tous les billets sur
-    // chaque page, même en mode classique. ArticleAnimatic charge la bonne.
+    // Dessins des scènes : sans ça, Nuxt les précharge tous sur chaque page, même
+    // quand on lit le texte. components/content/Scene.vue charge le bon.
     'build:manifest'(manifest) {
       const animatics = /components\/animatics\//
       for (const chunk of Object.values(manifest)) {
