@@ -29,7 +29,8 @@ export function useDrawing(props) {
   /** Taille de texte qui tient dans `room`, sans dépasser `max`. */
   const fit = (text, room, max, mono = false) => {
     const t = String(text)
-    const units = t.length * (mono ? 0.61 : 0.6)
+    // Une capitale est plus large qu'une minuscule.
+    const units = mono ? t.length * 0.61 : (t.length + (t.match(/\p{Lu}/gu) || []).length * 0.35) * 0.6
     return Math.min(max, room / Math.max(units, 0.6)).toFixed(1)
   }
   const typed = (text, from, to) => String(text).slice(0, Math.ceil(String(text).length * segment(props.p, from, to)))
