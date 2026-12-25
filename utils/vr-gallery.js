@@ -68,8 +68,7 @@ export function createVrGallery({ scene, articles, filters, matches, texts, form
   }
   function spacing(ctx, px) { if ('letterSpacing' in ctx) ctx.letterSpacing = `${px}px` }
   function wrap(ctx, text, maxW, maxLines) {
-    // Chinois : pas d'espaces entre les mots, on peut couper à chaque sinogramme.
-    const words = String(text || '').match(/[\p{Script=Han}][，。：；？！、」』）》”]*|[^\s\p{Script=Han}]+|\s+/gu) || []
+    const words = String(text || '').match(/\S+|\s+/g) || []
     const lines = []
     let line = ''
     for (let i = 0; i < words.length; i++) {

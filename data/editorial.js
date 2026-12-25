@@ -1,5 +1,4 @@
 import { getArticleTags, slugifyTag } from '../utils/tags.js'
-import { THEMES_ZH, TAG_INTRODUCTIONS_ZH, TAG_FALLBACK_ZH } from './editorial-zh.js'
 
 export const THEME_DEFINITIONS = [
   {
@@ -89,8 +88,6 @@ const TAG_INTRODUCTIONS = {
 export function localizeTheme(theme, locale) {
   if (!theme) return theme
   const lang = typeof locale === 'string' ? locale : locale?.value
-  const chinese = THEMES_ZH[theme.slug]?.[lang]
-  if (chinese) return { ...theme, ...chinese }
   if (lang === 'en' && theme.en) return { ...theme, ...theme.en }
   return theme
 }
@@ -122,7 +119,6 @@ const TAG_INTRODUCTIONS_EN = {
 export function getTagIntroduction(tag, locale) {
   const key = slugifyTag(tag)
   const lang = typeof locale === 'string' ? locale : locale?.value
-  if (TAG_FALLBACK_ZH[lang]) return TAG_INTRODUCTIONS_ZH[lang][key] || TAG_FALLBACK_ZH[lang](tag)
   if (lang === 'en') {
     return TAG_INTRODUCTIONS_EN[key] || `A selection of articles about ${String(tag || '').toLowerCase()}, drawn from the experiences and subjects covered on this blog.`
   }

@@ -9,8 +9,6 @@ export const drawingProps = {
   p: { type: Number, default: 1 },
 }
 
-const HAN = /[\u3400-\u9fff\u3000-\u303f\uff00-\uffef]/g
-
 /** Outils communs aux dessins de components/animatics/drawings/. */
 export function useDrawing(props) {
   const { locale } = useI18n()
@@ -31,7 +29,7 @@ export function useDrawing(props) {
   /** Taille de texte qui tient dans `room`, sans dépasser `max`. */
   const fit = (text, room, max, mono = false) => {
     const t = String(text)
-    const units = (t.length + (t.match(HAN) || []).length * 0.75) * (mono ? 0.61 : 0.6)
+    const units = t.length * (mono ? 0.61 : 0.6)
     return Math.min(max, room / Math.max(units, 0.6)).toFixed(1)
   }
   const typed = (text, from, to) => String(text).slice(0, Math.ceil(String(text).length * segment(props.p, from, to)))

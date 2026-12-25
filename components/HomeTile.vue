@@ -37,11 +37,10 @@ const props = defineProps({
   eager: { type: Boolean, default: false },
 })
 
-/** Un titre court s'écrit en grand. Un signe chinois compte double. */
+/** Un titre court s'écrit en grand. */
 const scale = computed(() => {
-  const wide = (props.title.match(/[\u3000-\u9fff\uff00-\uffef]/g) || []).length
-  const word = Math.max(...props.title.split(/[\s\u202f\u00a0\u3000-\u9fff\uff00-\uffef-]+/).map((w) => w.length))
-  return Math.min(1, Math.max(0.6, Math.sqrt(26 / (props.title.length + wide))), 11 / word).toFixed(3)
+  const word = Math.max(...props.title.split(/[\s\u202f\u00a0-]+/).map((w) => w.length))
+  return Math.min(1, Math.max(0.6, Math.sqrt(26 / props.title.length)), 11 / word).toFixed(3)
 })
 </script>
 
@@ -90,8 +89,6 @@ const scale = computed(() => {
   line-height: 1.04;
   text-wrap: balance;
   overflow-wrap: break-word;
-
-  &:lang(zh) { letter-spacing: 0; }
 }
 
 .tile__date { font-size: 0.875rem; }

@@ -1,23 +1,12 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import { SITE_URL, SITE_NAME } from './utils/site.js'
 import { buildRedirectRouteRules } from './redirects.js'
-import { readdirSync } from 'node:fs'
-import { CHINESE_LOCALES, ENTRY_REFERRER_KEY } from './utils/i18n.js'
-
-// Billets pas encore traduits en chinois, sous la forme de leur URL.
-// scripts/check-og-cards.mjs vérifie qu'un billet traduit existe dans les trois
-// variantes : comparer avec un seul dossier suffit donc.
-const slugsOf = (lang) => readdirSync(new URL(`./content/${lang}`, import.meta.url))
-  .filter((name) => name.endsWith('.md'))
-  .map((name) => name.replace(/\.md$/, '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, '-'))
-const chineseSlugs = new Set(slugsOf('zh-cn'))
-const untranslatedSlugs = slugsOf('fr').filter((slug) => !chineseSlugs.has(slug))
+import { ENTRY_REFERRER_KEY } from './utils/i18n.js'
 
 export default defineNuxtConfig({
   target: 'static',
 
   devtools: { enabled: false },
-  appConfig: { untranslatedSlugs },
   modules: [
     '@nuxt/content', 
     '@nuxt/image',
@@ -28,10 +17,6 @@ i18n: {
   locales: [
     { code: 'fr', name: 'Français', language: 'fr-FR', file: 'fr-FR.js' },
     { code: 'en', name: 'English', language: 'en-US', file: 'en-US.js' },
-    // Mandarin simplifié, mandarin traditionnel, cantonais écrit.
-    { code: 'zh-cn', name: '简体中文', language: 'zh-CN', file: 'zh-CN.js' },
-    { code: 'zh-tw', name: '繁體中文', language: 'zh-TW', file: 'zh-TW.js' },
-    { code: 'zh-hk', name: '粵語', language: 'zh-HK', file: 'zh-HK.js' },
   ],
   defaultLocale: 'fr',
   lazy: true,
@@ -48,8 +33,7 @@ i18n: {
     // la source document-driven les ajouterait une seconde fois sans date.
     excludeAppSources: ['@nuxt/content:document-driven'],
     // /vr : autre vue des mêmes articles, en noindex.
-    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/en/vr',
-      ...CHINESE_LOCALES.map((code) => `/${code}/vr`)],
+    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/en/vr'],
     xsl: false,
     credits: false,
   },
@@ -82,8 +66,6 @@ i18n: {
         '/en/vr',
         '/confidentialite',
         '/en',
-        // Toutes les pages existent en chinois, y compris celles sans lien interne.
-        ...CHINESE_LOCALES.flatMap((code) => ['', '/tags', '/themes', '/themes/tutoriels', '/themes/apple', '/themes/developpement', '/themes/afrique-numerique', '/themes/opinions', '/a-propos', '/cv', '/confidentialite', '/vr'].map((page) => `/${code}${page}`)),
         '/en/tags',
         '/en/themes',
         '/en/themes/tutoriels',
@@ -213,7 +195,6 @@ i18n: {
     // Symétrique de /fr/** : fige les articles anglais même si les liens entre
     // articles changent.
     '/en/**': { prerender: true },
-    ...Object.fromEntries(CHINESE_LOCALES.map((code) => [`/${code}/**`, { prerender: true }])),
     '/tags/**': { prerender: true },
     '/themes/**': { prerender: true },
     '/a-propos': { prerender: true },

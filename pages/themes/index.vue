@@ -45,12 +45,7 @@ const localePath = useLocalePath()
 const themes = THEME_DEFINITIONS.map((theme) => localizeTheme(theme, locale.value))
 
 const pageUrl = canonicalUrl(localePath('/themes'))
-const CHINESE_DESCRIPTIONS = {
-  'zh-cn': '按主题浏览博客：教程、苹果、开发、数字非洲和观点。',
-  'zh-tw': '按主題瀏覽部落格：教學、蘋果、開發、數位非洲和觀點。',
-  'zh-hk': '按主題睇網誌：教學、蘋果、開發、數碼非洲同觀點。',
-}
-const pageDescription = CHINESE_DESCRIPTIONS[locale.value] || (locale.value === 'en'
+const pageDescription = (locale.value === 'en'
   ? 'Browse the blog by theme: tutorials, Apple, development, digital Africa and opinions.'
   : 'Explorez les articles du blog par thématique : tutoriels, Apple, développement, Afrique numérique et opinions.')
 
