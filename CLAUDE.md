@@ -10,3 +10,7 @@ Pour toute création ou relecture d'un billet (`content/fr` et `content/en`) :
    publication : repérer les motifs lexicaux, grammaticaux et structurels d'un texte généré par IA,
    puis réécrire les phrases concernées sans changer les faits.
 3. Ouvrir chaque lien externe cité et vérifier que la source dit bien ce que le billet lui attribue.
+4. Écrire les scènes du billet avec le skill `scenes-billet`
+   (`.claude/skills/scenes-billet/SKILL.md`) : une scène d'ouverture, puis une scène avant chaque
+   intertitre, en phrases courtes, en français et en anglais. Donner à l'auteur la liste des
+   phrases écrites à sa place.
