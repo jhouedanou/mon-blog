@@ -12,8 +12,10 @@
         </p>
       </header>
 
-      <div class="about-content">
-        <section class="about-section">
+      <PageScenes :scenes="ABOUT_SCENES" />
+
+      <div class="about-content page-text" data-part>
+        <section class="about-section" data-part>
           <h2>Qui suis-je ?</h2>
           <p>
             Jean-Luc Houédanou est <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener">développeur web freelance à Abidjan</a>, en Côte d'Ivoire, et administrateur systèmes. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
@@ -26,7 +28,7 @@
           </p>
         </section>
 
-        <section class="about-section about-skills">
+        <section class="about-section about-skills" data-part>
           <h2>Compétences</h2>
           <div class="about-skills__grid">
             <div class="about-skill">
@@ -52,7 +54,7 @@
           </div>
         </section>
 
-        <section class="about-section about-contact">
+        <section class="about-section about-contact" data-part>
           <h2>Me retrouver</h2>
           <div class="about-contact__links">
             <a href="https://houedanou.com" target="_blank" rel="noopener noreferrer" class="about-contact__link">
@@ -119,6 +121,8 @@
 import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
+import PageScenes from '~/components/PageScenes.vue'
+import { ABOUT_SCENES } from '~/data/page-scenes.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl, PERSON_ID, AUTHOR_JOB_TITLE } from '~/utils/site.js'
@@ -198,6 +202,9 @@ useSeo({
   0%, 100% { transform: scale(1); opacity: 0.4; }
   50%      { transform: scale(1.06); opacity: 0.15; }
 }
+
+/* Sous un en-tête centré, le choix d'affichage l'est aussi. */
+.about-container :deep(.page-scenes__modes) { justify-content: center; }
 
 .about-header__title {
   font-family: var(--font-display);

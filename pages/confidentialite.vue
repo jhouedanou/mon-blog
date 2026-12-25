@@ -5,10 +5,12 @@
         <span class="privacy-page__eyebrow">Transparence</span>
         <h1>{{ pageTitle }}</h1>
         <p>Cette page explique quelles données peuvent être collectées lorsque vous consultez le blog de Jean-Luc Houédanou.</p>
-        <time datetime="2026-12-23">Dernière mise à jour : 23 décembre 2026</time>
+        <time datetime="2026-12-25">Dernière mise à jour : 25 décembre 2026</time>
       </header>
 
-      <div class="privacy-page__content">
+      <PageScenes :scenes="PRIVACY_SCENES" />
+
+      <div class="privacy-page__content page-text" data-part>
         <section>
           <h2>Responsable du site</h2>
           <p>
@@ -19,7 +21,7 @@
           </p>
         </section>
 
-        <section>
+        <section data-part>
           <h2>Données collectées</h2>
           <p>
             Le site ne demande pas de compte et ne propose pas de formulaire d’inscription. Des données techniques peuvent toutefois être transmises automatiquement par votre navigateur : adresse IP, type d’appareil, navigateur, pages consultées, date et durée de visite.
@@ -29,7 +31,7 @@
           </p>
         </section>
 
-        <section>
+        <section data-part>
           <h2>Services tiers</h2>
           <ul>
             <li><strong>Google Analytics 4</strong> mesure l’audience et les parcours de consultation.</li>
@@ -43,10 +45,10 @@
           </p>
         </section>
 
-        <section>
+        <section data-part>
           <h2>Cookies et stockage local</h2>
           <p>
-            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre et la langue que vous avez choisie. Ces préférences restent sur votre appareil et ne sont pas envoyées à Jean-Luc Houédanou.
+            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre, la langue que vous avez choisie et votre mode d’affichage : grille ou classique, texte ou animation. Ces préférences sont gardées sur votre appareil. Quand vous changez de mode d’affichage, Google Analytics compte aussi ce choix, pour mesurer l’audience.
           </p>
           <p>
             Pour afficher directement la bonne langue, le site lit la langue et le fuseau horaire de votre navigateur, sur votre appareil. Ces informations ne sont ni envoyées ni enregistrées pour cela. Si vous changez de page à ce moment-là, l’adresse du site d’où vous venez est gardée quelques instants dans votre navigateur, puis transmise à Google Analytics pour mesurer l’audience.
@@ -63,7 +65,7 @@
           </p>
         </section>
 
-        <section>
+        <section data-part>
           <h2>Vos droits</h2>
           <p>
             Selon votre lieu de résidence, vous pouvez demander l’accès, la rectification, la suppression ou la limitation de l’utilisation de vos données personnelles. Pour toute demande, écrivez à <a href="mailto:jeanluc@houedanou.com">jeanluc@houedanou.com</a> en précisant l’objet de votre demande.
@@ -94,6 +96,8 @@
 </template>
 
 <script setup>
+import PageScenes from '~/components/PageScenes.vue'
+import { PRIVACY_SCENES } from '~/data/page-scenes.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { webPageLd, breadcrumbLd } from '~/utils/schema.js'
 import { canonicalUrl } from '~/utils/site.js'
