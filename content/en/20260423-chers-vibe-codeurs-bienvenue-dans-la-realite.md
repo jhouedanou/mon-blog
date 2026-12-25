@@ -149,7 +149,7 @@ Opus 4.6 was quietly degraded for weeks, with shorter answers, poor instruction 
 
 **Removing Claude Code from the Pro plan.**
 
-On 21 April, without any announcement, Anthropic removed Claude Code from the $20/month plan on its pricing page. A dash where there used to be a checkmark. 
+On 21 April, without any announcement, Anthropic removed Claude Code from the $20/month plan on its pricing page. A cross where there used to be a checkmark. 
 The documentation was quietly edited. When the community reacted, the Head of Growth talked about a "[test on 2% of new sign-ups](https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/){target="_blank" rel="noopener"}", except the public pages had been changed for everyone.
 
 Needless to say, over at the competition, OpenAI, the jokes started flying.

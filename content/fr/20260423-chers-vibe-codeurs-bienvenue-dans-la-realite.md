@@ -149,7 +149,7 @@ Opus 4.6 a été silencieusement dégradé pendant des semaines, avec des répon
 
 **La suppression de Claude Code du plan Pro.**
 
-Le 21 avril, sans aucune annonce, Anthropic a retiré Claude Code du plan à 20 $/mois sur sa page de tarification. Un tiret à la place d’un point. 
+Le 21 avril, sans aucune annonce, Anthropic a retiré Claude Code du plan à 20 $/mois sur sa page de tarification. Une croix à la place d’une coche. 
 La documentation a été modifiée en douce. Quand la communauté a réagi, le Head of Growth a parlé d'un « [test sur 2 % des nouveaux inscrits](https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/){target="_blank" rel="noopener"} », sauf que les pages publiques avaient été changées pour tout le monde.
 
 Il va sans dire que chez la concurrence, OpenAI, la session de vannes a été ouverte.

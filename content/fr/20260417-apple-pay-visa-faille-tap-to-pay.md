@@ -112,7 +112,7 @@ Visa a fait là un choix architectural qui sacrifie une couche de sécurité au 
 ---
 draw: ["shield"]
 steps:
-  - "L'iPhone fait confiance à l'étiquette « petite valeur transit »."
+  - "L'iPhone fait confiance au terminal qui se dit « transport »."
   - "Il ne vérifie pas le montant numérique réel."
   - "Les téléphones Samsung, et Android en général, vérifient le montant."
   - "Si le terminal dit « transit » pour 10 000 $, le téléphone rejette."
@@ -122,7 +122,7 @@ steps:
 
 ## Pourquoi les téléphones Android ne sont pas touchés ?
 
-La faille côté iPhone vient d'un comportement spécifique : l'iPhone fait confiance à l'étiquette « petite valeur transit » que lui envoie le terminal, **sans vérifier le montant numérique réel**.
+La faille côté iPhone vient d'un comportement spécifique : l'iPhone fait confiance au terminal qui se présente comme un terminal de transport, **sans vérifier le montant numérique réel**.
 
 Les téléphones Samsung (et Android en général), eux, **vérifient le montant de la transaction** indépendamment. Si un terminal dit « transit » mais que le montant est 10 000 $, le téléphone rejette la transaction.
 
