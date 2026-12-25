@@ -8,9 +8,33 @@ searchIntent: "How to test whether a website is responsive on the iPhone Duo, wh
 tags: ["development", "responsive", "tools", "apple", "security"]
 ---
 
+::scene
+---
+draw: ["fold", "iPhone", "Duo"]
+steps:
+  - "Apple unveiled its first foldable iPhone this week, the iPhone Duo."
+  - "I have no intention of buying one."
+  - "But what does my site look like on it?"
+  - "A developer has published a small tool to test that."
+  - "On houedanou.com, the result wasn't what I expected."
+---
+::
+
 Apple unveiled its first foldable iPhone this week, the iPhone Duo. I have no intention of buying one ([my iPad mini](/en/20250615-ipados26) still works), but like everyone who builds websites, the question came to me fairly quickly: what does my site look like on it?
 
 A developer has just published a small tool to test whether a site is responsive on the iPhone Duo. I tried it on houedanou.com, and the result wasn't what I expected.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-imadclicks-19022728.webp"]
+steps:
+  - "Folded, it's the size of a passport, with a 5.4-inch screen."
+  - "Unfolded, it's a small tablet in landscape, with a 7.6-inch screen."
+  - "Two screen sizes to handle on a single device."
+  - "A visitor can switch from one to the other mid-read."
+  - "In CSS pixels, my estimate is about 466 × 678 and 890 × 626."
+---
+::
 
 ## iPhone Duo screen sizes, folded and unfolded
 
@@ -27,6 +51,19 @@ For those who build websites, that means two screen sizes to handle on a single 
 
 ![A foldable smartphone held in hand, screen unfolded](/images/articles/pexels-imadclicks-19022728.webp)
 
+::scene
+---
+draw: ["browser", "duo-responsive.vercel.app"]
+link: ["Try the tool", "https://duo-responsive.vercel.app/"]
+steps:
+  - "The tool is Iphone Duo Preview, by Caleb Kalejaiye, aka Rapto."
+  - "You paste your site's address."
+  - "It appears inside an iPhone Duo frame."
+  - "Two modes, Single for the external screen, Extended for the internal."
+  - "It's free, no sign-up, and everything happens in your browser."
+---
+::
+
 ## Testing your site with the Iphone Duo Preview tool
 
 It's called Iphone Duo Preview and it was developed by Caleb Kalejaiye, aka [Rapto](https://x.com/heyrapto) on X. You paste your site's address, and it appears inside an iPhone Duo frame. Two modes are offered, *Single* for the external screen and *Extended* for the internal screen. You can then browse the site as you would on a real phone.
@@ -34,6 +71,18 @@ It's called Iphone Duo Preview and it was developed by Caleb Kalejaiye, aka [Rap
 It's free, no sign-up, and everything happens in your browser.
 
 You can try it here: [duo-responsive.vercel.app](https://duo-responsive.vercel.app/)
+
+::scene
+---
+draw: ["photo", "/images/articles/iphone-duo-preview-refus-embed.webp"]
+steps:
+  - "I pasted this blog's address."
+  - "The message says the site refuses to be displayed in a third-party page."
+  - "In the moment, I wasn't unhappy, it protects against clickjacking."
+  - "That technique makes you click buttons you can't see."
+  - "Except I didn't remember setting that protection up."
+---
+::
 
 ## Is houedanou.com responsive on the iPhone Duo?
 
@@ -48,6 +97,18 @@ This website doesn't allow embedded previews.
 The message says the site refuses to be displayed inside a third-party page. In the moment, I wasn't unhappy about it. A site that won't let itself be embedded in an iframe is a site protecting itself against clickjacking, the technique of loading your site into an invisible page to make the visitor click buttons they can't see. It's the kind of protection you set up once and forget.
 
 Except I didn't remember setting it up.
+
+::scene
+---
+draw: ["terminal", "curl -sI https://houedanou.com/", "frame-ancestors 'self';"]
+steps:
+  - "I looked at the headers returned by the server."
+  - "Nothing. The tool is wrong, my site had no protection."
+  - "So I added the missing header."
+  - "Only houedanou.com can display its own pages in an iframe."
+  - "On the next deployment, the tool's message will be true."
+---
+::
 
 ## Checking the X-Frame-Options and CSP headers
 
@@ -72,6 +133,18 @@ Content-Security-Policy: frame-ancestors 'self';
 This directive tells the browser that only houedanou.com is allowed to display houedanou.com's pages in an iframe. It has no effect on the scripts, fonts or iframes the site loads itself, so the Disqus comments keep working.
 
 What amuses me is that on the next deployment, Rapto's tool will display exactly the same message for my site, except this time, it'll be true 🙂
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-picjumbo-com-196644.webp"]
+steps:
+  - "The tool wouldn't answer me, so I ran the test by hand in Chrome."
+  - "I simulated both screens, assuming a ratio of 3."
+  - "In both cases, the layout holds."
+  - "The unfolded screen is wide but short, so keep an eye on the height."
+  - "If the tool says your site refuses previews, go check your headers."
+---
+::
 
 ## The responsive test in Chrome DevTools
 

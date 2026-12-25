@@ -8,6 +8,18 @@ searchIntent: "Why does a site on Cloudflare Workers exceed the free plan's 10 m
 tags: ["development", "tutorial", "security", "cloudflare", "nuxt"]
 ---
 
+::scene
+---
+draw: ["flow", "WordPress", "Nuxt", "Cloudflare"]
+steps:
+  - "This blog ran on WordPress for a long time."
+  - "It has since moved to Nuxt, then to Cloudflare."
+  - "Hundreds of old addresses stayed in Google's index."
+  - "I finally cleaned up, and the traffic came back."
+  - "With it came bots pushing my site past the Workers CPU limit."
+---
+::
+
 > **Update, 23 September.** Since this post went out, I simply removed the Worker: the site is now served as plain files, and the CPU problem went away with it. What follows tells the story of the first fix, as I set it up on 22 September. The rest is at the end of the article.
 
 > **Correction, 18 October.** The paragraph below says that every old URL redirects to the right article. That was wrong: only nine did. The other 42 have redirected since 18 October; I explain how in [WordPress → Nuxt migration: I lost my SEO, here's how I got it back](/en/20261018-migration-wordpress-nuxt-referencement-perdu-recupere).
@@ -15,6 +27,18 @@ tags: ["development", "tutorial", "security", "cloudflare", "nuxt"]
 This blog ran on WordPress for a long time. It has since [moved to Nuxt](/en/20241005-on-fait-un-peu-le-menage), then [to Cloudflare](/en/20260402-vercel-cloudflare-pages-migration), and all that time hundreds of old addresses stayed in Google's index, in links from other sites and in the bookmarks of a few loyal readers. Over the past few weeks I finally cleaned up: every old URL redirects to the right article, and everything that belonged to WordPress's machinery answered 410, the response that tells Google "this page is gone, stop asking for it" (it has since become a 404, more on that at the end).
 
 The traffic came back, and with it bots pushing my site past the Cloudflare Workers CPU limit.
+
+::scene
+---
+draw: ["mail", "Cloudflare"]
+steps:
+  - "One morning, an email from Cloudflare in my inbox."
+  - "The CPU limit was hit at least 100 times in the past 24 hours."
+  - "The site was then served by a Cloudflare Worker, a small program."
+  - "The free plan gives it 10 milliseconds per request."
+  - "Beyond that, Cloudflare kills it and sends the visitor an error."
+---
+::
 
 ## The email from Cloudflare about the CPU limit
 
@@ -30,6 +54,18 @@ This site was then served by a Cloudflare Worker, a small program that runs in t
 Almost all of my pages are generated ahead of time at deployment and served as plain files, without ever waking the Worker. So it should only have run for a few rare cases: the RSS feed, the sitemap, and addresses that match no file at all.
 
 That last point is what put me on the trail.
+
+::scene
+---
+draw: ["photo"]
+steps:
+  - "Sixty-two percent of the requests reaching the Worker ended up killed."
+  - "On the chart, the orange is what got cut off."
+  - "They asked for /.git/HEAD, /wp-login.php or /.aws/credentials."
+  - "None of these files has ever existed on this site."
+  - "Scanners look for the passwords developers leave lying around."
+---
+::
 
 ## What the analytics say
 
@@ -81,6 +117,18 @@ Internet Explorer 10 has been dead for ten years. And "More Firefox 1.0 user age
 
 Geographically, the United States, Germany, Singapore and China came far ahead of France and Côte d'Ivoire, even though that's where the vast majority of my readers live.
 
+::scene
+---
+draw: ["server", "full", "741 KB"]
+steps:
+  - "A file not found should cost almost nothing."
+  - "Except Nuxt renders the error page, with three suggested articles."
+  - "That render weighed 741 KB, past the 10-millisecond budget on its own."
+  - "Every scanner probe woke the Worker, which got killed halfway through."
+  - "Cloudflare ended up killing legitimate requests too."
+---
+::
+
 ## Why it cost so much
 
 A file not found should cost almost nothing. Except my site is built with Nuxt, and when an address matches no article, Nuxt does what it was told to do and renders the error page, a nice page with the site's layout, the translations and the three latest articles suggested to the lost reader. To produce those three suggestions, it loads the complete list of articles.
@@ -88,6 +136,19 @@ A file not found should cost almost nothing. Except my site is built with Nuxt, 
 All that for a robot looking for `/postgres/.env` that will never read the answer.
 
 Rendering that page weighed 741 KB, and on its own it blew past the 10-millisecond budget. So every scanner probe woke the Worker, which started rendering an error page, and got killed halfway through. Worse, when the Worker keeps overrunning, Cloudflare ends up killing legitimate requests too. In the analytics I found 522 errors on the home page, so readers penalised because robots were looking for a WordPress that isn't there any more.
+
+::scene
+---
+draw: ["bots", "WAF"]
+link: ["See the WAF rules", "https://github.com/jhouedanou/mon-blog/blob/master/docs/cloudflare-waf.md"]
+steps:
+  - "First, stop rendering a page for someone who won't look at it."
+  - "Scanner probes got a fourteen-byte 404."
+  - "The best option is three firewall rules that apply upstream."
+  - "Scanner paths, fake browsers, data collectors."
+  - "Finally, robots.txt disallows /wp-login.php for polite bots."
+---
+::
 
 ## What I changed
 
@@ -127,6 +188,17 @@ The rules language has no regular expressions on the free plan, so you have to s
 
 Finally, `robots.txt` now explicitly disallows `/wp-admin/`, `/wp-login.php` and the others. It changes nothing for scanners, which don't read it, but it saves well-behaved bots from coming back every month to check whether WordPress has reappeared.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "On a free plan, the budget is counted in milliseconds."
+  - "Before blaming your own code, look at who is using up that budget."
+  - "In my case, it was the scanners."
+  - "The redirects showed them that the domain was answering."
+---
+::
+
 ## What now?
 
 On a free plan, the budget is counted in milliseconds rather than euros, and before blaming your own code, it's better to look at who is using up that budget, and in my case it was the scanners.
@@ -134,6 +206,18 @@ On a free plan, the budget is counted in milliseconds rather than euros, and bef
 The redirects did bring back the visitors arriving through the old addresses. They also showed the scanners that the domain was answering, which encouraged them to keep trying. Looking back, the fix was simpler than everything above, since a blog whose pages are all generated in advance doesn't need a program to serve them. That's what the update below is about.
 
 I'll check the counters again in a few days. If the orange in the chart hasn't dropped to zero, you'll hear about it 🙂
+
+::scene
+---
+draw: ["swap", "Worker", "files"]
+steps:
+  - "The next day, Cloudflare sent me the same email again."
+  - "I asked myself what this Worker was for."
+  - "Not for much, since every page is already generated in advance."
+  - "The site is now published as a set of static files."
+  - "Cloudflare serves them with no CPU limit on the free plan."
+---
+::
 
 ## Update, 23 September: no more Worker at all
 

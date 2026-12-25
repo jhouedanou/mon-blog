@@ -7,9 +7,33 @@ searchIntent: "How do I secure the WordPress admin (wp-admin) after a hack, and 
 tags: ["tutorial", "wordpress", "security", "development"]
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "Finding how the attacker got into a WordPress site isn't enough."
+  - "You also have to check there isn't another door."
+  - "Three are often left open."
+  - "A wp-admin without two-factor authentication, leftover Duplicator files."
+  - "And the WP File Manager plugin still installed."
+---
+::
+
 In October, I explained how to [find how the attacker got into a WordPress site](/en/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre), and I promised a follow-up, because finding the door isn't enough, you also have to check there isn't another one. Three are often left open: a wp-admin without two-factor authentication, leftover Duplicator files on the server and the WP File Manager plugin still installed.
 
 Here's the checklist, commands included.
+
+::scene
+---
+draw: ["checklist", "Two-factor authentication", "Accounts and sessions", "Duplicator files", "WP File Manager", "wp-login.php", "File editor"]
+steps:
+  - "Turn on two-factor authentication for every administrator."
+  - "Delete the extra accounts and Duplicator's files."
+  - "Uninstall WP File Manager, restrict wp-login.php to your IP addresses."
+  - "Turn off the file editor from the dashboard."
+  - "The wp commands run without plugins or theme."
+---
+::
 
 ## The checklist
 
@@ -25,6 +49,19 @@ As in the previous post, the `wp` commands run without plugins or theme, until y
 ```bash
 wp() { command wp --path=/var/www/mysite --skip-plugins --skip-themes "$@"; }
 ```
+
+::scene
+---
+draw: ["terminal", "wp plugin install two-factor --activate", "NO 2FA"]
+link: ["See Two Factor", "https://wordpress.org/plugins/two-factor/"]
+steps:
+  - "It keeps the door shut even when the password is known."
+  - "The simplest is the Two Factor plugin."
+  - "But installing the plugin protects nobody."
+  - "Each user has to turn it on in their profile."
+  - "An administrator showing 'NO 2FA' sets it up or loses the role."
+---
+::
 
 ## 1. Two-factor authentication, for real
 
@@ -46,6 +83,18 @@ done
 
 An administrator showing "NO 2FA" keeps the door open for everyone. Either they set it up today, or they lose the Administrator role. And think about backup codes, because an editor who changes phones without keeping them won't be able to log in anymore.
 
+::scene
+---
+draw: ["clean", "admins"]
+steps:
+  - "This is basic housekeeping, but I do it every time."
+  - "List the administrators, with their creation date."
+  - "An account created on the day of the attack gets deleted."
+  - "The editor who has the Administrator role goes back to Editor."
+  - "Then wp config shuffle-salts logs everyone out, attacker included."
+---
+::
+
 ## 2. Fewer administrators, no sessions left
 
 This is basic housekeeping, but I do it every time. List the administrators, with their creation date:
@@ -66,6 +115,18 @@ Then log everyone out, attacker included, by changing the secret keys in `wp-con
 ```bash
 wp config shuffle-salts
 ```
+
+::scene
+---
+draw: ["folder", "Duplicator", "out"]
+steps:
+  - "Duplicator creates an archive of the whole site and an installer.php file."
+  - "Without cleanup, they stay at the root, open to anyone."
+  - "In February 2020, more than 60,000 attempts to download wp-config.php."
+  - "Look for leftovers, then check the logs to see if someone came."
+  - "Then delete, and check that installer.php really returns 404."
+---
+::
 
 ## 3. Leftover Duplicator files
 
@@ -100,6 +161,18 @@ curl -s -o /dev/null -w '%{http_code}\n' https://yoursite.com/installer.php
 
 If no migration is planned, uninstall Duplicator too. The archives in `backups-dup-lite`, if you want to keep them, go on your computer or on external storage, not in a folder of the site.
 
+::scene
+---
+draw: ["swap", "WP File Manager", "SFTP"]
+steps:
+  - "WP File Manager adds a file explorer to the dashboard."
+  - "Any administrator account, including an attacker's, can upload PHP files."
+  - "A flaw was exploited in September 2020. It was on more than 700,000 sites."
+  - "Uninstall it. SFTP or SSH do the same job."
+  - "Do the same for other file managers."
+---
+::
+
 ## 4. WP File Manager, to uninstall
 
 [WP File Manager](https://wordpress.org/plugins/wp-file-manager/){target="_blank" rel="noopener"} adds a file explorer to the dashboard. It's handy when you don't have FTP, but it means any administrator account, including an attacker's, can read, edit and upload PHP files on the server, without going through any of WordPress's settings.
@@ -120,6 +193,18 @@ wp plugin deactivate wp-file-manager && wp plugin delete wp-file-manager
 ```
 
 Do the same for other file managers and for plugins that let you edit code from the dashboard.
+
+::scene
+---
+draw: ["browser", "wp-login.php", "403"]
+steps:
+  - "If your IPs never change, close wp-login.php to the rest of the world."
+  - "Don't close all of /wp-admin/: admin-ajax.php also serves visitors."
+  - "Test from another connection that the page really returns 403."
+  - "If your IP changes all the time, as with 4G, skip this step."
+  - "Only block xmlrpc.php if no service uses it."
+---
+::
 
 ## 5. Restrict the login page
 
@@ -146,6 +231,18 @@ If your IP changes all the time, as with a 4G connection, skip this step. Two-fa
 
 As for `xmlrpc.php`, only block it if no service uses it, like the WordPress mobile app or Jetpack.
 
+::scene
+---
+draw: ["terminal", "define( 'DISALLOW_FILE_EDIT', true );"]
+steps:
+  - "The attacker had installed their own plugin from the dashboard."
+  - "In wp-config.php, DISALLOW_FILE_EDIT turns off the file editor."
+  - "DISALLOW_FILE_MODS also blocks installing plugins."
+  - "Updates then happen over SSH."
+  - "These settings don't cover a file manager that's already installed."
+---
+::
+
 ## 6. No more code from the dashboard
 
 That was the end of the previous post, and I'm putting it back on the list because on the site from the previous post, the attacker installed their own plugin from the dashboard. In `wp-config.php`, at the very least:
@@ -155,6 +252,18 @@ define( 'DISALLOW_FILE_EDIT', true );
 ```
 
 This turns off the plugin and theme file editor. To go further, `DISALLOW_FILE_MODS` also blocks installing and updating plugins from the dashboard, with the trade-off that updates then happen over SSH. Careful, these settings only cover WordPress's own tools, not a file manager that's already installed, hence step 4.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "None of these three doors needs a genius hacker."
+  - "A migration without cleanup, a forgotten plugin, a password alone."
+  - "The bots that crawl every WordPress site do the rest."
+  - "So there you go, I run this checklist on every site I'm handed."
+  - "Hacked or not."
+---
+::
 
 ## What I take away from it
 

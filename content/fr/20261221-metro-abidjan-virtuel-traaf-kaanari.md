@@ -7,7 +7,30 @@ searchIntent: "Comment visiter le métro d'Abidjan en 3D avant son ouverture ? Q
 tags: ["afrique", "tech", "société"]
 ---
 
+::scene
+---
+draw: ["metro", "Abidjan"]
+steps:
+  - "Je rêve du jour où je n'aurai plus les embouteillages d'Abidjan."
+  - "Ce jour-là sera probablement rendu possible par le métro."
+  - "Une agence abidjanaise a mis en ligne une simulation de la ligne 1."
+  - "On fait déjà le trajet d'Anyama à l'aéroport dans son navigateur."
+---
+::
+
 Je rêve du jour où je n'aurai plus à supporter les embouteillages d'Abidjan, et ce jour-là sera probablement rendu possible par le métro. En attendant, une agence abidjanaise a mis en ligne [une simulation de la ligne 1 en 3D](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}, et on peut déjà faire le trajet d'Anyama à l'aéroport depuis son navigateur.
+
+::scene
+---
+draw: ["photo", "/images/articles/metro-abidjan-traaf-plan-ligne.webp"]
+steps:
+  - "La simulation reprend la ligne 1 telle qu'elle est prévue."
+  - "D'Anyama Centre à Aéroport, soit 18 stations et 37,4 km."
+  - "On peut prendre les commandes de la rame ou voyager à bord."
+  - "Quatre vues sont proposées, Gare, À bord, Cabine et Ville."
+  - "On passe par Abobo, Adjamé, le Plateau, Treichville, Marcory et Port-Bouët."
+---
+::
 
 ## Une simulation de la ligne 1 en 3D
 
@@ -16,6 +39,18 @@ La simulation reprend la ligne 1 telle qu'elle est prévue, de la station Anyama
 Le plan de ligne donne la liste des stations avec leur distance depuis Anyama. On passe par Abobo, Adjamé, le Plateau, Treichville, Marcory et Port-Bouët. Deux stations, Abobo Intermédiaire et Akwaba, sont marquées d'un astérisque, parce que leur position est estimée, et le site précise que les distances sont simulées.
 
 ![Le plan de la ligne 1 dans la simulation Traaf, d'Anyama Centre à Aéroport, avec la liste des 18 stations et leur distance en kilomètres](/images/articles/metro-abidjan-traaf-plan-ligne.webp)
+
+::scene
+---
+draw: ["photo", "/images/articles/metro-abidjan-traaf-quai.webp"]
+steps:
+  - "Pendant le chargement, le site fait défiler huit vues."
+  - "Le quai, avec des voyageurs assis et debout à côté de la rame."
+  - "Une gare vue du ciel, une rame en direction de l'aéroport."
+  - "La rame sur le pont, au-dessus de la lagune."
+  - "L'entrée de la station Treichville, et une route avec des taxis orange."
+---
+::
 
 ## La 3D en images
 
@@ -47,11 +82,35 @@ _Une route avec des taxis orange._
 
 _Images : Traaf, par Kaanari._
 
+::scene
+---
+draw: ["flow", "Kaanari", "Traaf", "Abidjan"]
+steps:
+  - "La simulation est signée Traaf, « par Kaanari »."
+  - "Kaanari se présente comme un studio tech. Ses bureaux sont à Abidjan."
+  - "Traaf est leur plateforme de mobilité, avec Abidjan comme ville pilote."
+  - "L'idée est de faire circuler les données entre les acteurs du transport."
+  - "Le site annonce ensuite Cotonou, Dakar, Lomé, Accra et Lagos."
+---
+::
+
 ## Kaanari, l'agence derrière Traaf
 
 La simulation est signée Traaf, « par Kaanari ». [Kaanari](https://kaanari.com){target="_blank" rel="noopener"} se présente comme un studio tech qui conçoit des produits numériques, logiciels, IA et image de marque, pour des entreprises et des institutions. Ses bureaux sont à Abidjan, dans une villa qu'ils appellent « Le Dôme » et qu'on peut d'ailleurs visiter en 3D sur leur site.
 
 [Traaf](https://traaf.app){target="_blank" rel="noopener"} est leur plateforme de mobilité pour les villes africaines, avec Abidjan comme ville pilote. L'idée est de faire circuler les données entre tous les acteurs du transport, les bus SOTRA, les bateaux-bus, les gbaka, les woro-woro, les VTC, et bientôt le métro et le BRT. Le site annonce ensuite Cotonou, Dakar, Lomé, Accra et Lagos, entre autres.
+
+::scene
+---
+draw: ["chip", "WebGPU"]
+steps:
+  - "La simulation utilise WebGPU, pour se servir de la carte graphique."
+  - "Sans WebGPU, le site affiche « Essaie Chrome, Edge ou Safari récents. »"
+  - "Sur un ordinateur trop faible, il propose une qualité basse."
+  - "La rame est adaptée d'un modèle 3D libre. C'est une reconstitution."
+  - "Les statistiques d'usage sont activées, et on peut les couper."
+---
+::
 
 ## Ce qu'il faut pour la lancer
 
@@ -59,17 +118,41 @@ La simulation utilise WebGPU, la technologie qui permet au navigateur de se serv
 
 Les crédits indiquent que la carte vient d'OpenStreetMap et que la rame est adaptée d'un modèle 3D libre, « Torino 2022 », sous licence CC BY 4.0. La rame que l'on voit est donc une reconstitution. Les statistiques d'usage sont activées par défaut, avec un identifiant aléatoire et sans nom ni compte, et on peut les couper dans le panneau des crédits.
 
+::scene
+---
+draw: ["calendar", 2026, 2029]
+steps:
+  - "Pour le vrai métro, il faudra patienter."
+  - "Le 11 novembre 2026, 66 % des travaux étaient réalisés."
+  - "Les premiers essais des trains sont prévus fin 2028."
+  - "Le Premier ministre a annoncé une mise en service en janvier 2029."
+  - "La ligne doit transporter 540 000 voyageurs par jour."
+---
+::
+
 ## Le vrai métro, en janvier 2029
 
 Pour le vrai métro, il faudra patienter. Lors d'une visite du chantier le 11 novembre 2026, le Premier ministre Robert Beugré Mambé a annoncé une mise en service commerciale en janvier 2029, avec 66 % des travaux réalisés, [rapporte Bénin Web TV](https://beninwebtv.com/metro-abidjan-66-travaux-ouverture-janvier-2029/){target="_blank" rel="noopener"}. Les premiers essais des trains sont prévus fin 2028, et la ligne doit transporter 540 000 voyageurs par jour.
 
 La ligne est construite par le consortium STAR, qui réunit Bouygues Travaux Publics, Alstom, Colas Rail et Keolis, et c'est Keolis qui l'exploitera, [d'après Wikipédia](https://fr.wikipedia.org/wiki/M%C3%A9tro_d%27Abidjan){target="_blank" rel="noopener"}.
 
+::scene
+---
+draw: ["browser", "metro.traaf.app"]
+link: ["Tester la simulation", "https://metro.traaf.app/?scene=metro"]
+steps:
+  - "Pour tester la simulation, c'est sur metro.traaf.app."
+  - "Il faut un navigateur récent, Chrome, Edge ou Safari."
+  - "En attendant janvier 2029, je ferai le trajet d'Anyama à l'aéroport."
+  - "Dans mon navigateur, sans bouchon."
+---
+::
+
 ## En attendant 2029
 
 Pour tester la simulation, c'est ici : [metro.traaf.app](https://metro.traaf.app/?scene=metro){target="_blank" rel="noopener"}. Il faut un navigateur récent, Chrome, Edge ou Safari.
 
-Donc voilà, en attendant janvier 2029, je ferai le trajet Anyama–Aéroport dans mon navigateur, sans bouchon.
+Donc voilà, en attendant janvier 2029, je ferai le trajet Anyama-Aéroport dans mon navigateur, sans bouchon.
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*

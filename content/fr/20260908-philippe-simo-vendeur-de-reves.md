@@ -7,9 +7,32 @@ searchIntent: "Pourquoi la polémique Philippe Simo sur la propriété à 30 ans
 tags: ["opinion", "société", "finances personnelles", "afrique"]
 ---
 
+::scene
+---
+draw: ["feed", "Philippe Simo"]
+steps:
+  - "Depuis début août, la webosphère franco-africaine tombe sur Philippe Simo."
+  - "Il a dit qu'à 30 ans, sans résidence principale, « la pauvreté te guette »."
+  - "Des dizaines de chaînes en ont fait leur audience de la semaine."
+  - "Pas d'attaque sur l'homme. Je parle de ce qu'il dit et de ce que ça vaut."
+---
+::
+
 Depuis début août, la webosphère franco-africaine tombe sur Philippe Simo, parce qu'il a dit qu'à 30 ans, si tu n'es pas propriétaire de ta résidence principale, [« la pauvreté te guette »](https://www.lebledparle.com/philippe-simo-sur-lacces-a-la-propriete-a-30-ans-si-tu-nes-pas-proprietaire-la-pauvrete-te-guette/){target="_blank" rel="noopener"}. Des dizaines de chaînes, y compris celles qui ont fait du « Philippe Simo bashing » leur fonds de commerce, ont [fait leur audience de la semaine avec ça](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique).
 
 Je ne vais pas y participer (j'ai déjà dit ce que je pense [des donneurs d'avis à qui Internet a tendu un micro](/fr/20241022-restons-zen)), donc pas d'attaque sur l'homme, pas de « feymân », pas de procès en escroquerie. Je vais parler de ce qu'il dit et de ce que ça vaut.
+
+::scene
+---
+draw: ["house", "30"]
+steps:
+  - "Propriétaire ou pauvre à 30 ans, dans notre contexte, c'est faux."
+  - "En Côte d'Ivoire, le crédit immobilier est réservé à une minorité."
+  - "La majorité des jeunes actifs travaillent dans l'informel."
+  - "Ce qui les bloque, c'est l'accès au financement."
+  - "Et acheter sa résidence n'est pas construire du patrimoine."
+---
+::
 
 ## La phrase sur la propriété à 30 ans est fausse
 
@@ -21,6 +44,18 @@ Il y a aussi une confusion dans sa phrase. Acheter sa résidence principale n'es
 
 Voilà, la critique est faite et elle tient en quelques lignes.
 
+::scene
+---
+draw: ["curve", "up", "dix ans"]
+steps:
+  - "Vendeur de rêves, je le prends au sens propre."
+  - "Il montre une vie qu'on ne s'autorisait pas à imaginer."
+  - "Et son rêve est atteignable, sans loterie ni trading miracle."
+  - "Épargner, investir chez soi, construire un patrimoine sur dix ans."
+  - "C'est lent et ennuyeux, mais faisable avec un salaire normal."
+---
+::
+
 ## Vendeur de rêves, ce n'est pas une insulte
 
 On utilise ce mot comme une accusation, mais moi je le prends au sens propre.
@@ -30,6 +65,18 @@ Un vendeur de rêves, c'est quelqu'un qui montre une vie qu'on ne s'autorisait p
 Et son rêve à lui est atteignable. Il ne parle ni de loterie, ni de trading miracle, ni de « deviens millionnaire en trois mois », il dit d'épargner une partie de ce qu'on gagne, d'investir chez soi, de construire un patrimoine sur dix ans et d'arrêter de mettre son argent dans des choses qui perdent de la valeur. C'est lent, c'est ennuyeux et ça demande de la discipline, mais c'est faisable avec un salaire normal.
 
 C'est d'ailleurs pour ça que sa phrase a fait si mal. Beaucoup de ceux qui l'insultent n'ont pas un problème de revenus, ils gagnent correctement leur vie depuis dix ans et n'ont rien mis de côté. Le message les visait directement, et se faire secouer de temps en temps ne fait pas de mal.
+
+::scene
+---
+draw: ["meeting", "Simo"]
+steps:
+  - "Nos modèles publics sont des footballeurs et des artistes."
+  - "Un type qui parle d'épargne et de patrimoine nous tire vers le haut."
+  - "Le problème, c'est qu'il soit presque seul à en parler."
+  - "Avec vingt Philippe Simo, sa sortie serait une opinion parmi d'autres."
+  - "Discutez l'idée, corrigez ce qui est faux, ne cassez pas le débat."
+---
+::
 
 ## On a besoin de plus de gens comme lui
 

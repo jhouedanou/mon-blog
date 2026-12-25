@@ -7,9 +7,33 @@ searchIntent: "What the 7th Circuit's United States v. Anderegg decision actuall
 tags: ["ai", "society", "opinion", "legal"]
 ---
 
+::scene
+---
+draw: ["megaphone", "free speech"]
+steps:
+  - "I remain on the side of free speech, when it is responsible."
+  - "The kind that owns its legal consequences."
+  - "I'm getting a bit tired of talking about this kind of subject."
+  - "But I can't let the United States v. Anderegg ruling slide."
+  - "It is about AI-generated child sexual abuse images."
+---
+::
+
 I am, and I remain, on the side of free speech, but responsible free speech, the kind that owns its legal consequences. A quick nod, in passing, to certain Ivorian bloggers who have paid the price, because saying what you think has a cost, and those who have paid it know that better than I do.
 
 I'll be honest, I'm getting a bit tired of talking about this kind of subject. But I can't let the *United States v. Anderegg* ruling on AI-generated child sexual abuse images slide.
+
+::scene
+---
+draw: ["book", "Supreme Court"]
+steps:
+  - "On August 25, 2026, a federal appeals court ruled on a Wisconsin man."
+  - "He was prosecuted over AI-generated child sexual abuse images."
+  - "Mere private possession was dismissed on First Amendment grounds."
+  - "The judge relies on two precedents, from 1969 and 2002."
+  - "He asks the Supreme Court to redraw the lines."
+---
+::
 
 ## The facts of United States v. Anderegg
 
@@ -22,6 +46,18 @@ Judge John Z. Lee's reasoning rests on two Supreme Court precedents:
 
 The judge clearly took no pleasure in this ruling. In a concurring opinion, he explains that AI models today produce images "virtually indistinguishable" from real abuse, and he asks the Supreme Court to redraw the lines, because he isn't allowed to do it himself.
 
+::scene
+---
+draw: ["checklist", "production illegal", "deepfakes illegal", "three states", "Supreme Court"]
+steps:
+  - "Production and distribution remain illegal."
+  - "Deepfakes of real children remain illegal."
+  - "The decision only applies in three states, and only to federal law."
+  - "No, America has not 'legalised AI child pornography'."
+  - "But you can't prosecute someone for what's on their hard drive."
+---
+::
+
 ## What to keep in mind before sharing a screaming post
 
 - Production and distribution remain illegal, and prosecutions on those counts continue.
@@ -30,6 +66,18 @@ The judge clearly took no pleasure in this ruling. In a concurring opinion, he e
 - The case will very likely go to the Supreme Court.
 
 So no, America has not "legalised AI child pornography". But yes, a court was forced, by texts from 1969 and 2002, to say that you can't prosecute someone for what's on their hard drive. And that's what bothers me.
+
+::scene
+---
+draw: ["word", "?"]
+steps:
+  - "I wonder what kind of person types that kind of detail."
+  - "A model doesn't produce that on its own, by accident."
+  - "Someone described, refined, started over, for hours."
+  - "We're judging AI with case law from the era of 56k modems."
+  - "GPUs and electricity being used for this disgusts me."
+---
+::
 
 ## The question I'm asking myself
 
@@ -41,6 +89,18 @@ And it confirms, once again, what I've been repeating for years, namely that cer
 
 The fact that RAM, GPUs, electricity and engineers' work are being used for this kind of thing disgusts me.
 
+::scene
+---
+draw: ["mask", "children's photos"]
+steps:
+  - "Parents, stop posting photos of your children."
+  - "Yes, I know, this is victim blaming."
+  - "But I'm not counting on the courts to catch up."
+  - "Every public photo is potential training data."
+  - "It's not fair, but it works."
+---
+::
+
 ## While we wait for the courts to catch up
 
 Parents, stop posting photos of your children.
@@ -50,6 +110,16 @@ Yes, I know, this is [victim blaming](/en/20250115-l-histoire-danne). It's not u
 The only lever you control is what you put online. Every public photo of your child is potential training data, a reusable face, a starting point for someone you will never meet. Sure, deepfakes of real children remain illegal, but by the time the courts step in, the harm is already done.
 
 I'll grant you that it's not fair, but it works.
+
+::scene
+---
+draw: ["chip", "AI"]
+steps:
+  - "I'd like to hear from the people who built this industry."
+  - "With a personal opinion rather than a press release."
+  - "Making something possible means carrying a share of the responsibility."
+---
+::
 
 ## What I'd like to hear
 

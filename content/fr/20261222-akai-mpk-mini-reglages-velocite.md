@@ -7,9 +7,33 @@ searchIntent: "Comment régler la vélocité des touches de l'Akai MPK Mini MK3 
 tags: ["tutoriel", "musique", "outils"]
 ---
 
+::scene
+---
+draw: ["swap", "cours", "musique"]
+steps:
+  - "Pendant mes congés, j'ai voulu avancer dans mes cours de Vue.js."
+  - "Sur le site Vue Mastery, toutes les pages affichaient « Site Not Found »."
+  - "Bon, pas de cours, donc je me suis tourné vers la musique."
+  - "Ça m'a mené d'un plug-in gratuit à un mode caché de mon Akai MPK Mini MK3."
+---
+::
+
 Tout a commencé pendant mes congés, quand j'ai voulu aller sur [Vue Mastery](https://www.vuemastery.com/){target="_blank" rel="noopener"} pour avancer dans mes cours de Vue.js. Rien ne marchait. Toutes les pages affichaient « Site Not Found », et le site que [je vous conseillais encore le mois dernier](/fr/20261126-black-friday-vue-mastery-2026-claude-co-auteur) n'était plus là.
 
 Bon, pas de cours, donc je me suis tourné vers la musique, et ça m'a mené d'un plug-in gratuit à un mode caché de mon Akai MPK Mini MK3. Si vous êtes venus seulement pour les réglages de vélocité, [ils sont ici](#les-valeurs-que-je-recommande).
+
+::scene
+---
+draw: ["wave", "audio en MIDI"]
+link: ["Télécharger Blink", "https://shop.mercurialtones.com/products/blink"]
+steps:
+  - "Le plug-in s'appelle Blink, et il transforme de l'audio en MIDI."
+  - "C'est-à-dire en notes que votre clavier peut rejouer."
+  - "Il est gratuit jusqu'au 25 décembre, puis il passe à 49 €."
+  - "La copie récupérée pendant l'offre vous reste."
+  - "On a envie de rejouer ces notes soi-même, et là le MPK Mini pose problème."
+---
+::
 
 ## Blink, gratuit jusqu'au 25 décembre
 
@@ -19,11 +43,37 @@ Il est gratuit jusqu'au 25 décembre, puis il passe à 49 €, et l'éditeur pr
 
 Une fois qu'on a les notes d'un morceau, on a envie de les rejouer soi-même, et c'est là que le MPK Mini pose problème.
 
+::scene
+---
+draw: ["mpk", "soft"]
+tone: peche
+steps:
+  - "Chaque touche envoie un chiffre de 1 à 127, la vélocité."
+  - "En sortie de boîte, la plupart des pressions donnent moins de 64."
+  - "Parfois 8, et une frappe franche dépasse rarement 100."
+  - "Le bouton Full Level force la vélocité à 127, mais seulement sur les pads."
+  - "Pour les touches, il faut passer par un mode dont Akai ne parle pas."
+---
+::
+
 ## Le clavier joue trop doucement
 
 Chaque touche envoie au logiciel un chiffre de 1 à 127, la vélocité, qui dit avec quelle force vous avez frappé, et donc à quel volume jouer le son. En sortie de boîte, le MPK Mini MK3 envoie des chiffres bas. [Un utilisateur qui a relevé ses notes](https://incenp.org/notes/2022/akai-mpk-mini3-velocity.html){target="_blank" rel="noopener"} explique que la plupart des pressions donnent moins de 64, parfois 8, et qu'une frappe franche dépasse rarement 100.
 
 Le bouton **Full Level** force la vélocité à 127, mais seulement sur les pads. Pour les touches, il faut passer par un mode dont Akai ne parle pas dans sa documentation, et que j'ai trouvé chez [un auteur japonais](https://note.com/moonwhite/n/n74301ddc9151?hl=en){target="_blank" rel="noopener"}. Il précise qu'on change ces valeurs à ses risques, mais on peut toujours remettre celles d'usine à la main.
+
+::scene
+---
+draw: ["mpk", "hold"]
+tone: nuit
+steps:
+  - "Maintenez Full Level environ cinq secondes."
+  - "Tournez les potards K1 à K4 pour changer v1 à v4."
+  - "Plus une valeur est haute, plus une pression donne une vélocité forte."
+  - "Maintenez de nouveau Full Level environ cinq secondes pour enregistrer."
+  - "Les quatre valeurs doivent toujours aller en descendant, de v1 à v4."
+---
+::
 
 ## Le mode caché de Full Level
 
@@ -34,6 +84,19 @@ Branchez le clavier en USB et ouvrez un logiciel qui joue un son, pour entendre 
 3. Maintenez de nouveau **Full Level** environ cinq secondes pour enregistrer.
 
 Les quatre valeurs doivent toujours aller en descendant, de `v1` à `v4`. Jouez pendant que vous tournez, le changement s'entend tout de suite.
+
+::scene
+---
+draw: ["mpk", "knobs"]
+tone: creme
+steps:
+  - "Les réglages A et B viennent d'un commentaire YouTube."
+  - "Notez les valeurs d'usine, le clavier n'a aucun bouton pour y revenir."
+  - "Le mien, c'est le réglage A."
+  - "Une pression moyenne sort presque aussi fort qu'une frappe franche."
+  - "Le réglage B ne monte que le milieu de la courbe."
+---
+::
 
 ## Les valeurs que je recommande
 
@@ -49,11 +112,36 @@ Les réglages A et B viennent d'un commentaire YouTube, qui les attribue à [une
 
 Avec le réglage A, une pression moyenne sort presque aussi fort qu'une frappe franche, une pression légère reste audible, et les touches noires demandent à peine plus de force que les blanches. Le réglage B ne monte que le milieu de la courbe, pour ceux qui veulent un clavier moins mou sans tout écraser.
 
+::scene
+---
+draw: ["mpk", "curve"]
+tone: marine
+steps:
+  - "Avec le réglage A, presque plus de différence entre effleurer et frapper."
+  - "Un piano, un Rhodes ou des cordes ont besoin de cette différence."
+  - "Pour une ballade, gardez les valeurs d'usine ou prenez le réglage B."
+  - "Par contre, en musique électronique, un kick doit sortir fort."
+  - "Vous n'avez plus à corriger à la souris des notes trop faibles."
+---
+::
+
 ## Ce que ça coûte
 
 Alors oui, je sais, avec le réglage A le clavier ne fait presque plus la différence entre une touche effleurée et une touche frappée. Un piano, un Rhodes ou des cordes ont besoin de cette différence, et une ballade jouée comme ça sort plate. Pour ce genre de morceau, gardez les valeurs d'usine ou prenez le réglage B.
 
 Par contre, en musique électronique, un kick, une basse ou un accord de synthé doivent sortir fort et à un niveau régulier, et les écarts se règlent au mixage. Vous n'avez plus à corriger à la souris des notes enregistrées trop faibles.
+
+::scene
+---
+draw: ["pads", "MPC Beats"]
+steps:
+  - "Je voulais réviser Vue.js et je me retrouve à régler un clavier."
+  - "Le mien reste sur le réglage A, avec MPC Beats, le logiciel gratuit d'Akai."
+  - "Je suis revenu au matériel parce que le feeling est meilleur."
+  - "Quant aux clones de FL Studio, ne comptez pas sur moi pour les essayer."
+  - "Si vous voulez FL Studio, prenez FL Studio."
+---
+::
 
 ## Je suis revenu au matériel
 

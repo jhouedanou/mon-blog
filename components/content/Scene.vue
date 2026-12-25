@@ -1,11 +1,12 @@
 <template>
   <!-- Bloc `::scene` d'un billet : une scène du résumé animé, écrite dans le
-       texte juste avant la partie qu'elle annonce (skill scenes-billet). Le HTML généré ne
-       contient que cet emplacement vide, à la bonne hauteur pour que le texte ne
-       bouge pas à l'arrivée de la scène. Sans JavaScript, en mode classique et
-       pour les moteurs de recherche, le billet reste son texte. -->
-  <div class="scene-slot when-anime" :style="{ '--length': `${length}vh` }">
-    <AnimaticScene v-if="mode === 'anime'" :steps="texts" :title="chapter.title" :number="chapter.number && `${chapter.number} / ${chapter.total}`" :card="Boolean(chapter.title)" :tone="tone || TONES[order % TONES.length]" :flip="flip ?? Boolean(order % 2)" :link="link">
+       fichier juste avant la partie qu'elle annonce (skill scenes-billet). Elle ne
+       s'affiche que si le lecteur choisit « Animation », et le texte se cache alors
+       (composables/useReadingView.js). Le HTML généré ne contient que cet
+       emplacement vide : sans JavaScript et pour les moteurs de recherche, le
+       billet reste son texte. -->
+  <div class="scene-slot" :style="{ '--length': `${length}vh` }">
+    <AnimaticScene v-if="view === 'animation'" :steps="texts" :title="chapter.title" :number="chapter.number && `${chapter.number} / ${chapter.total}`" :card="Boolean(chapter.title)" :tone="tone || TONES[order % TONES.length]" :flip="flip ?? Boolean(order % 2)" :link="link">
       <template v-if="draw.length" #default="{ p }">
         <img v-if="draw[0] === 'photo'" class="scene-photo" :src="draw[1] || article?.image" alt="" decoding="async" />
         <component :is="custom" v-else-if="custom" :name="draw[1]" :p="p" />
@@ -21,7 +22,7 @@ import { computed, defineAsyncComponent, inject } from 'vue'
 import { useI18n } from 'vue-i18n'
 import AnimaticScene from '~/components/animatics/AnimaticScene.vue'
 import SceneOutline from '~/components/animatics/SceneOutline.vue'
-import { useViewMode } from '~/composables/useViewMode.js'
+import { useReadingView } from '~/composables/useReadingView.js'
 import { sceneLength } from '~/utils/scene.js'
 import { frenchSpacing } from '~/utils/typography.js'
 
@@ -44,12 +45,15 @@ const TONES = ['marine', 'creme', 'cuivre', 'nuit', 'peche']
 // Dessins faits pour un seul billet. Les autres viennent de la bibliothèque.
 const CUSTOM = {
   mariage: () => import('~/components/animatics/MariageIa.vue'),
+  mpk: () => import('~/components/animatics/MpkMini.vue'),
+  jensen: () => import('~/components/animatics/JensenHuang.vue'),
+  friends: () => import('~/components/animatics/InternetFriends.vue'),
 }
 const AnimaticDrawing = defineAsyncComponent(() => import('~/components/animatics/drawings/AnimaticDrawing.vue'))
 const custom = CUSTOM[props.draw[0]] && defineAsyncComponent(CUSTOM[props.draw[0]])
 
 const { locale } = useI18n()
-const { mode } = useViewMode()
+const { view } = useReadingView()
 const article = inject('scene-article', null)
 // Rang de la scène dans le billet : le serveur et le navigateur comptent pareil.
 const counter = inject('scene-counter', null)
@@ -66,8 +70,9 @@ const length = computed(() => sceneLength(props.steps.length + (chapter.value.ti
 <style lang="scss" scoped>
 .scene-slot {
   min-height: var(--length);
-  margin-block: 3.5rem;
 }
+
+html:not([data-reading='animation']) .scene-slot { display: none; }
 
 /* Une image du billet : entière, jamais recadrée. Elle s'ouvre au début de la scène. */
 .scene-slot .scene-photo {

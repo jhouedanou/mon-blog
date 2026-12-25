@@ -8,6 +8,18 @@ searchIntent: "How to verify a handoff deliverable announced as complete, and ho
 tags: ["project management", "development", "handoff", "method", "opinion"]
 ---
 
+::scene
+---
+draw: ["chat", "eight gaps", "it's integrated"]
+steps:
+  - "I pick up a handoff package, with nine days to deliver."
+  - "After a first read, I list eight gaps."
+  - "Two days later, I'm told four points are fixed."
+  - "The mockup supposedly includes the cookie banner and consent."
+  - "Perfect, I tell myself. Except no."
+---
+::
+
 There are phrases that should make us prick up our ears, like "Trust me", "it takes two minutes", or "can we do a call to talk about it?". Since last week, I've added "it's been integrated" to my list. A design handoff announced as done is something you check.
 
 I pick up a handoff package for a client project, with specifications, scoring matrix, HTML mockups, design system, graphic kit and tracking plan. The pack looks serious, it even has a table of contents, and I have nine days to deliver.
@@ -15,6 +27,18 @@ I pick up a handoff package for a client project, with specifications, scoring m
 After a first read, I list eight gaps. The answer comes two days later, in a mission-accomplished tone: four points fixed, the mockup now includes the privacy policy, the legal notice, the cookie banner and consent in the forms.
 
 Perfect, I tell myself. Except no.
+
+::scene
+---
+draw: ["terminal", "grep -n -i -E \"cookie\" *.dc.html"]
+steps:
+  - "Before opening an editor, I open a terminal."
+  - "One grep on the mockups, then a second, broader pass."
+  - "The two legal pages are in the footer, and nothing else."
+  - "No cookie banner and no consent checkbox."
+  - "Two points out of four. I send back the findings with line numbers."
+---
+::
 
 ## Checking a design handoff in thirty seconds
 
@@ -36,6 +60,18 @@ A single result, and it's an admin toggle: "Autoriser l'export de données perso
 
 Two points out of four, then. I sent back the findings with line numbers and board names. It's amazing how a line number cuts a debate short, because you can't do a call to talk about it with `grep`.
 
+::scene
+---
+draw: ["clock"]
+steps:
+  - "Two missing screens can be fixed in a day, maybe two."
+  - "Before, when I was told 'it's done', I integrated."
+  - "Now I open the files, at every announcement."
+  - "Nobody has costed that time."
+  - "A single unverified announcement cost me trust."
+---
+::
+
 ## The cost of an unverified announcement
 
 Two missing screens can be fixed in a day, maybe two. What costs is what changes afterwards.
@@ -43,6 +79,18 @@ Two missing screens can be fixed in a day, maybe two. What costs is what changes
 Before, when I was told "it's done", I integrated. Now I open the files, at every announcement, even when I'm told "it's really done this time". Nobody has costed that time, it doesn't appear in any schedule, any quote, any Excel line, and it is now permanent on this project.
 
 A single unverified announcement cost me trust, far more than the two screens, and trust saves you time that nothing else can replace.
+
+::scene
+---
+draw: ["layers", "batches", "content", "validation", "DNS zone", "secret"]
+steps:
+  - "Feedback in batches means redoing the integration three times."
+  - "Content not finalised. I send the empty file with the request."
+  - "Validation with no deadline. Ask for forty-eight working hours."
+  - "No DNS access. Propose an NS delegation for the subdomain only."
+  - "An API token dropped in the shared Drive is compromised."
+---
+::
 
 ## Five web project traps served in one week
 
@@ -82,6 +130,18 @@ In the consolidated pack, I'm told the Conversions API token has been "filled in
 
 An API token is not project data. It isn't passed along in a deliverable, it isn't stored next to the specifications, and once it has been through there, it must be considered compromised. Ask for it to be regenerated and for a separate channel, without drama, but in writing.
 
+::scene
+---
+draw: ["swap", "analysis", "dates"]
+steps:
+  - "I spent a long time answering with analysis. Nobody read my emails."
+  - "In return, 'can we do a call to talk about it?'."
+  - "What works is dependencies and dates."
+  - "What is blocked and by what, what has been received and when."
+  - "Everything in writing, in a channel visible to everyone."
+---
+::
+
 ## Dependencies and dates
 
 On this kind of project, I spent a long time answering with analysis, in well-argued, precise emails, with headings, bullet points and appendices, explaining why this blocked that. Nobody read them. In return, I got the all-time classic: "I don't really see it, can we do a call to talk about it?". I've already devoted [an entire article to that meeting "to talk about it"](/en/20260326-lareunionpourenparler), which is a lot like "it's been integrated", since in both cases people prefer talking because in writing, you can check.
@@ -95,6 +155,18 @@ What works is dependencies and dates, and it's shorter and less tiring.
 It reads like a fact rather than a reproach, so it isn't argued about.
 
 And above all, everything in writing, in a channel visible to everyone, with no [private messages on WhatsApp](/en/20261028-whatsapp-nest-pas-un-moyen-de-communication-professionnel) or anywhere else on anything that commits to a date, because the day the deadline slips, the only thing protecting you is a dated history nobody can rewrite.
+
+::scene
+---
+draw: ["checklist", "check", "empty template", "validation window", "dependencies, dates"]
+steps:
+  - "I check every announcement in the files before integrating."
+  - "I send the empty template with the request."
+  - "I ask for a validation window with a number on it."
+  - "I answer in dependencies and dates, never in a call."
+  - "An announced deliverable is not a received deliverable."
+---
+::
 
 ## What I do now, systematically
 

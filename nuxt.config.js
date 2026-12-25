@@ -1,23 +1,12 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import { SITE_URL, SITE_NAME } from './utils/site.js'
 import { buildRedirectRouteRules } from './redirects.js'
-import { readdirSync } from 'node:fs'
-import { CHINESE_LOCALES, ENTRY_REFERRER_KEY } from './utils/i18n.js'
-
-// Billets pas encore traduits en chinois, sous la forme de leur URL.
-// scripts/check-og-cards.mjs vérifie qu'un billet traduit existe dans les trois
-// variantes : comparer avec un seul dossier suffit donc.
-const slugsOf = (lang) => readdirSync(new URL(`./content/${lang}`, import.meta.url))
-  .filter((name) => name.endsWith('.md'))
-  .map((name) => name.replace(/\.md$/, '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, '-'))
-const chineseSlugs = new Set(slugsOf('zh-cn'))
-const untranslatedSlugs = slugsOf('fr').filter((slug) => !chineseSlugs.has(slug))
+import { ENTRY_REFERRER_KEY } from './utils/i18n.js'
 
 export default defineNuxtConfig({
   target: 'static',
 
   devtools: { enabled: false },
-  appConfig: { untranslatedSlugs },
   modules: [
     '@nuxt/content', 
     '@nuxt/image',
@@ -28,10 +17,6 @@ i18n: {
   locales: [
     { code: 'fr', name: 'Français', language: 'fr-FR', file: 'fr-FR.js' },
     { code: 'en', name: 'English', language: 'en-US', file: 'en-US.js' },
-    // Mandarin simplifié, mandarin traditionnel, cantonais écrit.
-    { code: 'zh-cn', name: '简体中文', language: 'zh-CN', file: 'zh-CN.js' },
-    { code: 'zh-tw', name: '繁體中文', language: 'zh-TW', file: 'zh-TW.js' },
-    { code: 'zh-hk', name: '粵語', language: 'zh-HK', file: 'zh-HK.js' },
   ],
   defaultLocale: 'fr',
   lazy: true,
@@ -48,8 +33,7 @@ i18n: {
     // la source document-driven les ajouterait une seconde fois sans date.
     excludeAppSources: ['@nuxt/content:document-driven'],
     // /vr : autre vue des mêmes articles, en noindex.
-    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/en/vr',
-      ...CHINESE_LOCALES.map((code) => `/${code}/vr`)],
+    exclude: ['/api/**', '/_content/**', '/manifest.json', '/vr', '/en/vr'],
     xsl: false,
     credits: false,
   },
@@ -82,8 +66,6 @@ i18n: {
         '/en/vr',
         '/confidentialite',
         '/en',
-        // Toutes les pages existent en chinois, y compris celles sans lien interne.
-        ...CHINESE_LOCALES.flatMap((code) => ['', '/tags', '/themes', '/themes/tutoriels', '/themes/apple', '/themes/developpement', '/themes/afrique-numerique', '/themes/opinions', '/a-propos', '/cv', '/confidentialite', '/vr'].map((page) => `/${code}${page}`)),
         '/en/tags',
         '/en/themes',
         '/en/themes/tutoriels',
@@ -162,7 +144,7 @@ i18n: {
         // Ajouter ici le nom de toute nouvelle icône utilisée dans un template.
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_downward,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,pause,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
+          href: 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=360,alternate_email,arrow_back,arrow_forward,arrow_upward,article,call,close,code,comment,dark_mode,dns,download,edit,forum,groups,home,language,light_mode,location_on,mail,north_east,pause,photo_camera,place,play_arrow,play_circle,print,rss_feed,search,slideshow,smart_display,toc,work,zoom_in&display=block'
         },
         { rel: 'apple-touch-icon', sizes: '57x57', href: '/apple-icon-57x57.png' },
         { rel: 'apple-touch-icon', sizes: '60x60', href: '/apple-icon-60x60.png' },
@@ -213,7 +195,6 @@ i18n: {
     // Symétrique de /fr/** : fige les articles anglais même si les liens entre
     // articles changent.
     '/en/**': { prerender: true },
-    ...Object.fromEntries(CHINESE_LOCALES.map((code) => [`/${code}/**`, { prerender: true }])),
     '/tags/**': { prerender: true },
     '/themes/**': { prerender: true },
     '/a-propos': { prerender: true },
@@ -226,8 +207,8 @@ i18n: {
     ...buildRedirectRouteRules(301),
   },
   hooks: {
-    // Scènes des billets : sans ça, Nuxt précharge celles de tous les billets sur
-    // chaque page, même en mode classique. ArticleAnimatic charge la bonne.
+    // Dessins des scènes : sans ça, Nuxt les précharge tous sur chaque page, même
+    // quand on lit le texte. components/content/Scene.vue charge le bon.
     'build:manifest'(manifest) {
       const animatics = /components\/animatics\//
       for (const chunk of Object.values(manifest)) {

@@ -9,7 +9,7 @@
             :aria-current="item.code === locale ? 'true' : null"
             :aria-label="item.label"
             :title="item.label"
-            :hreflang="HREFLANG[item.code] || item.code"
+            :hreflang="item.code"
             @click="rememberLanguage(item.code)"
         >{{ item.short }}</NuxtLink>
     </nav>
@@ -20,7 +20,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { useSwitchLocalePath } from '#i18n'
-import { translatedArticlePath, articleLocaleFromPath, rememberLanguage, isChineseLocale, isTranslatedToChinese, HREFLANG } from '~/utils/i18n.js'
+import { translatedArticlePath, rememberLanguage } from '~/utils/i18n.js'
 
 const route = useRoute()
 const { locale, locales, t } = useI18n()
@@ -33,32 +33,20 @@ const switchLocalePath = useSwitchLocalePath()
 // Exception : un tag n'a pas le même slug d'une langue à l'autre (afrique,
 // africa). Depuis une page de tag, l'autre langue renvoie vers son index des
 // tags ; la langue courante reste sur la page.
-const TAG_PAGE = /^(\/(en|zh-cn|zh-tw|zh-hk))?\/tags\/[^/]+\/?$/
+const TAG_PAGE = /^(\/en)?\/tags\/[^/]+\/?$/
 
 function otherLocalePath(code) {
-    const sameSlugs = isChineseLocale(code) && isChineseLocale(locale.value)
-    if (TAG_PAGE.test(route.path) && code !== locale.value && !sameSlugs) return code === 'fr' ? '/tags' : `/${code}/tags`
+    if (TAG_PAGE.test(route.path) && code !== locale.value) return code === 'fr' ? '/tags' : `/${code}/tags`
     return switchLocalePath(code)
 }
 
-// Le chinois n'apparaît pas sur un billet qui n'est pas encore traduit.
-const { untranslatedSlugs } = useAppConfig()
-const SHORT = { 'zh-cn': '简', 'zh-tw': '繁', 'zh-hk': '粵' }
-
-const hasChinese = computed(() =>
-    !articleLocaleFromPath(route.path) || isTranslatedToChinese(route.path, untranslatedSlugs)
-)
-
 const items = computed(() =>
-    locales.value.filter((entry) => hasChinese.value || !isChineseLocale(entry.code)).map((entry) => {
-        const code = entry.code
-        return {
-            code,
-            short: SHORT[code] || code.toUpperCase(),
-            to: translatedArticlePath(route.path, code) || otherLocalePath(code),
-            label: isChineseLocale(code) ? entry.name : code === 'en' ? t('switchToEnglish') : t('switchToFrench'),
-        }
-    })
+    locales.value.map(({ code }) => ({
+        code,
+        short: code.toUpperCase(),
+        to: translatedArticlePath(route.path, code) || otherLocalePath(code),
+        label: code === 'en' ? t('switchToEnglish') : t('switchToFrench'),
+    }))
 )
 </script>
 

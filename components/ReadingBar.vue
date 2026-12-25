@@ -5,6 +5,7 @@
         <img src="/images/1837389.webp" :alt="imgText($t('portraitAlt'))" :title="imgText($t('portraitAlt'))" />
       </NuxtLink>
       <span class="reading-bar__title">{{ title }}</span>
+      <button v-if="scenes" type="button" class="reading-bar__view" @click="swap">{{ view === 'animation' ? $t('readText') : $t('animaticOpen') }}</button>
       <div class="reading-bar__share">
         <div class="sharethis-inline-share-buttons" data-description="" data-title=""></div>
       </div>
@@ -18,6 +19,9 @@ import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
 import { useLocalePath } from '#i18n'
+import { useReadingView } from '~/composables/useReadingView.js'
+
+const { view, swap } = useReadingView()
 
 const localePath = useLocalePath()
 import { ref, watch, onMounted, onUnmounted, nextTick } from "vue";
@@ -27,6 +31,8 @@ const props = defineProps({
     type: String,
     required: true,
   },
+  /** Le billet a une version animée : la barre permet d'y passer. */
+  scenes: { type: Boolean, default: false },
 });
 
 const isVisible = ref(false);
@@ -115,6 +121,21 @@ onUnmounted(() => {
   text-overflow: ellipsis;
   min-width: 0;
   flex: 1;
+}
+
+.reading-bar__view {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  background: #e0a083;
+  color: #1b1420;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 }
 
 .reading-bar__share {

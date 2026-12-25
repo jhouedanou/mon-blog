@@ -7,11 +7,34 @@ searchIntent: "Comment éviter les réunions inutiles et transformer une réunio
 tags: ["opinion", "société"]
 ---
 
+::scene
+---
+draw: ["meeting", "?"]
+steps:
+  - "Il existe un mal très répandu dans les équipes : la réunion inutile."
+  - "Je ne parle pas de la « réunion de crise » ni du « kickoff »."
+  - "Celle-là naît de l'ego et du manque d'arguments."
+  - "Elle apparaît quand ils se heurtent à la réalité technique."
+---
+::
+
 Dans beaucoup d'équipes, il existe un mal très répandu, la réunion inutile.
 
 Je ne parle pas de la « réunion de crise » ni du « kickoff ».
 
 Celle-là n'apparaît que lorsque l'ego et le manque d'arguments, soigneusement cultivés par un système éducatif qui récompense la restitution, se heurtent à [la réalité technique](/fr/20260707-je-suis-encore-vivant).
+
+::scene
+---
+draw: ["chat", "une demande", "une analyse", "un call ?"]
+steps:
+  - "Ça commence par une grosse demande, posée avec aplomb."
+  - "En réponse, on envoie une analyse technique."
+  - "Le retour, vague : « Est-ce qu'on peut faire un call pour en parler ? »"
+  - "Traduit : pas de contre-argument, seulement une conviction."
+  - "Notre système éducatif forme à la restitution et à esquiver le débat."
+---
+::
 
 ## La réunion « pour en parler »
 
@@ -42,10 +65,34 @@ La réunion inutile est une conséquence de ce manque de formation.
 
 On convoque donc une réunion, parce que la réunion, elle, donne l'illusion du sérieux sans en exiger la substance.
 
+::scene
+---
+draw: ["mail", "écrit"]
+steps:
+  - "Évitez d'accepter une énième réunion qui ne servira à rien."
+  - "Vous avez déjà proposé une solution argumentée et documentée."
+  - "Rien de productif ne sortira de cette réunion, je vous le garantis."
+  - "Demandez à votre interlocuteur de formuler par écrit ses appréhensions."
+  - "C'est une base saine pour continuer l'échange."
+---
+::
+
 ## Comment éviter une réunion inutile ?
 
 À cet instant, il faut éviter d'accepter une énième réunion qui ne servira à rien, car vous avez déjà proposé une solution argumentée et documentée. Rien de productif ne sortira de cette réunion, je vous le garantis.
 Soyez pragmatiques, et demandez à votre interlocuteur de formuler par écrit ses appréhensions. C'est une base saine pour continuer l'échange.
+
+::scene
+---
+draw: ["word", "Oui"]
+steps:
+  - "Oui, mais en insistant."
+  - "Insistez pour aider la personne à formuler ce qui la gêne."
+  - "Si la réponse écrite ne vient pas, pas de réunion."
+  - "Une réunion utile commence par une phrase utile."
+  - "Si vous la tenez quand même : 10 minutes max et une question unique."
+---
+::
 
 ## Et ça a marché dans ton cas ?
 

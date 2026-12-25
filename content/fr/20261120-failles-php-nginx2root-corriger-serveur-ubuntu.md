@@ -7,6 +7,18 @@ searchIntent: "Comment corriger les failles de session PHP (CVE-2026-115560, CVE
 tags: ["tutoriel", "sécurité", "php", "nginx", "linux"]
 ---
 
+::scene
+---
+draw: ["number", 9.2, "sur 10"]
+steps:
+  - "Il y a un mois, je corrigeais PHP2Shell. J'ai tenu trente jours."
+  - "Cette semaine, deux nouvelles failles critiques dans PHP, une dans nginx."
+  - "Et un noyau Linux à tenir à jour."
+  - "Les deux failles PHP sont notées 9,2 sur 10. Pas d'attaque connue."
+  - "Trois blocs de commandes à coller en SSH, dix minutes par serveur."
+---
+::
+
 J'ai écrit en juillet que [le vrai métier de dev, c'est de se prendre des murs](/fr/20260707-je-suis-encore-vivant). Je le pense toujours, mais là, ça commence à faire beaucoup de murs quand même.
 
 Il y a un mois, je passais ma soirée à corriger [PHP2Shell](/fr/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge). Je pensais être tranquille jusqu'à Noël, et j'ai tenu trente jours. Heureusement que j'ai la foi, ainsi que les humoristes camerounais du Web (Takam, les Baos, Eric le Retour, Neil Cruz…), pour rendre ces moments de solitude plus supportables. En parallèle, j'ai installé Omarchy sur mon iMac de 2017, après [le MacBook Pro de la même année](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017).
@@ -19,6 +31,18 @@ Cette semaine, ce sont deux nouvelles failles critiques dans PHP, une dans nginx
 - **nginx** : une corruption de mémoire dans HTTP/2, premier maillon de la chaîne nginx2root, corrigée le 18 novembre dans nginx 1.31.9 et 1.30.7.
 - **Pas d'attaque connue** à ce jour, ni pour l'une ni pour l'autre. C'est le bon moment pour corriger.
 - **Les commandes** de cet article valent pour Ubuntu 22.04 ou plus récent.
+
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Deux failles dans les sessions de PHP, dans du code de 2012 et de 2001."
+  - "Elles permettent, dans certaines conditions, d'exécuter du code."
+  - "Dans nginx, une corruption de mémoire dans le module HTTP/2."
+  - "C'est nginx2root : cinq failles enchaînées par les chercheurs de Xint."
+  - "nginx tourne sur 44 % des ordinateurs exposés au Web."
+---
+::
 
 ## Ce qui est cassé cette fois
 
@@ -49,6 +73,17 @@ Et comme pour PHP, « une faille » est un résumé, puisque nginx 1.31.9 en cor
 | nginx | CVE-2026-123007 (HTTP/2, nginx2root) | 1.31.9 (mainline), 1.30.7 (stable) | 18 novembre 2026 |
 
 Selon l'[enquête Netcraft de septembre 2026](https://www.netcraft.com/blog/september-2026-web-server-survey){target="_blank" rel="noopener"}, nginx tourne sur 44 % des ordinateurs exposés au Web, donc il y a du monde concerné.
+
+::scene
+---
+draw: ["terminal", "lsb_release -ds", "sudo -i", "apt-get update"]
+steps:
+  - "Les trois blocs valent pour Ubuntu 22.04 ou plus récent."
+  - "Passez en root et rafraîchissez la liste des paquets."
+  - "Regardez d'où vient votre nginx avec dpkg-query."
+  - "Dépôt d'Ondřej Surý ou nginx.org : bloc 1. Paquets d'Ubuntu : sautez-le."
+---
+::
 
 ## Avant de commencer
 
@@ -81,6 +116,19 @@ dpkg-query -W -f='${Version}  ${Maintainer}\n' nginx
 | `Ubuntu` | des paquets d'Ubuntu | Sautez le bloc 1 |
 
 Si vous gérez plusieurs serveurs, la méthode de l'article PHP2Shell pour [lancer la même commande sur tout un parc](/fr/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge) marche aussi ici.
+
+::scene
+---
+draw: ["flow", "ondrej/nginx", "nginx.org", "1.31.9"]
+link: ["Voir les paquets nginx", "https://nginx.org/en/linux_packages.html"]
+steps:
+  - "Le dépôt d'Ondřej Surý a été supprimé, il ne livrera pas le correctif."
+  - "Le bloc sauvegarde /etc/nginx et retire cette source."
+  - "Il ajoute le dépôt officiel de nginx et met nginx à jour."
+  - "Il teste la configuration, puis redémarre nginx en 1.31.9."
+  - "Lancez-le à une heure creuse."
+---
+::
 
 ## Bloc 1 : mettre nginx à jour
 
@@ -126,6 +174,18 @@ Ce que fait le bloc, dans l'ordre :
 
 **Si `nginx -t` échoue** en citant une ligne `load_module`, c'est normal : les modules fournis par l'ancien dépôt (brotli, geoip, image-filter, xslt) n'existent pas dans le paquet officiel. Ouvrez le fichier indiqué, commentez la ligne avec un `#` (ou supprimez le lien cassé dans `/etc/nginx/modules-enabled/`), puis relancez `nginx -t && systemctl restart nginx`. Si votre configuration utilise brotli, commentez aussi les directives `brotli`.
 
+::scene
+---
+draw: ["terminal", "session.upload_progress.enabled = Off"]
+steps:
+  - "Le bloc met à jour tous les paquets PHP 8 installés."
+  - "Il coupe session.upload_progress, par où passe la première faille."
+  - "Attendu : 8.2.36, 8.3.37, 8.4.28 ou 8.5.13, et Off partout."
+  - "Avec le PHP d'Ubuntu, c'est la ligne sed qui vous protège."
+  - "Vérifiez qu'aucun site ne réactive l'option."
+---
+::
+
 ## Bloc 2 : mettre PHP à jour
 
 ```bash
@@ -157,6 +217,18 @@ find /home /var/www -name .user.ini -exec grep -Hn upload_progress {} + 2>/dev/n
 
 Aucune ligne en sortie : rien à faire. Sinon, passez la valeur à `Off` dans le fichier indiqué et redémarrez PHP-FPM. Le bloc ne touche que PHP-FPM : avec Apache et mod_php, faites le même réglage dans `/etc/php/*/apache2/php.ini`, puis redémarrez Apache. Les seuls sites qui y perdent sont ceux qui affichent une barre de progression d'envoi de fichier gérée par PHP. La plupart la gèrent dans le navigateur et ne verront aucune différence.
 
+::scene
+---
+draw: ["clock", "1 à 2 minutes"]
+steps:
+  - "Le bloc met Ubuntu et le noyau à jour."
+  - "Puis redémarrez, à une heure creuse : 1 à 2 minutes de coupure."
+  - "La chaîne nginx2root se termine par une faille du noyau Linux."
+  - "D'après Xint, elle n'avait pas encore de correctif."
+  - "Il faudra refaire ce bloc quand il sortira."
+---
+::
+
 ## Bloc 3 : mettre Ubuntu et le noyau à jour
 
 ```bash
@@ -186,6 +258,17 @@ Le noyau est concerné parce que la chaîne nginx2root se termine par une faille
 
 Une « heure creuse », pour un serveur, c'est la nuit.
 
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Ces failles ne sont pas exploitées, à ma connaissance au 20 novembre 2026."
+  - "En PHP 8.1 ou plus ancien, coupez session.upload_progress."
+  - "Désactiver HTTP/2 permet de tenir une nuit, ce n'est pas une solution."
+  - "Et oui, il faut redémarrer le serveur."
+---
+::
+
 ## Les questions qu'on me pose
 
 ### Est-ce que ces failles sont déjà exploitées ?
@@ -203,6 +286,17 @@ En partie. Désactiver HTTP/2 (`http2 off;`, ou retirer `http2` des lignes `list
 ### Faut-il vraiment redémarrer le serveur ?
 
 Oui, parce qu'un nouveau noyau ne sert à rien tant que l'ancien tourne. Comptez une à deux minutes de coupure, à l'heure où vos visiteurs dorment.
+
+::scene
+---
+draw: ["calendar", 2001, 2026]
+steps:
+  - "Ces failles étaient dans PHP depuis 2001 et 2012, dans nginx depuis 2015."
+  - "On apprend le vendredi que c'était cassé depuis le début."
+  - "Moi, je reste, parce que quelqu'un doit bien coller les trois blocs."
+  - "On se retrouve à la prochaine faille, disons dans un mois."
+---
+::
 
 ## Je vous laisse
 

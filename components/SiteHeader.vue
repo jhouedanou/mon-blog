@@ -1,5 +1,8 @@
 <template>
-  <header class="site-header" @keydown.esc="closeMenu">
+  <!-- Deux en-têtes dans le HTML, un seul à l'écran : `data-mode` choisit avant le premier
+       rendu, puis celui qui ne sert pas quitte la page (voir utils/view-mode.js). -->
+  <GridHeader v-if="mode !== 'classique'" class="when-anime" :clock="clock" :is-dark="isDark" :is-home="isHome" @toggle-theme="toggleDarkMode" />
+  <header v-if="mode !== 'anime'" class="site-header when-classic" @keydown.esc="closeMenu">
     <!-- Barre du haut, comme sur le portfolio : heure d'Abidjan, disponibilité, langue. -->
     <div class="site-header__top">
       <div class="site-header__top-inner">
@@ -21,18 +24,18 @@
         <NuxtLink :to="localePath('/')" class="site-header__nav-link" :class="{ 'is-current': isHome }" @click="closeMenu">{{ $t('home') }}</NuxtLink>
         <NuxtLink :to="localePath('/tags')" class="site-header__nav-link" @click="closeMenu">{{ $t('tags') }}</NuxtLink>
         <NuxtLink :to="localePath('/themes')" class="site-header__nav-link" @click="closeMenu">{{ $t('themes') }}</NuxtLink>
-        <NuxtLink :to="servicePath('/a-propos', locale)" class="site-header__nav-link" @click="closeMenu">{{ $t('about') }}</NuxtLink>
+        <NuxtLink to="/a-propos" class="site-header__nav-link" @click="closeMenu">{{ $t('about') }}</NuxtLink>
         <!-- Liens présents seulement dans le menu mobile : sur ordinateur,
              ils vivent dans les actions de l'en-tête et le pied de page. -->
         <a href="/feed.xml" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('rssFeed') }}</a>
         <NuxtLink :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
-        <ViewModeToggle v-if="hasModes" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
+        <ViewModeToggle class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
         <a :href="CV_URL" class="site-header__nav-link site-header__nav-link--mobile site-header__nav-link--external" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="closeMenu">{{ $t('cv') }}</a>
       </nav>
 
       <div class="site-header__actions">
         <NuxtLink :to="localePath('/vr')" class="site-header__mode" :aria-label="$t('vrModeLabel')">{{ $t('vrMode') }}</NuxtLink>
-        <ViewModeToggle v-if="hasModes" class="site-header__mode" />
+        <ViewModeToggle class="site-header__mode" />
         <button
           type="button"
           class="site-header__icon-btn"
@@ -74,23 +77,19 @@ const imgText = useImageText()
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { useLocalePath } from '#i18n'
-import { servicePath } from '~/utils/i18n.js'
+import GridHeader from '~/components/GridHeader.vue'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
 import ViewModeToggle from '~/components/ViewModeToggle.vue'
 import { CV_URL } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
+import { useViewMode } from '~/composables/useViewMode.js'
 
 const localePath = useLocalePath()
-const { locale } = useI18n()
 const route = useRoute()
-const isHome = computed(() => /^\/((en|zh-cn|zh-tw|zh-hk)\/?)?$/.test(route.path))
-// Le mode animé ou classique concerne l'accueil et les billets qui portent leurs
-// scènes dans leur texte (pages/[...slug].vue le signale).
-// L'en-tête est rendu avant la page : sur un billet, le bouton n'arrive qu'après le montage.
-const articleScenes = useState('article-scenes', () => false)
-const mounted = ref(false)
-onMounted(() => { mounted.value = true })
-const hasModes = computed(() => isHome.value || (mounted.value && articleScenes.value && /\/\d{8}-[^/]+\/?$/.test(route.path)))
+const isHome = computed(() => /^\/(en\/?)?$/.test(route.path))
+// Le mode animé ou classique change l'en-tête et le pied de page de toutes les pages :
+// le bouton qui passe de l'un à l'autre est donc partout.
+const { mode } = useViewMode()
 
 
 const isDark = ref(true)
@@ -423,11 +422,6 @@ onUnmounted(() => clearInterval(clockTimer))
   .site-header__status {
     gap: 1rem;
     white-space: nowrap;
-  }
-
-  /* Avec les versions chinoises, cinq langues : le statut n'a plus la place. */
-  .site-header__top-inner:has(.language-switcher__link:nth-child(3)) .site-header__available {
-    display: none;
   }
 }
 </style>

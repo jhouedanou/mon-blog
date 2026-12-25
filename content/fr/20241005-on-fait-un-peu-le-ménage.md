@@ -9,11 +9,34 @@ tags: ["dev", "tech"]
 summary: "Pourquoi j'ai quitté WordPress (failles, plugins, lourdeur) pour un blog en Nuxt 3 et Nuxt Content, et ce qu'il me restait à faire : le design et les aperçus Open Graph."
 ---
 
+::scene
+---
+draw: ["swap", "WordPress", "Nuxt"]
+steps:
+  - "Je quitte WordPress pour Nuxt."
+  - "Il y a beaucoup trop de vulnérabilités."
+  - "Des failles restent non patchées près d'une année après."
+  - "Et l'avenir du CMS dépend du bon vouloir de ses créateurs."
+---
+::
+
 Cela faisait longtemps que je cherchais une bonne excuse pour me débarrasser de WordPress, au moins en tant que moteur de blog. Cette fois, c'est la bonne : je quitte WordPress pour Nuxt. J'ai longtemps été un fervent défenseur de ce CMS, mais je dois reconnaître que je me sens de plus en plus mal à l'aise avec lui. Sa simplicité et la facilité à le modifier m'ont offert des possibilités infinies, mais certains points sont désespérants :
 
 - il y a beaucoup trop de vulnérabilités ;
 - l'avenir du CMS dépend de plus en plus du bon vouloir de ses créateurs, qui [retirent des autorisations de mises à jour de plugins essentiels](https://wptavern.com/impact-of-wpengines-ban-on-acf-plugin){target="_blank" rel="noopener"} en fonction de leurs relations avec leur créateur ;
 - et j'y reviens encore : des failles de sécurité restent non patchées, près d'une année après leur découverte.
+
+::scene
+---
+draw: ["layers", "Markdown", "Nuxt Content", "Vercel"]
+steps:
+  - "Après un an de VueJS et Nuxt, je recommence tout."
+  - "Le contenu sera généré à partir de fichiers Markdown."
+  - "Tout sur Nuxt et Nuxt Content, hébergé sur Vercel."
+  - "Il reste Open Graph, les images d'articles et le design."
+  - "houedanou.com n'a jamais chargé aussi vite, mais il est moche."
+---
+::
 
 ## La nouvelle configuration avec Nuxt Content
 

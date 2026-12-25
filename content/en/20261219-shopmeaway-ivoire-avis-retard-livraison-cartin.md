@@ -7,9 +7,33 @@ searchIntent: "Is Shopmeaway Ivoire reliable? Real delivery times, order trackin
 tags: ["opinion", "africa", "tech"]
 ---
 
+::scene
+---
+draw: ["clock", "four weeks"]
+steps:
+  - "I ordered from Shopmeaway Ivoire on November 20."
+  - "Delivery was announced between December 3 and 6."
+  - "It's December 19, and I'm still waiting for the delivery guy."
+  - "This post tells those four weeks, message by message."
+  - "And why I'm going back to Cart'In, which kept to its delivery times."
+---
+::
+
 Okay, I ordered from Shopmeaway Ivoire on November 20 for 33,120 FCFA (about 50 euros), with delivery announced between December 3 and 6. It's December 19, it's past noon and I'm still waiting for the delivery guy. This post tells those four weeks, message by message, and explains why I'm going back to Cart'In, which kept to its delivery times when I ordered from them.
 
 ![Shopmeaway Ivoire order tracking stuck at the "In transit" step, before "To Côte d'Ivoire", with an estimated arrival between November 30 and December 3](/images/articles/shopmeaway-suivi-en-cours-de-transit.webp)
+
+::scene
+---
+draw: ["screens", "Shopmeaway", "Cart'In"]
+steps:
+  - "Both let you order from Amazon in Côte d'Ivoire and pay in FCFA."
+  - "Shopmeaway has an Amazon shop and a package forwarding service."
+  - "Its website publishes no price list and no delivery time."
+  - "At Cart'In, the displayed amount includes customs duties and delivery."
+  - "The announced delay is about 15 days by express."
+---
+::
 
 ## What Shopmeaway and Cart'In offer
 
@@ -21,9 +45,32 @@ Cart'In only works with Amazon.fr. According to [a dispatch from the AIP](https:
 
 According to [Digital Mag](https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/){target="_blank" rel="noopener"}, the service works through an extension for Chrome or Safari on a computer, or through an Android and iOS app, and you don't need an Amazon account. You pay with mobile money or a bank card, and a local customer service replaces or refunds a lost or damaged parcel. If you want to understand how mobile money connects to banks, I covered it in [my post on the BCEAO's PI-SPI](/en/20261105-pi-spi-bceao-banque-mobile-money-explique).
 
+::scene
+---
+draw: ["tag", "33,120"]
+steps:
+  - "I placed my order on November 20, for 33,120 FCFA."
+  - "The promised date: between December 3 and 6."
+  - "The same day, I was sent the tracking link on WhatsApp."
+  - "Nothing to complain about so far."
+---
+::
+
 ## My Shopmeaway Ivoire order and the promised date
 
 My order number is ECOMM10209. I placed it on November 20, for 33,120 FCFA, and delivery was announced between December 3 and 6. The same day, my contact at Shopmeaway sent me the tracking link to my customer account on WhatsApp. Nothing to complain about so far.
+
+::scene
+---
+draw: ["calendar", 5, 19]
+steps:
+  - "On December 5, I write to ask for news."
+  - "I'm told the parcels are in Abidjan, in customs clearance."
+  - "December 6 goes by and nobody contacts me."
+  - "On December 9, I follow up. The parcel is still at customs."
+  - "On the 16th, delivery is set for Friday the 18th or Saturday the 19th."
+---
+::
 
 ## December 6 goes by without news
 
@@ -31,11 +78,35 @@ On December 5, right in the announced window, I write to ask for news. The answe
 
 On December 9, I follow up with the same message and a screenshot. The next day, I'm told the parcel is still at customs and that pickup should be possible "early next week". On December 16, Shopmeaway writes first, to say the parcel is still in customs clearance and that delivery will be on Friday the 18th or Saturday the 19th.
 
+::scene
+---
+draw: ["photo", "/images/articles/shopmeaway-suivi-en-cours-de-transit.webp"]
+steps:
+  - "I was told about customs. My account showed something else."
+  - "An estimated arrival 'between November 30 and December 3'."
+  - "And the tracking stops at the 'In transit' step."
+  - "For the tool, the parcel hadn't even left for Côte d'Ivoire yet."
+  - "Which is why I had to ask for everything on WhatsApp."
+---
+::
+
 ## The online tracking said something else
 
 While WhatsApp was telling me about customs in Abidjan, the Shopmeaway customer account showed something else. The items are shipped from France by air, with an estimated arrival "between November 30 and December 3", and the tracking stops at the "In transit" step.
 
 The "Payment completed", "Order placed", "Received in France" and "Shipped" steps are ticked, but not "To Côte d'Ivoire", "Delivery request", "Preparation" or the delivery. According to the tracking tool, the parcel hadn't even left for Côte d'Ivoire yet, while I was being told it was already at customs in Abidjan. The tracking link didn't match reality, which is why I had to ask for everything on WhatsApp.
+
+::scene
+---
+draw: ["photo", "/images/articles/shopmeaway-livraison-coursier.webp"]
+steps:
+  - "On December 18 at 5:17 pm, my order is received in Abidjan."
+  - "Delivery will be the next day, 'given the time'."
+  - "Saturday, I ask what time. 'Deliveries are under way'."
+  - "At 1:55 pm, delivery is announced, with 1 hour 45 minutes of delivery."
+  - "In total, 29 days from the order to the delivery, 13 of them late."
+---
+::
 
 ## The parcel is in Abidjan, the delivery guy isn't here yet
 
@@ -49,6 +120,18 @@ _Screenshot of the delivery app at 1:55 pm, courier and order number blurred._
 
 In total, 29 days went by between the order and the delivery, 13 days past the last announced date.
 
+::scene
+---
+draw: ["chat", "customs", "follow-up", "under way"]
+steps:
+  - "I know, customs isn't Shopmeaway's fault."
+  - "My contact always answered politely."
+  - "But a delivery date is supposed to include customs delays."
+  - "What bothers me is having to go and get the information myself."
+  - "On December 5, I wrote at 9:49 am and the answer came at 2:26 pm."
+---
+::
+
 ## What I hold against Shopmeaway Ivoire
 
 So yes, I know, customs isn't Shopmeaway's fault, and my contact always answered politely, with apologies in nearly every message. I have nothing against him. But when a service displays a delivery date, it's supposed to know customs delays and have included them, otherwise the date tells the customer nothing.
@@ -57,15 +140,51 @@ What bothers me most is having to go and get the information myself. The first m
 
 And on WhatsApp, the person in charge of answering customers was, in my case, slow to respond. On December 5, I wrote at 9:49 am and the answer came at 2:26 pm. On December 9, I wrote at 6:15 pm and the answer came the next day at 12:24 pm. This Saturday, I waited 38 minutes to learn that deliveries were "under way", without knowing what time.
 
+::scene
+---
+draw: ["flow", "transit", "delivery"]
+steps:
+  - "The site has step-by-step tracking."
+  - "For two weeks, it still showed 'In transit'."
+  - "Saturday, it jumped straight to 'Delivery request confirmed'."
+  - "Without showing the arrival in Côte d'Ivoire or customs clearance."
+  - "The tool meant to save me from chasing them told me nothing."
+---
+::
+
 ## A tracking system that isn't used properly
 
 The problem also comes from how Shopmeaway uses its own information system. The site has step-by-step tracking, but during the two weeks my order was at customs in Abidjan according to WhatsApp, it still showed "In transit". This Saturday at 1:31 pm, the tracking jumped straight to "Delivery request confirmed", without ever showing the arrival in Côte d'Ivoire or customs clearance. The steps are updated after the fact, when they're updated at all, and the tool that was supposed to save me from chasing them told me nothing.
+
+::scene
+---
+draw: ["parcel", "February 24", "March 17"]
+steps:
+  - "I ordered from Cart'In on February 24."
+  - "Three weeks is long, and I knew it before paying."
+  - "Customs is already in the price and in the date they announce."
+  - "I received my parcel on March 17, within the announced time."
+  - "That's all I ask, a date I can believe."
+---
+::
 
 ## Why I recommend Cart'In
 
 I ordered from Cart'In on February 24 and received my parcel on March 17, within the time they had announced. Three weeks is long, and I knew it before paying. That's all I ask of this kind of service, a date I can believe so I can plan around it.
 
 The all-inclusive price matters as much as the delay. With this model, customs is Cart'In's problem from the start, since it's already in the price and in the date they announce, and the customer doesn't have to follow their parcel through customs on WhatsApp.
+
+::scene
+---
+draw: ["photo", "/images/articles/shopmeaway-colis-livre.webp"]
+steps:
+  - "So no, I don't recommend using Shopmeaway Ivoire."
+  - "For my next purchases from abroad, I'm going back to Cart'In."
+  - "I'd rather have three weeks announced and kept."
+  - "Than two weeks promised that turn into four."
+  - "Update, December 19: my parcel was delivered at 3:24 pm."
+---
+::
 
 ## I don't recommend Shopmeaway Ivoire
 

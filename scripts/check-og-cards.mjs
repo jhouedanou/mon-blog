@@ -9,7 +9,7 @@ import { join } from 'node:path'
 import { OG_CARDS } from '../data/og-cards.js'
 
 const missing = []
-for (const lang of ['fr', 'en', 'zh-cn', 'zh-tw', 'zh-hk']) {
+for (const lang of ['fr', 'en']) {
   const dir = join('content', lang)
   for (const name of readdirSync(dir).filter((f) => f.endsWith('.md'))) {
     const fm = readFileSync(join(dir, name), 'utf8').match(/^---\n([\s\S]*?)\n---/)
@@ -20,14 +20,13 @@ for (const lang of ['fr', 'en', 'zh-cn', 'zh-tw', 'zh-hk']) {
   }
 }
 
-// Un billet traduit en chinois doit l'être dans les trois variantes, et exister
-// en français et en anglais : hreflang et le sélecteur de langue en dépendent.
+// Un billet existe en français et en anglais : hreflang et le sélecteur de
+// langue en dépendent.
 const posts = (lang) => readdirSync(join('content', lang)).filter((f) => f.endsWith('.md'))
-const chinese = ['zh-cn', 'zh-tw', 'zh-hk']
-const incomplete = [...new Set(chinese.flatMap(posts))].flatMap((name) =>
-  ['fr', 'en', ...chinese].filter((lang) => !posts(lang).includes(name)).map((lang) => `content/${lang}/${name}`))
+const incomplete = [['fr', 'en'], ['en', 'fr']].flatMap(([from, to]) =>
+  posts(from).filter((name) => !posts(to).includes(name)).map((name) => `content/${to}/${name}`))
 if (incomplete.length) {
-  console.error('Versions manquantes pour des billets traduits en chinois :')
+  console.error('Billets sans version dans l\'autre langue :')
   for (const line of incomplete) console.error(`  ${line}`)
   process.exit(1)
 }

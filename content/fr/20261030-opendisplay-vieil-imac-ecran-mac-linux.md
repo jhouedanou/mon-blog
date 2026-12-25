@@ -7,11 +7,36 @@ searchIntent: "Comment utiliser gratuitement un vieil iMac comme deuxième écra
 tags: ["tutoriel", "apple", "macos", "mac", "linux", "omarchy", "open-source", "matériel"]
 ---
 
+::scene
+---
+draw: ["screens", "Linux", "iMac"]
+steps:
+  - "OpenDisplay est une application gratuite et open source."
+  - "Elle fait d'un vieil iMac l'écran d'un PC sous Linux."
+  - "Ou le deuxième écran d'un Mac récent, même en Wi-Fi."
+  - "Mais l'image voyage en vidéo compressée, moins nette qu'avec un câble."
+  - "Je l'ai fait sous Linux, avec mon MacBook Pro 2017 sous Omarchy."
+---
+::
+
 OpenDisplay est une application gratuite et open source qui fait d'un vieil iMac l'écran d'un PC sous Linux ou le deuxième écran d'un Mac récent, même en Wi-Fi. Il suffit d'installer un récepteur sur l'iMac et un émetteur sur l'autre machine. Mais l'image voyage en vidéo compressée, donc elle est moins nette et moins fluide qu'un écran branché en câble, et je donne les chiffres plus bas.
 
 Je l'ai fait avec mon MacBook Pro 2017 sous Omarchy, et l'iMac affiche bien son bureau étendu.
 
 ![À gauche, le MacBook Pro 2017 sous Omarchy, avec l'installation et les journaux d'od-sender dans le terminal. À droite, l'iMac qui affiche le bureau étendu du MacBook](/images/articles/opendisplay-macbook-omarchy-imac.webp)
+
+::scene
+---
+draw: ["checklist", "Gratuit", "Deux applis", "Un écran en plus", "Wi-Fi ou câble"]
+link: ["Voir OpenDisplay", "https://github.com/peetzweg/opendisplay"]
+steps:
+  - "Gratuit : pas d'abonnement, pas de compte, pas de boîtier à acheter."
+  - "Un émetteur sur la machine qui calcule l'image, un récepteur sur l'iMac."
+  - "L'ordinateur voit l'iMac comme un moniteur. Vous y glissez des fenêtres."
+  - "Wi-Fi ou câble entre deux Mac. Depuis Linux, par le réseau uniquement."
+  - "Aucun serveur : une seule connexion directe entre les deux machines."
+---
+::
 
 ## OpenDisplay en bref
 
@@ -22,6 +47,18 @@ Je l'ai fait avec mon MacBook Pro 2017 sous Omarchy, et l'iMac affiche bien son 
 - **Aucun serveur** : une seule connexion directe entre les deux machines.
 
 OpenDisplay marche aussi avec un iPhone, un iPad ou une tablette Android. Ici, je parle seulement de l'iMac.
+
+::scene
+---
+draw: ["photo", "/images/articles/opendisplay-macbook-omarchy-imac.webp"]
+steps:
+  - "L'iMac doit être de fin 2015 ou après, sous macOS 12 Monterey."
+  - "Le Mac qui envoie doit tourner sous macOS 14 Sonoma ou plus récent."
+  - "Un PC Linux qui envoie doit avoir un bureau Wayland. Pas de X11."
+  - "Mon MacBook Pro 2017 s'arrête à Ventura, trop ancien pour envoyer."
+  - "Sous Omarchy, il sert d'émetteur : c'est le montage de la photo."
+---
+::
 
 ## Ce qu'il vous faut
 
@@ -37,6 +74,19 @@ Deux pièges :
 - **Un iMac de 2012 à 2014 ne peut pas servir d'écran** : il ne reçoit pas macOS Monterey. Pour lui, voyez [Sharp, qui en fait l'écran secondaire d'un Mac par câble Ethernet](/fr/20260929-sharp-vieil-imac-ecran-secondaire-ethernet).
 - **Un Mac trop ancien pour Sonoma ne peut pas envoyer l'image.** Mon MacBook Pro 2017, par exemple, s'arrête à macOS Ventura. Sous [Omarchy](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017), il peut par contre servir d'émetteur : c'est le montage de la photo. D'où le cas Linux plus bas.
 
+::scene
+---
+draw: ["checklist", "Télécharger", "Applications", "Lancer", "Réseau local"]
+link: ["Télécharger le récepteur", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "Sur l'iMac, téléchargez OpenDisplayReceiver.dmg depuis GitHub."
+  - "Glissez l'appli dans Applications, ou passez par Homebrew."
+  - "Lancez OpenDisplay Receiver. L'appli est signée et vérifiée par Apple."
+  - "Acceptez l'accès au réseau local quand macOS le demande."
+  - "L'iMac attend alors une connexion."
+---
+::
+
 ## Installer le récepteur sur l'iMac
 
 Cette étape est la même dans les deux cas.
@@ -51,6 +101,19 @@ Lancez **OpenDisplay Receiver**. Acceptez l'accès au **réseau local** quand ma
 
 L'appli est signée et vérifiée par Apple, donc il n'y a pas d'alerte au premier lancement, et elle se met à jour toute seule.
 
+::scene
+---
+draw: ["laptop", "Mac", "OpenDisplay"]
+link: ["Télécharger l'émetteur", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "Sur le Mac récent, installez l'émetteur, OpenDisplay.dmg."
+  - "Autorisez l'Enregistrement de l'écran et le Réseau local."
+  - "Sans eux, l'iMac reste noir ou n'apparaît pas, sans message d'erreur."
+  - "Choisissez l'iMac dans la liste, puis glissez-y une fenêtre."
+  - "Reliez les deux Mac par un câble, et OpenDisplay bascule tout seul."
+---
+::
+
 ## Cas 1 : l'iMac en deuxième écran d'un Mac
 
 1. Sur le Mac récent, installez l'émetteur : `OpenDisplay.dmg`, sur la même page GitHub, ou :
@@ -64,6 +127,19 @@ L'appli est signée et vérifiée par Apple, donc il n'y a pas d'alerte au premi
 4. Glissez une fenêtre vers l'iMac. Placez les écrans dans **Réglages Système → Moniteurs**.
 
 Pour passer au câble, reliez les deux Mac avec un câble Thunderbolt ou Ethernet. Un câble USB-C **de données** marche aussi si les deux Mac ont un macOS récent (un câble de charge seule ne marche pas). OpenDisplay bascule tout seul sur le câble, même en cours de route.
+
+::scene
+---
+draw: ["terminal", "od-sender doctor", "od-sender list", "od-sender run --to iMac"]
+link: ["Télécharger od-sender", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "L'émetteur Linux s'appelle od-sender, et il est en bêta."
+  - "Sur Omarchy ou Arch, on compile le paquet fourni dans le dépôt."
+  - "La commande officielle échouait chez moi, mais from-checkout.sh marche."
+  - "Sur une autre distribution, prenez l'archive toute prête."
+  - "Puis od-sender run étend le bureau sur l'iMac, et Ctrl + C arrête tout."
+---
+::
 
 ## Cas 2 : l'iMac en écran d'un PC Linux
 
@@ -98,6 +174,18 @@ od-sender run --to iMac   # étend le bureau sur l'iMac
 ```
 
 Après `--to`, mettez une partie du nom que `list` affiche. Sur Omarchy, envoyez une fenêtre vers l'iMac avec **Super + Maj + →**. **Ctrl + C** arrête tout et retire l'écran virtuel.
+
+::scene
+---
+draw: ["bars", ["Best", 30, "images/s"], ["Fast", 58, "images/s"]]
+steps:
+  - "L'image est compressée plusieurs centaines de fois."
+  - "Sur un iMac 5K, il faut choisir entre net et fluide."
+  - "Environ 30 images par seconde en qualité Best, 58 en Fast, plus floue."
+  - "Depuis Linux, c'est plus lent : 55 à 70 ms de délai vers un iMac 5K."
+  - "Le Wi-Fi ajoute des à-coups, et il n'y a pas encore de son."
+---
+::
 
 ## Ce qu'on perd en qualité
 
@@ -142,11 +230,33 @@ Choisir une définition plus petite sur l'iMac allège aussi le travail.
 - un point violet s'affiche dans la barre des menus du Mac qui envoie. C'est normal : macOS signale que l'écran est filmé ;
 - l'iMac reste un ordinateur allumé : il consomme plus qu'un simple écran.
 
+::scene
+---
+draw: ["speed", "Best", "Fast"]
+steps:
+  - "Pour lire, écrire et coder, laissez les réglages par défaut, en Best."
+  - "Pour du net et du fluide, descendez l'iMac vers « Texte plus grand »."
+  - "Pour la vidéo et les animations, choisissez Fast sur l'émetteur."
+---
+::
+
 ## Quel réglage choisir
 
 - **Lire, écrire, coder** : laissez les réglages par défaut (**Best** sur l'émetteur, la définition par défaut sur l'iMac).
 - **Net et fluide** : sur l'iMac, dans **Réglages Système → Moniteurs**, descendez d'un ou deux crans vers « Texte plus grand ».
 - **Vidéo et animations** : choisissez **Fast** sur l'émetteur.
+
+::scene
+---
+draw: ["sides", "Sharp", "OpenDisplay"]
+steps:
+  - "Sharp fait le même travail, mais entre deux Mac seulement."
+  - "Il envoie le texte immobile sans perte, et le son, mais il faut un câble."
+  - "OpenDisplay marche en Wi-Fi et accepte un PC Linux comme émetteur."
+  - "Entre deux Mac reliés par un câble, Sharp donne un texte plus net."
+  - "Pour un PC Linux ou du Wi-Fi, OpenDisplay est le seul des deux qui marche."
+---
+::
 
 ## OpenDisplay ou Sharp ?
 

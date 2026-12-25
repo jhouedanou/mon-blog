@@ -8,6 +8,18 @@ searchIntent: "What Bill Gates proposes in his August 2026 memo on AI, why his p
 tags: ["tech", "opinion", "AI", "society"]
 ---
 
+::scene
+---
+draw: ["megaphone", "no plan"]
+steps:
+  - "In late August, Bill Gates published a 6,000-word memo on AI."
+  - "Tech's eternal optimist is sounding the alarm."
+  - "He proposes a tax on AI tokens and one on robots."
+  - "On the substance, I can't say he's wrong."
+  - "But I have a reservation about the man writing it."
+---
+::
+
 In late August, Bill Gates published [a 6,000-word memo on artificial intelligence](https://www.axios.com/2026/08/26/bill-gates-sounds-the-alarm-on-an-ai-transition). The tone surprised everyone. Tech's eternal optimist is sounding the alarm and writes that AI is moving faster than governments, that it will shake up white-collar and blue-collar workers alike, that it opens up unprecedented [cyber and biological risks](/en/20260926-apocalypse-ia-nucleaire-distributeurs-internet), and that "there is no plan for entering the AI era".
 
 His line, quoted everywhere, says AI will be "the greatest equalizer ever invented, or the worst source of injustice".
@@ -18,6 +30,18 @@ On the substance, I can't say he's wrong, and I say this without irony, the memo
 
 But I have a reservation about the man writing it.
 
+::scene
+---
+draw: ["calendar", 1976, 2005]
+steps:
+  - "As early as 1976, Gates told tinkerers that sharing code was theft."
+  - "His Microsoft adopted an open standard, then smothered the competition."
+  - "It treated Linux as a threat to be neutralised."
+  - "In 2005, he called free culture's defenders 'modern-day communists'."
+  - "Thirty years against sharing, and here he is defending the common good."
+---
+::
+
 ## The track record
 
 For the younger readers, Bill Gates is the man who, as early as 1976, wrote his famous ["open letter to hobbyists"](https://digibarn.com/collections/newsletters/homebrew/V2_01/gatesletter.html){target="_blank" rel="noopener"} to explain to tinkerers that sharing code was theft.
@@ -27,6 +51,18 @@ He is the boss of the Microsoft of the 90s and 2000s, the one behind the "embrac
 He is also the man who, in 2005, called the defenders of free culture ["modern-day communists"](https://www.theregister.com/2005/01/07/gates_on_ip_commies/){target="_blank" rel="noopener"}, four years after Steve Ballmer, then CEO of Microsoft, had [compared Linux to a cancer](https://www.theregister.com/2001/06/02/ballmer_linux_is_a_cancer/){target="_blank" rel="noopener"}.
 
 For thirty years, anything that looked like sharing, like openness, like a technology you couldn't bill per unit, was fought by this man and his company with remarkable energy. And here he is today defending the common good, worried that technology is going too fast, too far, without guardrails, in the hands of a few overly powerful companies.
+
+::scene
+---
+draw: ["jacket", "Gates"]
+steps:
+  - "I find this position hypocritical."
+  - "He calls for brakes after leading his own revolution without any."
+  - "Microsoft, where he remains a shareholder, backs OpenAI and sells AI."
+  - "First you break everything, then you cash in, finally you become wise."
+  - "Gates at least has the decency to wait until retirement."
+---
+::
 
 ## A hypocritical position, and a common one
 
@@ -39,6 +75,18 @@ But we'll have to get used to it, because this is the normal cycle of tech fortu
 It's the trajectory of every industrial baron since Carnegie and Rockefeller. The reformed sinner always has more credibility than the victim, because he can afford to make himself heard.
 
 In his defence, Gates at least has the decency to wait until retirement. Others convert while still in charge.
+
+::scene
+---
+draw: ["bars", ["March", 375, "$M"], ["August", 567, "$M"]]
+steps:
+  - "In January 2025, Zuckerberg announced his return to 'free speech'."
+  - "In March 2026, a jury ordered Meta to pay 375 million dollars."
+  - "In August, a further 567 million, more than 940 million in total."
+  - "Meta harmed children's mental health, knew it and concealed it."
+  - "Its conversion, like Gates's, comes after the cashing in."
+---
+::
 
 ## Meta's conversion while still in charge
 
@@ -54,6 +102,17 @@ And while a court was listing the damage, the company was telling the world it w
 
 I already wrote [about the "yes to FGM" campaign](/en/20260822-oui-a-lexcision-non-diversion-rhetorique) that platforms don't distinguish approval from anger, that they see engagement and they push. The excesses are part of the model, and a New Mexico jury has just said so with numbers.
 
+::scene
+---
+draw: ["sides", "substance", "author"]
+steps:
+  - "You can applaud the memo's substance without buying the posture."
+  - "Taxing tokens and funding retraining are serious avenues."
+  - "The man calling for caution was crushing his competitors yesterday."
+  - "Listen to the argument, and keep an eye on the author."
+---
+::
+
 ## What to take from Bill Gates's memo
 
 You can applaud the substance of Gates's memo without buying the posture. Taxing tokens, funding retraining and slowing the flight away from human labour are serious avenues, and they deserve to be discussed here too, where AI is going to hit economies that have no safety nets at all.
@@ -61,6 +120,17 @@ You can applaud the substance of Gates's memo without buying the posture. Taxing
 You do have to remember who is speaking, though. The man calling for caution today was crushing his competitors yesterday, and his memo will change nothing about what Microsoft does tomorrow. Listen to the argument, and keep an eye on the author.
 
 And don't expect it to change. The late conversions of the powerful have less to do with morals than with wealth management, since you protect what you've earned by regulating those who come after.
+
+::scene
+---
+draw: ["coins", "C.R.E.A.M."]
+steps:
+  - "Method Man, of the Wu-Tang Clan, summed it all up in 1993."
+  - "Cash Rules Everything Around Me."
+  - "Gates is right about AI and Meta was found liable."
+  - "In both cases money pays for the damage, the memos and the wisdom."
+---
+::
 
 ## Cash Rules Everything Around Me
 

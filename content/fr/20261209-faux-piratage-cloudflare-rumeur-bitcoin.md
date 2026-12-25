@@ -7,11 +7,35 @@ searchIntent: "Cloudflare a-t-il été piraté en décembre 2026 ? D'où vient l
 tags: ["opinion", "sécurité", "cloudflare", "crypto"]
 ---
 
+::scene
+---
+draw: ["radar", "non"]
+steps:
+  - "Une partie de X est persuadée que Cloudflare s'est fait pirater."
+  - "Ce blog est hébergé chez Cloudflare, et mon VPN, WARP, est le sien."
+  - "Alors avant de paniquer, j'ai vérifié."
+  - "Je n'ai trouvé aucune preuve de piratage."
+  - "Mais des comptes crypto en veulent à son patron depuis la chute du bitcoin."
+---
+::
+
 Bon, depuis hier soir, une partie de X est persuadée que Cloudflare s'est fait pirater. Ce blog est hébergé chez Cloudflare, plusieurs de mes projets tournent sur Cloudflare Workers et mon VPN, c'est WARP, celui de Cloudflare, alors avant de paniquer, j'ai vérifié.
 
 Je n'ai trouvé aucune preuve de piratage. Par contre, j'ai trouvé beaucoup de comptes crypto qui en veulent au patron de Cloudflare depuis que le bitcoin a chuté la semaine dernière.
 
 ![Une pièce de bitcoin dorée posée sur un téléphone qui affiche une courbe de cours en rouge](/images/articles/pexels-karolina-grabowska-5980888.webp)
+
+::scene
+---
+draw: ["curve", "down", "14 %"]
+steps:
+  - "Le 2 décembre, la NSA dit qu'une partie de la cryptographie est touchée."
+  - "Le soir même, le patron de Cloudflare écrit sur X « Ne l'ignorez pas. »"
+  - "Le bitcoin repose sur les courbes elliptiques, que Prince dit concernées."
+  - "Le lendemain matin, il perdait jusqu'à 14 %."
+  - "Le 8 décembre, Prince en remet une couche."
+---
+::
 
 ## Tout part d'un message de Matthew Prince
 
@@ -23,6 +47,18 @@ Le bitcoin repose sur les courbes elliptiques, et le lendemain matin il perdait 
 
 Et le 8 décembre, Prince en remet une couche. Sous un message sur le bitcoin et l'informatique quantique, il ajoute « Et il s'avère que ça ne demandera même pas d'ordinateur quantique… », [selon IBTimes](https://www.ibtimes.co.uk/cloudflare-hack-rumours-bitcoin-cryptography-warnings-1837652){target="_blank" rel="noopener"}.
 
+::scene
+---
+draw: ["feed", "rumeurs", "piraté", "5 code red", "Apple"]
+steps:
+  - "Calle, un développeur crypto, « entend des rumeurs crédibles »."
+  - "Le compte MDBitcoin affirme que Cloudflare a été « piraté par une IA »."
+  - "Un « ingénieur senior chez Cloudflare » parle de 5 code red internes."
+  - "Une heure après, il explique qu'il « fait juste passer »."
+  - "Dans la nuit, Apple a une panne, et sur X, on accuse Cloudflare."
+---
+::
+
 ## Comment la rumeur a enflé
 
 Le même jour, à 17 h 30 heure d'Abidjan, qui est aussi l'heure UTC, Calle, un développeur crypto connu sur X sous le nom de @callebtc, écrit qu'il « entend des rumeurs crédibles » sur des « vulnérabilités existentielles » dans les systèmes de Cloudflare. Son message dépasse le million de vues, [d'après The Bay Area Brief](https://thebayareabrief.com/articles/cloudflare-matthew-prince-bitcoin-vagueposting-crypto-backlash-fake-breach-rumors-stock-dec-9-2026){target="_blank" rel="noopener"}. Moins de trois heures plus tard, le compte MDBitcoin affirme en majuscules que Cloudflare a été « piraté par une IA ».
@@ -33,11 +69,35 @@ Dans la nuit, c'est Apple qui a des problèmes. À partir de 0 h 37, sa page de 
 
 Pour finir, Changpeng Zhao, le fondateur de Binance, répond à un des messages sur les code red « Leur PDG s'inquiétait pour le bitcoin… », avec un émoji qui rigole, puis publie une liste d'alternatives à Cloudflare. Cyberattaque.org [a bien résumé l'emballement](https://x.com/CyberattaqueOrg/status/2130700342258020506){target="_blank" rel="noopener"} cet après-midi.
 
+::scene
+---
+draw: ["server", "ok", "normalement"]
+steps:
+  - "Cloudflare s'est contenté d'une phrase, il « fonctionne normalement »."
+  - "Sa page de statut n'affiche aucun incident de sécurité."
+  - "L'action a perdu jusqu'à 5,7 % avant l'ouverture de Wall Street."
+  - "Quand Cloudflare a un vrai problème, il le raconte sur son blog."
+  - "J'ai du mal à croire qu'il cacherait un piratage."
+---
+::
+
 ## Ce que répond Cloudflare
 
 Cloudflare s'est contenté d'une phrase. Un porte-parole a dit à Investing.com que l'entreprise « fonctionne normalement », et la page de statut n'affiche aucun incident de sécurité, seulement des incidents de routine et des maintenances prévues. L'action, elle, a perdu jusqu'à 5,7 % avant l'ouverture de Wall Street ce mercredi, et elle était encore à environ 3 % de baisse dans la matinée, d'après The Motley Fool.
 
 Et quand Cloudflare a un vrai problème, il le raconte. Le 18 novembre 2025, quand [son réseau est tombé pendant plusieurs heures](https://blog.cloudflare.com/fr-fr/18-november-2025-outage/){target="_blank" rel="noopener"}, Cloudflare a publié un compte rendu détaillé sur son blog. Le 26 octobre dernier, il a même publié lui-même [une fuite de données dans Workers AI](https://blog.cloudflare.com/kv-cache-exposure-remediation/){target="_blank" rel="noopener"}, où 155 réponses d'un modèle contenaient des données d'autres clients. J'ai du mal à croire qu'une entreprise qui publie ce genre d'erreur cacherait un piratage où le trafic d'Internet serait déchiffré, comme l'a affirmé Calle sans rien montrer.
+
+::scene
+---
+draw: ["mask", "ingénieur senior"]
+steps:
+  - "Alors oui, je sais, Matthew Prince l'a un peu cherché."
+  - "Les comptes crypto, eux, ont inventé un incident et un témoin introuvable."
+  - "Et il y a forcément quelqu'un qui déménage son site en pleine nuit."
+  - "Un déménagement laisse des traces."
+  - "Les bitcoiners disent « Don't trust, verify ». Ils ont fait confiance."
+---
+::
 
 ## Pourquoi ça m'énerve
 
@@ -50,6 +110,17 @@ Et cette rumeur ne touche pas que les traders. Si Cloudflare avait vraiment ét�
 Un déménagement laisse des traces. Au printemps, quand ce blog est [passé de Vercel à Cloudflare](/fr/20260402-vercel-cloudflare-pages-migration) et que ses adresses ont changé, j'ai mis cinq mois à m'apercevoir que [les anciennes n'étaient plus redirigées](/fr/20261018-migration-wordpress-nuxt-referencement-perdu-recupere). Alors un déménagement fait en pleine nuit, sur la foi d'un compte anonyme, je n'ose pas imaginer.
 
 Et puis la devise des bitcoiners, c'est « Don't trust, verify », ne faites pas confiance, vérifiez. Hier soir, ils ont fait confiance à un compte qu'aucun d'eux ne pouvait vérifier.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Donc voilà, je ne déménage rien."
+  - "Le blog reste chez Cloudflare, mes projets aussi, et WARP reste allumé."
+  - "Si Cloudflare se fait vraiment pirater, je l'apprendrai sur son blog."
+  - "Les « ingénieurs seniors », je les laisse aux bitcoiners."
+---
+::
 
 ## Je ne déménage rien
 

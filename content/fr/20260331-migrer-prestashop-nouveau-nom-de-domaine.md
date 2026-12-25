@@ -8,7 +8,30 @@ searchIntent: "Comment changer le nom de domaine d’une boutique PrestaShop san
 tags: ["tutoriel", "dev"]
 ---
 
+::scene
+---
+draw: ["browser", "nouveau-domaine.com"]
+steps:
+  - "Changer de nom de domaine sur PrestaShop, c'est une opération délicate."
+  - "Base de données, cache, SSL, redirections SEO, il y a pas mal de pièges."
+  - "Voici un guide étape par étape, testé en production."
+  - "Il sert à changer de domaine sans perdre son référencement."
+---
+::
+
 Changer de nom de domaine sur PrestaShop, c'est une opération délicate, y compris pour les développeurs expérimentés. Entre la base de données, le cache, le SSL et les redirections SEO, il y a pas mal de pièges. Voici un guide étape par étape, testé en production, pour changer de domaine PrestaShop sans perdre son référencement.
+
+::scene
+---
+draw: ["checklist", "Accès SSH", "Sauvegarde", "DNS du domaine", "Certificat SSL"]
+steps:
+  - "Un accès SSH au serveur, ou au minimum phpMyAdmin et FTP."
+  - "Une sauvegarde complète, fichiers et base de données."
+  - "Le nouveau domaine déjà configuré côté DNS."
+  - "Un certificat SSL prêt à être déployé sur le nouveau domaine."
+  - "Ne faites jamais cette manipulation en pleine heure de pointe."
+---
+::
 
 ## Prérequis avant de changer de nom de domaine
 
@@ -20,6 +43,18 @@ Avant de toucher à quoi que ce soit :
 - Un certificat SSL prêt à être déployé sur le nouveau domaine
 
 > **Règle d'or** : ne faites jamais cette manipulation en pleine heure de pointe. Privilégiez un créneau de faible trafic.
+
+::scene
+---
+draw: ["terminal", "UPDATE ps_shop_url", "UPDATE ps_configuration", "LIKE '%ancien-domaine.com%'"]
+steps:
+  - "C'est l'étape principale de la migration."
+  - "PrestaShop stocke le nom de domaine dans plusieurs tables."
+  - "Mettez le nouveau domaine dans ps_shop_url et ps_configuration."
+  - "Cherchez ensuite les traces de l'ancien domaine."
+  - "Mettez à jour les autres clés et les URLs des modules tiers."
+---
+::
 
 ## Étape 1 : Mettre à jour les URLs en base de données
 
@@ -59,6 +94,18 @@ Mettez à jour :
 - toute autre clé que cette requête fait remonter ;
 - les URLs de modules tiers (paiement, analytics, etc.).
 
+::scene
+---
+draw: ["swap", "config", ".htaccess"]
+steps:
+  - "Bonne nouvelle, le domaine n'est pas dans les fichiers de configuration."
+  - "Ils contiennent les accès à la base de données, mais pas le domaine."
+  - "Le domaine se règle en base de données, ou dans le back-office."
+  - "Le fichier à vérifier, c'est le .htaccess à la racine de la boutique."
+  - "Cherchez-y l'ancien domaine et remplacez-le s'il apparaît."
+---
+::
+
 ## Étape 2 : Fichiers de configuration et `.htaccess`
 
 Bonne nouvelle, le nom de domaine ne se trouve pas dans les fichiers de configuration de PrestaShop. En 1.7 et 8.x, `app/config/parameters.php` contient les accès à la base de données, les clés de sécurité et quelques réglages techniques, mais pas le domaine (voir le [modèle de paramètres officiel](https://github.com/PrestaShop/PrestaShop/blob/8.2.x/app/config/parameters.yml.dist)). En 1.6, `config/settings.inc.php` joue le même rôle. Vous n'avez à toucher à ces fichiers que si la base de données change elle aussi de serveur ou d'identifiants.
@@ -70,6 +117,17 @@ Le fichier à vérifier, c'est le `.htaccess` à la racine de la boutique. Cherc
 ```bash
 grep -n "ancien-domaine.com" .htaccess
 ```
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Avec Let's Encrypt, générez un nouveau certificat pour le domaine."
+  - "Sur CyberPanel, c'est encore plus simple, avec Issue SSL."
+  - "Ensuite, activez le SSL dans le back-office PrestaShop."
+  - "Cochez aussi « Activer SSL sur tout le site »."
+---
+::
 
 ## Étape 3 : Certificat SSL
 
@@ -88,6 +146,18 @@ Sur CyberPanel ([pourquoi je suis passé de cPanel à CyberPanel](/fr/20260327-c
 Ensuite, activez le SSL dans le back-office PrestaShop :
 **Paramètres de la boutique > Général > Activer SSL** et **Activer SSL sur tout le site**.
 
+::scene
+---
+draw: ["clean", "cache"]
+steps:
+  - "PrestaShop est très agressif sur le cache."
+  - "Si vous ne le videz pas, vous allez tourner en rond."
+  - "Supprimez le cache applicatif, dans var/cache."
+  - "Sur LiteSpeed, ne comptez pas sur lswsctrl pour vider ce cache."
+  - "Ou passez par le back-office, Performances puis Vider le cache."
+---
+::
+
 ## Étape 4 : Purger le cache
 
 PrestaShop est très agressif sur le cache. Si vous ne le videz pas, vous allez tourner en rond.
@@ -100,6 +170,18 @@ rm -rf var/cache/prod/* var/cache/dev/*
 Sur LiteSpeed ou OpenLiteSpeed, ne comptez pas sur `lswsctrl` pour vider ce cache, parce qu'il sert seulement à démarrer, arrêter ou recharger le serveur ([code source d'OpenLiteSpeed](https://github.com/litespeedtech/openlitespeed/blob/master/dist/bin/lswsctrl){target="_blank" rel="noopener"}). Si la boutique utilise le module LiteSpeed Cache, videz son cache depuis le back-office PrestaShop ([documentation LiteSpeed Cache pour PrestaShop](https://docs.litespeedtech.com/lscache/lscps/){target="_blank" rel="noopener"}).
 
 Vous pouvez aussi passer par le back-office : **Paramètres avancés > Performances > Vider le cache**.
+
+::scene
+---
+draw: ["flow", "ancien", "301", "nouveau"]
+steps:
+  - "C'est l'étape la plus importante pour le SEO."
+  - "Sans redirections 301, vous perdez tout votre référencement acquis."
+  - "Ce blog en a fait l'expérience."
+  - "Sur l'ancien domaine, un .htaccess renvoie tout vers le nouveau."
+  - "Gardez ces redirections au moins un an, comme le conseille Google."
+---
+::
 
 ## Étape 5 : Redirections 301 pour ne pas perdre son référencement
 
@@ -126,6 +208,18 @@ Si vous êtes sur OpenLiteSpeed, ajoutez une règle de réécriture dans le vhos
 
 > **Gardez ces redirections actives au moins un an.** Google met du temps à prendre en compte un changement de domaine, et conseille de garder les redirections le plus longtemps possible, en général au moins un an ([Google Search Central](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr){target="_blank" rel="noopener"}).
 
+::scene
+---
+draw: ["layers", "Search Console", "Analytics", "Paiement", "Sitemap"]
+steps:
+  - "Dans Search Console, utilisez l'outil Changement d'adresse."
+  - "Dans Google Analytics ou Matomo, mettez à jour l'URL du site."
+  - "Mettez à jour les URLs de callback des modules de paiement."
+  - "Sans ça, les confirmations de paiement vont échouer silencieusement."
+  - "Régénérez le sitemap, puis soumettez-le dans Search Console."
+---
+::
+
 ## Étape 6 : Mettre à jour les services tiers
 
 Faites le tour de :
@@ -136,6 +230,18 @@ Faites le tour de :
 - **Modules de paiement** : mettez à jour les URLs de callback/webhook (PayPal, Stripe, CinetPay, etc.). Sans ça, les confirmations de paiement vont échouer silencieusement
 - **Sitemap** : régénérez-le depuis le back-office ou votre module SEO, puis soumettez-le dans Search Console
 - **Réseaux sociaux et annuaires** : mettez à jour vos liens partout où l'ancien domaine apparaît
+
+::scene
+---
+draw: ["checklist", "Accueil en HTTPS", "Back-office", "Commande", "Emails"]
+steps:
+  - "La page d'accueil charge correctement en HTTPS."
+  - "Le back-office est accessible sur le nouveau domaine."
+  - "La commande fonctionne de bout en bout, du panier à la confirmation."
+  - "Les emails transactionnels affichent le bon domaine."
+  - "Vérifiez aussi les redirections 301, le sitemap.xml et les images."
+---
+::
 
 ## Étape 7 : Vérification post-migration
 
@@ -149,9 +255,31 @@ Avant de considérer la migration comme terminée, vérifiez :
 - ✅ Le sitemap.xml est accessible et contient les bonnes URLs
 - ✅ Les images produit s'affichent correctement (pas d'URLs en dur vers l'ancien domaine dans le contenu CMS)
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "En multistore, vérifiez Paramètres avancés, puis Multistore."
+  - "L'ancien domaine ne doit plus y être listé comme boutique active."
+  - "C'est un piège classique qui provoque des boucles de redirection."
+---
+::
+
 ## Étape bonus : Le multistore
 
 Si votre PrestaShop est configuré en multistore, vérifiez **Paramètres avancés > Multistore** pour vous assurer que l'ancien domaine n'est pas encore listé comme boutique active. C'est un piège classique qui provoque des boucles de redirection.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Beaucoup plus de monde qu'on ne le croit."
+  - "En Afrique francophone, il tourne sur un hébergement à 35 000 FCFA par an."
+  - "PrestaShop, c'est ton serveur, ta base de données, tes fichiers."
+  - "Personne ne peut te couper l'accès à ta propre boutique."
+  - "PrestaShop est discret, mais il est toujours utilisé."
+---
+::
 
 ## « Mais qui utilise encore PrestaShop en 2026 ? »
 

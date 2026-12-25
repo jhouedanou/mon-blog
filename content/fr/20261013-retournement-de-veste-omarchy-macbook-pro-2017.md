@@ -7,6 +7,18 @@ searchIntent: "Comment se passe Omarchy (Arch Linux + Hyprland) au quotidien sur
 tags: ["linux", "omarchy", "hyprland", "apple", "open-source", "opinion"]
 ---
 
+::scene
+---
+draw: ["jacket", "Omarchy"]
+steps:
+  - "Je vais commencer par le plus difficile, j'ai retourné ma veste."
+  - "Jeudi, je refusais de toucher à Omarchy, la distribution Linux de DHH."
+  - "À cause de ce qu'il écrit sur l'immigration."
+  - "Samedi, je l'installais sur mon vieux MacBook Pro 2017."
+  - "J'avais tranché sur l'outil sans jamais l'avoir essayé."
+---
+::
+
 Je vais commencer par le plus difficile, j'ai retourné ma veste.
 
 Jeudi 8 octobre, j'ai publié un billet pour dire que je ne toucherais pas à Omarchy, la distribution Linux de DHH, à cause de ce qu'il écrit sur l'immigration. Samedi 10, je l'installais sur mon vieux MacBook Pro 2017.
@@ -15,6 +27,19 @@ Il faut parfois savoir reconnaître ses torts, et reconnaître quand on a cédé
 
 J'ai déjà raconté [pourquoi j'ai renoncé à boycotter Omarchy](/fr/20261008-omarchy-dhh-homme-dotfiles), avec vos réactions et les réglages qu'il m'a fallu pour faire revivre le MacBook. Ici, je fais le bilan de trois jours d'Omarchy sur un MacBook Pro de 2017.
 
+::scene
+---
+draw: ["tiles", "Omarchy", "Arch Linux", "Hyprland", "Mac Intel"]
+link: ["Voir Omarchy", "https://github.com/omacom/omarchy/releases"]
+steps:
+  - "Omarchy est une distribution basée sur Arch Linux."
+  - "Son bureau, Hyprland, range les fenêtres toutes seules en mosaïque."
+  - "On les pilote au clavier, et tout est réglé d'avance."
+  - "Le manuel annonce une prise en charge intégrée des Mac Intel."
+  - "Attention quand même : Omarchy efface tout le disque."
+---
+::
+
 ## Omarchy, c'est quoi ?
 
 Omarchy est une distribution basée sur Arch Linux, avec Hyprland comme bureau. Les fenêtres ne se traînent pas à la souris, elles se rangent toutes seules en mosaïque et on les pilote au clavier. Tout est installé et réglé d'avance, des raccourcis aux thèmes. La version actuelle est la 4.0.4, sortie le 15 septembre ([GitHub](https://github.com/omacom/omarchy/releases){target="_blank" rel="noopener"}).
@@ -22,6 +47,19 @@ Omarchy est une distribution basée sur Arch Linux, avec Hyprland comme bureau. 
 Bonne surprise pour les vieux Mac, le manuel annonce une prise en charge intégrée des Mac Intel, et l'installeur ajoute tout seul les pilotes Wi-Fi Broadcom et le pilote du clavier des MacBook Pro 2016 et 2017 ([manuel d'Omarchy](https://github.com/omacom/omarchy/blob/v4.0.4/manual/44-mac-support.md){target="_blank" rel="noopener"}). Quand on se souvient de mon [Wi-Fi qui ne marchait pas sous Zorin OS](/fr/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux), ça fait plaisir à lire. Chez moi, il a quand même fallu [toucher aux réglages de ma CanalBox](/fr/20261008-omarchy-dhh-homme-dotfiles), comme je l'ai déjà raconté.
 
 Attention quand même : Omarchy efface tout le disque. Ce n'est pas un système qu'on installe à côté de macOS sur un Mac.
+
+::scene
+---
+draw: ["photo", "/images/articles/omarchy-matrix-boot.webp"]
+link: ["Voir le thème Matrix", "https://github.com/jhouedanou/omarchy-matrix-plymouth"]
+steps:
+  - "Le MacBook est plus réactif, et le ventilateur s'est calmé."
+  - "Il faut deux jours pour prendre ses marques avec Hyprland."
+  - "Avec Claude, j'ai monté mon thème Matrix, jusqu'à l'écran de démarrage."
+  - "Je n'avais pas de son : un pilote communautaire l'a fait revenir."
+  - "Pour le dépannage, les IA sont dans le terminal. Moi, c'est Claude."
+---
+::
 
 ## Ce qui marche sur le MacBook Pro 2017
 
@@ -65,6 +103,19 @@ C'est peut-être le plus gros changement par rapport à mes premières années s
 
 Maintenant, les IA sont dans le terminal, et Omarchy les intègre d'office : Claude Code, Codex, Gemini et une dizaine d'autres sont prêts à l'emploi, et un raccourci lance l'agent par défaut ([manuel d'Omarchy](https://github.com/omacom/omarchy/blob/v4.0.4/manual/17-ai.md){target="_blank" rel="noopener"}). Moi, c'est Claude. Je décris le problème, je colle le message d'erreur, et on cherche ensemble quel pilote est chargé, lequel devrait l'être et quelle ligne changer. L'IA ne remplace pas la documentation, mais elle sait où chercher, et elle le fait en quelques secondes. Pour un MacBook que son fabricant a abandonné, c'est une aide inespérée.
 
+::scene
+---
+draw: ["bug"]
+link: ["Voir Hyprmon", "https://github.com/erans/hyprmon"]
+steps:
+  - "La Magic Mouse ne se reconnecte pas toute seule. J'ai mes pistes."
+  - "Pour placer un écran externe, il faut ajouter un outil, Hyprmon."
+  - "Et puis il y a le problème qu'aucun pilote ne règle."
+  - "Je n'ai pas changé d'avis sur ce qu'écrit DHH."
+  - "Omarchy est un logiciel libre. Je ne sais pas si ça suffit."
+---
+::
+
 ## Ce qui coince
 
 ### La Magic Mouse et le Bluetooth
@@ -107,6 +158,18 @@ Ce qui a changé, c'est ce que je fais de ce malaise. Omarchy est un logiciel li
 Et oui, en écrivant ce billet, je fais aussi un peu de publicité à Omarchy, et je le sais.
 
 Je ne sais pas si ça suffit, et je préfère vous dire que je n'ai pas la réponse plutôt que de faire comme si la question n'existait pas.
+
+::scene
+---
+draw: ["laptop", "2017", "Omarchy"]
+steps:
+  - "Depuis samedi, j'utilise mon MacBook Pro de 2017 tous les jours."
+  - "Plus que le MacBook M1, qui me semble plus lent depuis macOS 27."
+  - "On peut garder une vieille machine en vie sans demander la permission."
+  - "Reste le grand test, l'imprimante thermique."
+  - "On a déjà vu que je savais reconnaître mes torts."
+---
+::
 
 ## Le MacBook de 2017 est redevenu mon ordinateur principal
 

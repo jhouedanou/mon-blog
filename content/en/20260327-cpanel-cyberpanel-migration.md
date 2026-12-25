@@ -8,7 +8,30 @@ searchIntent: "How to migrate an infrastructure from cPanel to CyberPanel and Op
 tags: ["tutorial", "dev", "africa"]
 ---
 
+::scene
+---
+draw: ["flow", "cPanel", "CyberPanel"]
+steps:
+  - "I never thought I'd write this article."
+  - "I migrated an entire server infrastructure from cPanel to CyberPanel."
+  - "The decision was made under stress, in a hurry."
+  - "And in a geopolitical context nobody had seen coming."
+---
+::
+
 I never thought I'd write this article. Migrating an entire server infrastructure from cPanel to CyberPanel is anything but trivial, and the decision was made under stress, in a hurry, and in a geopolitical context nobody in web hosting had seen coming.
+
+::scene
+---
+draw: ["tag", "$32", "$27.25"]
+steps:
+  - "I've been living with cPanel for more than ten years."
+  - "Accounts, domains, databases: everything went through this interface."
+  - "Since 2019 and per-account licensing, prices have gone up every year."
+  - "At partner rates, the Pro licence jumped from $27.25 to $32, up 17%."
+  - "But the price hikes alone wouldn't have made me move."
+---
+::
 
 ## More than ten years with cPanel, and prices going up
 
@@ -17,6 +40,18 @@ I've been living with cPanel/WHM for more than ten years. Like many sysadmins in
 Then, in 2019, cPanel dropped its fixed licence model for a per-account system, and prices have gone up every year since. At partner rates (what cPanel charges hosting companies and licence resellers), the Solo licence was $16/month in 2025 and $18 in 2026. The Pro licence (up to 30 accounts) jumped from $27.25 to $32, a 17% increase in one year ([2025-2026 partner price list, detailed by VPSBG](https://www.vpsbg.eu/blog/cpanel-price-increase-2026){target="_blank" rel="noopener"}). And list prices are worse, with Solo at $29.99 and Pro at $53.99 ([official cPanel pricing](https://cpanel.net/pricing/){target="_blank" rel="noopener"}), up from $26.99 and $46.99 in 2025. When you manage several dozen sites, that bill gets hard to justify.
 
 But honestly, cPanel's price hikes alone probably wouldn't have made me move. You adapt, you adjust your quotes, you grumble a bit and you carry on. What made me move is what happened in early 2026.
+
+::scene
+---
+draw: ["card", "UEMOA", "no"]
+steps:
+  - "In early January 2026, online payments with UEMOA cards start failing."
+  - "UEMOA is the West African Economic and Monetary Union."
+  - "Its interbank group requires routing through its regional platform."
+  - "Visa and Mastercard didn't comply in time."
+  - "It was impossible to pay for the cPanel licence for almost a month."
+---
+::
 
 ## UEMOA bank cards blocked
 
@@ -27,6 +62,18 @@ For me, concretely, it was impossible to pay for the cPanel licence for almost a
 The stress this generates when you manage the sites of several clients... I'll let you imagine. Every morning, you check that the sites are still online. Every night, you wonder whether the licence will be deactivated tomorrow and whether the sites will start throwing errors.
 
 That's the context in which the decision was made, in a hurry.
+
+::scene
+---
+draw: ["checklist", "Hostinger VPS", "It's free", "OpenLiteSpeed", "Modern interface"]
+steps:
+  - "The Hostinger VPS was a beefy server: 8 vCPU, 32 GB of RAM."
+  - "The control panel was left to choose. CyberPanel won out: it's free."
+  - "It ships with OpenLiteSpeed, which makes the difference on performance."
+  - "Its interface is modern and lightweight."
+  - "After 10 years of cPanel, it's more intuitive than you'd think."
+---
+::
 
 ## The migration from WHM/cPanel to CyberPanel + OpenLiteSpeed
 
@@ -39,6 +86,18 @@ The VPS was already on Hostinger, a beefy server with 8 vCPU, 32 GB of RAM, 400 
 **Second, it ships with OpenLiteSpeed natively.** No need to stack Apache + Nginx + Engintron like on cPanel. OpenLiteSpeed is built in from installation, and it's what makes the difference on performance.
 
 **Third, the interface is modern and lightweight.** After 10 years of cPanel, you expect a shock, but CyberPanel is more intuitive than you'd think. Managing sites, databases, SSL certificates, it's all there. (Issuing a certificate takes a few clicks; I give the path in [my guide to changing a PrestaShop store's domain name](/en/20260331-migrer-prestashop-nouveau-nom-de-domaine).)
+
+::scene
+---
+draw: ["speed", "TTFB 820 ms", "TTFB 170 ms"]
+steps:
+  - "We measured on a WordPress site running the Newspaper theme."
+  - "Before, the TTFB (Time To First Byte) was around 820 ms."
+  - "After, it's around 170 ms, a reduction of almost 80%."
+  - "OpenLiteSpeed doesn't explain it all: cache, Redis and DNS count too."
+  - "Fewer layers, so less latency."
+---
+::
 
 ## The speed gain in numbers
 
@@ -82,6 +141,18 @@ Client → Cloudflare CDN → Nginx (Engintron) → Apache → PHP-FPM + OPcache
 
 **Fewer layers, so less latency.**
 
+::scene
+---
+draw: ["browser", "CyberPanel", "503"]
+steps:
+  - "Not everything went smoothly."
+  - "On first contact with CyberPanel, the site shows a 503 error."
+  - "With PHP 8.4, ionCube Loader deadlocked PHP: no page would load."
+  - "Email migration is the most painful point."
+  - "There's no documentation in French, that's also why I'm writing this."
+---
+::
+
 ## The difficulties
 
 Not everything went smoothly. Here's what gave me trouble:
@@ -110,6 +181,17 @@ The CyberPanel community is English-speaking. When you're in Abidjan past 9 pm d
 
 CyberPanel's automatic backup feature greeted me with a lovely error message: *"Invalid SSH key: SSH public key must start with a valid key type"*. The generated SSH key wasn't in the right format. A detail, but the kind of detail that costs you an hour when you're already under pressure.
 
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Depending on proprietary American tools is a systemic risk."
+  - "A dispute between a regulator and two card networks can block you."
+  - "You need a plan B, and that plan B is open source."
+  - "Nobody can cut off your access because your card no longer goes through."
+---
+::
+
 ## What I learned
 
 This forced migration taught me that, in our trade in West Africa, **our dependence on proprietary American tools is a systemic risk.**
@@ -117,6 +199,18 @@ This forced migration taught me that, in our trade in West Africa, **our depende
 When a dispute between a regional regulator and two American card networks can prevent you from paying your server licence for a month, when the suspension of Visa/Mastercard payments in the UEMOA zone can block your business overnight, you need a plan B. And that plan B is open source.
 
 CyberPanel and OpenLiteSpeed aren't perfect, but they are free, fast, and **nobody can cut off your access because your bank card no longer goes through.**
+
+::scene
+---
+draw: ["checklist", "Test server", "Command line", "Keep Cloudflare", "Two weeks"]
+steps:
+  - "Do it on a test server first, a $10/month VPS."
+  - "Master the command line, SSH is where it gets fixed."
+  - "Keep Cloudflare in front, for cache, SSL and DDoS protection."
+  - "Plan for two weeks minimum."
+  - "Document everything, every command and every fix."
+---
+::
 
 ## Recommendations for those still hesitating
 
@@ -131,6 +225,18 @@ If you manage servers in French-speaking Africa and you're considering the migra
 **Plan for two weeks minimum.** Between migrating the sites, DNS configuration, testing, email migration and the inevitable bugs, that's the realistic minimum.
 
 **Document everything.** Every command, every config file change, every fix. You'll thank me the next time a socket refuses to start at 9 pm on a Thursday night.
+
+::scene
+---
+draw: ["flower"]
+steps:
+  - "This migration wasn't in my plans, and the stress was real."
+  - "Today, the TTFB is divided by five, with zero licence fees."
+  - "I no longer depend on international payment systems."
+  - "I regret nothing."
+  - "Digital sovereignty, in Africa, starts with the choice of your tools."
+---
+::
 
 ## Conclusion
 

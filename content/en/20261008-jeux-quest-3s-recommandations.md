@@ -7,9 +7,33 @@ searchIntent: "Which games to buy on Meta Quest 3S, ranked by difficulty: opinio
 tags: ["video games", "virtual reality", "meta quest", "review"]
 ---
 
+::scene
+---
+draw: ["vr", "Quest 3S"]
+steps:
+  - "People often ask me which games to install on a Meta Quest 3S."
+  - "These are the ones I play, in my living room, in Abidjan, sweating."
+  - "I've ranked them from easiest to hardest."
+  - "At the very bottom sits Vendetta Forever, and it's not there by accident."
+---
+::
+
 People often ask me which games to install on a Meta Quest 3S, so here's my list. I'm not claiming these are the best games in the world according to the press, they're the ones I play, in my living room, in Abidjan, sweating.
 
 I've ranked them from easiest to hardest, and for each one you get what it's about, its personality and my take. At the very bottom sits Vendetta Forever, and it's not there by accident.
+
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-republique.webp"]
+link: ["See République VR", "https://www.meta.com/experiences/republique-vr/1794123900713107/"]
+steps:
+  - "In République VR, you help Hope escape, guiding her through the cameras."
+  - "It may be my favourite, the only one with a story."
+  - "Vader Immortal is very good, but it runs about two hours."
+  - "Deadpool VR is my guilty pleasure, it makes fun of you and of the game."
+  - "I play in Kidpool mode, which cuts the swearing but keeps the violence."
+---
+::
 
 ## Easy, no reflexes needed
 
@@ -61,6 +85,19 @@ And there's a cameo from my favourite superhero of all time, Mister Johnny Blaze
 
 I play in "Kidpool" mode, an option that cuts the swearing ([GamingTrend](https://gamingtrend.com/deadpool-vr-review-merc-goes-meta){target="_blank" rel="noopener"}). Careful, though, it leaves the violence alone, and [reviews point it out](https://www.empireonline.com/gaming/reviews/deadpool-vr), you still slice enemies in half. In the United States, the game is still [rated for ages 17 and up](https://www.esrb.org/ratings/40934/marvels-deadpool-vr/). It's not a game for children, Kidpool just makes the dialogue easier to live with.
 
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-superhot.webp"]
+link: ["See Superhot VR", "https://www.meta.com/experiences/superhot-vr/1921533091289407/"]
+steps:
+  - "In Superhot VR, time only moves when you move."
+  - "It's a classic, the first thing to install."
+  - "Action Hero uses the same mechanic, a notch harder."
+  - "In Sairento VR, you run on walls, and it's great fun for an hour."
+  - "You need a strong stomach, and there's no real story."
+---
+::
+
 ## Medium, with time in slow motion
 
 ### Superhot VR
@@ -104,6 +141,19 @@ Anyway, you're there for the hook of the game, where time only moves when you mo
 **My take**: a glorious sh\*\*show. _(Sorry, Kidpool mode is still on.)_ You run on walls, you make huge jumps, you slow down time mid-air, you slice with a sword and shoot a pistol at the same time. It's great fun for an hour.
 
 The difficulty mostly comes from the movement, you need a strong stomach. And there's no real story, the missions follow one another and nothing makes me want to know what happens next.
+
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-ninja-legends.webp"]
+link: ["See Ninja Legends", "https://www.meta.com/experiences/ninja-legends/2398880980156491/"]
+steps:
+  - "Ninja Legends is a better-behaved Sairento, and a good workout."
+  - "Until You Fall has good sword fights, but it's repetitive."
+  - "Pistol Whip is very intense, the music is in charge."
+  - "Dragon Fist is beautiful, with all the kung fu movie archetypes."
+  - "I still can't get past its level with the three ninjas."
+---
+::
 
 ## Hard, you will sweat
 
@@ -165,6 +215,19 @@ I'd have preferred to play Pai Mei, the master in question, but there's a Gordon
 
 The only problem is that I still can't get past the level with the three ninjas, in hard mode. Three against one, these people have no honour.
 
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-vendetta-forever.webp"]
+link: ["See Vendetta Forever", "https://www.meta.com/experiences/vendetta-forever/9177531962317371/"]
+steps:
+  - "Vendetta Forever is without a doubt the hardest game on the list."
+  - "You kill an enemy, grab their weapon and get thrown to where they stood."
+  - "Each level is a little puzzle, so you never get stuck."
+  - "It's a real cardio workout, after half an hour I need a shower."
+  - "But visually, it's stunning."
+---
+::
+
 ## Vendetta Forever, the hardest
 
 ![White enemies in a red and black setting in Vendetta Forever](/images/articles/quest3s-vendetta-forever.webp)
@@ -185,6 +248,18 @@ But visually, it's stunning. The setting changes with every level: a subway car,
 
 The colours are bright, the animations are clean and everything stays readable in the middle of the chaos. When you clear a level in one go, it feels like you've just shot a movie scene in a single take.
 
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-batman.webp"]
+steps:
+  - "Meta gave away Batman: Arkham Shadow with the Quest 3 and Quest 3S."
+  - "People often recommend it to me, but it doesn't appeal to me."
+  - "A billionaire beating up Gotham's thugs has never done anything for me."
+  - "Same goes for Iron Man VR."
+  - "Both come from the studio behind République, my favourite game."
+---
+::
+
 ## What about Batman?
 
 ![The Bat-Signal in the sky over Gotham in Batman: Arkham Shadow](/images/articles/quest3s-batman.webp)
@@ -203,6 +278,17 @@ Same goes for *Iron Man VR*. Tony Stark has the same profile, a billionaire figh
 
 The ironic part is that *Arkham Shadow* and *Iron Man VR* both come from Camouflaj, the studio behind *République*. So my favourite game and the two games I refuse to launch were made by the same studio. My problem is with the heroes, the studio has nothing to do with it.
 
+::scene
+---
+draw: ["photo", "/images/articles/quest3s-beat-saber.webp"]
+link: ["See Beat Saber", "https://www.meta.com/experiences/beat-saber/2448060205267927/"]
+steps:
+  - "The headset's most famous game is missing, Beat Saber."
+  - "It's a good first taste of virtual reality."
+  - "But I haven't touched it in months, you see it all pretty quickly."
+---
+::
+
 ## What about Beat Saber?
 
 ![Two glowing sabers, one red and one blue, slicing cubes in Beat Saber](/images/articles/quest3s-beat-saber.webp)
@@ -210,6 +296,18 @@ The ironic part is that *Arkham Shadow* and *Iron Man VR* both come from Camoufl
 → [See it on the Meta Quest Store](https://www.meta.com/experiences/beat-saber/2448060205267927/)
 
 You may have noticed that the headset's most famous game is missing, *Beat Saber*, from Beat Games. It's a good first taste of virtual reality, with two sabers and cubes flying at you to the music, and within thirty seconds, you understand what the headset can do. But I don't think I've touched it in several months, you see everything it has to offer pretty quickly.
+
+::scene
+---
+draw: ["layers", "easy", "medium", "hard", "very hard"]
+steps:
+  - "The easy ones are République VR, Vader Immortal and Deadpool VR."
+  - "The medium ones, Superhot VR, Action Hero and Sairento VR."
+  - "The hard ones, Ninja Legends, Until You Fall, Pistol Whip, Dragon Fist."
+  - "The very hard one is Vendetta Forever, the sadistic choreographer."
+  - "What about you, what are your favourite Quest games?"
+---
+::
 
 ## My Quest 3S games by difficulty
 

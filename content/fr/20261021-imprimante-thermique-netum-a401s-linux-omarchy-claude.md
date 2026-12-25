@@ -7,6 +7,18 @@ searchIntent: "Comment faire imprimer sous Linux une imprimante thermique A4 Blu
 tags: ["linux", "omarchy", "IA", "vibe coding", "matériel", "open-source", "dev"]
 ---
 
+::scene
+---
+draw: ["robot", "Claude"]
+steps:
+  - "Ryan Doyle a envoyé à Claude la fiche de sa smart TV."
+  - "L'IA l'a guidé pas à pas, et sa télé n'a plus de publicités."
+  - "TechCrunch dit qu'il l'a rendue bête. Moi, je dis plus intelligente."
+  - "Claude saurait peut-être faire marcher mon imprimante NETUM sous Linux."
+  - "Elle imprime, et en bonus j'ai un widget."
+---
+::
+
 Il y a quelques jours, pendant que mon imprimante thermique NETUM A401S ne fonctionnait toujours pas sous Linux, Ryan Doyle a raconté sur X une drôle d'expérience. Il a envoyé à Claude la fiche de sa smart TV, avec une question, « Can you hack this? », et l'IA l'a guidé pas à pas. Il n'a plus de publicités ni d'applications imposées, et il a une interface plus rapide et l'économiseur d'écran de son choix ([TechCrunch](https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/){target="_blank" rel="noopener"}).
 
 Internet dit qu'il a « vibe codé » sa télé, et TechCrunch parle de rendre les smart TV « bêtes à nouveau ». Moi, je préfère dire qu'il l'a rendue plus intelligente, parce qu'une télé qui n'obéit qu'à son propriétaire mérite enfin le mot *smart*.
@@ -17,6 +29,18 @@ L'idée a été reprise sur GitHub, avec des projets comme [tv-vibehack](https:/
 
 Je vous avais promis de vous dire si elle imprimait. Elle imprime. Claude a trouvé ce qui coinçait et l'a réglé, et en bonus, j'ai un widget.
 
+::scene
+---
+draw: ["phone", "ScanPrint", "A401S"]
+steps:
+  - "L'A401S de NETUM est une petite imprimante thermique A4 portable."
+  - "Sans encre, avec une batterie, du Bluetooth et l'appli Android ScanPrint."
+  - "Depuis le téléphone, tout va bien."
+  - "Depuis mon MacBook Pro 2017 sous Omarchy, une distribution Linux, rien."
+  - "Il n'y a pas de pilote : il fallait trouver le protocole qu'elle utilise."
+---
+::
+
 ## Une NETUM A401S qui ne fonctionnait qu'avec Android
 
 L'imprimante, c'est une **A401S** vendue par NETUM, une petite imprimante thermique A4 portable, sans encre, avec une batterie, du Bluetooth et une appli Android nommée **ScanPrint**. Depuis le téléphone, tout va bien.
@@ -24,6 +48,19 @@ L'imprimante, c'est une **A401S** vendue par NETUM, une petite imprimante thermi
 Depuis mon MacBook Pro 2017 sous Omarchy, rien. Dans le billet précédent, je me rassurais en rappelant que le service d'impression CUPS est installé d'office, mais encore faut-il un pilote. Or il n'y a pas de pilote, rien dans CUPS, et la documentation se résume à « téléchargez l'appli ».
 
 Une télé Android, on peut la piloter avec l'outil de débogage prévu par Google, mais mon imprimante n'a rien de tel, et il fallait trouver le protocole qu'elle utilise.
+
+::scene
+---
+draw: ["swap", "ESC/POS", "CPCL"]
+link: ["Voir jadx", "https://github.com/skylot/jadx"]
+steps:
+  - "J'ai confié le problème à Claude Code, dans le terminal."
+  - "On a commencé par l'ESC/POS, le langage des tickets de caisse."
+  - "Deux bips, mais pas une ligne imprimée."
+  - "On a décompilé l'appli ScanPrint avec jadx : le langage est du CPCL."
+  - "Ce qui bloquait l'impression, c'était donc le langage."
+---
+::
 
 ## Claude mène l'enquête
 
@@ -107,6 +144,18 @@ Et la réponse :
 
 Ça confirme le fabricant d'origine, Zjiang, et ça explique enfin les bips, puisque d'après le code de l'appli, `printerStatus: 6` veut dire **batterie faible**, et elle était à 14 %. Ce qui bloquait l'impression, c'était donc le langage.
 
+::scene
+---
+draw: ["printer", "Linux"]
+steps:
+  - "Avec le bon format, la bande de test sort enfin."
+  - "Une page A4 complète suit."
+  - "Seul problème, il faut 4 minutes pour envoyer une page non compressée."
+  - "L'appli compresse ses bandes, et Linux fournit le même algorithme."
+  - "Une bande de test passe à 8 Ko, envoyés en 3 secondes."
+---
+::
+
 ## La première page imprimée sous Linux
 
 Avec le bon format, la bande de test sort enfin, et l'imprimante confirme :
@@ -125,6 +174,18 @@ lib.lzo1x_1_compress(src, len(src), dst, ctypes.byref(dst_len), workmem)
 ```
 
 Une bande de test passe alors de plusieurs dizaines de Ko à **8 Ko, envoyés en 3 secondes**.
+
+::scene
+---
+draw: ["terminal", "a401s-print --status", "a401s-print rapport.pdf", "a401s-print --json"]
+steps:
+  - "a401s-print est un script Python, sans paquet à installer."
+  - "Il trouve l'imprimante tout seul, convertit les PDF et les envoie."
+  - "L'imprimante a aussi son icône dans la barre d'Omarchy."
+  - "Un clic ouvre un panneau : état, batterie, fichier à imprimer."
+  - "Il ne l'interroge qu'à l'ouverture, car elle bippe à chaque connexion."
+---
+::
 
 ## En bonus, une commande et un widget
 
@@ -153,12 +214,36 @@ Le widget n'interroge l'imprimante **qu'à l'ouverture du panneau**, parce que c
 
 Le code (la commande, le widget et la description du protocole) est sous licence MIT. Si vous avez une A403S ou une LT-D80S, l'appli les traite comme l'A401S, donc elles devraient fonctionner telles quelles. Je serais curieux d'avoir vos retours.
 
+::scene
+---
+draw: ["checklist", "Batterie faible", "BLE, fausse piste", "Nom de l'appli", "Ne pas toucher"]
+steps:
+  - "Les bips signalaient la connexion, puis une batterie faible."
+  - "Le Bluetooth basse consommation (BLE) était une fausse piste."
+  - "Le nom de l'appli vaut mieux que tous les essais au hasard."
+  - "Ne pas toucher à ce qu'on ne comprend pas."
+  - "TechCrunch cite quelqu'un qui dit avoir bloqué sa télé avec Claude."
+---
+::
+
 ## Ce que j'en retiens
 
 - **Les bips signalaient la connexion, puis une batterie faible.** Lire l'état de l'imprimante aurait fait gagner du temps, mais il fallait d'abord connaître la commande.
 - **Le BLE était une fausse piste.** Le port série était le bon dès le premier essai, il lui manquait le bon langage.
 - **Le nom de l'appli vaut mieux que tous les essais au hasard.** Une fois l'APK décompilé, le protocole complet tenait en une centaine de lignes de Java.
 - **Ne pas toucher à ce qu'on ne comprend pas.** Le canal `ff80`, celui des commandes AT du module Bluetooth, aurait pu servir à renommer le module ou à le dérégler. On n'y a envoyé que des requêtes de lecture, et on l'a laissé tranquille dès qu'on a compris ce que c'était. Côté télés, certains n'ont pas eu cette prudence, et TechCrunch cite quelqu'un qui dit avoir bloqué sa télé Android pour de bon avec Claude.
+
+::scene
+---
+draw: ["flow", "Zorin OS", "Zorin encore", "Omarchy"]
+steps:
+  - "Un distrohopper change de distribution Linux très souvent."
+  - "J'en ai été un : Zorin OS, Zorin encore, puis Omarchy."
+  - "Je pense que ces jours se sont terminés aujourd'hui."
+  - "Sans pilote sur aucune distribution, mon imprimante imprime quand même."
+  - "Quand le pilote n'existe pas, il faut l'écrire."
+---
+::
 
 ## Mes jours de distrohopper sont finis
 
@@ -167,6 +252,18 @@ Un distrohopper, c'est quelqu'un qui change de distribution Linux très souvent,
 Je pense que mes jours de distrohopper se sont terminés aujourd'hui.
 
 Omarchy n'est pas parfait, vous avez lu mes déboires avec la Magic Mouse et les écrans externes. Mais l'espoir du distrohopper, c'est souvent que la distribution suivante aura le bon pilote, alors que mon imprimante n'avait de pilote sur aucune distribution, et elle imprime quand même, depuis la barre de mon bureau. Quand le pilote n'existe pas, inutile de changer de distribution pour le trouver, il faut l'écrire.
+
+::scene
+---
+draw: ["penguin"]
+steps:
+  - "Pour moi, Linux ne vous répond jamais « ce n'est pas prévu »."
+  - "Côté Linux, tout était déjà là, documenté et ouvert."
+  - "Claude a mené les recherches, et Linux a fourni les outils."
+  - "Mon imprimante ne comprend toujours que le CPCL."
+  - "Maintenant, Linux sait le lui envoyer."
+---
+::
 
 ## La puissance de Linux
 

@@ -10,7 +10,28 @@ tags: ["tutorial", "dev", "tech"]
 summary: "A step-by-step tutorial for cloning Ubuntu to a bigger SSD: find the right disks, clone with dd, grow the partition and run the checks."
 ---
 
+::scene
+---
+draw: ["number", 256, "GB"]
+steps:
+  - "Your Ubuntu SSD keeps saying 'insufficient disk space'."
+  - "It's time to clone it to a bigger SSD with dd."
+  - "Without reinstalling anything."
+  - "In my case, I'm moving to a 256 GB SSD."
+---
+::
+
 When the SSD in your Ubuntu machine starts coughing and "insufficient disk space" messages become your most frequent notification, it's time to clone Ubuntu to a bigger SSD with `dd`, without reinstalling anything. In my case, moving to a 256 GB SSD will let me breathe a little (and my HP Pro x2 too).
+
+::scene
+---
+draw: ["checklist", "New SSD", "Working Ubuntu", "Bootable USB stick", "30 minutes"]
+steps:
+  - "A new SSD and your current, working Ubuntu."
+  - "A bootable USB stick, just in case."
+  - "And 30 minutes of your time, plus coffee time."
+---
+::
 
 ## What You Will Need
 
@@ -18,6 +39,18 @@ When the SSD in your Ubuntu machine starts coughing and "insufficient disk space
 - Your current, working Ubuntu
 - A bootable USB stick (just in case)
 - 30 minutes of your time (plus coffee time)
+
+::scene
+---
+draw: ["disk", "sda", "sdb"]
+steps:
+  - "sudo fdisk -l identifies the disks: here /dev/sda and /dev/sdb."
+  - "The clone-ubuntu.sh script copies everything with dd."
+  - "Then it grows the partition, after an e2fsck -f."
+  - "Ideally, run it from a live session, the bootable USB stick."
+  - "Check that the partition uses all the available space."
+---
+::
 
 ## Clone Ubuntu to a Bigger SSD, Step by Step
 
@@ -105,6 +138,18 @@ sudo fdisk -l
 ```
 
 Check that the new partition really uses all the available space.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Check the disk names: this is the part you can't get wrong."
+  - "I made a backup beforehand, even though I trust my script."
+  - "If the source disk has read errors, use ddrescue instead."
+  - "dd also copies the partition UUIDs."
+  - "Unplug the old disk before rebooting on the new one."
+---
+::
 
 ## Important Points Before Cloning
 

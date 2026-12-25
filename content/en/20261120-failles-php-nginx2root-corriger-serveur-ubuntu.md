@@ -7,6 +7,18 @@ searchIntent: "How do I fix the PHP session flaws (CVE-2026-115560, CVE-2026-126
 tags: ["tutorial", "security", "php", "nginx", "linux"]
 ---
 
+::scene
+---
+draw: ["number", 9.2, "out of 10"]
+steps:
+  - "A month ago, I was patching PHP2Shell. I lasted thirty days."
+  - "This week, two new critical flaws in PHP, and one in nginx."
+  - "And a Linux kernel to keep up to date."
+  - "Both PHP flaws are rated 9.2 out of 10. No known attack so far."
+  - "Three blocks of commands to paste over SSH, ten minutes per server."
+---
+::
+
 I wrote in July that [a developer's real job is hitting walls](/en/20260707-je-suis-encore-vivant). I still believe it, but this is starting to be a lot of walls.
 
 A month ago, I spent my evening patching [PHP2Shell](/en/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge). I thought I'd have some peace until Christmas, and I lasted thirty days. Thankfully I have my faith, and Cameroonian web comedians (Takam, Les Baos, Eric le Retour, Neil Cruz…), to make these lonely moments easier to bear. Meanwhile, I installed Omarchy on my 2017 iMac, after [the MacBook Pro from the same year](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017).
@@ -19,6 +31,18 @@ This week, it's two new critical flaws in PHP, one in nginx, and a Linux kernel 
 - **nginx**: a memory corruption in HTTP/2, the first link in the nginx2root chain, fixed on November 18 in nginx 1.31.9 and 1.30.7.
 - **No known attack** so far, for either one. This is the right time to patch.
 - **The commands** in this post are for Ubuntu 22.04 or newer.
+
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Two flaws in PHP sessions, in code from 2012 and 2001."
+  - "Under certain conditions, they let an attacker run code on the server."
+  - "In nginx, a memory corruption in the HTTP/2 module."
+  - "That's nginx2root: five flaws chained by the researchers at Xint."
+  - "nginx runs on 44% of web-facing computers."
+---
+::
 
 ## What's broken this time
 
@@ -49,6 +73,17 @@ And as with PHP, "one flaw" is a summary, since nginx 1.31.9 fixes ten.
 | nginx | CVE-2026-123007 (HTTP/2, nginx2root) | 1.31.9 (mainline), 1.30.7 (stable) | November 18, 2026 |
 
 According to the [Netcraft survey for September 2026](https://www.netcraft.com/blog/september-2026-web-server-survey){target="_blank" rel="noopener"}, nginx runs on 44% of web-facing computers, so a lot of people are affected.
+
+::scene
+---
+draw: ["terminal", "lsb_release -ds", "sudo -i", "apt-get update"]
+steps:
+  - "The three blocks are for Ubuntu 22.04 or newer."
+  - "Switch to root and refresh the package list."
+  - "Check where your nginx comes from with dpkg-query."
+  - "Ondřej Surý's repository or nginx.org: block 1. Ubuntu's packages: skip it."
+---
+::
 
 ## Before you start
 
@@ -81,6 +116,19 @@ dpkg-query -W -f='${Version}  ${Maintainer}\n' nginx
 | `Ubuntu` | Ubuntu's packages | Skip block 1 |
 
 If you manage several servers, the method from the PHP2Shell post for [running the same command across a whole fleet](/en/20261021-php2shell-mettre-a-jour-php-debian-ubuntu-sans-forge) works here too.
+
+::scene
+---
+draw: ["flow", "ondrej/nginx", "nginx.org", "1.31.9"]
+link: ["See the nginx packages", "https://nginx.org/en/linux_packages.html"]
+steps:
+  - "Ondřej Surý's repository was deleted, it will never ship the fix."
+  - "The block backs up /etc/nginx and removes that source."
+  - "It adds the official nginx repository and updates nginx."
+  - "It tests the configuration, then restarts nginx at 1.31.9."
+  - "Run it at a quiet hour."
+---
+::
 
 ## Block 1: update nginx
 
@@ -126,6 +174,18 @@ What the block does, in order:
 
 **If `nginx -t` fails** and points at a `load_module` line, that's normal: the modules shipped by the old repository (brotli, geoip, image-filter, xslt) don't exist in the official package. Open the file it names, comment the line out with a `#` (or delete the broken link in `/etc/nginx/modules-enabled/`), then run `nginx -t && systemctl restart nginx` again. If your configuration uses brotli, comment out the `brotli` directives too.
 
+::scene
+---
+draw: ["terminal", "session.upload_progress.enabled = Off"]
+steps:
+  - "The block updates every installed PHP 8 package."
+  - "It turns off session.upload_progress, the way in for the first flaw."
+  - "Expected: 8.2.36, 8.3.37, 8.4.28 or 8.5.13, and Off everywhere."
+  - "With Ubuntu's PHP, the sed line is what protects you."
+  - "Check that no site turns the option back on."
+---
+::
+
 ## Block 2: update PHP
 
 ```bash
@@ -157,6 +217,18 @@ find /home /var/www -name .user.ini -exec grep -Hn upload_progress {} + 2>/dev/n
 
 No output: nothing to do. Otherwise, set the value to `Off` in the file it names and restart PHP-FPM. The block only touches PHP-FPM: with Apache and mod_php, make the same change in `/etc/php/*/apache2/php.ini`, then restart Apache. The only sites that lose out are those that show a file upload progress bar handled by PHP. Most handle it in the browser and won't see any difference.
 
+::scene
+---
+draw: ["clock", "1 to 2 minutes"]
+steps:
+  - "The block updates Ubuntu and the kernel."
+  - "Then reboot, at a quiet hour: 1 to 2 minutes of downtime."
+  - "The nginx2root chain ends with a Linux kernel flaw."
+  - "According to Xint, it had no fix yet."
+  - "You'll have to run this block again when it is released."
+---
+::
+
 ## Block 3: update Ubuntu and the kernel
 
 ```bash
@@ -186,6 +258,17 @@ The kernel matters because the nginx2root chain ends with a Linux kernel flaw to
 
 A "quiet hour", for a server, means the night.
 
+::scene
+---
+draw: ["shield"]
+steps:
+  - "These flaws are not being exploited, as far as I know on November 20, 2026."
+  - "On PHP 8.1 or older, turn off session.upload_progress."
+  - "Disabling HTTP/2 gets you through one night, but it's no solution."
+  - "And yes, you do have to reboot the server."
+---
+::
+
 ## The questions I get asked
 
 ### Are these flaws already being exploited?
@@ -203,6 +286,17 @@ Partly. Disabling HTTP/2 (`http2 off;`, or removing `http2` from the `listen` li
 ### Do I really have to reboot the server?
 
 Yes, because a new kernel does nothing as long as the old one is running. Count on one to two minutes of downtime, at the hour when your visitors are asleep.
+
+::scene
+---
+draw: ["calendar", 2001, 2026]
+steps:
+  - "These flaws had been in PHP since 2001 and 2012, in nginx since 2015."
+  - "You find out on a Friday that it was broken from the start."
+  - "Me, I'm staying, because someone has to paste the three blocks."
+  - "See you at the next flaw, let's say in a month."
+---
+::
 
 ## I'll leave you to it
 

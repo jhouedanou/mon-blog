@@ -9,6 +9,17 @@ tags: ["société", "afrique", "opinion"]
 summary: "Dans une agence bancaire, un agent de sécurité me propose de passer devant tout le monde contre de l'argent. Je refuse. Ceux qui ont payé sont servis en dernier : la corruption met tout le monde en retard."
 ---
 
+::scene
+---
+draw: ["clock", "7h"]
+steps:
+  - "La petite corruption est bien ancrée en Afrique."
+  - "Je déteste les hôpitaux et les banques, pour leurs files d'attente."
+  - "En novembre, je dois renouveler ma carte chez Ecobank à Aghien."
+  - "À mon arrivée à 7h, une longue file d'attente."
+---
+::
+
 La petite corruption pourrait sembler banale, mais elle est bien ancrée en Afrique, souvent ignorée ou simplement acceptée. 
 
 Il y a des endroits où je déteste aller. 
@@ -27,6 +38,17 @@ En novembre dernier, me voilà contraint de me rendre au centre d'Ecobank à Agh
 
 Pas le choix, je prends mon mal en patience.  
 
+::scene
+---
+draw: ["chat", "Le boss…", "Bonjour.", "On gère ?"]
+steps:
+  - "Après 30 minutes, le chef du service sécurité s'approche."
+  - "« Quand tu viens, tu me vois, et on gère ça vite fait. »"
+  - "Je réponds sèchement : « J'ai compris. »"
+  - "Il tourne les talons, l'air méprisant."
+---
+::
+
 ## Un « service » de petite corruption bien rodé  
 
 Après 30 minutes d'attente, je suis interpellé par **👮🏿‍♂️ « le chef du service sécurité »**, qui s'approche et me lance d'un ton complice :  
@@ -42,6 +64,17 @@ Après 30 minutes d'attente, je suis interpellé par **👮🏿‍♂️ « le c
 
 Surpris par ma réponse, il tourne les talons, l'air méprisant.  
 
+::scene
+---
+draw: ["coins", "boss"]
+steps:
+  - "La banque ouvre enfin."
+  - "Les « boss » entrent en premier."
+  - "Comprenez ceux qui ont glissé un billet au chef."
+  - "Trente minutes plus tard, c'est enfin mon tour."
+---
+::
+
 ## Les « boss » d'abord  
 
 Encore 30 minutes passent.  
@@ -53,6 +86,17 @@ Trente minutes plus tard, c'est enfin mon tour.
 Mais pas sans sentir le regard pesant du chef de la sécurité.  
 
 Qu'importe… Je monte gaillardement au premier étage, **guidé par un personnel d'une grande courtoisie** (il faut le souligner).  
+
+::scene
+---
+draw: ["number", 15, "minutes"]
+steps:
+  - "À l'étage, deux employés parlent des gens que le chef a fait monter."
+  - "« Attends, ceux-là vont passer en dernier. »"
+  - "Puis : « Venez, monsieur. »"
+  - "En 15 minutes, ma carte fut changée."
+---
+::
 
 ## Un joli coup du karma  
 
@@ -69,6 +113,15 @@ Et, surprise :
 
 **En 15 minutes, ma carte fut changée.**  
 Sous les regards furieux des « boss ».
+
+::scene
+---
+draw: ["word", "retard", "x"]
+steps:
+  - "La corruption ne vous fait pas gagner du temps."
+  - "Au contraire, elle vous met tous en retard."
+---
+::
 
 ## Morale de l'histoire ?  
 

@@ -8,6 +8,18 @@ searchIntent: "Comment contrôler une session Claude Code depuis un smartphone a
 tags: ["claude-code", "outils", "productivité", "développement"]
 ---
 
+::scene
+---
+draw: ["phone", "Bug en prod", "Un client", "Réunion"]
+steps:
+  - "Votre smartphone devient la télécommande de Claude Code."
+  - "Vous devez partir, mais votre code, lui, ne peut pas attendre."
+  - "Un bug en prod, un client qui rappelle, une réunion dans 20 minutes."
+  - "Je rentre, j'allume le MacBook et je laisse tourner Claude Code."
+  - "Je le dois à Remote Control, que j'appelais Dispatch par abus de langage."
+---
+::
+
 Avec Claude Code Remote Control, votre smartphone devient la télécommande d'une session Claude Code qui tourne sur votre ordinateur.
 
 Il y a des jours où vous devez partir, mais votre code, lui, ne peut pas attendre.
@@ -18,9 +30,33 @@ On pourrait s'y résigner, appeler ça « la vie du bureau » et subir en pestan
 
 Ce workflow, je le dois à Remote Control, la fonction de Claude Code que j'appelais Dispatch par abus de langage dans la première version de ce billet. Le Dispatch proprement dit est son équivalent côté Cowork, dans l'app Claude Desktop ([MacStories l'a testé](https://www.macstories.net/stories/hands-on-with-claude-dispatch-for-cowork/)). Le principe de [Remote Control](https://code.claude.com/docs/en/remote-control) est de transformer votre smartphone en télécommande de votre session Claude Code active.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Votre code reste sur votre ordinateur, Claude Code aussi."
+  - "Le téléphone affiche votre terminal par une liaison chiffrée."
+  - "Aucun port entrant ouvert, les messages passent en HTTPS."
+  - "Vous voyez ce que fait Claude, vous approuvez ou refusez."
+  - "La transcription de la session, elle, est stockée chez Anthropic."
+---
+::
+
 ## Ce que fait Claude Code Remote Control
 
 Votre code reste sur votre ordinateur et Claude Code y tourne aussi. Votre téléphone affiche votre terminal par une liaison chiffrée : vous voyez ce que Claude fait, vous lui écrivez, vous approuvez ou refusez ses actions. Votre machine n'ouvre aucun port entrant, elle contacte l'API d'Anthropic en HTTPS, et les messages passent par là, chiffrés en TLS. La transcription de la session (vos messages, les réponses de Claude, ses actions) est stockée sur les serveurs d'Anthropic pour rester synchronisée entre vos appareils ; l'exécution et les fichiers, eux, restent sur votre ordinateur ([documentation de Remote Control](https://code.claude.com/docs/en/remote-control#connection-and-security){target="_blank" rel="noopener"}).
+
+::scene
+---
+draw: ["sides", "Remote", "Dispatch"]
+steps:
+  - "Les deux se pilotent depuis l'app Claude, sur le téléphone."
+  - "Avec Remote Control, vous reprenez une session déjà ouverte."
+  - "Avec Dispatch, vous envoyez une tâche, Claude décide comment la traiter."
+  - "Pour continuer un travail en cours, c'est Remote Control."
+  - "Pour déléguer une tâche en partant, c'est Dispatch."
+---
+::
 
 ## Choisir entre Remote Control et Dispatch
 
@@ -34,6 +70,17 @@ Les deux se pilotent depuis l'app Claude sur le téléphone, et dans les deux ca
 | Plans | Pro, Max, Ultra, Team, Enterprise | Pro, Max, Ultra (ni Team ni Enterprise) |
 
 Pour continuer un travail en cours, c'est Remote Control. Pour déléguer une tâche en partant, c'est Dispatch.
+
+::scene
+---
+draw: ["terminal", "claude", "/login", "/rc"]
+steps:
+  - "Ouvrez Claude Code dans votre terminal."
+  - "Connectez-vous avec votre compte claude.ai."
+  - "Tapez /rc. Claude Code génère un lien sécurisé et un QR code."
+  - "Scannez le QR code, ou ouvrez l'app Claude et touchez Code."
+---
+::
 
 ## Activer Remote Control en 3 étapes
 
@@ -60,6 +107,18 @@ Pour démarrer directement une session pilotable, lancez `claude --remote-contro
 **3. Connectez votre téléphone** : scannez le QR code, ou ouvrez l'app Claude officielle sur iOS ou Android, touchez **Code** dans la navigation et retrouvez la session correspondante dans la liste. Elle est indiquée par une icône d'ordinateur avec un point vert quand elle est en ligne. Si vous n'avez pas encore l'app, tapez `/mobile` dans Claude Code, qui affiche un QR code qui ouvre la bonne boutique d'applications.
 
 C'est tout. Votre session est désormais pilotable depuis votre téléphone.
+
+::scene
+---
+draw: ["checklist", "Ordinateur allumé", "Vous approuvez", "Plan requis", "Notifications"]
+steps:
+  - "L'ordinateur doit rester allumé. En veille, la session s'interrompt."
+  - "Ce n'est pas un agent autonome. Par défaut, vous approuvez."
+  - "Plan Pro, Max, Ultra, Team ou Enterprise requis. Pas de clé API."
+  - "Activez les notifications, les demandes arrivent sur le téléphone."
+  - "J'écris d'abord, Claude Code corrige ensuite, et je garde la main."
+---
+::
 
 ## Ce qu'il faut savoir avant de se lancer
 

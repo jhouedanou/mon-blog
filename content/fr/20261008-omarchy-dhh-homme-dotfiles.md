@@ -8,6 +8,18 @@ searchIntent: "Pourquoi boycotter Omarchy, la distribution Linux de DHH, et pour
 tags: ["opinion", "linux", "open-source", "société"]
 ---
 
+::scene
+---
+draw: ["jacket", "Omarchy"]
+steps:
+  - "Je vais faire un retournement de veste."
+  - "Le 8 octobre, je boycottais Omarchy, la distribution Linux de DHH."
+  - "Trois jours plus tard, Omarchy tourne sur mon MacBook Pro 2017."
+  - "Un système avec Claude intégré, et qui est beau, je suis preneur."
+  - "Mais je ne retire rien de ce que j'écrivais sur DHH."
+---
+::
+
 Je vais faire un retournement de veste.
 
 Le 8 octobre, j'ai publié ici un billet pour dire que je suivais Korben dans son boycott d'Omarchy, la distribution Linux de DHH. J'y promettais de ne pas en parler ici et de ne pas la recommander. Trois jours plus tard, Omarchy tourne sur mon MacBook Pro 2017, et j'en parle.
@@ -15,6 +27,18 @@ Le 8 octobre, j'ai publié ici un billet pour dire que je suivais Korben dans so
 La raison, c'est qu'un système avec Claude intégré, qui m'évite de trop bidouiller et qui est beau, je suis preneur.
 
 Je vous explique tout plus bas, avec les réglages qu'il m'a fallu pour remettre en route le MacBook. Mais d'abord, je vous laisse ce que j'écrivais le 8 octobre, et je n'en retire rien sur DHH.
+
+::scene
+---
+draw: ["swap", "Omarchy"]
+steps:
+  - "Le blogueur Korben a publié « Omarchy, non merci »."
+  - "Il ne veut plus utiliser ni promouvoir Omarchy, et je suis d'accord."
+  - "DHH, l'homme derrière Ruby on Rails, parle d'immigration sur son blog."
+  - "Ses « régions à QI moyen bas », c'est chez moi. Il parle de moi."
+  - "On ne peut pas dissocier l'homme de ses idées ou de ses actes."
+---
+::
 
 ## Ce que j'écrivais le 8 octobre
 
@@ -83,6 +107,16 @@ Parce que la bonne nouvelle, c'est que tout ce qu'offre Omarchy existe sans DHH.
 
 Le libre, à la base, c'est un projet humaniste. L'idée que le savoir appartient à tout le monde, que n'importe qui, n'importe où, peut lire le code, le modifier et le partager. Un gamin d'Abobo a exactement les mêmes droits sur le noyau Linux qu'un ingénieur de Copenhague. C'est même pour ça que beaucoup d'entre nous, ici, sommes tombés dedans. Une distro qui met en avant un homme qui veut trier les gens selon leur origine, c'est un contresens.
 
+::scene
+---
+draw: ["chat", "Linux sexy", "Partagé"]
+steps:
+  - "La première réaction dit qu'Omarchy parvient à rendre Linux sexy."
+  - "La deuxième adore Omarchy, « mais ce qu'il écrit est détestable »."
+  - "C'est là où j'en suis aussi."
+---
+::
+
 ## Ce que vous m'avez répondu
 
 Après le billet du 8 octobre, j'ai reçu des réactions. En voici deux.
@@ -96,6 +130,19 @@ La deuxième :
 > Je suis sur Omarchy et j'adore cette distribution, je la trouve vraiment parfaite pour moi. Mais j'ai lu ton article et maintenant je suis partagé : j'adore cette distribution, mais ce qu'il écrit est détestable.
 
 C'est là où j'en suis aussi.
+
+::scene
+---
+draw: ["tiles", "Claude", "Prêt", "Beau", "MIT"]
+link: ["Voir Omarchy", "https://github.com/basecamp/omarchy"]
+steps:
+  - "Je me contredis, c'est évident, mais voici ce qui m'a décidé."
+  - "Claude Code est intégré, et Omarchy arrive prêt."
+  - "C'est beau, un thème change tout le système d'un coup."
+  - "Ça ne lui rapporte rien, c'est un logiciel libre sous licence MIT."
+  - "Je ne choisis pas mes outils selon la vie privée de ceux qui les font."
+---
+::
 
 ## Pourquoi je retourne ma veste sur le boycott d'Omarchy
 
@@ -114,6 +161,19 @@ Je me contredis, c'est évident. J'ai écrit qu'on ne sépare pas l'homme de ses
 **Sa vie, c'est sa vie.** Je ne choisis pas mes outils selon la vie privée de ceux qui les fabriquent. Celle de Tim Cook ou de Sam Altman ne regarde qu'eux, et c'est très bien comme ça.
 
 **Personne n'est parfait.** Elon Musk, je préfère ne pas en parler. Et je ne suis pas un modèle non plus : j'ai perdu mes cheveux en route et gagné quelques kilos.
+
+::scene
+---
+draw: ["laptop", "Omarchy", "omarchy update"]
+link: ["Voir le pilote audio", "https://github.com/davidjo/snd_hda_macbookpro"]
+steps:
+  - "Apple a arrêté les mises à jour du MacBook Pro 2017 après macOS Ventura."
+  - "Le mien tourne aujourd'hui sous Omarchy, avec un noyau Linux 7.2."
+  - "Pour le Wi-Fi, il a fallu changer des réglages sur ma box internet."
+  - "Les mises à jour passent par omarchy update plutôt que pacman -Syu."
+  - "Pour le son, il faut compiler un pilote, snd_hda_macbookpro."
+---
+::
 
 ## Omarchy a remis en route mon vieux MacBook
 
@@ -160,6 +220,17 @@ speaker-test -c 2 -t wav -l 1
 ```
 
 On doit entendre « Front Left », puis « Front Right ». Le pilote passe par DKMS, donc il se recompile tout seul à chaque mise à jour du noyau faite avec `omarchy update`.
+
+::scene
+---
+draw: ["scale", "DHH", "Omarchy"]
+steps:
+  - "Apple avait lâché ce MacBook, et Omarchy l'a remis en route."
+  - "Sur DHH, je n'ai pas changé d'avis."
+  - "Sur Omarchy, j'ai changé d'avis, et ce n'est pas glorieux."
+  - "Mais je préfère vous le dire que de le cacher."
+---
+::
 
 ## Conclusion
 

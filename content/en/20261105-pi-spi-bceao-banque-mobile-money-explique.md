@@ -7,7 +7,30 @@ searchIntent: "What is the BCEAO's PI-SPI, how do I use it to send money from a 
 tags: ["finance", "africa", "tutorial", "mobile money"]
 ---
 
+::scene
+---
+draw: ["layers", "Banks", "Mobile money", "Microfinance", "PI-SPI"]
+steps:
+  - "PI-SPI is the BCEAO's instant payment network."
+  - "It links banks, mobile money and microfinance in the 8 WAEMU countries."
+  - "You use it from the app you already have."
+  - "The money arrives in seconds, free up to 8,000 CFA francs a day."
+---
+::
+
 PI-SPI is the BCEAO's instant payment network. It links the banks, mobile money services and microfinance institutions of the 8 WAEMU countries. You use it from the app you already have. The money arrives in a few seconds, and sending is free up to 8,000 CFA francs a day.
+
+::scene
+---
+draw: ["clock", "24/7"]
+steps:
+  - "It stands for Interoperable Platform of the Instant Payment System."
+  - "The BCEAO, the WAEMU's central bank, launched it on 30 September 2025."
+  - "It runs 24/7."
+  - "It moves money from one institution to another."
+  - "You don't download anything, you go through your usual app."
+---
+::
 
 ## What is PI-SPI?
 
@@ -17,6 +40,16 @@ It moves money from one institution to another: from a bank to a mobile money ac
 
 You don't download anything. You go through the app of your usual institution, as long as it is connected to PI-SPI ([Djamo](/en/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret), for example).
 
+::scene
+---
+draw: ["photo", "/images/articles/pi-spi-schema-en.svg"]
+steps:
+  - "For me, it's from Ecobank to Orange Money."
+  - "It all happens in the Ecobank app."
+  - "No need to go to the branch, or to queue."
+---
+::
+
 ## I use it between Ecobank and Orange Money
 
 Here is how the money moves:
@@ -24,6 +57,18 @@ Here is how the money moves:
 ![Diagram of a PI-SPI transfer from Ecobank to Orange Money. In the Ecobank app, you enter the recipient's alias, check their name and country, then confirm. PI-SPI, the BCEAO network linking banks, mobile money and microfinance across the 8 WAEMU countries, moves the money in a few seconds to the recipient's Orange Money account. Free up to 8,000 CFA francs a day, then 0.8% at most before tax. A transfer cannot be undone.](/images/articles/pi-spi-schema-en.svg)
 
 It all happens in the Ecobank app. No need to go to the branch, or to queue like [that Saturday morning in Aghien, facing a head of security who was selling shortcuts](/en/20250101-lacorruption).
+
+::scene
+---
+draw: ["checklist", "Create your alias", "Name and country", "Confirm"]
+steps:
+  - "Create your alias in your app, in the PI-SPI section."
+  - "It's your phone number, or a payment address with a QR code."
+  - "To receive, share your alias or your QR code."
+  - "To send, check the name and country shown, then confirm."
+  - "The recipient's institution must also be connected to PI-SPI."
+---
+::
 
 ## How to use PI-SPI to send money
 
@@ -37,6 +82,18 @@ It all happens in the Ecobank app. No need to go to the branch, or to queue like
 **3. To send**, ask for the person's alias, or scan their QR code from your app. Check the name and country shown, then confirm.
 
 One condition: your recipient's institution must also be connected to PI-SPI.
+
+::scene
+---
+draw: ["number", 0.8, "% before tax"]
+steps:
+  - "Receiving money is free, with no limit."
+  - "Sending is free up to 8,000 CFA francs a day in total."
+  - "Above that, your institution decides, from 0 to 0.8% before tax."
+  - "0.8% is a ceiling, so 400 CFA francs at most for 50,000."
+  - "These rules have applied since 2 November 2026."
+---
+::
 
 ## How much does a PI-SPI transfer cost?
 
@@ -52,6 +109,17 @@ One condition: your recipient's institution must also be connected to PI-SPI.
 
 These rules have applied since 2 November 2026. Since that date, a transfer between a bank (or a microfinance institution) and a mobile money account, or between two mobile money accounts, must go through PI-SPI.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "A PI-SPI transfer is instant and irreversible."
+  - "Once the money is gone, you can't cancel it."
+  - "Your app shows the recipient's name and country."
+  - "Check them every time, scammers count on exactly that."
+---
+::
+
 ## A transfer cannot be undone
 
 A PI-SPI transfer is instant and irreversible. Once the money is gone, you can't cancel it.
@@ -59,6 +127,18 @@ A PI-SPI transfer is instant and irreversible. Once the money is gone, you can't
 Before you confirm, your app shows the recipient's name and country. **Check them every time.**
 
 Scammers count on exactly that, and [the fake Zoho renewal email scam](/en/20260831-faux-mail-renouvellement-zoho-358-dollars) ends with a transfer the victim sends themselves.
+
+::scene
+---
+draw: ["transfer", "Ecobank", "Orange"]
+steps:
+  - "PI-SPI is a network, run by the BCEAO."
+  - "I use it between Ecobank and Orange Money."
+  - "Free up to 8,000 CFA francs a day, then 0.8% at most before tax."
+  - "Check the name and country before you confirm."
+  - "Thanks to Régis Bamba for his thread on X, my starting point."
+---
+::
 
 ## The essentials
 
