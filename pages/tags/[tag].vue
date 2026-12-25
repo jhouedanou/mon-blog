@@ -172,7 +172,7 @@ useSeo(() => ({
 .tag-archive__title {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 7vw, 5rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   letter-spacing: -0.04em;
   line-height: 1;
   color: var(--text-primary);
@@ -266,7 +266,7 @@ useSeo(() => ({
 .tag-card__title {
   font-family: var(--font-display);
   font-size: 1.45rem;
-  font-weight: 300;
+  font-weight: var(--weight-title);
   letter-spacing: -0.01em;
   line-height: 1.2;
   color: var(--text-primary);

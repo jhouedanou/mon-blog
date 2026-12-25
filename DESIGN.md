@@ -1,6 +1,6 @@
 ---
 name: Jean-Luc Houédanou, développeur web freelance à Abidjan
-description: Magazine photo dans l'identité du portfolio (portfolio.houedanou.com) — presque noir, crème et cuivre, titres en Fraunces fin, texte en Figtree, labels à point cuivre, boutons en pilule
+description: Magazine photo dans l'identité du portfolio (portfolio.houedanou.com) — presque noir, crème et cuivre, titres en Figtree très gras, texte en Figtree, labels à point cuivre, boutons en pilule
 colors:
   bg: "#0b0e18"
   bg-secondary: "#111522"
@@ -18,21 +18,21 @@ colors:
   light-copper-text: "#984c28"
 typography:
   display:
-    fontFamily: "Fraunces, Georgia, serif"
-    fontWeight: 300
+    fontFamily: "Figtree, system-ui, sans-serif"
+    fontWeight: 900
     letterSpacing: "-0.02em"
   title-featured:
-    fontFamily: "Fraunces, Georgia, serif"
+    fontFamily: "Figtree, system-ui, sans-serif"
     fontSize: "clamp(2.3rem, 5vw, 4.6rem)"
-    fontWeight: 300
+    fontWeight: 900
   title-article:
-    fontFamily: "Fraunces, Georgia, serif"
+    fontFamily: "Figtree, system-ui, sans-serif"
     fontSize: "clamp(2.5rem, 5.6vw, 5rem)"
-    fontWeight: 300
+    fontWeight: 900
   h2:
-    fontFamily: "Fraunces, Georgia, serif"
+    fontFamily: "Figtree, system-ui, sans-serif"
     fontSize: "2.2rem"
-    fontWeight: 300
+    fontWeight: 900
   body:
     fontFamily: "Figtree, system-ui, sans-serif"
     fontWeight: 400
@@ -111,10 +111,11 @@ pour l'emphase. Les photos gardent leurs couleurs.
 
 ## Typography
 
-- **Fraunces**, graisse 300, pour les titres : billets, intertitres, cartes,
+- **Figtree**, graisse 900 (`--weight-title`), pour les titres : billets, intertitres, cartes,
   titres de section. Une deuxième ligne peut passer en *italique cuivre*
   (`<em>` dans un titre), comme « Les derniers billets, *depuis Abidjan.* ».
-- **Figtree** pour le texte, les labels, les boutons et la navigation.
+  Les petits titres, sous 1,2rem, sont en 700.
+- **Figtree**, graisse 400, pour le texte, les labels, les boutons et la navigation.
 - **JetBrains Mono** seulement pour le code des billets (`--font-code`).
 - Pas de capitales, pas d'interlettrage large. `--font-mono` pointe vers
   Figtree : les anciens labels de données sont maintenant en texte simple.
@@ -123,10 +124,10 @@ pour l'emphase. Les photos gardent leurs couleurs.
 
 | Rôle | Taille | Graisse |
 |---|---|---|
-| Titre de billet | clamp(2.5rem, 5.6vw, 5rem) | 300 |
-| Titre du billet à la une | clamp(2.3rem, 5vw, 4.6rem) | 300 |
-| H2 de billet | 2.2rem (1.85rem sur mobile) | 300 |
-| Chapô (résumé) | 1.65rem, Fraunces italique | 300 |
+| Titre de billet | clamp(2.5rem, 5.6vw, 5rem) | 900 |
+| Titre du billet à la une | clamp(2.3rem, 5vw, 4.6rem) | 900 |
+| H2 de billet | 2.2rem (1.85rem sur mobile) | 900 |
+| Chapô (résumé) | 1.65rem, Figtree italique | 400 |
 | Texte de billet | 1.1875rem / 1.78 | 400 |
 | Label | 0.875rem, point cuivre | 400 |
 
@@ -181,11 +182,11 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   (contour), en pilule.
 - **Étiquettes** : `.chip`, pilule, survol cuivre.
 - **Cartes de billet** : photo arrondie sans cadre, ligne « 02 · Étiquette »
-  en cuivre avec la date à droite, titre en Fraunces, extrait en gris.
+  en cuivre avec la date à droite, titre en Figtree 900, extrait en gris.
 - **Sommaire** : label « Table des matières », liste numérotée (01, 02…) en cuivre,
   séparée par des filets.
-- **Résumé** : chapô en Fraunces italique, sans encadré. Citations en
-  Fraunces italique, sans encadré.
+- **Résumé** : chapô en Figtree italique, sans encadré. Citations en
+  Figtree italique, sans encadré.
 - **Images** : toutes portent un `alt` et un `title` terminés par « - Jean-Luc
   Houédanou, développeur web freelance à Abidjan » (« - Jean-Luc Houédanou,
   freelance web developer in Abidjan » sur les pages `/en`), via
@@ -236,10 +237,12 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
   dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
   mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.
+  Au survol de la souris, une case foncée passe en pêche, une case claire passe en marine, et sa
+  photo s'agrandit un peu.
 - **Scènes des billets** : le dessin de chaque scène vient de `components/animatics/drawings/`
-  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Quatre billets ont aussi
+  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Cinq billets ont aussi
   des dessins faits pour eux, dans `components/animatics/` : mariage des IA, MPK Mini, Jensen
-  Huang et xkcd. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
+  Huang, xkcd et mode Desktop du Pixel. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
   Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
   `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
   utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.
@@ -249,12 +252,12 @@ lignes de liste et les sections. Pas de quadrillage de fond.
 
 ## Do's and Don'ts
 
-- Faire : titres en Fraunces 300, texte en Figtree.
+- Faire : titres en Figtree 900, texte en Figtree 400.
 - Faire : vérifier le contraste dans les deux thèmes (4,5:1 pour le texte).
 - Ne pas faire : des capitales espacées, du monospace hors du code.
 - Ne pas faire : des cartes à cadre, des pastilles, un quadrillage de fond.
 - Ne pas faire : un deuxième bouton cuivre plein dans la même zone.
 - Ne pas faire : des emoji à la place d'icônes.
 - Cartes Open Graph (`npm run og:cards`, `scripts/build-og-cards.mjs`) : mêmes
-  couleurs, label à point cuivre, Fraunces Light (`scripts/fonts`) et Figtree.
+  couleurs, label à point cuivre, Figtree 900 pour le nom (`scripts/fonts`).
 - Les pages CV et VR gardent leur propre style.

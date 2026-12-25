@@ -392,7 +392,7 @@ onUnmounted(() => clearInterval(clockTimer))
     padding: 0;
     font-family: var(--font-display);
     font-size: 1.6rem;
-    font-weight: 300;
+    font-weight: var(--weight-title);
 
     &::after {
       content: '→';

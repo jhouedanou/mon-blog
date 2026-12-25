@@ -14,8 +14,8 @@ import path from 'node:path'
 
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname)
 
-// Polices du site (Fraunces Light pour les titres, Figtree pour le reste),
-// livrées dans scripts/fonts sous licence OFL. sharp rend le SVG avec
+// Police du site (Figtree, très grasse pour les titres), livrée dans
+// scripts/fonts sous licence OFL. sharp rend le SVG avec
 // fontconfig : on lui donne une configuration qui pointe vers ce dossier AVANT
 // de le charger, pour que les cartes aient la même typographie partout.
 const FONTS_DIR = path.join(ROOT, 'scripts', 'fonts')
@@ -51,14 +51,14 @@ function label(x, y, size, text) {
   <text x="${x + r * 2 + size * 0.5}" y="${y}" font-family="Figtree" font-size="${size}" fill="${MUTED}">${esc(text)}</text>`
 }
 
-// Carte par défaut : label « Le blog », titre en Fraunces fin avec une
-// deuxième ligne en italique cuivre, adresse du site en pied.
+// Carte par défaut : label « Le blog », titre en Figtree 900 avec une
+// deuxième ligne en cuivre, adresse du site en pied.
 function defaultCardSvg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}">
   <rect width="100%" height="100%" fill="${BG}"/>
   ${label(96, 150, 30, 'Le blog')}
-  <text x="92" y="290" font-family="Fraunces" font-weight="300" font-size="88" letter-spacing="-1.5" fill="${INK}">Jean-Luc Houédanou,</text>
-  <text x="92" y="380" font-family="Fraunces" font-style="italic" font-weight="300" font-size="62" letter-spacing="-1" fill="${COPPER}">développeur web freelance à Abidjan.</text>
+  <text x="92" y="290" font-family="Figtree" font-weight="900" font-size="88" letter-spacing="-2.6" fill="${INK}">Jean-Luc Houédanou,</text>
+  <text x="92" y="380" font-family="Figtree" font-weight="900" font-size="54" letter-spacing="-1.4" fill="${COPPER}">développeur web freelance à Abidjan.</text>
   <rect x="96" y="478" width="1008" height="1" fill="rgba(243,238,229,0.16)"/>
   <text x="96" y="545" font-family="Figtree" font-size="30" fill="${MUTED}">houedanou.com</text>
   <text x="${WIDTH - 96}" y="545" text-anchor="end" font-family="Figtree" font-size="30" fill="${MUTED}">Tech, web et culture numérique</text>
@@ -66,13 +66,13 @@ function defaultCardSvg() {
 }
 
 // Bandeau de marque en pied de carte d'article : presque noir, label à point
-// cuivre, nom en Fraunces fin, adresse en cuivre.
+// cuivre, nom en Figtree 900, adresse en cuivre.
 function brandBandSvg() {
   const h = 88
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${h}">
   <rect width="100%" height="100%" fill="${BG}" fill-opacity="0.95"/>
   ${label(48, 54, 22, 'Le blog')}
-  <text x="190" y="57" font-family="Fraunces" font-weight="300" font-size="34" letter-spacing="-0.5" fill="${INK}">Jean-Luc Houédanou</text>
+  <text x="190" y="57" font-family="Figtree" font-weight="900" font-size="30" letter-spacing="-0.8" fill="${INK}">Jean-Luc Houédanou</text>
   <text x="${WIDTH - 48}" y="56" text-anchor="end" font-family="Figtree" font-size="26" fill="${COPPER}">houedanou.com</text>
 </svg>`
 }
