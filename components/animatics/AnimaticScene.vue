@@ -13,7 +13,7 @@
         <div class="an__text">
           <div v-if="title" class="an__title">{{ title }}</div>
           <div class="an__steps">
-            <div v-for="(step, i) in steps" :key="i" class="an__step" :style="{ '--a': i + lead ? (i + lead) / phases : -1, '--b': i < steps.length - 1 ? (i + lead + 1) / phases : 2, '--k': scale(step) }">{{ step }}</div>
+            <div v-for="(step, i) in steps" :key="i" class="an__step" :style="{ '--a': i + lead ? (i + lead) / phases : -1, '--b': i < steps.length - 1 ? (i + lead + 1) / phases : 2, '--k': scale(step) }">{{ unbroken(step) }}</div>
           </div>
         </div>
         <!-- Le dessin commence avec la première phrase, pas avec la carte de titre. -->
@@ -51,6 +51,9 @@ const props = defineProps({
 // Une page du blog ou une adresse mail s'ouvre sur place.
 const outside = computed(() => /^https?:/.test(props.link[1]))
 const label = computed(() => [props.title, ...props.steps, props.extra].filter(Boolean).join(' '))
+
+// « EIM-1 » ou « GPT-5 » restent sur une ligne : pas de coupure entre le tiret et le chiffre.
+const unbroken = (step) => step.replace(/(\p{L})-(?=\d)/gu, '$1-\u2060')
 
 /** Une phrase courte s'écrit en très grand, une longue garde une taille lisible.
     Un mot long ne doit pas déborder (une capitale est plus large qu'une
