@@ -4,9 +4,11 @@
 // anglais, dessin connu avec les mots qu'il exige, image présente, et rien
 // d'inventé : chaque nombre et chaque lien d'une scène doit se trouver dans le
 // texte du billet.
+// Les scènes des pages fixes (data/page-scenes.js) passent les mêmes contrôles de forme.
 // Lancé avant `nuxt generate` par `yarn build`.
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+import { ABOUT_SCENES, CV_SCENES, PRIVACY_SCENES, tagScenes, themeScenes } from '../data/page-scenes.js'
 
 const MAX = 75
 const TONES = ['marine', 'creme', 'cuivre', 'nuit', 'peche']
@@ -32,6 +34,37 @@ const flat = (list) => list.flatMap((item) => (Array.isArray(item) ? flat(item) 
 
 // « 17 600 », « 17,600 » et « 17600 » sont le même nombre.
 const numbers = (text) => (text.match(/\d{1,3}(?:[\s.,\u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?/g) || []).map((n) => n.replace(/\D/g, ''))
+
+/** Phrases, dessin et nombres d'une scène. `known` : les nombres de son texte. */
+function checkScene(scene, at, known, fail) {
+  if (scene.steps.length < 2 || scene.steps.length > 5) fail(`${at} : ${scene.steps.length} phrase(s), il en faut 2 à 5`)
+  for (const step of scene.steps) {
+    if (step.length > MAX) fail(`${at} : ${step.length} caractères, ${MAX} au plus : ${step}`)
+    if (/[—–]/.test(step)) fail(`${at} : tiret long : ${step}`)
+    for (const n of numbers(step)) if (!known.has(n)) fail(`${at} : le nombre ${n} n'est pas dans le texte : ${step}`)
+  }
+  const [name, ...args] = scene.draw
+  const [image] = args
+  if (name && name !== 'photo' && !library.includes(name) && !custom.includes(name)) fail(`${at} : dessin inconnu « ${name} »`)
+  if (name === 'photo' && image && !existsSync(join('public', image))) fail(`${at} : image absente : ${image}`)
+  if (REQUIRED[name] && !REQUIRED[name][0](args)) fail(`${at} : le dessin « ${name} » demande ${REQUIRED[name][1]}`)
+  // Les mots d'un dessin suivent la règle des phrases : rien d'inventé.
+  if (name !== 'photo') {
+    for (const word of flat(args)) {
+      if (/[—–]/.test(String(word))) fail(`${at} : tiret long dans le dessin : ${word}`)
+      for (const n of numbers(String(word))) if (!known.has(n)) fail(`${at} : le nombre ${n} du dessin n'est pas dans le texte`)
+    }
+  }
+}
+
+/** Même découpage dans les deux langues. */
+function compare(name, a, b) {
+  if (a.length !== b.length) return errors.push(`${name} : ${a.length} scènes en français, ${b.length} en anglais`)
+  a.forEach((scene, i) => {
+    if (scene.steps.length !== b[i].steps.length) errors.push(`${name} : scène ${i + 1}, pas le même nombre de phrases en français et en anglais`)
+    if (scene.draw[0] !== b[i].draw[0]) errors.push(`${name} : scène ${i + 1}, pas le même dessin en français et en anglais`)
+  })
+}
 
 function parse(path) {
   const source = readFileSync(path, 'utf8')
@@ -59,26 +92,10 @@ function parse(path) {
   const known = new Set(numbers(text))
   scenes.forEach((scene, i) => {
     const at = `scène ${i + 1}`
-    if (scene.steps.length < 2 || scene.steps.length > 5) fail(`${at} : ${scene.steps.length} phrase(s), il en faut 2 à 5`)
-    for (const step of scene.steps) {
-      if (step.length > MAX) fail(`${at} : ${step.length} caractères, ${MAX} au plus : ${step}`)
-      if (/[—–]/.test(step)) fail(`${at} : tiret long : ${step}`)
-      for (const n of numbers(step)) if (!known.has(n)) fail(`${at} : le nombre ${n} n'est pas dans le billet : ${step}`)
-    }
-    const [name, ...args] = scene.draw
-    const [image] = args
-    if (name && name !== 'photo' && !library.includes(name) && !custom.includes(name)) fail(`${at} : dessin inconnu « ${name} »`)
-    if (name === 'photo' && image && !existsSync(join('public', image))) fail(`${at} : image absente : ${image}`)
+    checkScene(scene, at, known, fail)
+    const [name, image] = scene.draw
     // La miniature est déjà sur le premier écran, à côté du titre.
     if (name === 'photo' && !image && i === 0) fail(`${at} : pas la miniature en ouverture, elle est déjà à côté du titre`)
-    if (REQUIRED[name] && !REQUIRED[name][0](args)) fail(`${at} : le dessin « ${name} » demande ${REQUIRED[name][1]}`)
-    // Les mots d'un dessin suivent la règle des phrases : rien d'inventé.
-    if (name !== 'photo') {
-      for (const word of flat(args)) {
-        if (/[—–]/.test(String(word))) fail(`${at} : tiret long dans le dessin : ${word}`)
-        for (const n of numbers(String(word))) if (!known.has(n)) fail(`${at} : le nombre ${n} du dessin n'est pas dans le billet`)
-      }
-    }
     if (scene.tone && !TONES.includes(scene.tone)) fail(`${at} : fond inconnu « ${scene.tone} »`)
     if (scene.link.length && (scene.link.length !== 2 || ![')', ' "'].some((end) => text.includes(`(${scene.link[1]}${end}`)))) fail(`${at} : le lien doit être [libellé, adresse], avec une adresse citée dans le billet`)
   })
@@ -111,14 +128,28 @@ for (const file of readdirSync('content/fr')) {
     errors.push(`${file} : des scènes dans une seule langue`)
     continue
   }
-  const [a, b] = [parse(fr), parse(en)]
-  if (a.length !== b.length) errors.push(`${file} : ${a.length} scènes en français, ${b.length} en anglais`)
-  else {
-    a.forEach((scene, i) => {
-      if (scene.steps.length !== b[i].steps.length) errors.push(`${file} : scène ${i + 1}, pas le même nombre de phrases en français et en anglais`)
-      if (scene.draw[0] !== b[i].draw[0]) errors.push(`${file} : scène ${i + 1}, pas le même dessin en français et en anglais`)
+  compare(file, parse(fr), parse(en))
+}
+
+// Les étiquettes viennent des billets : un exemple suffit pour vérifier la forme.
+const tags = (lang) => tagScenes(lang, 10, [{ tag: 'tech', slug: 'tech', count: 10, last: { title: 'Un billet' } }])
+const PAGES = [
+  ['pages/a-propos.vue', ABOUT_SCENES],
+  ['pages/confidentialite.vue', PRIVACY_SCENES],
+  ['data/cv.js', CV_SCENES.fr, CV_SCENES.en],
+  ['data/editorial.js', themeScenes('fr'), themeScenes('en')],
+  ['pages/tags/index.vue', tags('fr'), tags('en'), '10'],
+]
+for (const [source, fr, en, extra = ''] of only.length ? [] : PAGES) {
+  const text = readFileSync(source, 'utf8') + extra
+  for (const scenes of [fr, en]) {
+    scenes?.forEach((scene, i) => {
+      const fail = (message) => errors.push(`data/page-scenes.js (${source}) : ${message}`)
+      checkScene(scene, `scène ${i + 1}`, new Set(numbers(text)), fail)
+      if (Boolean(scene.title) !== i > 0) fail(`scène ${i + 1} : un titre à chaque partie, aucun à l'ouverture`)
     })
   }
+  if (en) compare(source, fr, en)
 }
 
 if (errors.length) {

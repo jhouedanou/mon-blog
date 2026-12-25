@@ -90,6 +90,7 @@
 
       <ClientOnly>
         <TableOfContents v-if="tocLinks.length >= 2" :links="tocLinks" />
+        <ScrollCue v-if="hasScenes" :playing="playing" />
       </ClientOnly>
     </div>
   </div>
@@ -105,6 +106,7 @@ import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
 import TableOfContents from "~/components/TableOfContents.vue";
+import ScrollCue from "~/components/ScrollCue.vue";
 import { getArticleTags, slugifyTag } from "~/utils/tags.js";
 import { getReadingStats } from "~/utils/reading.js";
 import { canonicalUrl, absoluteUrl } from "~/utils/site.js";
@@ -112,6 +114,7 @@ import { ogImageFor } from "~/utils/og.js";
 import { articleImageText } from "~/utils/image-text.js";
 import { articleGraph } from "~/utils/schema.js";
 import { frenchSpacing } from "~/utils/typography.js";
+import { numberChapters } from "~/utils/scene.js";
 import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
 import { useJump } from "~/composables/useJump.js";
@@ -168,9 +171,7 @@ const nodeText = (node) => (node.type === "text" ? node.value : (node.children |
 const chapters = computed(() => {
   const nodes = (article.value.body?.children || []).filter((node) => node.type === "element");
   const titles = nodes.flatMap((node, i) => (node.tag === "scene" ? [nodes[i + 1]?.tag === "h2" ? frenchSpacing(nodeText(nodes[i + 1]), locale.value) : ""] : []));
-  const total = String(titles.filter(Boolean).length).padStart(2, "0");
-  let n = 0;
-  return titles.map((title) => ({ title, number: title ? String(++n).padStart(2, "0") : "", total }));
+  return numberChapters(titles);
 });
 const hasScenes = computed(() => chapters.value.length > 0);
 const player = useScenePlayer();

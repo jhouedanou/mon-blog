@@ -10,8 +10,10 @@
         </p>
       </header>
 
-      <ul v-if="tagEntries.length" class="tag-cloud" role="list">
-        <li v-for="entry in tagEntries" :key="entry.slug">
+      <PageScenes v-if="tagEntries.length" :scenes="scenes" listed />
+
+      <ul v-if="tagEntries.length" class="tag-cloud" role="list" data-part>
+        <li v-for="(entry, i) in tagEntries" :key="entry.slug" :data-part="i < TOP ? '' : undefined">
           <NuxtLink
             :to="localePath(`/tags/${entry.slug}`)"
             class="tag-cloud__pill"
@@ -41,6 +43,8 @@ import { useAsyncData } from '#app'
 import { useI18n } from 'vue-i18n'
 import { useLocalePath } from '#i18n'
 import { getArticleTags, slugifyTag, getTagColor } from '~/utils/tags.js'
+import PageScenes from '~/components/PageScenes.vue'
+import { tagScenes } from '~/data/page-scenes.js'
 import { useSeo } from '~/composables/useSeo.js'
 import { ARTICLE_LIST_FIELDS } from '~/utils/content-fields.js'
 import { collectionPageLd } from '~/utils/schema.js'
@@ -60,14 +64,19 @@ const tagEntries = computed(() => {
   for (const article of articles.value || []) {
     for (const tag of getArticleTags(article)) {
       const slug = slugifyTag(tag)
-      const entry = bySlug.get(slug) || { tag, count: 0, slug }
+      const entry = bySlug.get(slug) || { tag, count: 0, slug, last: article }
       entry.count += 1
+      if (new Date(article.createdAt) > new Date(entry.last.createdAt)) entry.last = article
       bySlug.set(slug, entry)
     }
   }
   return [...bySlug.values()]
     .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag))
 })
+
+// L'animation montre les étiquettes les plus utilisées, chacune avec son dernier billet.
+const TOP = 5
+const scenes = computed(() => tagScenes(locale.value, tagEntries.value.length, tagEntries.value.slice(0, TOP), localePath))
 
 const pageUrl = canonicalUrl(localePath('/tags'))
 const pageDescription = (locale.value === 'en'

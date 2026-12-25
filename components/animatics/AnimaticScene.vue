@@ -22,7 +22,7 @@
     </template>
     <template v-if="link.length || $slots.chrome" #actions>
       <slot name="chrome" />
-      <a v-if="link.length" class="an__link" :href="link[1]" target="_blank" rel="noopener">{{ link[0] }} <i class="material-icons" aria-hidden="true">north_east</i></a>
+      <NuxtLink v-if="link.length" class="an__link" :to="link[1]" :target="outside ? '_blank' : undefined" :rel="outside ? 'noopener' : undefined">{{ link[0] }} <i class="material-icons" aria-hidden="true">{{ outside ? 'north_east' : 'arrow_forward' }}</i></NuxtLink>
     </template>
   </SceneStage>
 </template>
@@ -48,6 +48,8 @@ const props = defineProps({
   link: { type: Array, default: () => [] },
 })
 
+// Une page du blog ou une adresse mail s'ouvre sur place.
+const outside = computed(() => /^https?:/.test(props.link[1]))
 const label = computed(() => [props.title, ...props.steps, props.extra].filter(Boolean).join(' '))
 
 /** Une phrase courte s'écrit en très grand, une longue garde une taille lisible.
@@ -68,6 +70,8 @@ const length = computed(() => sceneLength(phases.value))
 .an {
   font-family: var(--font-sans);
   line-height: 1.1;
+  /* Place de l'indicateur de défilement (ScrollCue.vue). */
+  --foot: clamp(4.25rem, 9vh, 5rem);
 }
 
 .an__frame {
@@ -82,7 +86,8 @@ const length = computed(() => sceneLength(phases.value))
   .an--type & { grid-template-columns: minmax(0, 1fr); }
   .an--link & { bottom: calc(clamp(1.5rem, 6vh, 4rem) + 4.25rem); }
   /* Place du sommaire : la barre en haut, et la liste à gauche sur grand écran. */
-  .an--chrome & { top: clamp(5.75rem, 13vh, 7.5rem); }
+  .an--chrome & { top: clamp(5.75rem, 13vh, 7.5rem); bottom: var(--foot); }
+  .an--chrome.an--link & { bottom: calc(var(--foot) + 4rem); }
 
   /* Ce qui suit la carte de titre attend qu'elle soit partie. */
   .an--card & { --show: clamp(0, calc((var(--p) - var(--c)) * 40), 1); }
@@ -190,6 +195,8 @@ const length = computed(() => sceneLength(phases.value))
   font-size: 1.05rem;
   font-weight: 800;
   text-decoration: none;
+
+  .an--chrome & { bottom: var(--foot); }
 
   &:hover { background: var(--hi); color: var(--on, var(--bg)); }
 
