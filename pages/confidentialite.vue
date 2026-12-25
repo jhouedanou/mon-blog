@@ -5,7 +5,7 @@
         <span class="privacy-page__eyebrow">Transparence</span>
         <h1>{{ pageTitle }}</h1>
         <p>Cette page explique quelles données peuvent être collectées lorsque vous consultez le blog de Jean-Luc Houédanou.</p>
-        <time datetime="2026-12-23">Dernière mise à jour : 23 décembre 2026</time>
+        <time datetime="2026-12-25">Dernière mise à jour : 25 décembre 2026</time>
       </header>
 
       <PageScenes :scenes="PRIVACY_SCENES" />
@@ -48,7 +48,7 @@
         <section data-part>
           <h2>Cookies et stockage local</h2>
           <p>
-            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre et la langue que vous avez choisie. Ces préférences restent sur votre appareil et ne sont pas envoyées à Jean-Luc Houédanou.
+            Le blog utilise le stockage local du navigateur pour mémoriser votre préférence de thème clair ou sombre, la langue que vous avez choisie et votre mode d’affichage : grille ou classique, texte ou animation. Ces préférences sont gardées sur votre appareil. Quand vous changez de mode d’affichage, Google Analytics compte aussi ce choix, pour mesurer l’audience.
           </p>
           <p>
             Pour afficher directement la bonne langue, le site lit la langue et le fuseau horaire de votre navigateur, sur votre appareil. Ces informations ne sont ni envoyées ni enregistrées pour cela. Si vous changez de page à ce moment-là, l’adresse du site d’où vous venez est gardée quelques instants dans votre navigateur, puis transmise à Google Analytics pour mesurer l’audience.
