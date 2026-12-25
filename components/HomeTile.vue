@@ -109,8 +109,16 @@ const scale = computed(() => {
   }
 }
 
+/* Au survol, la case change de fond et sa photo s'approche : foncée, elle passe
+   en pêche ; claire, elle passe en marine. */
+@media (hover: hover) {
+  .tile:hover { --bg: #e0a083; --fg: #1b1420; }
+  .tile:is(.tone--creme, .tone--cuivre, .tone--peche):hover { --bg: #192236; --fg: #f3eee5; }
+}
+
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .tile:hover .tile__media img { transform: scale(1.04); }
+  .tile { transition: background-color 0.3s, color 0.3s; }
+  .tile:hover .tile__media img { transform: scale(1.08); }
 }
 
 .tile--big { --size: 8.6cqw; }
