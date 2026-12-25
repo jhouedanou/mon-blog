@@ -51,12 +51,11 @@ const props = defineProps({
 const label = computed(() => [props.title, ...props.steps, props.extra].filter(Boolean).join(' '))
 
 /** Une phrase courte s'écrit en très grand, une longue garde une taille lisible.
-    Un signe chinois compte double, et un mot long ne doit pas déborder (une
-    capitale est plus large qu'une minuscule). */
+    Un mot long ne doit pas déborder (une capitale est plus large qu'une
+    minuscule). */
 function scale(step) {
-  const wide = (step.match(/[\u3000-\u9fff\uff00-\uffef]/g) || []).length
-  const word = Math.max(...step.split(/[\s\u202f\u3000-\u9fff\uff00-\uffef-]+/).map((w) => w.length + (w.match(/[A-Z]/g) || []).length * 0.3))
-  return Math.min(1, Math.max(0.44, Math.sqrt(20 / (step.length + wide))), 9.5 / word).toFixed(3)
+  const word = Math.max(...step.split(/[\s\u202f-]+/).map((w) => w.length + (w.match(/[A-Z]/g) || []).length * 0.3))
+  return Math.min(1, Math.max(0.44, Math.sqrt(20 / step.length)), 9.5 / word).toFixed(3)
 }
 // La carte de titre prend le premier temps de la scène, les phrases les suivants.
 const lead = computed(() => (props.card ? 1 : 0))
@@ -153,7 +152,6 @@ const length = computed(() => sceneLength(phases.value))
 
   .an--type & { font-size: calc(clamp(3.6rem, min(15vw, 22vh), 15rem) * var(--k)); }
 
-  &:lang(zh) { letter-spacing: 0; }
 }
 
 .an__figure {
