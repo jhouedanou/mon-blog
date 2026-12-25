@@ -227,10 +227,8 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   le sommaire (`SceneOutline`) et la lecture automatique (`useScenePlayer`), qui ne démarre
   qu'au clic. Un lien vers un intertitre ouvre toujours le texte. Le HTML généré ne contient
   que le texte et des emplacements vides.
-- **Billet sans scènes dans son texte** (l'ancien système, en attendant) : il s'ouvre sur son
-  texte. Le bouton « Voir en animé » de son en-tête fait venir les scènes entre l'ouverture et
-  le texte (`ArticleAnimatic`), avec un bouton « Lire le texte » toujours visible. Ne jamais
-  poser l'animation par-dessus le texte.
+- **Billet sans scènes** : le texte seul, sans choix d'affichage. La rétrospective 2026 garde ses
+  scènes au milieu de son texte (`WrappedScene`).
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
   téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
   rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile
@@ -238,12 +236,10 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
   dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
   mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.
-- **Scènes des billets** : quatre billets sont dessinés à la main
-  (`components/animatics/`). La rétrospective a ses scènes dans son texte. Les autres sont
-  composés dans `data/animatics/plans.js` : pour chaque intertitre retenu, un dessin de
-  `components/animatics/drawings/`. Les phrases viennent du texte, choisies par
-  `utils/auto-scenes.js`, et ce qu'un dessin écrit doit se trouver dans le billet. Un
-  nouveau billet sans plan reçoit des scènes selon son contenu ; lui en écrire un.
+- **Scènes des billets** : le dessin de chaque scène vient de `components/animatics/drawings/`
+  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Quatre billets ont aussi
+  des dessins faits pour eux, dans `components/animatics/` : mariage des IA, MPK Mini, Jensen
+  Huang et xkcd. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
   Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
   `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
   utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.

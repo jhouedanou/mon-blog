@@ -23,10 +23,6 @@
           <ReadingSwitch />
           <button v-if="view === 'animation'" type="button" class="btn btn--secondary article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
         </div>
-        <p v-else-if="hasAnimatic" class="article-header__modes">
-          <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
-          <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
-        </p>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -48,7 +44,6 @@
     </section>
 
     <!-- Les scènes ne viennent qu'au clic sur « Voir en animé » : le billet s'ouvre sur son texte. -->
-    <ArticleAnimatic v-if="animated" ref="animaticEl" :article="article" @skip="toText" />
 
     <div class="article-layout">
       <article ref="textEl" class="article-container" tabindex="-1">
@@ -106,7 +101,6 @@ import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick, provide, ref } from "vue";
 import { dateLocale, translatedArticlePath, LOCALE_CODES } from "~/utils/i18n.js";
-import ArticleAnimatic from "~/components/ArticleAnimatic.vue";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -123,7 +117,6 @@ import { useSeo } from "~/composables/useSeo.js";
 import { useJump } from "~/composables/useJump.js";
 import { useScenePlayer } from "~/composables/useScenePlayer.js";
 import { useReadingView } from "~/composables/useReadingView.js";
-import { isAnimatedInText } from "~/data/animatics/index.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
   THEME_DEFINITIONS,
@@ -140,16 +133,6 @@ const localePath = useLocalePath();
 const imgText = useArticleImageText();
 const textEl = ref(null);
 const toText = useJump(textEl, 96);
-const hasAnimatic = !isAnimatedInText(route.path);
-const animated = ref(false);
-const animaticEl = ref(null);
-const toScenes = useJump(computed(() => animaticEl.value?.$el));
-async function showScenes() {
-  animated.value = true;
-  await nextTick();
-  toScenes();
-  window.gtag?.("event", "animatic_open", { article: route.path.split("/").pop() });
-}
 
 // Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
 // requête sur la page suivante et affichait « Article introuvable ». La clé de

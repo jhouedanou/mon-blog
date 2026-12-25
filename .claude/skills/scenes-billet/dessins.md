@@ -2,7 +2,7 @@
 
 Référence pour choisir un dessin et ses mots sans relire le code. Elle décrit les 77 dessins de
 `components/animatics/drawings/`, dans l'ordre de `FAMILIES` (`AnimaticDrawing.vue`), puis le
-dessin fait main `mariage`. Tout vient du code. Ce qui n'a pas pu être tranché à la lecture est
+dessins faits main (`mariage`, `mpk`, `jensen`, `friends`). Tout vient du code. Ce qui n'a pas pu être tranché à la lecture est
 marqué « à vérifier ».
 
 ## Comment lire cette page
@@ -109,16 +109,13 @@ Tout est en place avant 0,78.
 | `penguin` | `a[0]` | `"beard"` | une barbe pousse, puis disparaît |
 | `word` | `a[1]` | toute valeur non vide | le mot passe en accent |
 
-Valeurs vues dans `data/animatics/plans.js` (ancien système) que les dessins **ne
-reconnaissent pas** :
+Valeurs que les dessins **ne reconnaissent pas** :
 
 - `"up"` pour `curve` : même effet que rien (la courbe monte par défaut).
 - `"ok"` pour `server` : même effet que toute valeur autre que `"full"`.
 - `"thinking"` pour `robot` : le robot écrirait le mot « thinking » dans sa bulle.
-- Les mots par langue (`{ fr: "NON", en: "NO" }`) : c'est l'ancien système qui choisissait la
-  langue. Dans un bloc `::scene`, écrire le mot dans le billet de chaque langue.
-- `terminal` et `checklist` sans argument, `photo` sans adresse : l'ancien système les
-  remplissait avec le code, la liste ou l'image de la partie. Dans un bloc `::scene`, non :
+- Les mots par langue (`{ fr: "NON", en: "NO" }`) : écrire le mot dans le billet de chaque langue.
+- `terminal` et `checklist` sans argument :
   `["terminal"]` donne une fenêtre vide et `["checklist"]` quatre lignes grises.
 
 Arguments obligatoires : `browser` (`a[0]`), `search` (`a[0]`), `cable` (deux nombres), `stars`
@@ -913,8 +910,7 @@ cinema stars radar feed bulb basket flower jacket penguin`
 ### `photo`
 
 - **Dans un bloc `::scene`**, `["photo", ...]` n'arrive jamais à ce dessin : `Scene.vue`
-  l'intercepte et affiche une image entière (voir « Le cas `photo` » en tête). Ce dessin de la
-  bibliothèque sert à l'ancien système (`AutoAnimatic.vue`).
+  l'intercepte et affiche une image entière (voir « Le cas `photo` » en tête).
 - **Montre** : une image qui s'ouvre depuis le centre, recadrée dans un bandeau de 600 sur
   460, puis qui recule lentement.
 - **Arguments** : `a[0]` l'adresse de l'image.
@@ -977,3 +973,187 @@ Quatre dessins faits pour le billet `20261224-mariage-ia-openai-pas-mignon`. On 
   trait se trace à vitesse constante.
 - **Pour** : un chemin qu'on ne maîtrise pas. Ex. : « Entre la tâche et le résultat, on ne
   sait pas ce qu'il fait. »
+
+## Le dessin `mpk`
+
+`components/animatics/MpkMini.vue`, déclaré dans `CUSTOM` (`components/content/Scene.vue`).
+Quatre dessins faits pour le billet `20261222-akai-mpk-mini-reglages-velocite`. On les appelle par
+`["mpk", "soft"]`, `["mpk", "hold"]`, `["mpk", "knobs"]` ou `["mpk", "curve"]`.
+
+- Le second mot choisit le dessin. Il n'y a pas d'autre argument : aucun mot à passer.
+- Les textes écrits dans les dessins sont dans `data/animatics/mpk-mini.js`, par langue (« Usine »,
+  « Réglage A »), avec les valeurs des cinq potards (`KNOBS`). Les autres chiffres (vélocités 127,
+  64, 8 et 100, compteur de 5 secondes) sont dans le code : ces dessins ne conviennent qu'à un
+  billet qui raconte les mêmes faits.
+- La progression se cale sur les phrases comme pour la bibliothèque. Les moments sont réglés pour
+  les cinq phrases de chaque scène du billet.
+- Chaque dessin a été fait pour un fond, donné à la ligne « Fond » : la scène le fixe avec `tone`.
+
+### `soft`
+
+- **Montre** : en haut, la vélocité en grand et une jauge graduée à 64, 100 et 127. En bas, sept
+  touches blanches et cinq noires. La quatrième touche s'enfonce quatre fois (elle passe en
+  accent), et le nombre monte chaque fois à une valeur : 127, 64, 8, puis 100.
+- **Moments** : 0 à 0,04, « 1 », jauge vide ; 0,04 à 0,09, première frappe, le nombre monte à
+  127 ; 0,23 à 0,28, deuxième frappe, 64 ; 0,41 à 0,46, troisième, 8 ; 0,52 à 0,57, quatrième,
+  100. La touche reste enfoncée 0,07 puis remonte. Après 0,62, plus rien ne bouge : 100 reste
+  affiché. À la toute fin (1), la touche est enfoncée.
+- **Fond** : `peche`. Pas `cuivre` : la touche enfoncée y a la couleur des autres.
+- **Pour** : un clavier qui envoie des vélocités basses. Ex. : « La plupart des pressions donnent
+  moins de 64. » (phrase à placer vers 0,25)
+
+### `hold`
+
+- **Montre** : le bouton « FULL LEVEL » au centre d'un anneau, et un compteur dessous (« 0 s » à
+  « 5 s »). Le bouton s'enfonce, l'anneau se remplit en accent pendant que le compteur monte, puis
+  le bouton passe en accent. Plus tard, l'anneau se vide et le même appui recommence.
+- **Moments** : 0,03 à 0,18, premier appui : l'anneau se remplit, le compteur va de 1 à 5, et le
+  bouton passe en accent à 0,18 ; 0,2 à 0,6, anneau plein, « 5 s » ; à 0,6, l'anneau et le compteur
+  reviennent à zéro ; 0,63 à 0,78, second appui ; ensuite anneau plein, « 5 s ».
+- **Fond** : `nuit` ou `marine` seulement. Sur un fond clair, « FULL LEVEL » est écrit foncé sur
+  foncé.
+- **Pour** : l'appui long qui ouvre le mode caché, puis celui qui enregistre. Ex. : « Maintenez
+  Full Level environ cinq secondes. » (première phrase sur cinq, et de nouveau la quatrième)
+
+### `knobs`
+
+- **Montre** : cinq potards, `v1`, `v2`, `v3` en haut, `v4` et `Black bal` en bas, chacun avec sa
+  valeur écrite dessus et son nom dessous. Ils tournent l'un après l'autre, des valeurs d'usine
+  (24.0, 6.0, 4.0, 2.4, 0.7x) à celles du réglage A (20.6, 20.4, 11.4, 7.0, 0.9x).
+- **Moments** : 0 à 0,41, valeurs d'usine ; 0,41 à 0,6, ils tournent l'un après l'autre (`v1` de
+  0,41 à 0,5, `Black bal` de 0,51 à 0,6) ; ensuite, réglage A.
+- **Fond** : `creme`, `cuivre` ou `peche`. Pas `marine` ni `nuit` : les valeurs sont écrites en
+  clair sur des potards qui y deviennent clairs.
+- **Pour** : passer des valeurs d'usine au réglage A. Ex. : « Notez les valeurs d'usine. » (avant
+  0,4), puis « Le mien, c'est le réglage A. » (0,4 à 0,6)
+
+### `curve`
+
+- **Montre** : quatre paires de barres, de `v1` à `v4` : la valeur d'usine, et à côté, en accent,
+  celle du réglage A, qui pousse. En haut, la légende « Usine » et « Réglage A ».
+- **Moments** : les barres d'usine et la légende sont là dès le début ; 0,03 à 0,3, les barres du
+  réglage A montent l'une après l'autre (`v1` de 0,03 à 0,15, `v4` de 0,18 à 0,3) ; ensuite plus
+  rien ne bouge.
+- **Fond** : `marine`. Les autres conviennent.
+- **Pour** : comparer les deux réglages : avec A, `v1` et `v2` sont presque à la même hauteur.
+  Ex. : « Le clavier ne fait presque plus la différence. »
+
+## Le dessin `jensen`
+
+`components/animatics/JensenHuang.vue`, déclaré dans `CUSTOM` (`components/content/Scene.vue`).
+Quatre dessins faits pour le billet `20261224-personnalite-tech-2026-jensen-huang`. On les appelle
+par `["jensen", "return"]`, `["jensen", "pay"]`, `["jensen", "makers"]` ou `["jensen", "less"]`.
+
+- Le second mot choisit le dessin. Il n'y a pas d'autre argument : aucun mot à passer.
+- Les textes écrits dans les dessins sont dans `data/animatics/jensen-huang.js`, par langue : le
+  mois (« novembre »), « 1 $ », et les sept noms avec leur projet. Les dates (12, 17, 23) sont dans
+  le code : ces dessins ne conviennent qu'à un billet qui raconte les mêmes faits.
+- La progression se cale sur les phrases comme pour la bibliothèque. Les moments sont réglés pour
+  les scènes du billet (cinq phrases, trois pour `less`).
+- Le billet n'appelle pas `pay` : sa partie n'a qu'une scène, et elle montre `return`.
+
+### `return`
+
+- **Montre** : à gauche, un calendrier, « novembre » et le jour en grand. À droite, une veste
+  accrochée à un poteau, qui se balance. Le jour passe de 12 à 17, puis à 23, et la veste s'envole
+  vers la droite : son propriétaire l'a reprise.
+- **Moments** : 0 à 0,17, « 12 » ; 0,17 à 0,23, le jour monte à 17 ; 0,37 à 0,43, il monte à 23 ;
+  jusqu'à 0,47, la veste se balance ; 0,47 à 0,57, elle part vers la droite et s'efface ; ensuite,
+  le poteau vide et « 23 ».
+- **Fond** : `creme`, où la veste est noire. Sur `marine` et `nuit`, elle devient claire.
+- **Pour** : la démission, le refus du conseil, le retour. Ex. : « Et le 23, il était de nouveau
+  PDG. » (phrase à placer de 0,4 à 0,6)
+
+### `pay`
+
+- **Montre** : une pile de pièces. Treize s'envolent une à une, celle du haut d'abord, d'un côté
+  puis de l'autre. La dernière monte au centre et se redresse face à nous : « 1 $ » (« $1 » en
+  anglais).
+- **Moments** : 0,04 à 0,36, les pièces s'envolent ; 0,36 à 0,5, la dernière monte et se
+  redresse ; 0,42 à 0,5, « 1 $ » apparaît ; ensuite plus rien ne bouge. Ces moments sont ceux de
+  l'ancienne animation : à régler si une scène s'en sert.
+- **Fond** : `marine` ou `nuit`. Pas `peche` : « 1 $ » y est écrit foncé sur foncé.
+- **Pour** : un salaire ramené à 1 dollar. Ex. : « Nvidia a ramené son salaire à 1 dollar. »
+  (phrase à placer vers 0,45)
+
+### `makers`
+
+- **Montre** : sept lignes alignées à gauche, le projet en grand et le nom dessous, en petit :
+  MboaAI (Jessica Nono), SheIsTheCode (Jean-Patrick Ehouman), Ayana (Edith Brou), JooL
+  International (Joseph-Olivier Biley), Laveiye (Yannick Boka), Djamo (Hassan Bourgi et Régis
+  Bamba), HTS Partners (Hafou Touré). Chaque ligne arrive en glissant, une de la gauche, la
+  suivante de la droite.
+- **Moments** : 0 à 0,1, rien ; 0,1 à 0,17, la première ligne ; 0,22 à 0,37, la deuxième et la
+  troisième ; 0,61 à 0,75, la quatrième et la cinquième ; 0,81 à 0,95, les deux dernières.
+- **Fond** : `cuivre`. Les autres conviennent.
+- **Pour** : nommer ceux qui créent, dans l'ordre du billet. Ex. : « Une minorité le fait quand
+  même. » (0,2 à 0,4), puis une phrase par groupe de lignes.
+
+### `less`
+
+- **Montre** : quatre micros sur pied, qui rétrécissent jusqu'à disparaître. Puis cinq immeubles,
+  de deux couleurs, poussent du sol.
+- **Moments** : 0 à 0,33, les micros ; 0,33 à 0,62, ils rétrécissent l'un après l'autre, de
+  gauche à droite ; 0,66 à 0,98, les immeubles poussent l'un après l'autre.
+- **Fond** : `peche`. Sur `creme`, les cinq immeubles ont la même couleur.
+- **Pour** : moins de conférences, plus de réalisations. Ex. : « Moins de symposiums. » (0,33 à
+  0,67), « Plus de projets qui sortent. » (0,67 à 1)
+
+## Le dessin `friends`
+
+`components/animatics/InternetFriends.vue`, déclaré dans `CUSTOM` (`components/content/Scene.vue`).
+Quatre dessins faits pour le billet `20261224-xkcd-internet-friends-peanut-butter-jelly-time`. On
+les appelle par `["friends", "modem"]`, `["friends", "platforms"]`, `["friends", "models"]` ou
+`["friends", "trust"]`.
+
+- Le second mot choisit le dessin. Il n'y a pas d'autre argument : aucun mot à passer.
+- Il n'y a pas de fichier de textes : les seuls mots sont les noms des cinq plateformes (YouTube,
+  Facebook, Twitter, Instagram, TikTok), écrits dans le code. Aucun dessin de Randall Munroe n'est
+  repris.
+- La progression se cale sur les phrases comme pour la bibliothèque. Les moments sont réglés pour
+  les cinq phrases de chaque scène du billet.
+
+### `modem`
+
+- **Montre** : en bas, un modem dont les six voyants clignotent. Huit bulles pleines de petits
+  points, des gens, en sortent une à une et montent se placer dans le cadre.
+- **Moments** : le modem clignote du début à la fin ; 0,2 à 0,6, les bulles montent l'une après
+  l'autre ; à la toute fin (1), tous les voyants sont allumés.
+- **Fond** : `marine`. Pas `cuivre` : un voyant allumé y a la couleur du modem.
+- **Pour** : la connexion par modem, les salons et les forums. Ex. : « Chaque bulle est un salon
+  de discussion ou un forum. » (0,4 à 0,6)
+
+### `platforms`
+
+- **Montre** : trente bulles en accent, et cinq trous noirs dont la spirale tourne. Les trous
+  grossissent en aspirant les bulles, et leurs noms apparaissent : YouTube, Facebook, Twitter,
+  Instagram, TikTok. Puis une toile d'araignée se tisse au centre, autour de Twitter.
+- **Moments** : 0 à 0,2, les bulles et cinq petits trous sans nom ; 0,2 à 0,6, les trous
+  grossissent et avalent les bulles une à une ; 0,24 à 0,34, les noms apparaissent ; 0,62 à 0,7,
+  la toile d'araignée apparaît.
+- **Fond** : `cuivre`, `creme` ou `peche`. Pas `marine` ni `nuit` : les noms sont écrits en clair
+  sur des trous qui y deviennent clairs.
+- **Pour** : les plateformes qui avalent les forums. Ex. : « YouTube, Facebook, Twitter, Instagram
+  et TikTok aspirent les bulles. » (0,2 à 0,4)
+
+### `models`
+
+- **Montre** : un grand visage rond qui sourit, seul au centre. Il rapetisse, et 35 visages
+  identiques sortent du centre pour former avec lui une grille de 36.
+- **Moments** : 0 à 0,19, le grand visage seul ; 0,19 à 0,4, les visages se répandent ; ensuite,
+  la grille.
+- **Fond** : `creme` ou `peche`. Pas `cuivre` : les yeux et le sourire y ont la couleur du visage.
+- **Pour** : une IA, puis des dizaines, toutes pareilles. Ex. : « Une case plus loin, il y en a
+  des dizaines. » (0,2 à 0,4)
+
+### `trust`
+
+- **Montre** : neuf points : un grand à gauche (vous), trois proches, quatre plus loin, et un
+  dernier à droite (l'inconnu). Des traits en accent partent de proche en proche, et chaque point
+  atteint se coche.
+- **Moments** : à 0,04, le grand point se coche ; 0,2 à 0,38, les traits vont aux trois proches,
+  qui se cochent ; 0,39 à 0,6, de ceux-là aux quatre suivants ; 0,64 à 0,76, deux traits vont à
+  l'inconnu, qui se coche.
+- **Fond** : `nuit`. Les autres conviennent.
+- **Pour** : la toile de confiance. Ex. : « Vous signez la clé des gens que vous connaissez. »
+  (0,2 à 0,4), « Ils signent celle des gens qu'ils connaissent. » (0,4 à 0,6)
