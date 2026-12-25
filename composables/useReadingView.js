@@ -6,7 +6,7 @@ import { READING_VIEW_KEY } from '~/utils/view-mode.js'
 const lastPassed = (els) => els.findLastIndex((el) => el && el.getBoundingClientRect().top <= window.innerHeight / 2)
 
 /**
- * Affichage d'un billet qui a des scènes : « texte » ou « animation », jamais les
+ * Affichage d'un billet ou d'une page qui a des scènes : « texte » ou « animation », jamais les
  * deux ensemble (voir utils/view-mode.js). `null` jusqu'au montage : l'attribut
  * `data-reading` de <html> montre ou cache en attendant.
  */
@@ -23,16 +23,20 @@ export function useReadingView() {
       `at` (son rang, 0 pour l'ouverture ; -1 : ne pas défiler). */
   async function choose(value, at) {
     if (view.value === value) return
-    const slots = [...document.querySelectorAll('.article-content .scene-slot')]
-    // Juste après chaque scène vient l'intertitre de sa partie.
-    const texts = slots.map((slot) => slot.nextElementSibling)
-    const part = at ?? lastPassed(view.value === 'animation' ? slots : texts)
+    const slots = [...document.querySelectorAll('.scene-slot')]
+    // Une page fixe marque ses parties. Dans un billet, l'intertitre de la partie
+    // vient juste après sa scène.
+    const marked = [...document.querySelectorAll('[data-part]')]
+    const texts = marked.length ? marked : slots.map((slot) => slot.nextElementSibling)
+    // En haut de la page, on y reste.
+    const part = at ?? (window.scrollY < 120 ? -1 : lastPassed(view.value === 'animation' ? slots : texts))
     try { localStorage.setItem(READING_VIEW_KEY, value) } catch {}
     apply(value)
     window.gtag?.('event', 'reading_view', { view: value })
     if (part < 0) return
     await nextTick()
     const target = value === 'animation' ? slots[part] : texts[part]
+    if (!target) return
     const offset = value === 'animation' ? 2 : -96
     const go = (y) => {
       $lenis?.resize()

@@ -228,6 +228,16 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   le sommaire (`SceneOutline`) et la lecture automatique (`useScenePlayer`), qui ne démarre
   qu'au clic. Un lien vers un intertitre ouvre toujours le texte. Le HTML généré ne contient
   que le texte et des emplacements vides.
+- **Pages avec scènes** : À propos, CV, Confidentialité, Thématiques et Étiquettes ont la même
+  animation que les billets, avec le même choix « Texte | Animation » (`PageScenes.vue`). Leurs
+  phrases et leurs dessins sont dans `data/page-scenes.js`, vérifiés par `check-scenes`. Celles des
+  étiquettes se font avec les billets : les cinq plus utilisées et leur dernier article. Changer le
+  texte d'une page demande de relire ses scènes. Thématiques et Étiquettes gardent leurs liens sous
+  l'animation. À l'impression, c'est toujours le texte qui sort.
+- **Indicateur de défilement** (`ScrollCue.vue`) : une pilule pêche « Faites défiler », en bas de
+  l'écran, dans toutes les animations. Elle apparaît quand le lecteur ne bouge plus (0,9 s au
+  début, 4 s après la première scène), part dès qu'il défile, et avance d'une phrase au clic.
+  Elle ne se montre pas pendant la lecture automatique ni après la dernière scène.
 - **Billet sans scènes** : le texte seul, sans choix d'affichage. La rétrospective 2026 garde ses
   scènes au milieu de son texte (`WrappedScene`).
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
@@ -260,4 +270,4 @@ lignes de liste et les sections. Pas de quadrillage de fond.
 - Ne pas faire : des emoji à la place d'icônes.
 - Cartes Open Graph (`npm run og:cards`, `scripts/build-og-cards.mjs`) : mêmes
   couleurs, label à point cuivre, Figtree 900 pour le nom (`scripts/fonts`).
-- Les pages CV et VR gardent leur propre style.
+- Les pages CV et VR gardent leur propre style (hors animation du CV).
