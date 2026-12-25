@@ -4,7 +4,7 @@ image: "/images/articles/apple-pay-visa-hack.webp"
 createdAt: "2026-04-17"
 description: "Faille Apple Pay Visa : en 2021, des chercheurs ont débité un iPhone verrouillé en mode Express Transit. Pourquoi Mastercard résiste, et comment se protéger."
 searchIntent: "Comment une faille Apple Pay et Visa peut-elle débiter un iPhone verrouillé et comment s’en protéger ?"
-updatedAt: "2026-11-08T12:00:00Z"
+updatedAt: "2026-12-25T12:00:00Z"
 tags: ["sécurité", "Apple Pay", "Visa", "NFC", "iPhone", "faille de sécurité"]
 ---
 
@@ -114,8 +114,8 @@ draw: ["shield"]
 steps:
   - "L'iPhone fait confiance au terminal qui se dit « transport »."
   - "Il ne vérifie pas le montant numérique réel."
-  - "Les téléphones Samsung, et Android en général, vérifient le montant."
-  - "Si le terminal dit « transit » pour 10 000 $, le téléphone rejette."
+  - "Un téléphone Samsung verrouillé, lui, n'accepte qu'un montant de zéro."
+  - "Google Pay refuse l'attaque au-dessus du plafond sans contact."
   - "Apple a fait un choix différent, et c'est ce choix que l'attaque exploite."
 ---
 ::
@@ -124,7 +124,9 @@ steps:
 
 La faille côté iPhone vient d'un comportement spécifique : l'iPhone fait confiance au terminal qui se présente comme un terminal de transport, **sans vérifier le montant numérique réel**.
 
-Les téléphones Samsung (et Android en général), eux, **vérifient le montant de la transaction** indépendamment. Si un terminal dit « transit » mais que le montant est 10 000 $, le téléphone rejette la transaction.
+Les téléphones Samsung, eux, **vérifient le montant de la transaction**. Verrouillés, ils n'acceptent qu'un montant de zéro. Si un terminal dit « transit » mais que le montant est 10 000 $, le téléphone rejette la transaction ([article des chercheurs](https://practical_emv.gitlab.io/assets/practical_emv_rp.pdf){target="_blank" rel="noopener"}, en anglais).
+
+Google Pay n'a pas de mode transport. Il laisse passer certains petits paiements sans déverrouillage, mais sur le Pixel 5 testé par les chercheurs, il a refusé l'attaque au-dessus du plafond du sans contact.
 
 Apple a fait un choix différent, probablement pour des raisons de compatibilité avec des systèmes de transport hétérogènes, et c'est ce choix que l'attaque exploite.
 
@@ -201,6 +203,8 @@ La solution se trouve dans vos réglages, mais la plupart des utilisateurs ne sa
 *Correction du 8 octobre 2026 : la première version de ce billet présentait cette recherche comme récente. Elle a été publiée en septembre 2021 par les universités de Birmingham et de Surrey ; la date et la source ont été ajoutées en début d'article. Le titre annonçait aussi « 10 000 $ » : le paiement de démonstration était de 1 000 £ ([université de Surrey](https://www.surrey.ac.uk/news/visa-and-apple-pay-vulnerabilities-leaves-iphone-users-open-payment-fraud){target="_blank" rel="noopener"}).*
 
 *Correction du 8 novembre 2026 : l'attaque n'utilise pas deux Proxmark, mais un Proxmark face à l'iPhone et un téléphone Android face au terminal, reliés par un ordinateur portable ; la manipulation de l'acte 3 porte sur l'indicateur d'authentification du porteur sur le téléphone, et non sur un marqueur « petite valeur » ou « grande valeur » ; et elle fonctionne pour n'importe quel montant ([page des chercheurs](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}). Ajouts : le mode Express est activé par défaut ([assistance Apple](https://support.apple.com/fr-fr/105123){target="_blank" rel="noopener"}), et le conseil des chercheurs en cas de perte ou de vol.*
+
+*Correction du 25 décembre 2026 : le billet disait que les téléphones Android en général vérifient le montant. Les chercheurs l'ont constaté sur Samsung Pay ; Google Pay a une autre protection, et laisse passer certains petits paiements ([article des chercheurs](https://practical_emv.gitlab.io/assets/practical_emv_rp.pdf){target="_blank" rel="noopener"}).*
 
 ---
 _[Jean-Luc Houédanou](https://houedanou.com), content d'avoir un téléphone Android._
