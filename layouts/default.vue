@@ -127,7 +127,7 @@ const SOCIAL_LINKS = [
     margin: 0 0 0.5rem;
     font-family: var(--font-display);
     font-size: clamp(2.2rem, 5vw, 3.6rem);
-    font-weight: 300;
+    font-weight: var(--weight-title);
     line-height: 1.05;
     letter-spacing: -0.025em;
     color: var(--text-primary);
