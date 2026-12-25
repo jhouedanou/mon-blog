@@ -9,6 +9,17 @@ tags: ["dev", "lifestyle"]
 summary: "Pourquoi et comment j'ai développé ma propre app de suivi de perte de poids, entre deux projets clients. Elle est en bêta et son design est encore en chantier."
 ---
 
+::scene
+---
+draw: ["laptop", "Project", "Fat Loss"]
+steps:
+  - "Des années à négliger ma santé au profit de ce « métier »."
+  - "Nuits blanches sur Visual Studio Code, projets clients sans fin."
+  - "J'y ai gagné une fatigue chronique."
+  - "Alors j'ai codé une solution : Project Fat Loss."
+---
+::
+
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/YsrERv9PeGg" title="Projet Fat Loss, une app de fitness (vidéo YouTube)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 **OK, tu peux rigoler… mais après des années à négliger ma santé au profit de ce « métier »**, j'ai décidé de prendre les choses en main. Avec une app de suivi de perte de poids, codée par mes soins.
@@ -22,11 +33,33 @@ J'y ai gagné une fatigue chronique, une forme en berne et une sensation désagr
 Alors j'ai fait ce que je sais faire de mieux, **coder une solution.**  
 Bienvenue dans *Project Fat Loss*.
 
+::scene
+---
+draw: ["phone", "Project Fat Loss"]
+link: ["Voir Project Fat Loss", "https://jhouedanou.github.io/projectfatloss/"]
+steps:
+  - "Une démo de Project Fat Loss est en ligne."
+  - "J'ai pensé cette application comme un outil personnel."
+  - "Simple, mais fonctionnel."
+---
+::
+
 ## Une app de suivi de perte de poids pour se reprendre en main
 
 👉 [Découvrir la démo de Project Fat Loss](https://jhouedanou.github.io/projectfatloss/){target="_blank" rel="noopener"}
 
 J'ai pensé cette application comme un outil personnel, simple, mais fonctionnel. Voici ce qu'elle propose aujourd'hui :
+
+::scene
+---
+draw: ["curve", "down", "0,5 kg"]
+steps:
+  - "Une PWA : elle s'installe sur le téléphone sans passer par un store."
+  - "Tu enregistres ton poids et tu vois l'évolution sur un graphique."
+  - "Chaque séance complétée est enregistrée."
+  - "Le programme de base vise environ 0,5 kg perdu par semaine."
+---
+::
 
 ## Fonctionnalités actuelles
 
@@ -37,10 +70,31 @@ J'ai pensé cette application comme un outil personnel, simple, mais fonctionnel
 - **🏋️ Programme d'entraînement personnalisable à volonté** : tu peux choisir les exercices que tu veux, selon tes préférences et tes objectifs !
 Le programme de base est conçu pour te faire perdre environ 0,5 kg par semaine, tout en suivant une alimentation normale. Tu es libre de modifier, d'ajouter ou de remplacer les exercices à volonté pour que ton entraînement reste motivant et adapté à ton rythme.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "L'app fonctionne, mais elle a encore ses petits défauts."
+  - "On peut cliquer plusieurs fois sur le bouton « Terminer »."
+  - "Ça fausse le nombre de séries enregistrées. C'est noté."
+---
+::
+
 ## Encore en bêta (et ça se voit)
 
 L'app fonctionne, mais elle a encore ses petits défauts.  
 Le plus gênant, c'est qu'**il est possible de cliquer plusieurs fois sur le bouton « Terminer », ce qui fausse le nombre de séries enregistrées**. C'est connu, c'est noté, et ça arrive dans une future correction.
+
+::scene
+---
+draw: ["pen", "design"]
+link: ["Voir DinoR Calorie Counter", "https://dinor-calorie-counter-alt.vercel.app/"]
+steps:
+  - "On est loin de ce que j'ai fait pour DinoR Calorie Counter."
+  - "Pour l'instant, le design est fonctionnel, parfois un peu brut."
+  - "J'y travaille : l'interface sera plus soignée et plus fluide."
+---
+::
 
 ## Et le design, on en parle ?
 

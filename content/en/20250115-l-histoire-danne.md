@@ -9,6 +9,18 @@ tags: ["society", "opinion"]
 summary: "Anne, already weakened by brain cancer, HIV and a divorce, lost 830,000 euros to a fake Brad Pitt scam. Then social media turned on her. This post asks for some respect for victims."
 ---
 
+::scene
+---
+draw: ["feed", "Brad Pitt", "memes"]
+steps:
+  - "Anne is the victim of a 'brouteur' posing as Brad Pitt."
+  - "He extorted 830,000 euros from her in a year and a half."
+  - "After a news report, Twitter is overrun with mockery."
+  - "Clips are turned into memes, the hashtag goes viral."
+  - "The scammers were identified. Its roots are in Benin, my home country."
+---
+::
+
 _Preamble: this dark story of the fake Brad Pitt scam has its roots in my country of origin, Benin. According to the latest news, the relevant authorities have been informed of the case, after Find My Scammer identified the scammers responsible. They will therefore probably be off for a long stay in prison, and justice will be served, because these individuals in no way represent Benin's traditional values of respect, human dignity and hospitality._
 
 _So we can talk about it with peace of mind, without exploiting the distress and despair of the victims._
@@ -21,6 +33,18 @@ A recent example perfectly illustrates its excesses: the Anne affair. A woman, v
 
 Clips from the report, often taken out of context, went around. The most striking passages were turned into memes and fed an escalation of jokes and parodies. The "Brad Pitt" hashtag went viral, fuelled by mocking comments and sometimes cruel parodies. [The phenomenon feeds on itself](/en/20260822-oui-a-lexcision-non-diversion-rhetorique), each person trying to outdo the others with their "contribution".
 
+::scene
+---
+draw: ["phone", "His mother", "Brad Pitt", "His agent"]
+steps:
+  - "Anne was fighting brain cancer and had just been through a divorce."
+  - "In 2023, she discovers social media."
+  - "A woman writes to her, claiming to be Brad Pitt's mother."
+  - "Then come the fake Brad Pitt, his agent, fake passports."
+  - "He announces kidney cancer, and she transfers 830,000 euros."
+---
+::
+
 ## How Anne fell for the fake Brad Pitt scam
 
 Even before this affair, Anne was already going through hard times. She was fighting brain cancer, was living with HIV and had just been through a gruelling divorce. In 2023, she discovers social media, a world where she is still a novice, unaware of the many traps hidden there: manipulated images, identity theft, [deep fakes](/en/20250604-liaetmoi), and so on.
@@ -28,6 +52,18 @@ Even before this affair, Anne was already going through hard times. She was figh
 It all starts with a harmless message from a woman claiming to be Brad Pitt's mother. This person builds a relationship of trust with Anne, writing to her regularly. Gradually, other characters are introduced into the story: Brad Pitt himself, his agent, his manager. The scammers are nothing if not ingenious. They fabricate fake press articles, doctored videos, official documents and even fake passports. They use [American phone numbers](/en/20260831-faux-mail-renouvellement-zoho-358-dollars) to reinforce the illusion.
 
 The trap closes when the fake Brad Pitt announces he is suffering from kidney cancer. Anne, moved by the announcement, starts responding to the financial requests sent her way. In a year and a half, she transfers a total of 830,000 euros, convinced she is helping a celebrity in distress.
+
+::scene
+---
+draw: ["number", 6, "m²"]
+steps:
+  - "The affair left Anne with nothing."
+  - "Social media mocks her instead of condemning the scam."
+  - "Most people don't know what she went through."
+  - "Today, she lives in a 6 m² storage unit."
+  - "If your post won't do any good, keep scrolling."
+---
+::
 
 ## After the scam, the online lynching
 

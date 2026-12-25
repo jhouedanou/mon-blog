@@ -10,6 +10,17 @@ tags: ["tech", "opinion"]
 summary: "Poor customer service, forced subscriptions, misleading interfaces: why Adobe deserves the criticism, the US government's complaint, and alternatives such as Affinity."
 ---
 
+::scene
+---
+draw: ["pen", "Adobe"]
+steps:
+  - "People hate Adobe, and Adobe has earned it."
+  - "In a professional setting, I have no choice but to use it."
+  - "The designs I have to turn into code are made with Adobe."
+  - "This morning, I swore to go all in on the Affinity suite."
+---
+::
+
 People hate Adobe, and Adobe has earned it.
 
 Although Affinity Designer is a fine alternative, in a professional setting I have no choice but to use Adobe. Most of the designs I have to turn into code and websites are [made with Adobe](/en/20260519-comment-installer-adobe-xd-en-2026), and I don't yet know Affinity Photo 2 well enough to confidently edit the RAW files coming out of my Theta Z1 camera.
@@ -17,6 +28,18 @@ Although Affinity Designer is a fine alternative, in a professional setting I ha
 So I have to use Adobe... but sometimes at the expense of my mental health, not to mention the price. I'll admit my judgement may be a little exaggerated, but I am deeply disappointed to have no alternative to Adobe.
 
 Well, this morning my frustration reached its peak. I HATE Adobe, and I've sworn to go all in on the Affinity suite, far from Adobe's hassles. Let me explain.
+
+::scene
+---
+draw: ["card", "Adobe", "no"]
+steps:
+  - "Friday the 13th of December, I want to update my payment methods."
+  - "You can't do it yourself: you have to go through customer service."
+  - "The 'help' button leads to an artificial intelligence."
+  - "Repeat 'I want to talk to a human' until the AI gives in."
+  - "And persist until a human agent steps in."
+---
+::
 
 ## You can't change your payment method at Adobe
 
@@ -31,6 +54,17 @@ Unluckily for them, I'm the patient and determined type when it comes to certain
 2. **Pick an option, any option**: no need to be precise, what matters is moving forward.
 3. **Persist**: keep going until a human agent finally deigns to step in.
 
+::scene
+---
+draw: ["clock", "30 minutes"]
+steps:
+  - "An advisor finally grants my request."
+  - "30 minutes later, Adobe Express is added to my account."
+  - "I don't use that service and I don't want to pay for it."
+  - "It took two advisors to cancel that subscription."
+---
+::
+
 ## An Adobe Express subscription slipped in behind my back
 
 After a lot of effort, I managed to talk to an advisor. Somewhat reluctantly, he granted my request. Everything finally seemed settled, until I discovered, 30 minutes later, an Adobe Express subscription added to my account.
@@ -39,12 +73,34 @@ I don't even use that service and I have no wish to pay more than necessary. Wha
 
 A new battle with customer service followed: "I don't want Adobe Express, I don't use it and I don't want to pay for it." After going through two customer advisors, I cancelled that unsolicited subscription. But the experience left a bitter taste: Adobe, through its abusive practices, draws criticism that is largely deserved, along with all the hatred in the world. Online, in real life and in the courts.
 
+::scene
+---
+draw: ["scale", "Adobe", "FTC"]
+steps:
+  - "In June 2024, the US Department of Justice files a complaint."
+  - "On referral from the FTC."
+  - "Hidden cancellation fees, up to several hundred dollars."
+  - "And interfaces that push you to subscribe without clear terms."
+---
+::
+
 ## The complaint against Adobe over hidden cancellation fees
 
 Because yes, Adobe is being sued over questionable business practices, in a complaint filed in June 2024 by the US Department of Justice on referral from the FTC:
 
 - **Hidden cancellation fees**: the [US Department of Justice is suing Adobe](https://www.ftc.gov/news-events/news/press-releases/2024/06/ftc-takes-action-against-adobe-executives-hiding-fees-preventing-consumers-easily-cancelling){target="_blank" rel="noopener"} for concealing cancellation fees that can reach several hundred dollars. These fees apply to annual subscriptions paid monthly.
 - **Misleading interfaces**: the Federal Trade Commission (FTC) accuses Adobe of designing interfaces that push users to subscribe without clearly disclosing the terms. Cancelling then becomes an obstacle course.
+
+::scene
+---
+draw: ["swap", "Adobe", "Affinity"]
+steps:
+  - "A well-oiled strategy for making the experience frustrating."
+  - "Stop using their services, if you can."
+  - "Or go for software with no subscription, such as Affinity."
+  - "In March 2026, Adobe agreed to a 150 million dollar settlement."
+---
+::
 
 ## Why the hatred for Adobe is deserved
 

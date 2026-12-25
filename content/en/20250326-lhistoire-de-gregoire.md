@@ -9,6 +9,16 @@ tags: ["opinion", "dev"]
 summary: "Grégoire, a fussy freelance developer, has to deliver a site in French inclusive writing for a major CAC 40 client. He does it carefully, then finds out the texts will be switched back to standard French."
 ---
 
+::scene
+---
+draw: ["book", "malgré que"]
+steps:
+  - "My friend, let's call him Grégoire, gets annoyed at 'malgré que'."
+  - "He is a freelance developer, and fussy about language."
+  - "The last person you'd ask for a site in French inclusive writing."
+---
+::
+
 *Names of places and people have been changed. A few details too.*
 
 My friend, let's call him **"Grégoire"**, is the kind of guy who gets annoyed when you say *"malgré que"*. He once nearly blocked his own girlfriend over a misplaced *"autant pour moi"*. 
@@ -16,6 +26,17 @@ My friend, let's call him **"Grégoire"**, is the kind of guy who gets annoyed w
 So Grégoire is a pain, very French, and a bit too much of a perfectionist. Which makes him the last person you'd ask for a website in French inclusive writing.
 
 Grégoire is also a **freelance developer**, as talented as he is [fussy about language](/en/20250605-facebook-nest-pas-un-grin), the kind who rants about badly indented code, or code not commented in *"proper French"*.
+
+::scene
+---
+draw: ["chat", "A test?", "Well... yes.", "NOT FRENCH"]
+steps:
+  - "A big CAC 40 company entrusts him with a strategic website."
+  - "Last line of the brief: the copy in inclusive writing."
+  - "Grégoire: 'But that's NOT FRENCH!!'"
+  - "Me: 'It's a big client. You're going to have to compromise.'"
+---
+::
 
 ## The client wants French inclusive writing
 
@@ -35,6 +56,17 @@ Me: *"Greg. It's a big client. You're going to have to compromise."*
 
 Him: *"I'd rather die."*
 
+::scene
+---
+draw: ["robot", "Claude"]
+steps:
+  - "Two weeks of interpuncts, a big advance payment cashed in."
+  - "The intern sends back the approved copy in classic French."
+  - "I show him Claude 3.7 Sonnet, an AI assistant."
+  - "In a few minutes, he had both versions, in sync."
+---
+::
+
 ## The weight of words, the shock of the bank transfer
 
 Two weeks later, a BIG advance payment cashed in, and after relentless work (and a lot of interpuncts typed against his will), Grégoire finally submits the beta version of the website, including his copy, **scrupulously written in inclusive writing**. 
@@ -52,6 +84,16 @@ Him: *"TWO WEEKS! Two weeks juggling interpuncts, checking every term, fighting 
 Luckily, I was able to show him how to use **Claude 3.7 Sonnet**, [an AI assistant](/en/20250604-liaetmoi) that helped him quickly convert all his texts between the inclusive and classic versions. In a few minutes, he had both versions, in sync, instead of spending hours redoing everything by hand.
 
 *"It's easier with AI, I have to admit"*, he conceded with a sigh.
+
+::scene
+---
+draw: ["coins", "paid"]
+steps:
+  - "Grégoire is relieved, and above all, he is paid."
+  - "Money has a universal grammar."
+  - "Knowing how to adapt is also a form of intelligence."
+---
+::
 
 ## What Grégoire took away from it
 

@@ -6,11 +6,46 @@ searchIntent: "How do I empty and limit Redis when its memory is full on a WordP
 tags: ["tutorial", "linux", "sysadmin", "wordpress", "development"]
 ---
 
+::scene
+---
+draw: ["server", "full", "Redis"]
+steps:
+  - "Redis memory is full on your WordPress VPS."
+  - "By default, Redis has no memory limit and deletes nothing."
+  - "The WordPress object cache fills it until it takes up all the RAM."
+  - "The fix is two settings, maxmemory and allkeys-lru."
+  - "To get the memory back right away, empty it with FLUSHALL ASYNC."
+---
+::
+
 If Redis memory is full on your WordPress VPS, blame the defaults, because Redis has no memory limit and deletes nothing. So the WordPress object cache keeps filling it until it takes up all the RAM. The fix is two settings: `maxmemory`, to set a limit, and `maxmemory-policy allkeys-lru`, so that Redis deletes the least used keys when it reaches that limit. To get the memory back right away, empty it with `FLUSHALL ASYNC`.
+
+::scene
+---
+draw: ["number", 10.7, "GB"]
+steps:
+  - "On one of my WordPress VPSes, Redis had grown."
+  - "39 million keys."
+  - "10.7 GB. For a simple cache, that's huge."
+  - "I fixed it with two lines."
+---
+::
 
 ## What happened to me
 
 On one of my WordPress VPSes, Redis had grown to 10.7 GB, with 39 million keys. For a simple cache, that's huge. I fixed it with two lines: `maxmemory` and `allkeys-lru`.
+
+::scene
+---
+draw: ["curve", "", "RAM"]
+steps:
+  - "No limit by default, maxmemory is 0."
+  - "Nothing gets deleted. When full, Redis refuses new writes."
+  - "WordPress keys don't expire."
+  - "Every page, every search, every bot visit adds keys."
+  - "RAM full, the server slows down, then Linux stops programs."
+---
+::
 
 ## Why Redis keeps growing
 
@@ -23,6 +58,17 @@ Three things add up:
 So every page, every search, every [bot visit](/en/20260922-jai-recupere-le-trafic-de-mon-blog-et-les-bots-qui-vont-avec) adds keys, and none go away.
 
 When the RAM is full, the server slows down. Then Linux stops programs to free memory: sometimes MySQL, sometimes Redis itself. And if a limit exists but with no policy to delete keys, WordPress gets the error `OOM command not allowed when used memory > 'maxmemory'`.
+
+::scene
+---
+draw: ["terminal", "redis-cli INFO memory", "redis-cli INFO keyspace", "free -h"]
+steps:
+  - "SSH into the server."
+  - "INFO memory gives the memory used, the limit and the policy."
+  - "A limit of 0B means 'no limit'."
+  - "INFO keyspace counts the keys, and those with an expiry date."
+---
+::
 
 ## 1. Measure Redis memory
 
@@ -40,6 +86,18 @@ free -h
 - `INFO keyspace` gives, for each database, the number of keys (`keys=`) and how many have an expiry date (`expires=`).
 
 If Redis answers `NOAUTH`, it's password-protected: add `-a 'your_password'` after `redis-cli`.
+
+::scene
+---
+draw: ["clean", "Redis"]
+steps:
+  - "Here, Redis is only a cache, so emptying it breaks nothing."
+  - "First check that it holds no sessions or queues."
+  - "FLUSHALL ASYNC frees the memory in the background."
+  - "Redis keeps responding during the cleanup."
+  - "Without a limit, it will grow again."
+---
+::
 
 ## 2. Empty Redis with FLUSHALL ASYNC
 
@@ -60,6 +118,18 @@ redis-cli -n 0 FLUSHDB ASYNC
 ```
 
 Emptying fixes nothing in the long run, because without a limit, Redis will grow again, hence the next step.
+
+::scene
+---
+draw: ["terminal", "maxmemory 512mb", "maxmemory-policy allkeys-lru"]
+steps:
+  - "Two lines in redis.conf, then restart Redis."
+  - "512 MB is only an example. Leave enough RAM for MySQL and PHP."
+  - "allkeys-lru deletes the keys nobody has read for a long time."
+  - "Popular pages stay cached."
+  - "Not volatile-lru: with WordPress, Redis would refuse writes."
+---
+::
 
 ## 3. Cap Redis with maxmemory and allkeys-lru
 
@@ -92,6 +162,17 @@ redis-cli CONFIG REWRITE
 
 Don't use `volatile-lru`, which only deletes keys that have an expiry date, while with WordPress, most have none. Redis would then behave as if it were set to `noeviction`, and refuse writes.
 
+::scene
+---
+draw: ["checklist", "used_memory_human", "evicted_keys", "keyspace_hits"]
+steps:
+  - "A few days later, two commands."
+  - "used_memory_human should stay under the limit."
+  - "evicted_keys counts the keys deleted to make room."
+  - "If the hit rate drops while evicted_keys climbs, raise the limit."
+---
+::
+
 ## 4. Check
 
 A few days later:
@@ -105,6 +186,18 @@ redis-cli INFO stats | grep -E "keyspace_hits|keyspace_misses|evicted_keys"
 - `evicted_keys` counts the keys deleted to make room.
 - The cache hit rate is: `keyspace_hits` ÷ (`keyspace_hits` + `keyspace_misses`). If it drops a lot while `evicted_keys` climbs fast, the limit is too low: raise it.
 
+::scene
+---
+draw: ["clock", "24 hours"]
+link: ["See Redis Object Cache", "https://github.com/rhubarbgroup/redis-cache"]
+steps:
+  - "With the Redis Object Cache plugin, one line in wp-config.php."
+  - "Keys with no expiry date then expire after 24 hours."
+  - "Redis grows more slowly."
+  - "Keep the limit anyway, it's what protects the server."
+---
+::
+
 ## 5. Optional: a lifetime for keys
 
 With the Redis Object Cache plugin, add this line to `wp-config.php`:
@@ -116,6 +209,18 @@ define( 'WP_REDIS_MAXTTL', 86400 ); // 24 hours at most
 Keys with no expiry date then expire after 24 hours and Redis grows more slowly. Keep the limit from step 3 anyway, because that's what protects the server.
 
 If several WordPress sites share the same Redis, give each one its own prefix with `WP_REDIS_PREFIX`, so their keys don't get mixed up.
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "By default, Redis has neither a memory limit nor a rule to delete keys."
+  - "FLUSHALL ASYNC empties it without blocking it."
+  - "maxmemory and allkeys-lru fix the problem for good."
+  - "CONFIG REWRITE keeps the setting after a restart."
+  - "While you're on the server over SSH, check that PHP is up to date too."
+---
+::
 
 ## Key points
 

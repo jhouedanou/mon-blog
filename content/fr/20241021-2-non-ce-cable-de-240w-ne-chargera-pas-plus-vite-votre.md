@@ -10,6 +10,18 @@ tags: ["tech", "opinion"]
 summary: "Un vendeur voulait me vendre un câble USB-C de 240 W pour mon MacBook Pro 2017. Ce câble ne le chargera pas plus vite, c'est l'ordinateur qui limite la puissance. Au-delà de 60 W, il faut en revanche un câble 5 A."
 ---
 
+::scene
+---
+draw: ["chat", "Câble 240W", "Non, 60W", "240W dêh !"]
+steps:
+  - "Je cherche un câble USB-C pour mon MacBook Pro 2017."
+  - "Le vendeur me présente un câble de 240W."
+  - "Je lui dis que 60W suffisent. Il insiste."
+  - "C'est l'ordinateur qui limite la charge, pas le câble."
+  - "Je prends le câble 60W, content d'avoir évité une vente abusive."
+---
+::
+
 Il y a 3 corps de métiers dont nombre de représentants n'iront pas au paradis : les mécaniciens, les menuisiers et les vendeurs d'appareils électroniques (avec, par extension, leurs déclinaisons sur TikTok).
 
 Les premiers à cause de leur tendance à surfacturer des réparations, les seconds à cause de leur incapacité notoire à respecter les délais et les rendez-vous, et les derniers parce que bon nombre d'entre eux n'y connaissent pas grand-chose, mais bouchent leur vide intellectuel avec de l'arrogance ou de la malhonnêteté.
@@ -51,6 +63,18 @@ Je réponds, en repérant enfin le câble 60W dont j'ai besoin : « Pas dans ce 
 Je saisis le câble 60W et me dirige vers la caisse, content d'avoir évité une vente abusive. Le vendeur reste perplexe.
 
 Plus sérieusement… votre MacBook Pro 2017 n'est pas conçu pour recevoir 240W et il utilise un standard de charge moins puissant. Oui, le câble 240W est rétrocompatible, il fonctionne donc avec un appareil moins puissant, mais il ne va pas forcer votre MacBook à prendre plus de puissance qu'il ne peut en accepter.
+
+::scene
+---
+draw: ["cable", 240, 87]
+steps:
+  - "Je dois corriger un point : un câble 60 W ne suffit pas tout à fait."
+  - "Apple livre les MacBook Pro 15 pouces avec un adaptateur de 87 W."
+  - "Un câble classique, prévu pour 3 A, plafonne à 60 W."
+  - "Le bon câble, c'était un 5 A, soit 100 W."
+  - "Un 240 W n'apporte rien de plus pour cette machine."
+---
+::
 
 ## Quel câble USB-C pour charger un MacBook Pro ?
 

@@ -10,6 +10,18 @@ tags: ["tech", "opinion"]
 summary: "A salesman tried to sell me a 240W USB-C cable for my 2017 MacBook Pro. It won't charge any faster, because the laptop sets the limit. Above 60W, though, you do need a 5A cable."
 ---
 
+::scene
+---
+draw: ["chat", "240W cable", "No, 60W", "240W, dêh!"]
+steps:
+  - "I'm looking for a USB-C cable for my 2017 MacBook Pro."
+  - "The salesman hands me a 240W cable."
+  - "I tell him 60W is enough. He insists."
+  - "The computer limits the charging speed, not the cable."
+  - "I take the 60W cable, glad to have dodged the hard sell."
+---
+::
+
 There are three trades whose members, many of them anyway, will not be going to heaven: mechanics, carpenters and electronics salespeople (and by extension, their TikTok variants).
 
 The first because of their tendency to overcharge for repairs, the second because of their notorious inability to respect deadlines and appointments, and the last because a good number of them don't really know their stuff, but fill their intellectual void with arrogance or dishonesty.
@@ -51,6 +63,18 @@ I reply, finally spotting the 60W cable I need: "Not in this case. This one will
 I grab the 60W cable and head to the till, glad to have dodged the hard sell. The salesman is left puzzled.
 
 More seriously... your 2017 MacBook Pro is not built to take 240W and it uses a less powerful charging standard. Yes, the 240W cable is backward compatible, so it works with a less powerful device, but it will not force your MacBook to draw more power than it can accept.
+
+::scene
+---
+draw: ["cable", 240, 87]
+steps:
+  - "One correction: a 60W cable is not quite enough."
+  - "Apple ships 15-inch MacBook Pro models with an 87W adapter."
+  - "A standard cable, rated for 3 A, tops out at 60W."
+  - "The right cable was a 5 A one, meaning 100W."
+  - "A 240W one adds nothing for this machine."
+---
+::
 
 ## Which USB-C cable to charge a MacBook Pro?
 

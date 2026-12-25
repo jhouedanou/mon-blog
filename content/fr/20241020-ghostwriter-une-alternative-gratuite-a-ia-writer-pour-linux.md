@@ -10,12 +10,34 @@ tags: ["tech", "tutoriel"]
 summary: "Ghostwriter est un éditeur Markdown gratuit et open source pour Linux. Il reprend le point d'insertion bleu et le mode focus d'iA Writer, et ajoute une correction orthographique en plusieurs langues."
 ---
 
+::scene
+---
+draw: ["search", "iA Writer Linux", "Ghostwriter"]
+steps:
+  - "Une alternative gratuite à iA Writer sous Linux ?"
+  - "La mienne s'appelle Ghostwriter."
+  - "Un éditeur Markdown open source maintenu par KDE."
+---
+::
+
 Vous cherchez une alternative gratuite à iA Writer sous Linux ? La mienne s'appelle [Ghostwriter](https://ghostwriter.kde.org/ "Ghostwriter"), un éditeur Markdown open source maintenu par KDE.
 
 [Changer de moteur de blog](/fr/20241005-on-fait-un-peu-le-menage) m'a permis de :
 
 1. (Re)découvrir le langage Markdown, dans lequel s'écrit désormais [mon blog sans base de données](/fr/20241021-pendaison-de-cremaillere)
 2. Dépoussiérer mes environnements d'écriture sans distractions, comme OmmWriter ou iA Writer
+
+::scene
+---
+draw: ["laptop", "iA Writer", "mode focus"]
+link: ["Voir iA Writer", "https://ia.net/writer"]
+steps:
+  - "iA Writer est le meilleur éditeur Markdown au monde."
+  - "Une interface sans distractions, un point d'insertion bleu."
+  - "Un mode « focus » qui assombrit le reste du texte."
+  - "Mais il n'existe pas sous Linux."
+---
+::
 
 ## iA Writer est-il le meilleur éditeur Markdown ?
 
@@ -27,9 +49,29 @@ iA Writer est le meilleur éditeur Markdown au monde. Voici pourquoi :
 
 Cependant, iA Writer n'existe pas sous Linux, il est seulement disponible sur macOS, Windows, iPhone et iPad ([site officiel](https://ia.net/writer)).
 
+::scene
+---
+draw: ["penguin"]
+steps:
+  - "Mon ordinateur principal est une tablette hybride HP Pro x2."
+  - "Elle tourne sous Linux, avec Zorin OS Pro."
+  - "En cherchant une alternative, j'ai découvert Ghostwriter."
+---
+::
+
 ## À la recherche d'une alternative à iA Writer pour Linux
 
 Mon ordinateur principal est une tablette hybride HP Pro x2 fonctionnant sous Linux (plus précisément la dernière version de Zorin OS Pro), celle-là même dont j'ai ensuite [cloné le système vers un SSD plus grand](/fr/20241029-cloner-ubuntu). En cherchant une alternative à iA Writer, j'ai découvert [Ghostwriter](https://ghostwriter.kde.org/ "Ghostwriter").
+
+::scene
+---
+draw: ["checklist", "Point bleu", "Mode focus", "Orthographe"]
+steps:
+  - "Cette application gratuite reprend ce que j'aime dans iA Writer."
+  - "Le fameux point d'insertion bleu et un mode focus similaire."
+  - "Et une vérification orthographique intégrée."
+---
+::
 
 ## Ghostwriter, un concurrent sérieux
 
@@ -38,6 +80,17 @@ Cette application gratuite reprend mes fonctionnalités préférées d'iA Writer
 - Le fameux point d'insertion bleu
 - Un mode focus similaire à celui d'iA Writer
 - Une vérification orthographique intégrée
+
+::scene
+---
+draw: ["terminal", "sudo apt install ghostwriter", "sudo apt-get install hunspell-fr"]
+link: ["Ghostwriter sur Flathub", "https://flathub.org/apps/org.kde.ghostwriter"]
+steps:
+  - "Sur Zorin OS et Ubuntu, il est dans les dépôts officiels."
+  - "Pour la version la plus récente, passez par Flathub."
+  - "Pour l'orthographe en français, installez hunspell-fr."
+---
+::
 
 ## Installer Ghostwriter sous Linux
 
@@ -62,6 +115,16 @@ Pour faire fonctionner la vérification orthographique en français, il faut ins
 ```bash
 sudo apt-get install hunspell-fr
 ```
+
+::scene
+---
+draw: ["versus", "iA Writer", "Ghostwriter"]
+steps:
+  - "iA Writer reste une référence parmi les éditeurs Markdown."
+  - "Mais sous Linux, Ghostwriter est une excellente alternative."
+  - "Si vous cherchez un éditeur épuré, essayez-le."
+---
+::
 
 ## Conclusion
 

@@ -7,7 +7,30 @@ searchIntent: "Qu'est-ce que PI-SPI de la BCEAO, comment s'en servir pour envoye
 tags: ["finance", "afrique", "tutoriel", "mobile money"]
 ---
 
+::scene
+---
+draw: ["layers", "Banques", "Mobile money", "Microfinances", "PI-SPI"]
+steps:
+  - "PI-SPI est le réseau de paiement instantané de la BCEAO."
+  - "Il relie banques, mobile money et microfinances des 8 pays de l'UEMOA."
+  - "Vous vous en servez depuis l'appli que vous utilisez déjà."
+  - "L'argent arrive en quelques secondes, gratuit jusqu'à 8 000 FCFA par jour."
+---
+::
+
 PI-SPI est le réseau de paiement instantané de la BCEAO. Il relie les banques, les mobile money et les microfinances des 8 pays de l'UEMOA. Vous vous en servez depuis l'appli que vous utilisez déjà. L'argent arrive en quelques secondes, et l'envoi est gratuit jusqu'à 8 000 FCFA par jour.
+
+::scene
+---
+draw: ["clock", "24 h/24, 7 j/7"]
+steps:
+  - "Plateforme interopérable du système de paiement instantané."
+  - "La BCEAO l'a lancée le 30 septembre 2025, à Dakar."
+  - "Elle fonctionne 24 h/24, 7 j/7."
+  - "Elle fait passer l'argent d'un établissement à un autre."
+  - "Vous ne téléchargez rien, vous passez par votre appli habituelle."
+---
+::
 
 ## Qu'est-ce que PI-SPI ?
 
@@ -17,6 +40,16 @@ Elle fait passer l'argent d'un établissement à un autre : d'une banque vers un
 
 Vous ne téléchargez rien. Vous passez par l'appli de votre établissement habituel, s'il est connecté à PI-SPI ([Djamo](/fr/20240905-djamo-adieu-frais-de-rejet-bonjour-transferts-faciles-et-solde-discret), par exemple).
 
+::scene
+---
+draw: ["photo", "/images/articles/pi-spi-schema.svg"]
+steps:
+  - "Moi, c'est d'Ecobank vers Orange Money."
+  - "Tout se passe dans l'appli Ecobank."
+  - "Pas besoin de passer en agence, ni de faire la queue."
+---
+::
+
 ## Moi, je l'utilise entre Ecobank et Orange Money
 
 Voici comment l'argent circule :
@@ -24,6 +57,18 @@ Voici comment l'argent circule :
 ![Schéma d'un envoi PI-SPI d'Ecobank vers Orange Money. Dans l'appli Ecobank, on entre l'alias du destinataire, on vérifie son nom et son pays, puis on valide. PI-SPI, le réseau de la BCEAO qui relie banques, mobile money et microfinances des 8 pays de l'UEMOA, transmet l'argent en quelques secondes vers le compte Orange Money du destinataire. Envoi gratuit jusqu'à 8 000 FCFA par jour, puis 0,8 % HT au plus. Un envoi ne s'annule pas.](/images/articles/pi-spi-schema.svg)
 
 Tout se passe dans l'appli Ecobank. Pas besoin de passer en agence, ni de faire la queue comme [ce samedi matin à Aghien, face à un chef de la sécurité qui vendait des passe-droits](/fr/20250101-lacorruption).
+
+::scene
+---
+draw: ["checklist", "Créez votre alias", "Nom et pays", "Validez"]
+steps:
+  - "Créez votre alias dans votre appli, rubrique PI-SPI."
+  - "C'est votre numéro de téléphone, ou une adresse de paiement en QR code."
+  - "Pour recevoir, donnez votre alias ou votre QR code."
+  - "Pour envoyer, vérifiez le nom et le pays affichés, puis validez."
+  - "L'établissement du destinataire doit aussi être connecté à PI-SPI."
+---
+::
 
 ## Comment utiliser PI-SPI pour envoyer de l'argent
 
@@ -37,6 +82,18 @@ Tout se passe dans l'appli Ecobank. Pas besoin de passer en agence, ni de faire 
 **3. Pour envoyer**, demandez l'alias de la personne, ou scannez son QR code depuis votre appli. Vérifiez le nom et le pays affichés, puis validez.
 
 Seule condition : l'établissement de votre destinataire doit, lui aussi, être connecté à PI-SPI.
+
+::scene
+---
+draw: ["number", 0.8, "% HT au plus"]
+steps:
+  - "Recevoir de l'argent est gratuit, sans limite."
+  - "Envoyer est gratuit jusqu'à 8 000 FCFA cumulés par jour."
+  - "Au-delà, votre établissement choisit, de 0 à 0,8 % HT."
+  - "0,8 % est un maximum, soit 400 FCFA HT au plus pour 50 000 FCFA."
+  - "Ces règles s'appliquent depuis le 2 novembre 2026."
+---
+::
 
 ## Combien coûte un transfert PI-SPI ?
 
@@ -52,6 +109,17 @@ Seule condition : l'établissement de votre destinataire doit, lui aussi, être 
 
 Ces règles s'appliquent depuis le 2 novembre 2026. Depuis cette date, un transfert entre une banque (ou une microfinance) et un mobile money, ou entre deux mobile money, doit passer par PI-SPI.
 
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Un transfert PI-SPI est instantané et irrévocable."
+  - "Une fois l'argent parti, impossible d'annuler."
+  - "Votre appli affiche le nom et le pays du bénéficiaire."
+  - "Vérifiez-les à chaque fois, les arnaqueurs comptent là-dessus."
+---
+::
+
 ## Un envoi ne s'annule pas
 
 Un transfert PI-SPI est instantané et irrévocable. Une fois l'argent parti, impossible d'annuler.
@@ -59,6 +127,18 @@ Un transfert PI-SPI est instantané et irrévocable. Une fois l'argent parti, im
 Avant de valider, votre appli affiche le nom et le pays du bénéficiaire. **Vérifiez-les à chaque fois.**
 
 Les arnaqueurs comptent justement là-dessus, et [l'arnaque au faux mail de renouvellement Zoho](/fr/20260831-faux-mail-renouvellement-zoho-358-dollars) se termine par un virement que la victime envoie elle-même.
+
+::scene
+---
+draw: ["transfer", "Ecobank", "Orange"]
+steps:
+  - "PI-SPI est un réseau, celui de la BCEAO."
+  - "Moi, je l'utilise entre Ecobank et Orange Money."
+  - "Gratuit jusqu'à 8 000 FCFA par jour, puis 0,8 % HT au plus."
+  - "Vérifiez le nom et le pays avant de valider."
+  - "Merci à Régis Bamba pour son fil sur X, mon point de départ."
+---
+::
 
 ## L'essentiel
 

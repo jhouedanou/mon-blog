@@ -10,6 +10,17 @@ tags: ["tech", "opinion"]
 summary: "Service client défaillant, abonnements imposés, interfaces trompeuses : pourquoi les critiques contre Adobe sont méritées, la plainte du gouvernement américain, et des alternatives comme Affinity."
 ---
 
+::scene
+---
+draw: ["pen", "Adobe"]
+steps:
+  - "On déteste Adobe, et c'est mérité."
+  - "Dans un cadre professionnel, je n'ai pas d'autre choix."
+  - "Les designs que je dois transformer en code sont réalisés sur Adobe."
+  - "Ce matin, je me suis juré de me plonger dans la suite Affinity."
+---
+::
+
 On déteste Adobe, et c'est mérité.
 
 Bien qu'Affinity Designer soit une belle alternative, dans un cadre professionnel, je n'ai pas d'autre choix que d'utiliser Adobe. En effet, la plupart des designs que je dois transformer en code et en site web sont [réalisés sur Adobe](/fr/20260519-comment-installer-adobe-xd-en-2026), et je ne maîtrise pas encore suffisamment Affinity Photo 2 pour éditer avec confiance les fichiers RAW issus de ma caméra Theta Z1.
@@ -17,6 +28,18 @@ Bien qu'Affinity Designer soit une belle alternative, dans un cadre professionne
 Je dois donc utiliser Adobe... mais parfois au détriment de ma santé mentale, sans parler du prix. Je conviens que mon jugement est peut-être un peu exagéré, mais je suis profondément déçu de ne pas avoir d'alternative à Adobe.
 
 Or, ce matin, ma frustration a atteint un point culminant. Je HAIS Adobe, et je me suis juré de me plonger à fond dans la suite Affinity, loin des tracas d'Adobe. Laissez-moi vous expliquer.
+
+::scene
+---
+draw: ["card", "Adobe", "no"]
+steps:
+  - "Vendredi 13 décembre, je veux mettre à jour mes moyens de paiement."
+  - "Impossible de le faire soi-même : il faut le service client."
+  - "Le bouton « aide » mène à une intelligence artificielle."
+  - "Répétez « je veux parler à un humain » jusqu'à ce qu'elle cède."
+  - "Et persistez jusqu'à ce qu'un agent humain intervienne."
+---
+::
 
 ## Impossible de changer de moyen de paiement chez Adobe
 
@@ -31,6 +54,17 @@ Par malchance pour eux, je suis du genre patient et déterminé quand il s'agit 
 2. **Choisissez une option, peu importe laquelle** : Pas besoin d'être précis, l'important est d'avancer.
 3. **Persistez** : Continuez jusqu'à ce qu'un agent humain daigne enfin intervenir.
 
+::scene
+---
+draw: ["clock", "30 minutes"]
+steps:
+  - "Un conseiller accède enfin à ma demande."
+  - "30 minutes plus tard, Adobe Express est ajouté à mon compte."
+  - "Je n'utilise pas ce service et je ne veux pas payer pour ça."
+  - "Il m'a fallu deux conseillers pour annuler cet abonnement."
+---
+::
+
 ## Un abonnement Adobe Express ajouté en douce
 
 Après beaucoup d'efforts, j'ai réussi à parler à un conseiller. Non sans réticence, il a accédé à ma demande. Tout semblait enfin réglé, jusqu'à ce que je découvre, 30 minutes plus tard, un abonnement à Adobe Express ajouté à mon compte.
@@ -39,12 +73,34 @@ Je n'utilise même pas ce service et je ne souhaite pas payer plus que nécessai
 
 Une nouvelle bataille avec le service client s'est ensuivie : « Je ne veux pas d'Adobe Express, je ne l'utilise pas et je ne veux pas payer pour ça. » Après être passé par deux conseillers clients, j'ai annulé cet abonnement non sollicité. Mais cette expérience a laissé un goût amer : Adobe, par ses pratiques abusives, suscite des critiques largement méritées, ainsi que toute la haine du monde. Sur internet, dans la vie et les tribunaux.
 
+::scene
+---
+draw: ["scale", "Adobe", "FTC"]
+steps:
+  - "En juin 2024, le ministère américain de la Justice porte plainte."
+  - "Il avait été saisi par la FTC."
+  - "Des frais d'annulation cachés, jusqu'à plusieurs centaines de dollars."
+  - "Et des interfaces qui poussent à s'abonner sans dire les conditions."
+---
+::
+
 ## La plainte contre Adobe pour frais de résiliation cachés
 
 Car oui, Adobe est poursuivi pour des pratiques commerciales douteuses, dans une plainte déposée en juin 2024 par le ministère américain de la Justice, saisi par la FTC :
 
 - **Frais de résiliation cachés** : Le [ministère américain de la Justice poursuit Adobe](https://www.ftc.gov/news-events/news/press-releases/2024/06/ftc-takes-action-against-adobe-executives-hiding-fees-preventing-consumers-easily-cancelling){target="_blank" rel="noopener"} pour avoir dissimulé des frais d'annulation pouvant atteindre plusieurs centaines de dollars. Ces frais concernent les abonnements annuels payés mensuellement.
 - **Interfaces trompeuses** : La Federal Trade Commission (FTC) accuse Adobe de concevoir des interfaces qui poussent les utilisateurs à s'abonner sans divulguer clairement les conditions. Annuler devient alors un parcours semé d'embûches.
+
+::scene
+---
+draw: ["swap", "Adobe", "Affinity"]
+steps:
+  - "Une stratégie rodée pour rendre l'expérience frustrante."
+  - "Arrêtez d'utiliser leurs services, si possible."
+  - "Ou optez pour un logiciel sans abonnement, comme Affinity."
+  - "En mars 2026, Adobe a accepté un accord de 150 millions de dollars."
+---
+::
 
 ## Pourquoi la haine envers Adobe est méritée
 
