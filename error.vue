@@ -100,7 +100,7 @@ useSeo(() => ({
 
 .error-page__code {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   font-size: clamp(5rem, 14vw, 9rem);
   color: var(--accent);
   line-height: 0.9;
@@ -115,7 +115,7 @@ useSeo(() => ({
 .error-page__title {
   font-family: var(--font-display);
   font-size: clamp(1.65rem, 4vw, 2.4rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   letter-spacing: -0.035em;
   color: var(--text-primary);
   margin: 0 0 0.75rem 0;
@@ -219,7 +219,7 @@ useSeo(() => ({
 .error-page__article-title {
   font-family: var(--font-display);
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text-primary);
   line-height: 1.25;

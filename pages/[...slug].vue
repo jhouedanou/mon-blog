@@ -402,7 +402,7 @@ function capitalize(text) {
 }
 
 /* ==========================================
-   Ouverture : label, grand titre en Fraunces, puis la photo pleine largeur,
+   Ouverture : label, grand titre en Figtree 900, puis la photo pleine largeur,
    comme les grandes images du portfolio.
    ========================================== */
 .article-hero {
@@ -490,7 +490,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
 .article-header__title {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 5.6vw, 5rem);
-  font-weight: 300;
+  font-weight: var(--weight-title);
   line-height: 1.02;
   color: var(--text-primary);
   margin: 1.25rem 0 1.5rem;
@@ -557,7 +557,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
   &:focus { outline: none; }
 }
 
-/* Résumé : un chapô en Fraunces italique, sans encadré. Le mot « Résumé »
+/* Résumé : un chapô en Figtree italique, sans encadré. Le mot « Résumé »
    reste pour les lecteurs d'écran. */
 .article-summary {
   margin-bottom: 2.75rem;
@@ -575,7 +575,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
 .article-summary p {
   font-family: var(--font-display);
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.65rem;
   line-height: 1.35;
   color: var(--text-primary);
@@ -600,7 +600,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
   :deep(h2) {
     font-family: var(--font-display);
     font-size: var(--t-h2);
-    font-weight: 300;
+    font-weight: var(--weight-title);
     color: var(--text-primary);
     /* Plus d'espace au-dessus qu'en dessous : le titre se rattache au
        texte qu'il annonce. */
@@ -615,7 +615,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
   :deep(h3) {
     font-family: var(--font-display);
     font-size: var(--t-h3);
-    font-weight: 300;
+    font-weight: var(--weight-title);
     color: var(--text-primary);
     margin-top: 2.5rem;
     margin-bottom: 0.75rem;
@@ -667,7 +667,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
     }
   }
 
-  /* Citation : en Fraunces italique, sans encadré, comme les phrases mises
+  /* Citation : en Figtree italique, sans encadré, comme les phrases mises
      en avant du portfolio. */
   :deep(blockquote) {
     margin: 2.5rem 0;
@@ -678,7 +678,7 @@ html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
       font-family: var(--font-display);
       font-style: italic;
       font-size: 1.5rem;
-      font-weight: 300;
+      font-weight: 400;
       line-height: 1.6;
       color: var(--text-primary);
 

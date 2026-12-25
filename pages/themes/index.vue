@@ -98,7 +98,7 @@ useSeo({
   margin: 0 0 1.15rem;
   font-family: var(--font-display);
   font-size: clamp(2.8rem, 7vw, 5.4rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   line-height: 0.98;
   letter-spacing: -0.04em;
   color: var(--text-primary);
@@ -162,7 +162,7 @@ useSeo({
   margin: 2rem 0 0.75rem;
   font-family: var(--font-display);
   font-size: clamp(1.6rem, 3vw, 2.45rem);
-  font-weight: 600;
+  font-weight: var(--weight-title);
   line-height: 1.05;
   letter-spacing: -0.035em;
   color: var(--text-primary);
