@@ -21,6 +21,8 @@ steps:
 
 Bon, ce sont les fêtes de fin d'année, et j'ai voulu être plus mobile tout en restant disponible pour régler les urgences directoriales. J'ai donc essayé le mode Desktop de mon Google Pixel 9, qui affiche un bureau avec des fenêtres quand on branche le téléphone à un écran.
 
+Par contre, ne comptez pas trop sur Alt+Tab. [Google prévoit bien ce raccourci](https://support.google.com/android/answer/16928875?hl=en){target="_blank" rel="noopener"} pour passer d'une fenêtre à l'autre, mais [chez certains utilisateurs](https://www.androidpolice.com/android-17-november-update-leaving-pixel-cameras-completely-unusable/){target="_blank" rel="noopener"}, il ne marche plus depuis la mise à jour de novembre.
+
 ::scene
 ---
 draw: ["checklist", "Google Pixel 9", "Clavier et souris", "Écran externe"]
@@ -129,6 +131,8 @@ _Photo de couverture : [Richard L](https://www.pexels.com/photo/32218867/){targe
 **Sources :**
 
 - [Android 16 QPR3: Google brings native desktop mode to Pixel 8 and newer](https://www.heise.de/en/news/Android-16-QPR3-Google-brings-native-desktop-mode-to-Pixel-8-and-newer-11198649.html){target="_blank" rel="noopener"}, heise online, 4 mars 2026
+- [Multitask with desktop windowing & connected displays on Android](https://support.google.com/android/answer/16928875?hl=en){target="_blank" rel="noopener"}, aide de Google
+- [Android 17's November update is leaving Pixel cameras completely unusable](https://www.androidpolice.com/android-17-november-update-leaving-pixel-cameras-completely-unusable/){target="_blank" rel="noopener"}, Android Police, 17 novembre 2026
 - [Google admits Tensor overheating is the #1 reason for Pixel returns](https://9to5google.com/2024/11/08/google-tensor-pixel-overheating-leaked-documents/){target="_blank" rel="noopener"}, 9to5Google, 8 novembre 2024
 - [Android Desktop Mode turns your phone into a PC, just not a good one](https://www.androidpolice.com/desktop-mode-not-a-pc/){target="_blank" rel="noopener"}, Android Police, 29 mars 2026
 - [Pixel's November update is breaking AOD, lock screen, and notifications for some users](https://www.androidauthority.com/pixel-november-2026-update-bugs-3734840/){target="_blank" rel="noopener"}, Android Authority, novembre 2026
