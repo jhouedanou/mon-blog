@@ -1,8 +1,9 @@
 // Vérifie les blocs `::scene` des billets (skill scenes-billet) : une scène
 // d'ouverture en tête du texte puis une scène juste avant chaque intertitre,
 // 2 à 5 phrases de 75 caractères au plus, même découpage en français et en
-// anglais, dessin connu, image présente, et rien d'inventé : chaque nombre et
-// chaque lien d'une scène doit se trouver dans le texte du billet.
+// anglais, dessin connu avec les mots qu'il exige, image présente, et rien
+// d'inventé : chaque nombre et chaque lien d'une scène doit se trouver dans le
+// texte du billet.
 // Lancé avant `nuxt generate` par `yarn build`.
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -12,6 +13,22 @@ const TONES = ['marine', 'creme', 'cuivre', 'nuit', 'peche']
 const library = [...readFileSync('components/animatics/drawings/AnimaticDrawing.vue', 'utf8').matchAll(/\[Draw\w+, '([a-z ]+)'\]/g)].flatMap((m) => m[1].split(' '))
 const custom = [...readFileSync('components/content/Scene.vue', 'utf8').match(/const CUSTOM = \{([\s\S]*?)\n\}/)[1].matchAll(/^\s*(\w+):/gm)].map((m) => m[1])
 const errors = []
+
+// Ce qu'un dessin exige pour ne pas écrire « undefined » ou « NaN »
+// (voir .claude/skills/scenes-billet/dessins.md).
+const twoNumbers = (a) => typeof a[0] === 'number' && typeof a[1] === 'number'
+const REQUIRED = {
+  browser: [(a) => typeof a[0] === 'string' && a[0], "l'adresse du site"],
+  search: [(a) => typeof a[0] === 'string' && a[0], 'la requête'],
+  cable: [twoNumbers, 'deux nombres sans guillemets'],
+  stars: [twoNumbers, 'deux nombres sans guillemets'],
+  calendar: [(a) => a.length >= 2 && a.slice(0, 2).every((n) => /^\d+$/.test(String(n))), 'deux nombres'],
+  parcel: [(a) => a.length >= 2, 'deux étapes au moins'],
+  bars: [(a) => a.length && a.every((bar) => Array.isArray(bar) && typeof bar[1] === 'number'), 'des barres [nom, nombre, unité]'],
+  terminal: [(a) => a.length, 'une ligne au moins'],
+  checklist: [(a) => a.length, 'une ligne au moins'],
+}
+const flat = (list) => list.flatMap((item) => (Array.isArray(item) ? flat(item) : [item]))
 
 // « 17 600 », « 17,600 » et « 17600 » sont le même nombre.
 const numbers = (text) => (text.match(/\d{1,3}(?:[\s.,\u00a0\u202f]\d{3})+|\d+(?:[.,]\d+)?/g) || []).map((n) => n.replace(/\D/g, ''))
@@ -48,11 +65,22 @@ function parse(path) {
       if (/[—–]/.test(step)) fail(`${at} : tiret long : ${step}`)
       for (const n of numbers(step)) if (!known.has(n)) fail(`${at} : le nombre ${n} n'est pas dans le billet : ${step}`)
     }
-    const [name, image] = scene.draw
+    const [name, ...args] = scene.draw
+    const [image] = args
     if (name && name !== 'photo' && !library.includes(name) && !custom.includes(name)) fail(`${at} : dessin inconnu « ${name} »`)
     if (name === 'photo' && image && !existsSync(join('public', image))) fail(`${at} : image absente : ${image}`)
+    // La miniature est déjà sur le premier écran, à côté du titre.
+    if (name === 'photo' && !image && i === 0) fail(`${at} : pas la miniature en ouverture, elle est déjà à côté du titre`)
+    if (REQUIRED[name] && !REQUIRED[name][0](args)) fail(`${at} : le dessin « ${name} » demande ${REQUIRED[name][1]}`)
+    // Les mots d'un dessin suivent la règle des phrases : rien d'inventé.
+    if (name !== 'photo') {
+      for (const word of flat(args)) {
+        if (/[—–]/.test(String(word))) fail(`${at} : tiret long dans le dessin : ${word}`)
+        for (const n of numbers(String(word))) if (!known.has(n)) fail(`${at} : le nombre ${n} du dessin n'est pas dans le billet`)
+      }
+    }
     if (scene.tone && !TONES.includes(scene.tone)) fail(`${at} : fond inconnu « ${scene.tone} »`)
-    if (scene.link.length && (scene.link.length !== 2 || !text.includes(`(${scene.link[1]})`))) fail(`${at} : le lien doit être [libellé, adresse], avec une adresse citée dans le billet`)
+    if (scene.link.length && (scene.link.length !== 2 || ![')', ' "'].some((end) => text.includes(`(${scene.link[1]}${end}`)))) fail(`${at} : le lien doit être [libellé, adresse], avec une adresse citée dans le billet`)
   })
   // La scène d'ouverture en tête du texte, puis une scène juste avant chaque
   // intertitre : c'est lui qui donne son titre à la scène. Pas de scène pour
@@ -69,8 +97,11 @@ function parse(path) {
   return scenes
 }
 
+// `node scripts/check-scenes.mjs <bout de nom>...` ne vérifie que ces billets.
+const only = process.argv.slice(2)
 let count = 0
 for (const file of readdirSync('content/fr')) {
+  if (only.length && !only.some((part) => file.includes(part))) continue
   const fr = join('content/fr', file)
   const en = join('content/en', file)
   const [inFr, inEn] = [fr, en].map((path) => existsSync(path) && readFileSync(path, 'utf8').includes('::scene'))

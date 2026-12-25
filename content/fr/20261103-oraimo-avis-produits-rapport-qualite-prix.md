@@ -8,6 +8,18 @@ searchIntent: "Les produits Oraimo (écouteurs, batterie externe, électroménag
 tags: ["tech", "matériel", "avis", "afrique"]
 ---
 
+::scene
+---
+draw: ["tag", "Oraimo"]
+steps:
+  - "Aujourd'hui, c'est spécial Oraimo."
+  - "Je ne touche aucune commission sur ces produits."
+  - "Oraimo, marque chinoise du groupe Transsion, se voit partout à Abidjan."
+  - "Dans la plupart des cas, un excellent rapport qualité-prix."
+  - "Trois groupes : je rachète, je rachète avec un bémol, je ne rachète pas."
+---
+::
+
 Oui, j'ai osé paraphraser ce vieux réac de Pierre Perret. Mais qu'est-ce que vous voulez, j'ai une culture musicale hétéroclite, qui mélange rap américain, musique japonaise, afrobeats et chanson française. Et je sais séparer l'artiste de son œuvre (cf. mon changement d'avis sur [Omarchy et DHH](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017)).
 
 Aujourd'hui, c'est donc spécial Oraimo. Je ne touche aucune commission sur les produits dont je vais parler. J'écris cet article parce que beaucoup de gens voient cette marque et ses produits partout à Abidjan, et se demandent ce qu'ils valent vraiment.
@@ -15,6 +27,18 @@ Aujourd'hui, c'est donc spécial Oraimo. Je ne touche aucune commission sur les 
 Pour faire court, mon avis sur les produits Oraimo, c'est que dans la plupart des cas, ils ont un excellent rapport qualité-prix. C'est une marque chinoise (du groupe Transsion, comme Tecno, Infinix et itel) qui a réussi à s'implanter chez nous grâce à des produits de qualité à bon prix.
 
 J'ai donc classé les produits Oraimo que j'utilise en trois groupes : ceux que je rachèterais sans hésiter, ceux que je rachèterais avec un bémol, et ceux que je ne rachèterais pas.
+
+::scene
+---
+draw: ["photo", "/images/articles/oraimo-conch-2.webp"]
+steps:
+  - "Les écouteurs CONCH, 2 000 à 3 000 FCFA, sont solides."
+  - "Les SpaceBuds ont survécu à un passage en machine."
+  - "La batterie PowerJet 130 gère bien en déplacement."
+  - "Une friteuse sans odeur de plastique brûlé."
+  - "Le balai MistGlide dure depuis 6 mois, les t-shirts résistent aux taches."
+---
+::
 
 ## Je rachète sans hésiter
 
@@ -68,6 +92,17 @@ J'ai aussi la brosse à dents électrique [Oraimo MagniSonic](https://oraimo.com
 
 ![Claquettes Oraimo CrestFrom noires, à la semelle sculptée en vagues](/images/articles/oraimo-crestfrom.webp)
 
+::scene
+---
+draw: ["photo", "/images/articles/oraimo-flexicooker.webp"]
+steps:
+  - "La FlexiCooker, une plaque chauffante en céramique de 2 200 W."
+  - "Certains programmes consomment plus d'électricité que d'autres."
+  - "Les polos EcoLuxe, à 9 000 FCFA, sont confortables."
+  - "Ils suivent les tailles chinoises, donc ils sont plus petits."
+---
+::
+
 ## Je rachète, avec un bémol
 
 J'ai la [FlexiCooker](https://ug.oraimo.com/product/oraimo-flexicooker-2200w-electric-ceramic-hot-plate){target="_blank" rel="noopener"}, une plaque chauffante en céramique (2 200 W) avec des programmes préréglés. Le bémol, c'est que certains programmes consomment plus d'électricité que d'autres.
@@ -75,6 +110,18 @@ J'ai la [FlexiCooker](https://ug.oraimo.com/product/oraimo-flexicooker-2200w-ele
 ![Plaque chauffante en céramique Oraimo FlexiCooker, avec son écran et ses boutons de programmes préréglés](/images/articles/oraimo-flexicooker.webp)
 
 J'ai aussi les polos EcoLuxe, à 9 000 FCFA. Ils sont confortables. Le bémol, c'est qu'ils suivent les tailles chinoises, donc ils sont plus petits.
+
+::scene
+---
+draw: ["photo", "/images/articles/oraimo-boompop-pro.webp"]
+steps:
+  - "Le casque BoomPop Pro a une bonne autonomie."
+  - "Son et réduction de bruit n'ont rien d'exceptionnel."
+  - "Pire, les coussinets en similicuir s'effritent."
+  - "La Watch Nova AM, je ne la porte plus."
+  - "Ma Google Pixel Watch est meilleure."
+---
+::
 
 ## Je ne rachète pas
 
@@ -85,6 +132,18 @@ J'ai le casque Oraimo BoomPop Pro. C'est un bon casque, avec une bonne autonomie
 J'adore les montres connectées. J'ai déjà parlé de l'Oraimo Watch Nova AM dans [mon comparatif avec l'Infinix Watch 3](/fr/20251225-infinix-ou-oraimo). Aujourd'hui, je ne porte plus ni l'une ni l'autre, parce que j'ai une [Google Pixel Watch](/fr/20260311-comment-allumer-lecran-pixel-watch-notifications), qui est meilleure.
 
 ![Montre connectée Oraimo Watch Nova AM, au boîtier carré et au bracelet noir](/images/articles/oraimo-watch-nova-am.webp)
+
+::scene
+---
+draw: ["bars", ["Brosse à dents", 5000], ["SpaceBuds", 20000], ["SmartAirFryer", 30000], ["PowerJet 130", 32500]]
+steps:
+  - "Ce sont les prix que j'ai payés à Abidjan, en FCFA."
+  - "5 000 la brosse à dents, 20 000 les SpaceBuds, 32 500 la batterie."
+  - "En ligne, ils changent souvent avec les promotions."
+  - "Presque tous sont de bonne qualité pour leur petit prix."
+  - "Sauf le casque BoomPop Pro et la Watch Nova AM."
+---
+::
 
 ## Mon avis sur Oraimo, produit par produit
 

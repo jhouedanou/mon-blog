@@ -8,19 +8,65 @@ searchIntent: "Who is responsible in the controversy between Josh Cahill and Air
 tags: ["africa", "opinion"]
 summary: "Josh Cahill accuses Air Côte d'Ivoire of scamming him after a downgrade. He leaves out one detail: his half-price ticket bought on Booking.com. Both sides share the blame."
 ---
+
+::scene
+---
+draw: ["sides", "Josh", "ACI"]
+steps:
+  - "A word before the Josh Cahill vs Air Côte d'Ivoire controversy."
+  - "I have no particular allegiance to Air Côte d'Ivoire."
+  - "I'm also a big fan of your work, Josh."
+  - "This analysis comes from respect for both parties."
+---
+::
+
 A word from the author before getting into the Josh Cahill vs Air Côte d'Ivoire controversy.  
 I have no particular allegiance to Air Côte d'Ivoire.  
 I'm also a big fan of your work, Josh. I've followed your channel for years and genuinely appreciate the transparency and detail you bring to aviation reviews. 
 
 This analysis comes from respect for both parties.
 
+::scene
+---
+draw: ["megaphone", "controversy"]
+steps:
+  - "Josh Cahill is a well-known aviation vlogger."
+  - "He published a video about his adventures with Air Côte d'Ivoire."
+  - "It triggered a major online controversy."
+  - "Josh didn't mince words about the Ivorian airline."
+---
+::
+
 ## Josh Cahill Meets Air Côte d'Ivoire (And Drama Ensues)
 
 Josh Cahill, a well-known aviation vlogger, recently published [a video](https://onemileatatime.com/news/youtuber-accuses-air-cote-divoire-scam-called-out-government){target="_blank" rel="noopener"} recounting his latest adventures with Air Côte d'Ivoire. This video triggered a major online controversy, with passionate reactions from fans and critics alike. It must be said that Josh didn't mince words about his experience with the Ivorian airline.
 
+::scene
+---
+draw: ["swap", "business", "economy"]
+steps:
+  - "That's what he declared after a series of inconveniences."
+  - "He had mentally prepared to fly business class."
+  - "At check-in, he found himself in economy."
+  - "Ground staff gave him no clear explanation."
+---
+::
+
 ## It's A SCAM.
 
 That's what he declared after a series of inconveniences before and during his flight. The problems began at check-in, where JC had an unpleasant surprise: having mentally prepared to fly business class, he found himself in economy, without clear explanation from ground staff.
+
+::scene
+---
+draw: ["tag", "€982", "€2,200"]
+steps:
+  - "His business class ticket cost €982."
+  - "That's unusually low. The normal fare runs around €2,200-2,300."
+  - "A ground agent said it often happens with Booking.com reservations."
+  - "Josh never mentions it. Maybe an oversight, but a significant one."
+  - "Omitting this fact skews the narrative and unfairly targets the airline."
+---
+::
 
 ## Booking.com, the detail that changes the altitude of the debate
 
@@ -35,6 +81,18 @@ Maybe an oversight, but a significant one.
 For such an experienced traveler (over 800 flights), this omission raises questions. Travel professionals know that bookings via online travel agencies can cause management turbulence that only the intermediary can resolve. Leaving that detail out of a public review makes it incomplete.
 
 If you book through a third party, any issues often stem from that intermediary rather than the airline itself. Omitting this fact skews the narrative and unfairly targets the airline.
+
+::scene
+---
+draw: ["plane", "A330-900 Neo"]
+steps:
+  - "Air Côte d'Ivoire recovered mid-flight and upgraded Josh."
+  - "But crew service was less convincing on the return flight."
+  - "Then no official explanation, no formal apology, no refund."
+  - "Blocking Josh on Instagram made the situation delicate."
+  - "Josh, for his part, says 'segregation' about relatively minor incidents."
+---
+::
 
 ## A high-altitude recovery, followed by an improvised landing
 
@@ -64,6 +122,18 @@ In his video, JC uses particularly strong terms like "segregation" and "racist" 
 
 Are accusations this serious justified for these particular incidents? The question remains in a holding pattern, but this kind of language fuels the controversy.
 
+::scene
+---
+draw: ["book", "flight lesson"]
+steps:
+  - "Misunderstandings on both sides created a media storm."
+  - "It can happen to any airline, especially on an inaugural flight."
+  - "With nearly a million subscribers, an influencer's words carry weight."
+  - "With more experience, Air Côte d'Ivoire will navigate more serenely."
+  - "Both parties have room to grow."
+---
+::
+
 ## The flight lesson
 
 This affair shows how a succession of misunderstandings on both sides can create [a media storm](/en/20250115-l-histoire-danne) where a bit of professionalism and good faith would have allowed a smooth flight.
@@ -75,6 +145,16 @@ For an influencer, omitting important information, even unintentionally, transfo
 I'm convinced that with a bit more experience and a better-organized after-sales service, Air Côte d'Ivoire will navigate more serenely in the competitive long-haul skies. African airlines have every right to their place on the international stage, and this incident is just one flight lesson among many.
 
 Both parties have room to grow: one in operational excellence and customer care, the other in journalistic completeness.
+
+::scene
+---
+draw: ["chat", "maudia", "ton b####", "Safe travels"]
+steps:
+  - "Josh, get used to seeing 'maudia' (cursed) in your comments."
+  - "West African internet culture has its own way of expressing displeasure."
+  - "Safe travels, and may your next African adventure go more smoothly."
+---
+::
 
 ## A closing note
 

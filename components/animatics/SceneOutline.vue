@@ -13,6 +13,10 @@
         <b v-if="here.number">{{ here.number }} / {{ here.total }}</b>
         <span>{{ open ? $t('sceneOutline') : here.title || $t('sceneIntro') }}</span>
       </button>
+      <button type="button" tabindex="-1" class="so__play so__text" @click="choose('texte')">
+        <i class="material-icons">article</i>
+        <span>{{ $t('readText') }}</span>
+      </button>
       <button type="button" tabindex="-1" class="so__play" @click="toggle">
         <i class="material-icons">{{ playing ? 'pause' : 'play_arrow' }}</i>
         <span>{{ playing ? $t('scenePause') : $t('scenePlay') }}</span>
@@ -30,6 +34,7 @@
 
 <script setup>
 import { computed, inject, ref } from 'vue'
+import { useReadingView } from '~/composables/useReadingView.js'
 
 const props = defineProps({
   /** Rang de la scène dans le billet. */
@@ -38,6 +43,7 @@ const props = defineProps({
 
 const { chapters, playing, toggle, jump } = inject('scene-player')
 const here = computed(() => chapters.value[props.current] || {})
+const { choose } = useReadingView()
 const open = ref(false)
 
 function go(i) {
@@ -96,7 +102,7 @@ function go(i) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.6rem;
 }
 
 .so .so__where,
@@ -129,6 +135,9 @@ function go(i) {
 
   &:hover { border-color: var(--fg); }
 }
+
+/* « Lire le texte » se place contre le bouton de lecture. */
+.so .so__text { margin-left: auto; }
 
 /* La liste des parties. Petit écran : elle s'ouvre par-dessus la scène. */
 .so__list {

@@ -7,7 +7,31 @@ searchIntent: "Comment corriger PHP2Shell (CVE-2026-109618, CVE-2026-109619) et 
 tags: ["tutoriel", "sécurité", "php", "linux", "dev"]
 ---
 
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "PHP2Shell, ce sont deux failles de PHP."
+  - "Une seule requête donne la main sur un serveur, sans mot de passe."
+  - "Corrigées ce mercredi 21 octobre, elles sont déjà exploitées."
+  - "Sur un serveur Laravel Forge, PHP se met à jour à la main."
+  - "Forge ne répond pas ce soir : voici ma commande, en SSH."
+---
+::
+
 Deux failles de PHP, baptisées PHP2Shell, permettent de prendre la main sur un serveur web sans mot de passe, avec une seule requête. Elles sont corrigées depuis ce mercredi 21 octobre dans PHP 8.5.12, 8.4.27, 8.3.36 et 8.2.35, et déjà exploitées. Sur un serveur Laravel Forge, les mises à jour automatiques ne touchent pas à PHP, il faut donc le mettre à jour à la main. Comme Forge ne répond pas ce soir, voici la marche à suivre, en SSH, avec la commande que j'ai passée sur mes serveurs.
+
+::scene
+---
+draw: ["number", 9.2, "sur 10"]
+steps:
+  - "Un attaquant envoie une requête piégée et exécute son code."
+  - "Ni compte ni plugin vulnérable : tout passe avant votre application."
+  - "Toutes les installations de PHP qui servent des pages web sont visées."
+  - "Les deux failles sont notées 9,2 sur 10."
+  - "La CISA américaine demande de corriger immédiatement."
+---
+::
 
 ## PHP2Shell, c'est quoi
 
@@ -30,11 +54,35 @@ Les versions corrigées, d'après [l'annonce du projet PHP](https://www.php.net/
 
 Pour PHP 8.1 et avant, le projet PHP a publié des correctifs à compiler soi-même, et certaines distributions en livrent. Le remède reste de passer à une version suivie. Et PHP 8.2 perd son support de sécurité le 31 décembre 2026.
 
+::scene
+---
+draw: ["gears", "Mises à jour auto"]
+steps:
+  - "Les mises à jour automatiques d'Ubuntu ne suffisent pas."
+  - "Forge installe PHP depuis les paquets d'Ondřej Surý, pas depuis Ubuntu."
+  - "Il faut donc mettre PHP à jour soi-même, serveur par serveur."
+  - "Forge recommande son bouton « Update PHP »."
+  - "Sauf que ce soir, Forge ne répond pas, et il reste le SSH."
+---
+::
+
 ## Pourquoi votre serveur Forge n'est pas à jour
 
 Un serveur avec les mises à jour automatiques d'Ubuntu n'est pas protégé pour autant, parce que Forge installe PHP depuis les paquets d'Ondřej Surý et non depuis Ubuntu, et que `unattended-upgrades` ne prend que les mises à jour de sécurité d'Ubuntu. [L'avis de Forge](https://laravel.com/forge/docs/knowledge-base/php-security-release-october-2026){target="_blank" rel="noopener"} le dit clairement : il faut mettre PHP à jour soi-même, serveur par serveur, version par version.
 
 Forge recommande de passer par son tableau de bord, onglet PHP, bouton « Update PHP ». L'avantage, c'est qu'il répare au passage la source des paquets. Sauf que ce soir, Forge ne répond pas, et il reste le SSH.
+
+::scene
+---
+draw: ["terminal", "sudo -i", "FIXED=\"8.5.12 8.4.27 8.3.36 8.2.35\"", "=== RÉSULTAT"]
+steps:
+  - "Connectez-vous en root, puis collez le bloc."
+  - "Il tourne sur Ubuntu et Debian, avec Nginx ou Apache."
+  - "Comptez quelques secondes de coupure par version de PHP."
+  - "Dans le résultat, chaque version de PHP doit avoir sa coche."
+  - "Et chaque domaine un code HTTP 200, 301 ou 302."
+---
+::
 
 ## La commande pour mettre à jour PHP en SSH
 
@@ -85,6 +133,18 @@ Ce qu'on doit voir dans le résultat :
 - HTTP `200`, `301` ou `302` pour chaque domaine.
 - « LiteSpeed détecté » : ce script ne convient pas, il faut passer par la procédure lsphp (plus bas).
 
+::scene
+---
+draw: ["checklist", "Serveur web", "Source des paquets", "Correctif présent", "Mise à jour", "Précaution", "Redémarrage", "Bilan"]
+steps:
+  - "Elle repère le serveur web et répare la source des paquets."
+  - "Elle vérifie que le correctif est là, puis met à jour les paquets."
+  - "Elle coupe une fonction de PHP par précaution, puis redémarre PHP-FPM."
+  - "Elle fait le bilan : chaque version de PHP, puis chaque domaine."
+  - "502, PHP-FPM ne tourne pas. 000, pas de réponse du tout."
+---
+::
+
 ## Ce que fait la commande, étape par étape
 
 **1. Elle repère le serveur web.** Elle affiche ceux qui tournent parmi Nginx, Apache et LiteSpeed. Elle signale aussi mod_php, le cas le plus risqué selon PHP, parce que l'attaque passe avant même que le code de l'application ne s'exécute, dans le processus d'Apache lui-même. Et elle prévient si LiteSpeed tourne, parce que son PHP vient d'autres paquets, que ce script ne touche pas.
@@ -100,6 +160,19 @@ Ce qu'on doit voir dans le résultat :
 **6. Elle redémarre PHP-FPM, Apache et les files d'attente Laravel.** Tant qu'un processus n'a pas redémarré, il garde l'ancien PHP en mémoire. La commande redémarre tous les services `php*-fpm`, puis Apache s'il tourne (un `restart` complet, car avec mod_php un `reload` ne suffit pas), puis lance `php artisan queue:restart` pour chaque application Laravel trouvée dans `/home`, sous l'utilisateur propriétaire. Si vous utilisez Horizon, Reverb ou Octane, redémarrez-les aussi : `php artisan horizon:terminate`, `php artisan reverb:restart`, et pour Octane, un redémarrage complet de son programme Supervisor (`octane:reload` ne suffit pas).
 
 **7. Elle fait le bilan.** D'abord la ligne de protection de l'étape 5, fichier par fichier. Ensuite, pour chaque version de PHP utilisée par Nginx ou Apache, la version de PHP-FPM ou de mod_php installée, avec ✅ ou ❌. Si aucun site n'utilise PHP, elle le dit : PHP n'est alors pas exposé sur le web sur ce serveur. Enfin, elle appelle chaque domaine déclaré dans la configuration de Nginx (`server_name`) et d'Apache (`ServerName`, `ServerAlias`) et affiche le code HTTP : `200`, `301` ou `302`, le site répond ; `502`, PHP-FPM ne tourne pas, allez voir ; `000`, pas de réponse du tout (domaine qui ne pointe plus vers ce serveur, certificat absent).
+
+::scene
+---
+draw: ["flow", "Inventaire", "Vérifier", "Corriger"]
+link: ["Voir Termius", "https://termius.com/"]
+steps:
+  - "Avec un parc entier, je fais l'inventaire avec l'API de Forge."
+  - "Puis Termius vérifie en SSH sur tous les serveurs en même temps."
+  - "Chaque site sort sur une ligne, avec sa version réelle de PHP."
+  - "Les versions non corrigées se mettent à jour par l'API, sans SSH."
+  - "Les files d'attente ne redémarrent pas toutes seules."
+---
+::
 
 ## Plusieurs serveurs Forge avec l'API et Termius
 
@@ -194,6 +267,18 @@ Forge répond tout de suite (`202`) et fait la mise à jour dans la foulée. Att
 
 Dans les deux cas, les files d'attente ne redémarrent pas toutes seules, il faut donc un dernier snippet avec `php artisan queue:restart` (et `horizon:terminate` avec Horizon) dans chaque application.
 
+::scene
+---
+draw: ["sides", "Debian", "Ubuntu"]
+steps:
+  - "Sur Debian, c'est plus simple : le dépôt de sécurité livre le correctif."
+  - "Mais sur Ubuntu, le correctif ne change pas le numéro de version."
+  - "PHP 8.3 corrigé affiche toujours 8.3.6."
+  - "La commande n'y voit pas de correctif. Vérifiez le journal du paquet."
+  - "LiteSpeed et FrankenPHP ont leur propre PHP, à mettre à jour à part."
+---
+::
+
 ## Sans Forge : Debian et Ubuntu
 
 Sur une Debian qui utilise le PHP de la distribution, c'est plus simple : les correctifs passent par le dépôt de sécurité de Debian, comme le reste. D'après [le récapitulatif de Mattias Geniar](https://ma.ttias.be/php-cve-2026-109618-patch/){target="_blank" rel="noopener"}, les paquets corrigés sont `8.4.27-1~deb13u1` pour Debian 13 et `8.2.35-1~deb12u1` pour Debian 12.
@@ -233,6 +318,18 @@ sudo pkill lsphp
 
 Dernier cas : FrankenPHP embarque son propre PHP, qu'apt ne met pas à jour. Il faut passer à FrankenPHP 1.13.2, ou reconstruire l'image Docker.
 
+::scene
+---
+draw: ["clock", "Dans une heure"]
+steps:
+  - "Si la commande affiche « PAS DE CORRECTIF », relancez-la dans une heure."
+  - "En attendant, la parade réduit le risque sans le supprimer."
+  - "Cloudflare bloque les attaques connues, offre gratuite comprise."
+  - "Mettre hors ligne un site vitrine reste l'option la plus sûre."
+  - "En PHP 8.1 ou plus ancien, aucune attente ne servira."
+---
+::
+
 ## Si le correctif n'est pas encore disponible
 
 Si la commande affiche « PAS DE CORRECTIF », comparez les deux versions entre parenthèses. Sauf sur Ubuntu avec le PHP d'Ubuntu (voir plus haut), le paquet corrigé n'a pas encore atteint votre miroir. Relancez-la dans une heure. En attendant :
@@ -242,6 +339,16 @@ Si la commande affiche « PAS DE CORRECTIF », comparez les deux versions entre 
 - **Le NCSC britannique** conseille de mettre hors ligne ce qui ne peut pas être corrigé tout de suite. Pour un site vitrine qui peut attendre demain matin, c'est l'option la plus sûre.
 
 Et si le serveur tourne encore en PHP 8.1 ou plus ancien, aucune attente ne servira : il faut installer une version suivie et y basculer les sites.
+
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Le bilan vérifie le PHP sur le disque, pas celui en mémoire."
+  - "Une commande cherche les processus restés sur les anciens fichiers."
+  - "Aucune ligne : tout va bien. Sinon, redémarrez le processus indiqué."
+---
+::
 
 ## Vérifier qu'aucun processus ne garde l'ancien PHP
 
@@ -254,6 +361,18 @@ sudo grep -lsE 'php.*\(deleted\)$' /proc/[0-9]*/maps
 S'il n'y a aucune ligne en sortie, plus rien n'utilise l'ancienne version de PHP. Sinon, le numéro dans le chemin (`/proc/<numéro>/maps`) est celui du processus à redémarrer.
 
 Tant que vous êtes en SSH sur un serveur WordPress, vérifiez aussi que Redis ne prend pas toute la mémoire : j'explique [comment vider et limiter une mémoire Redis pleine](/fr/20261031-redis-plein-vps-wordpress-vider-limiter).
+
+::scene
+---
+draw: ["bots", "PHP"]
+steps:
+  - "Une faille qui donne la main sans mot de passe, des attaques en cours."
+  - "Il n'y a pas grand-chose à analyser, il faut corriger."
+  - "Les robots ne visent personne en particulier. Ils essaient tout, partout."
+  - "Ce soir, ils essaient PHP2Shell."
+  - "Je vous laisse, la nuit va être longue."
+---
+::
 
 ## Je vous laisse
 

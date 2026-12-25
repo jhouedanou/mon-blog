@@ -7,9 +7,33 @@ searchIntent: "Que dit vraiment la décision United States v. Anderegg du 7e cir
 tags: ["ia", "société", "opinion", "juridique"]
 ---
 
+::scene
+---
+draw: ["megaphone", "free speech"]
+steps:
+  - "Je reste du côté de la liberté d'expression, quand elle est responsable."
+  - "Celle qui assume ses conséquences légales."
+  - "J'en ai un peu marre de parler de ce genre de sujet."
+  - "Mais je ne peux pas laisser passer la décision United States v. Anderegg."
+  - "Elle porte sur des images pédocriminelles générées par IA."
+---
+::
+
 Je suis, et je reste, du côté de la liberté d'expression, mais d'une liberté d'expression responsable, celle qui assume ses conséquences légales. Petit salut au passage à certains blogueurs ivoiriens qui en ont fait les frais, parce que dire ce qu'on pense a un prix, et ceux qui l'ont payé le savent mieux que moi.
 
 Je vais être honnête, j'en ai un peu marre de parler de ce genre de sujet. Mais je ne peux pas laisser passer la décision *United States v. Anderegg* sur les images pédocriminelles générées par IA.
+
+::scene
+---
+draw: ["book", "Cour suprême"]
+steps:
+  - "Le 25 août 2026, une cour d'appel fédérale juge un homme du Wisconsin."
+  - "Il est poursuivi pour des images pédocriminelles générées par IA."
+  - "La simple possession privée est rejetée, au nom du Premier Amendement."
+  - "Le juge s'appuie sur deux précédents, de 1969 et de 2002."
+  - "Il demande à la Cour suprême de redessiner les lignes."
+---
+::
 
 ## Les faits de l'affaire United States v. Anderegg
 
@@ -22,6 +46,18 @@ Le raisonnement du juge John Z. Lee s'appuie sur deux précédents de la Cour su
 
 Le juge n'a visiblement pas signé de gaieté de cœur. Dans une opinion concurrente, il explique que les modèles d'IA produisent aujourd'hui des images « virtuellement impossibles à distinguer » d'abus réels, et il demande à la Cour suprême de redessiner les lignes, parce que lui n'a pas le droit de le faire.
 
+::scene
+---
+draw: ["checklist", "production illégale", "deepfakes illégaux", "trois États", "Cour suprême"]
+steps:
+  - "La production et la distribution restent illégales."
+  - "Les deepfakes d'enfants réels restent illégaux."
+  - "La décision ne vaut que dans trois États, pour le droit fédéral."
+  - "Non, l'Amérique n'a pas « légalisé la pédopornographie IA »."
+  - "Mais on ne peut pas poursuivre quelqu'un pour ce qu'il a sur son disque."
+---
+::
+
 ## Ce qu'il faut retenir avant de partager un post qui hurle
 
 - La production et la distribution restent illégales, et les poursuites sur ces points continuent.
@@ -30,6 +66,18 @@ Le juge n'a visiblement pas signé de gaieté de cœur. Dans une opinion concurr
 - L'affaire ira très probablement devant la Cour suprême.
 
 Donc non, l'Amérique n'a pas « légalisé la pédopornographie IA ». Mais oui, un tribunal a été obligé, par des textes de 1969 et 2002, de dire qu'on ne peut pas poursuivre quelqu'un pour ce qu'il a sur son disque dur. Et c'est ça qui me pose problème.
+
+::scene
+---
+draw: ["word", "?"]
+steps:
+  - "Je me demande quel genre de personne tape ce genre de détails."
+  - "Un modèle ne produit pas ça tout seul, par accident."
+  - "Quelqu'un a décrit, précisé, recommencé, pendant des heures."
+  - "On juge l'IA avec une jurisprudence de l'époque des modems 56k."
+  - "Que des GPU et de l'électricité servent à ça me débecte."
+---
+::
 
 ## La question que je me pose
 
@@ -41,6 +89,18 @@ Et ça confirme, une fois de plus, ce que je répète depuis des années, à sav
 
 Le fait que de la RAM, des GPU, de l'électricité et du travail d'ingénieurs servent à ce genre de choses me débecte.
 
+::scene
+---
+draw: ["mask", "photos d'enfants"]
+steps:
+  - "Parents, arrêtez de poster les photos de vos enfants."
+  - "Oui, je sais, on est dans le victim blaming."
+  - "Mais je ne compte pas sur les tribunaux pour rattraper leur retard."
+  - "Chaque photo publique est une donnée d'entraînement potentielle."
+  - "Ce n'est pas juste, mais c'est efficace."
+---
+::
+
 ## En attendant que les tribunaux rattrapent leur retard
 
 Parents, arrêtez de poster les photos de vos enfants.
@@ -50,6 +110,16 @@ Oui, je sais, on est dans le [victim blaming](/fr/20250115-l-histoire-danne). Ce
 Le seul levier que vous contrôlez, c'est ce que vous mettez en ligne. Chaque photo publique de votre enfant est une donnée d'entraînement potentielle, un visage réutilisable, un point de départ pour quelqu'un que vous ne rencontrerez jamais. Certes, les deepfakes d'enfants réels restent illégaux, mais quand la justice intervient, le mal est déjà fait.
 
 Je vous l'accorde, ce n'est pas juste, mais c'est efficace.
+
+::scene
+---
+draw: ["chip", "IA"]
+steps:
+  - "J'aimerais entendre ceux qui ont construit cette industrie."
+  - "Avec un avis personnel plutôt qu'un communiqué."
+  - "Rendre une chose possible, c'est en porter une part de responsabilité."
+---
+::
 
 ## Ce que j'aimerais entendre
 

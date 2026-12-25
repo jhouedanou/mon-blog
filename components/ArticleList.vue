@@ -1,6 +1,6 @@
 <template>
   <div>
-    <div class="home">
+    <div class="home home--top">
         <!-- Ouverture courte : le contenu passe avant l'auteur. Le h1 porte le
              nom du site, car c'est son texte qui compte pour Google, pas sa taille. -->
         <section class="home-intro" aria-labelledby="home-title">
@@ -677,5 +677,117 @@ function formatDate(createdAt, month = 'short') {
     .row__tag {
         display: none;
     }
+}
+
+/* ==========================================
+   Mode animé : l'ouverture devient une bande de cases, dans la suite de
+   l'en-tête (GridHeader.vue). La recherche à gauche, le titre et les thèmes à droite.
+   ========================================== */
+html[data-mode='anime'] .home--top {
+    max-width: none;
+    padding: 0;
+}
+
+html[data-mode='anime'] .home-intro {
+    /* Fonds fixes, comme les tuiles : la bande ne suit pas le thème. */
+    --text-primary: #f3eee5;
+    --text-muted: #c9c3b9;
+    --accent: #e0a083;
+    --pad: clamp(1rem, 2vw, 1.75rem);
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+    background: #0b0e18;
+}
+
+html[data-mode='anime'] .home-intro__search {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    padding: 0 var(--pad);
+    background: #f3eee5;
+
+    :deep(.search-bar__input-wrapper) { flex: 1; }
+    :deep(.search-bar__icon) { left: 0; color: #0b0e18; font-weight: 700; }
+
+    :deep(.search-bar__input) {
+        padding-left: 2.1rem;
+        padding-right: 0;
+        border: 0;
+        border-radius: 0;
+        color: #0b0e18;
+        font-size: 1rem;
+        font-weight: 600;
+        box-shadow: none;
+
+        &::placeholder { color: #4a4640; font-size: 1rem; }
+        &:focus-visible { outline: 3px solid #0b0e18; outline-offset: 2px; }
+    }
+}
+
+html[data-mode='anime'] .home-intro__text {
+    grid-column: 2 / -1;
+    grid-row: 1;
+    padding: 0.875rem var(--pad) 0;
+}
+
+html[data-mode='anime'] .home-intro__themes {
+    grid-column: 2 / -1;
+    grid-row: 2;
+    gap: 4px;
+    padding: 0.5rem var(--pad) 0.875rem;
+
+    .chip {
+        padding: 0 1rem;
+        border: 0;
+        border-radius: 0;
+        background: #192236;
+        color: #f3eee5;
+        font-size: 0.9375rem;
+        font-weight: 700;
+
+        &:hover { background: #26324d; color: #f3eee5; }
+    }
+
+    .chip--copper {
+        background: #e0a083;
+        color: #1b1420;
+
+        &:hover { background: #c27a5b; color: #1b1420; }
+    }
+}
+
+html[data-mode='anime'] .home-intro__themes-title { margin-right: 0.75rem; }
+
+html[data-mode='anime'] .home-empty { padding: 2.5rem var(--gutter); }
+
+@media screen and (max-width: 1023px) {
+    html[data-mode='anime'] .home-intro { grid-template-columns: minmax(0, 1fr); }
+
+    html[data-mode='anime'] .home-intro__text,
+    html[data-mode='anime'] .home-intro__search,
+    html[data-mode='anime'] .home-intro__themes {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    html[data-mode='anime'] .home-intro__text { padding: 0.75rem 1rem; }
+    html[data-mode='anime'] .home-intro__search { min-height: 56px; padding: 0 1rem; }
+
+    html[data-mode='anime'] .home-intro__themes {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin: 0;
+        padding: 0.5rem 1rem;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar { display: none; }
+        > * { flex-shrink: 0; }
+    }
+
+    html[data-mode='anime'] .home-intro__themes-title { display: none; }
 }
 </style>

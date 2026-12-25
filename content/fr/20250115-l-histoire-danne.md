@@ -9,6 +9,18 @@ tags: ["société", "opinion"]
 summary: "Anne, fragilisée par un cancer du cerveau, le VIH et un divorce, a perdu 830 000 euros dans une arnaque au faux Brad Pitt. Elle a ensuite été lynchée sur les réseaux sociaux. Ce billet demande du respect pour les victimes."
 ---
 
+::scene
+---
+draw: ["feed", "Brad Pitt", "mèmes"]
+steps:
+  - "Anne est victime d'un « brouteur » qui se fait passer pour Brad Pitt."
+  - "Il lui a extorqué 830 000 euros en un an et demi."
+  - "Après un reportage, Twitter tourne l'affaire en dérision."
+  - "Des extraits deviennent des mèmes, le hashtag devient viral."
+  - "Les escrocs ont été identifiés. L'affaire part du Bénin, mon pays."
+---
+::
+
 _Préambule : cette sombre histoire d'arnaque au faux Brad Pitt trouve ses racines dans mon pays d'origine, le Bénin. Aux dernières nouvelles, les autorités compétentes ont été informées de cette affaire, les escrocs responsables ayant été identifiés par Find My Scammer. Ils iront donc probablement faire un long séjour en prison, et la justice sera rendue, car ces individus ne représentent en rien les valeurs traditionnelles de respect, de dignité humaine et d'hospitalité propres au Bénin._
 
 _On peut donc en parler avec la paix du cœur, sans exploiter le désarroi et le désespoir des victimes._
@@ -21,6 +33,18 @@ Un exemple récent en illustre parfaitement les excès : l'affaire Anne. Une fem
 
 Des extraits du reportage, souvent sortis de leur contexte, ont circulé. Les passages les plus frappants ont été transformés en mèmes et ont nourri une surenchère de blagues et de détournements. Le hashtag « Brad Pitt » est devenu viral, alimenté par des commentaires moqueurs et des parodies parfois cruelles. [Ce phénomène s'auto-alimente](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique), chacun cherchant à surpasser les autres dans sa « contribution ».
 
+::scene
+---
+draw: ["phone", "La mère", "Brad Pitt", "Son agent"]
+steps:
+  - "Anne luttait contre un cancer du cerveau et sortait d'un divorce."
+  - "En 2023, elle découvre les réseaux sociaux."
+  - "Une femme lui écrit et prétend être la mère de Brad Pitt."
+  - "Puis viennent le faux Brad Pitt, son agent, de faux passeports."
+  - "Il annonce un cancer du rein, et elle transfère 830 000 euros."
+---
+::
+
 ## Comment Anne est tombée dans l'arnaque au faux Brad Pitt
 
 Avant même cette affaire, Anne vivait déjà des épreuves difficiles. Elle luttait contre un cancer du cerveau, était atteinte du VIH et venait de traverser un divorce éprouvant. En 2023, elle découvre les réseaux sociaux, un monde où elle est encore novice, ignorante des nombreux pièges qui s'y cachent : manipulations d'images, usurpation d'identité, [deep fakes](/fr/20250604-liaetmoi), etc.
@@ -28,6 +52,18 @@ Avant même cette affaire, Anne vivait déjà des épreuves difficiles. Elle lut
 Tout commence par un message anodin d'une femme prétendant être la mère de Brad Pitt. Cette personne établit une relation de confiance avec Anne, lui écrivant régulièrement. Progressivement, d'autres personnages sont introduits dans l'histoire : Brad Pitt lui-même, son agent, son manager. Les escrocs ne manquent pas d'ingéniosité. Ils fabriquent de faux articles de presse, des vidéos truquées, des documents officiels et même de faux passeports. Ils utilisent [des numéros de téléphone américains](/fr/20260831-faux-mail-renouvellement-zoho-358-dollars) pour renforcer l'illusion.
 
 Le piège se referme lorsque le faux Brad Pitt annonce souffrir d'un cancer du rein. Anne, touchée par cette annonce, commence à répondre aux demandes financières qui lui sont adressées. En un an et demi, elle transfère au total 830 000 euros, persuadée d'aider une célébrité en détresse.
+
+::scene
+---
+draw: ["number", 6, "m²"]
+steps:
+  - "Cette affaire a laissé Anne sans ressources."
+  - "Les réseaux sociaux se moquent d'elle au lieu de condamner l'arnaque."
+  - "La plupart des gens ne savent pas ce qu'elle a vécu."
+  - "Aujourd'hui, elle vit dans un box de 6 m²."
+  - "Si votre post ne fera pas de bien, continuez à scroller."
+---
+::
 
 ## Après l'arnaque, le lynchage numérique
 

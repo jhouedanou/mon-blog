@@ -8,9 +8,32 @@ searchIntent: "Comment gérer l'informaticien d'un client qui complique une mise
 tags: ["opinion", "gestion de projet", "développement", "méthode"]
 ---
 
+::scene
+---
+draw: ["mail", "faits"]
+steps:
+  - "Il faut parfois remettre l'IT d'un client à sa place."
+  - "Ça se fait par mail, tout le monde en copie, avec des faits, sans crier."
+  - "La recette est validée, le client est content."
+  - "Il ne reste que la mise en ligne, et le dernier obstacle, l'IT du client."
+---
+::
+
 Il faut parfois remettre l'IT d'un client à sa place, et ça se fait par mail, avec tout le monde en copie et avec des faits, sans crier.
 
 On a un projet à déployer chez un client et tout se passe bien, la recette est validée, le client est content et il ne reste que la mise en ligne. C'est à ce moment qu'arrive le dernier obstacle, l'IT du client.
+
+::scene
+---
+draw: ["swap", "la base", "sa base"]
+steps:
+  - "Plus il est junior, moins il connaît, et plus il est chiant."
+  - "L'expérimenté pose deux questions, lit le README et déploie."
+  - "J'envoie le mail de mise en production, tout est préparé."
+  - "Il répond qu'il a créé sa propre base de données de son côté."
+  - "Personne n'a demandé une deuxième base, et ensuite il demande s'il fallait."
+---
+::
 
 ## L'IT junior du client
 
@@ -26,6 +49,18 @@ La réponse tient en deux points. D'abord une variable est vide, ensuite il a cr
 
 Relisez la phrase. L'application est livrée avec sa base, déjà sécurisée, et personne n'a demandé une deuxième base, mais il en a créé une, il l'a branchée, et ensuite il demande s'il fallait.
 
+::scene
+---
+draw: ["layers", "La variable", "La base", "La configuration", "Les comptes"]
+steps:
+  - "La variable vide était normale, elle se génère après le déploiement."
+  - "Retour à la base prévue, et l'application redémarre en boucle."
+  - "Une valeur de test est restée en place."
+  - "Les comptes administrateur ne fonctionnent plus, le sien compris."
+  - "Plus d'une dizaine de messages, alors que quatre suffisaient à mon avis."
+---
+::
+
 ## Ce que cette base a coûté
 
 Voici la suite, dans l'ordre.
@@ -36,6 +71,18 @@ Voici la suite, dans l'ordre.
 - **Les comptes.** Une fois le site en ligne, les comptes administrateur ne fonctionnent plus, le sien compris. C'est normal aussi, puisque ces comptes avaient été créés dans la base qu'il avait inventée.
 
 Il a fallu plus d'une dizaine de messages au total, alors qu'à mon avis, sans la base surprise, quatre suffisaient.
+
+::scene
+---
+draw: ["checklist", "Pas de WhatsApp", "Tous en copie", "Des faits"]
+steps:
+  - "Je ne me fâche pas, j'applique trois règles."
+  - "Je ne réponds pas sur WhatsApp, la réponse part par mail."
+  - "Je mets tout le monde en copie, pour que tous lisent la même version."
+  - "Je pointe des faits : la preuve, puis les actions, une par ligne."
+  - "Et ça marche, il a posé deux bonnes questions et le site était en ligne."
+---
+::
 
 ## Mes trois règles
 
@@ -66,6 +113,18 @@ J'utilise la même méthode pour vérifier un livrable annoncé comme terminé, 
 Au milieu du fil, il a lu la documentation et il a alors posé deux bonnes questions, précises, sur l'état de la base. J'ai répondu point par point, et le site était en ligne peu après.
 
 Le but est de l'amener sur les faits, parce que sur les faits il travaille bien.
+
+::scene
+---
+draw: ["wave", "4, 3, 2, 1"]
+steps:
+  - "En 1997, LL Cool J invite un nouveau rappeur, Canibus, sur « 4, 3, 2, 1 »."
+  - "Canibus lui demande son micro, et LL le prend pour un défi."
+  - "L'IT junior fait pareil, il veut sa base sur le projet d'un autre."
+  - "LL a répondu sur le disque, comme mon mail avec tout le monde en copie."
+  - "Sur le morceau d'un autre, on pose son couplet et on rend le micro."
+---
+::
 
 ## Canibus, LL Cool J et le micro
 

@@ -1,7 +1,7 @@
 <template>
   <div class="article-wrapper" v-if="article">
     <ClientOnly>
-      <ReadingBar :key="article._path" :title="article.title" />
+      <ReadingBar :key="article._path" :title="article.title" :scenes="hasScenes" />
     </ClientOnly>
 
     <section class="article-hero" :class="{ 'article-hero--full': !article.image, 'article-hero--scenes': hasScenes && article.image }">
@@ -10,7 +10,7 @@
         <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <p class="article-header__meta">
           <!-- Signature visible : confirme en HTML l'auteur déclaré en JSON-LD. -->
-          <NuxtLink :to="servicePath('/a-propos', locale)" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
+          <NuxtLink to="/a-propos" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
           <span aria-hidden="true">·</span>
           <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
           <template v-if="readingTime">
@@ -18,16 +18,11 @@
             <span>{{ readingTime }} {{ $t('readingTime') }}</span>
           </template>
         </p>
-        <!-- Billet au nouveau modèle : ses scènes sont dans le texte (blocs ::scene). -->
-        <p v-if="hasScenes" class="article-header__modes">
-          <button type="button" class="btn btn--primary when-anime article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
-          <button type="button" class="btn btn--secondary when-anime" @click="toggle">{{ $t('readPlain') }}</button>
-          <button type="button" class="btn btn--secondary when-classic" @click="toggle"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
-        </p>
-        <p v-else-if="hasAnimatic" class="article-header__modes">
-          <button v-if="animated" type="button" class="btn btn--secondary" @click="toText">{{ $t('readText') }} <i class="material-icons" aria-hidden="true">arrow_downward</i></button>
-          <button v-else type="button" class="btn btn--secondary" @click="showScenes"><i class="material-icons" aria-hidden="true">play_arrow</i> {{ $t('animaticOpen') }}</button>
-        </p>
+        <!-- Le lecteur choisit : le texte, ou les scènes seules (blocs ::scene). -->
+        <div v-if="hasScenes" class="article-header__modes">
+          <ReadingSwitch />
+          <button v-if="view === 'animation'" type="button" class="btn btn--secondary article-header__play" @click="player.toggle"><i class="material-icons" aria-hidden="true">{{ playing ? 'pause' : 'play_arrow' }}</i> {{ playing ? $t('scenePause') : $t('scenePlay') }}</button>
+        </div>
         <div v-if="articleTags.length" class="article-header__tags" :aria-label="$t('articleTagsLabel')">
           <NuxtLink
             v-for="tag in articleTags"
@@ -49,7 +44,6 @@
     </section>
 
     <!-- Les scènes ne viennent qu'au clic sur « Voir en animé » : le billet s'ouvre sur son texte. -->
-    <ArticleAnimatic v-if="animated" ref="animaticEl" :article="article" @skip="toText" />
 
     <div class="article-layout">
       <article ref="textEl" class="article-container" tabindex="-1">
@@ -66,6 +60,7 @@
         <!-- Hors de .article-content : la typographie du billet (liens soulignés,
              paragraphes, titres) ne doit pas déteindre sur ces blocs. -->
         <div class="article-after">
+          <p v-if="hasScenes && view === 'animation'" class="article-after__view"><button type="button" class="btn btn--primary" @click="toFullText">{{ $t('readFullText') }}</button></p>
           <div class="social-share">
             <p class="social-share__label">{{ $t('share') }}</p>
             <div class="sharethis-inline-share-buttons"></div>
@@ -105,8 +100,7 @@ import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick, provide, ref } from "vue";
-import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
-import ArticleAnimatic from "~/components/ArticleAnimatic.vue";
+import { dateLocale, translatedArticlePath, LOCALE_CODES } from "~/utils/i18n.js";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
@@ -122,8 +116,7 @@ import { useArticleImageText } from "~/composables/useImageText.js";
 import { useSeo } from "~/composables/useSeo.js";
 import { useJump } from "~/composables/useJump.js";
 import { useScenePlayer } from "~/composables/useScenePlayer.js";
-import { useViewMode } from "~/composables/useViewMode.js";
-import { isAnimatedInText } from "~/data/animatics/index.js";
+import { useReadingView } from "~/composables/useReadingView.js";
 import { ARTICLE_LIST_FIELDS } from "~/utils/content-fields.js";
 import {
   THEME_DEFINITIONS,
@@ -140,21 +133,6 @@ const localePath = useLocalePath();
 const imgText = useArticleImageText();
 const textEl = ref(null);
 const toText = useJump(textEl, 96);
-const hasAnimatic = !isAnimatedInText(route.path);
-const animated = ref(false);
-const animaticEl = ref(null);
-const toScenes = useJump(computed(() => animaticEl.value?.$el));
-async function showScenes() {
-  animated.value = true;
-  await nextTick();
-  toScenes();
-  window.gtag?.("event", "animatic_open", { article: route.path.split("/").pop() });
-}
-const { untranslatedSlugs } = useAppConfig();
-// Langues où ce billet existe : le chinois seulement s'il est traduit.
-const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)
-  ? [...LOCALE_CODES, ...CHINESE_LOCALES]
-  : LOCALE_CODES;
 
 // Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
 // requête sur la page suivante et affichait « Article introuvable ». La clé de
@@ -182,8 +160,8 @@ const { data: allArticles } = await useAsyncData(`all-articles-${locale.value}`,
 );
 
 // Nouveau modèle : le billet porte ses scènes dans son texte (blocs `::scene`,
-// components/content/Scene.vue). Il suit alors le mode animé ou classique du site.
-const { mode, toggle } = useViewMode();
+// components/content/Scene.vue). Le lecteur choisit entre le texte et l'animation.
+const { view, choose } = useReadingView();
 const nodeText = (node) => (node.type === "text" ? node.value : (node.children || []).map(nodeText).join(""));
 // Une scène annonce la partie qui la suit : son titre est l'intertitre placé juste
 // après le bloc. La scène d'ouverture, en tête du billet, n'en a pas.
@@ -195,10 +173,14 @@ const chapters = computed(() => {
   return titles.map((title) => ({ title, number: title ? String(++n).padStart(2, "0") : "", total }));
 });
 const hasScenes = computed(() => chapters.value.length > 0);
-useState("article-scenes", () => false).value = hasScenes.value;
 const player = useScenePlayer();
 const { playing } = player;
-watch(mode, () => player.stop());
+watch(view, () => player.stop());
+// Après la dernière scène : le texte, depuis son début.
+async function toFullText() {
+  await choose("texte");
+  toText();
+}
 provide("scene-article", article.value);
 provide("scene-counter", { value: 0 });
 provide("scene-player", { ...player, chapters });
@@ -289,9 +271,9 @@ const metaDescription = computed(() =>
 // à Google avec des <link rel="alternate" hreflang>, en plus de la canonique.
 useHead(() => ({
   link: [
-    ...articleLocales.map((code) => ({
+    ...LOCALE_CODES.map((code) => ({
       rel: "alternate",
-      hreflang: HREFLANG[code] || code,
+      hreflang: code,
       href: canonicalUrl(translatedArticlePath(route.path, code) || route.path),
     })),
     {
@@ -481,6 +463,17 @@ function capitalize(text) {
     .article-header__tags,
     .article-header__themes { order: 2; }
   }
+}
+
+/* Texte ou animation, jamais les deux : l'animation cache le texte, son résumé et
+   son sommaire. Les scènes se suivent alors sans rien entre elles. */
+html[data-reading='animation'] .article-wrapper:has(.scene-slot) {
+  .article-summary,
+  :deep(.toc) { display: none; }
+
+  .article-content :deep(> div > *:not(.scene-slot)) { display: none; }
+  .article-content { margin: 0; padding: 0; }
+  .article-after__view { padding-top: 3rem; text-align: center; }
 }
 
 /* Article header */

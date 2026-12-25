@@ -7,11 +7,36 @@ searchIntent: "How can I use an old iMac as a free second screen for a Mac or a 
 tags: ["tutorial", "apple", "macos", "mac", "linux", "omarchy", "open-source", "hardware"]
 ---
 
+::scene
+---
+draw: ["screens", "Linux", "iMac"]
+steps:
+  - "OpenDisplay is a free, open source app."
+  - "It turns an old iMac into a monitor for a Linux PC."
+  - "Or a second screen for a newer Mac, even over Wi-Fi."
+  - "But the picture travels as compressed video, less sharp than a cable."
+  - "I did it on Linux, with my 2017 MacBook Pro running Omarchy."
+---
+::
+
 OpenDisplay is a free, open source app that turns an old iMac into a monitor for a Linux PC, or a second screen for a newer Mac, even over Wi-Fi. All you do is install a receiver on the iMac and a sender on the other machine. But the picture travels as compressed video, so it's less sharp and less smooth than a screen plugged in with a cable, and I give the numbers below.
 
 I did it with my 2017 MacBook Pro running Omarchy, and the iMac does show its extended desktop.
 
 ![On the left, the 2017 MacBook Pro running Omarchy, with the od-sender install and logs in the terminal. On the right, the iMac showing the MacBook's extended desktop](/images/articles/opendisplay-macbook-omarchy-imac.webp)
+
+::scene
+---
+draw: ["checklist", "Free", "Two apps", "An extra screen", "Wi-Fi or cable"]
+link: ["See OpenDisplay", "https://github.com/peetzweg/opendisplay"]
+steps:
+  - "Free: no subscription, no account, no dongle to buy."
+  - "A sender on the machine that draws the picture, a receiver on the iMac."
+  - "The computer sees the iMac as a monitor. You drag windows onto it."
+  - "Wi-Fi or cable between two Macs. From Linux, over the network only."
+  - "No server: one direct connection between the two machines."
+---
+::
 
 ## OpenDisplay in short
 
@@ -22,6 +47,18 @@ I did it with my 2017 MacBook Pro running Omarchy, and the iMac does show its ex
 - **No server**: one direct connection between the two machines.
 
 OpenDisplay also works with an iPhone, an iPad or an Android tablet. Here, I only cover the iMac.
+
+::scene
+---
+draw: ["photo", "/images/articles/opendisplay-macbook-omarchy-imac.webp"]
+steps:
+  - "The iMac must be from late 2015 or newer, on macOS 12 Monterey."
+  - "The Mac that sends must run macOS 14 Sonoma or later."
+  - "A Linux PC that sends needs a Wayland desktop. No X11."
+  - "My 2017 MacBook Pro stops at Ventura, too old to send."
+  - "Under Omarchy, it can be the sender: that's the setup in the photo."
+---
+::
 
 ## What you need
 
@@ -37,6 +74,19 @@ Two traps:
 - **An iMac from 2012 to 2014 cannot be the screen**: it does not get macOS Monterey. For that one, see [Sharp, which turns it into a second monitor for a Mac over an Ethernet cable](/en/20260929-sharp-vieil-imac-ecran-secondaire-ethernet).
 - **A Mac too old for Sonoma cannot send.** My 2017 MacBook Pro, for example, stops at macOS Ventura. Under [Omarchy](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017), though, it can be the sender: that's the setup in the photo. Hence the Linux case below.
 
+::scene
+---
+draw: ["checklist", "Download", "Applications", "Open", "Local Network"]
+link: ["Download the receiver", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "On the iMac, download OpenDisplayReceiver.dmg from GitHub."
+  - "Drag the app to Applications, or use Homebrew."
+  - "Open OpenDisplay Receiver. The app is signed and notarized by Apple."
+  - "Allow Local Network access when macOS asks."
+  - "The iMac now waits for a connection."
+---
+::
+
 ## Install the receiver on the iMac
 
 This step is the same in both cases.
@@ -51,6 +101,19 @@ Open **OpenDisplay Receiver**. Allow **Local Network** access when macOS asks. T
 
 The app is signed and notarized by Apple, so there's no warning on first launch, and it updates itself.
 
+::scene
+---
+draw: ["laptop", "Mac", "OpenDisplay"]
+link: ["Download the sender", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "On the newer Mac, install the sender, OpenDisplay.dmg."
+  - "Allow Screen Recording and Local Network."
+  - "Without them, the iMac stays black or does not show up, with no error."
+  - "Pick the iMac in the device list, then drag a window to it."
+  - "Link the two Macs with a cable, and OpenDisplay moves to it by itself."
+---
+::
+
 ## Case 1: the iMac as a second screen for a Mac
 
 1. On the newer Mac, install the sender: `OpenDisplay.dmg`, on the same GitHub page, or:
@@ -64,6 +127,19 @@ The app is signed and notarized by Apple, so there's no warning on first launch,
 4. Drag a window to the iMac. Arrange the screens in **System Settings → Displays**.
 
 To use a cable, link the two Macs with a Thunderbolt or Ethernet cable. A USB-C **data** cable works too if both Macs run a recent macOS (a charge-only cable does not work). OpenDisplay moves to the cable by itself, even mid-session.
+
+::scene
+---
+draw: ["terminal", "od-sender doctor", "od-sender list", "od-sender run --to iMac"]
+link: ["Download od-sender", "https://github.com/peetzweg/opendisplay/releases/latest"]
+steps:
+  - "The Linux sender is called od-sender, and it is in beta."
+  - "On Omarchy or Arch, you build the package that ships in the repository."
+  - "The official command failed on my machine, but from-checkout.sh works."
+  - "On another distribution, get the ready-made archive."
+  - "Then od-sender run extends the desktop onto the iMac. Ctrl + C stops it."
+---
+::
 
 ## Case 2: the iMac as a monitor for a Linux PC
 
@@ -98,6 +174,18 @@ od-sender run --to iMac   # extends the desktop onto the iMac
 ```
 
 After `--to`, type part of the name that `list` shows. On Omarchy, send a window to the iMac with **Super + Shift + →**. **Ctrl + C** stops everything and removes the virtual screen.
+
+::scene
+---
+draw: ["bars", ["Best", 30, "fps"], ["Fast", 58, "fps"]]
+steps:
+  - "The picture is compressed several hundred times."
+  - "On a 5K iMac, you choose between sharp and smooth."
+  - "About 30 frames per second on Best, 58 on Fast, with a softer picture."
+  - "From Linux, it's slower: 55 to 70 ms of latency to a 5K iMac."
+  - "Wi-Fi adds hitches, and there's no sound yet."
+---
+::
 
 ## What you lose in quality
 
@@ -142,11 +230,33 @@ A smaller resolution on the iMac also lightens the load.
 - a purple dot shows in the sending Mac's menu bar. That's normal: macOS tells you the screen is being recorded;
 - the iMac is still a computer that stays on: it uses more power than a plain screen.
 
+::scene
+---
+draw: ["speed", "Best", "Fast"]
+steps:
+  - "For reading, writing and coding, keep the defaults, on Best."
+  - "For sharp and smooth, move the iMac toward 'Larger Text'."
+  - "For video and animation, pick Fast on the sender."
+---
+::
+
 ## Which setting to pick
 
 - **Reading, writing, coding**: keep the defaults (**Best** on the sender, the default resolution on the iMac).
 - **Sharp and smooth**: on the iMac, in **System Settings → Displays**, go one or two steps toward "Larger Text".
 - **Video and animation**: pick **Fast** on the sender.
+
+::scene
+---
+draw: ["sides", "Sharp", "OpenDisplay"]
+steps:
+  - "Sharp does the same job, but only between two Macs."
+  - "It sends still text losslessly, and sound, but it needs a cable."
+  - "OpenDisplay works over Wi-Fi and accepts a Linux PC as the sender."
+  - "Between two Macs on a cable, Sharp gives sharper text."
+  - "For a Linux PC or a Wi-Fi link, OpenDisplay is the only one that works."
+---
+::
 
 ## OpenDisplay or Sharp?
 

@@ -10,7 +10,30 @@ summary: "Un intérim à la tête d'une petite équipe à Abidjan, un client fur
 tags: ["opinion", "société", "management"]
 ---
 
+::scene
+---
+draw: ["meeting"]
+steps:
+  - "L'année dernière, j'ai appris que j'étais un harceleur moral."
+  - "Et un manager toxique."
+  - "Une simple réunion un lundi matin a suffi."
+  - "L'histoire est terminée, je peux enfin la raconter tranquillement."
+---
+::
+
 J'ai appris l'année dernière, un peu par hasard et sans l'avoir demandé, que j'étais un harceleur moral et un manager toxique. Je n'ai pas eu besoin de passer un test de personnalité pour ça, une simple réunion un lundi matin a suffi. Comme l'histoire est terminée depuis un moment et que les principaux intéressés ont quitté l'entreprise, je peux enfin la raconter tranquillement.
+
+::scene
+---
+draw: ["curve", "down"]
+steps:
+  - "On me demande d'assurer l'intérim à la tête d'une petite équipe."
+  - "Les deadlines sont traitées comme de simples suggestions."
+  - "Les visuels générés par IA ont des personnages à six doigts."
+  - "À chaque remarque, « le manager est censé nous protéger »."
+  - "La facture, plusieurs millions de francs CFA et des clients partis."
+---
+::
 
 ## Le décor
 
@@ -22,6 +45,18 @@ Un client nous envoie sa charte graphique ? Elle est ignorée, et on me fait com
 
 Côté entreprise, la facture se chiffre en plusieurs millions de francs CFA et en clients qui sont partis en claquant la porte.
 
+::scene
+---
+draw: ["chat", "pourquoi ?", "harcèlement"]
+steps:
+  - "Un samedi, une grosse activation pour un client se passe mal."
+  - "Le lundi, je demande poliment ce qui s'est passé. « Pourquoi ? »"
+  - "On me répond que c'est « une campagne de harcèlement moral »."
+  - "J'ai lu l'article 5 du Code du travail ivoirien."
+  - "Le harcèlement moral existe, le mot ne devrait pas servir de joker."
+---
+::
+
 ## La question de trop
 
 Le point de rupture arrive un samedi, jour d'une grosse activation pour un client. Elle se passe mal. Le dimanche, le client m'appelle, furieux, et je passe ma journée à éteindre l'incendie avec toute la diplomatie dont je suis capable. Le lundi, je demande à la personne concernée, toujours poliment, ce qui s'est passé. Pas de cris, pas de bureau renversé. Des faits, des chiffres, et une question assez simple : « pourquoi ? ».
@@ -32,9 +67,32 @@ J'ai compris ce jour-là que le logiciel du management avait reçu une mise à j
 
 Par acquit de conscience, je suis quand même allé lire le Code du travail ivoirien. Son [article 5](https://loidici.biz/?p=1690) parle de « comportements abusifs », de « menaces », d'« intimidations », d'« agissements répétés à l'encontre d'un salarié ». Je n'y ai pas trouvé « a demandé pourquoi le client l'appelait un dimanche ». Le harcèlement moral existe, des gens en souffrent pour de vrai, et c'est bien pour ça que le mot ne devrait pas servir de joker à chaque fois qu'un travail est mal fait. J'avais fait le même exercice de lecture pour [la géolocalisation des salariés](/fr/20250705-cherscommerciaux), avec le même constat : le texte dit rarement ce qu'on lui fait dire au bureau.
 
+::scene
+---
+draw: ["clock", "dimanche soir"]
+steps:
+  - "Je raconte ça sur le ton de la blague."
+  - "Mais ces quelques mois n'ont pas été faciles pour moi."
+  - "Quand on vous dit toxique, vous finissez par vous poser la question."
+  - "J'ai mis du temps à en rire."
+---
+::
+
 ## Ce que ça m'a fait
 
 Je raconte tout ça sur le ton de la blague, mais je ne vais pas faire le fier : ces quelques mois n'ont pas été faciles pour moi. Quand on vous dit que vous êtes toxique, vous finissez par vous poser la question pour de bon, et ce n'est pas une question agréable à se poser un dimanche soir. J'ai mis du temps à en rire. Ce billet est la preuve que j'y suis arrivé, à peu près.
+
+::scene
+---
+draw: ["folder", "le dossier"]
+steps:
+  - "Le manager accusé ne dit plus rien en réunion."
+  - "Il garde ça pour le jour où il faudra recruter."
+  - "L'intéressé ne saura jamais ce qu'on pense de son travail."
+  - "Puis viennent les étiquettes, « les jeunes d'aujourd'hui »."
+  - "Chaque livrable bâclé ajoute une ligne au dossier."
+---
+::
 
 ## Ce que le mot change au bureau
 
@@ -43,6 +101,18 @@ Avec le recul, j'ai surtout vu ce que ce mot fait à une équipe une fois qu'il 
 Le manager qui a pris un « harcèlement moral » dans la figure ne dit plus rien en réunion. Il garde ça pour la machine à café, pour le bureau du directeur, et surtout pour le jour où il faudra recruter. L'intéressé, lui, ne saura jamais ce qu'on pense de son travail, ce qui reste la méthode la plus sûre pour ne pas s'améliorer.
 
 Ensuite viennent les étiquettes. Il suffit de deux ou trois expériences de ce genre pour qu'un employeur se mette à parler des « jeunes d'aujourd'hui », des « créatifs » ou de « ceux qui sortent de telle école ». Tout le monde a déjà entendu ces phrases dans un bureau. C'est injuste, évidemment : on fait payer à quelqu'un les six doigts d'un autre. Mais ça se passe comme ça, et chaque livrable bâclé ajoute une ligne au dossier.
+
+::scene
+---
+draw: ["checklist", "regarder ailleurs", "fêter les départs", "sourire"]
+steps:
+  - "La solution de facilité, c'est de ne plus rien demander à personne."
+  - "Règle numéro 1, si un projet coule, regardez ailleurs."
+  - "Règle numéro 2, un client s'en va en hurlant, fêtez son départ."
+  - "Règle numéro 3, l'argent s'évapore, souriez."
+  - "Ce sera peut-être la fin de votre boîte, mais personne ne se plaindra."
+---
+::
 
 ## Comment rester un manager « cool » quand tout coule
 
@@ -62,6 +132,17 @@ L'argent s'évapore ? Souriez, le stress est mauvais pour le teint, et la rentab
 
 En résumé, ne posez plus de questions. Devenez un manager qui ne voit rien, n'entend rien et ne dit rien. Ce sera peut-être la fin de votre boîte, mais au moins personne ne se plaindra de votre toxicité pendant que le navire coule.
 
+::scene
+---
+draw: ["bulb"]
+steps:
+  - "Ceux qu'il faut plaindre le plus font bien leur travail."
+  - "Quand le client claque la porte, il la claque pour tout le monde."
+  - "Celui qui se donne du mal se demande pourquoi il se fatigue."
+  - "Se taire pour avoir la paix, c'est laisser tomber ceux qui bossent."
+---
+::
+
 ## Ceux qui paient vraiment
 
 J'ai dit que la période avait été pénible pour moi, mais dans cette histoire, ceux qu'il faut plaindre le plus sont ceux qui font bien leur travail.
@@ -69,6 +150,18 @@ J'ai dit que la période avait été pénible pour moi, mais dans cette histoire
 Quand le client claque la porte, il la claque pour tout le monde, y compris pour celui qui avait rendu sa partie à l'heure. Quand le prochain recruteur lira « community manager » sur un CV, il pensera aux six doigts avant de penser au candidat. Et celui qui se donne du mal finit par se demander pourquoi il se fatigue, puisque personne ne demande rien à son voisin.
 
 Se taire pour avoir la paix, c'est laisser tomber ceux qui bossent.
+
+::scene
+---
+draw: ["mail", "date"]
+steps:
+  - "Je n'ai pas réussi à appliquer les trois règles."
+  - "J'ai accepté d'être le méchant et continué à demander des comptes."
+  - "Mes demandes partent par email, avec une date."
+  - "Mes développeurs bossent, progressent et livrent."
+  - "Dire clairement ce qu'on attend des gens, c'est les respecter."
+---
+::
 
 ## Ce que j'ai fait à la place
 

@@ -7,9 +7,33 @@ searchIntent: "Why does a site lose its SEO after migrating from WordPress to Nu
 tags: ["dev", "tutorial", "seo", "nuxt", "cloudflare"]
 ---
 
+::scene
+---
+draw: ["curve", "down", "SEO"]
+steps:
+  - "I left WordPress for Nuxt in October 2024."
+  - "I hadn't written about the SEO I lost after the migration."
+  - "The main problem came from the addresses, more than from Nuxt."
+  - "A single post changed URL four times."
+  - "For nearly two years, the old addresses led nowhere."
+---
+::
+
 This blog changed engines in October 2024. At the time I wrote about [why I was leaving WordPress for Nuxt](/en/20241005-on-fait-un-peu-le-menage), then about [the result, a flat-file blog with no database](/en/20241021-pendaison-de-cremaillere). What I didn't write about is the SEO I lost after the migration. In fact, I only fully understood it today, going back through the site's Git history, commit by commit, and rebuilding the site as it was at different dates.
 
 The main problem came from the addresses, more than from Nuxt. A single post changed URL four times, and for nearly two years, the old addresses led nowhere.
+
+::scene
+---
+draw: ["swap", "www"]
+steps:
+  - "Back on WordPress, the blog lived at www.houedanou.com."
+  - "Those are the addresses Google had indexed."
+  - "The new site has always lived on houedanou.com, without the www."
+  - "That alone was an address change for the whole site."
+  - "Only the last posts from the WordPress days were carried over."
+---
+::
 
 ## What Google knew before the migration
 
@@ -22,6 +46,18 @@ https://www.houedanou.com/2022/09/cette-application-nest-pas-disponible-dans-vot
 Those are the addresses Google had indexed, and the ones that links from other sites pointed to.
 
 The new site, on the other hand, has always lived on `houedanou.com`, without the `www`. That alone was an address change for the whole site. And only the last posts from the WordPress days were carried over to the new site: the oldest post online today is from September 5, 2024.
+
+::scene
+---
+draw: ["layers", "/2024/09/djamo…", "/fr/2024/09/djamo…", "/fr/djamo…", "/fr/20240905-djamo…"]
+steps:
+  - "With Nuxt Content, where a file sits becomes the page's address."
+  - "So organizing your files differently means changing your addresses."
+  - "I did it three times."
+  - "Without a redirect, every change creates a new page for Google."
+  - "The old one drops out of the index, and its links become useless."
+---
+::
 
 ## One post, four addresses
 
@@ -38,6 +74,18 @@ The English version followed the same path, with one more detour: it was deleted
 
 Without a redirect, every change creates a new page as far as Google is concerned. It discovers an address it doesn't know, the old one drops out of the index, and the links pointing to the old one become useless.
 
+::scene
+---
+draw: ["browser", "houedanou.com/2024/09/djamo…", "500"]
+steps:
+  - "The answer depended on the period, and none of them was the right one."
+  - "From October 2024 to March 2026, a 500 error."
+  - "Then an 'Article not found' page, served with a 200 code."
+  - "Google calls that a soft 404. It lasted five months."
+  - "For the old WordPress, on www, a 522 error until October 18, 2026."
+---
+::
+
 ## What a visitor found at an old address
 
 The answer depended on the period, and none of them was the right one.
@@ -52,6 +100,18 @@ When `robots.txt` answers with a server error, [Google stops crawling the site f
 
 **And for the old WordPress, on `www`: a 522 error, until October 18, 2026.** `www.houedanou.com` didn't redirect to `houedanou.com`. Cloudflare received the request and found no server behind it. Every old link to the WordPress site landed on that error.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "The addresses were the bulk of the problem."
+  - "Going back through the history, I found a series of small flaws."
+  - "No canonical tag, the one that tells Google the reference address."
+  - "Three main headings (H1) per article, broken share previews."
+  - "And a temporary redirect on every page."
+---
+::
+
 ## The other missing signals
 
 The addresses were the bulk of the problem, but going back through the history, I found a series of small flaws that didn't help:
@@ -61,6 +121,18 @@ The addresses were the bulk of the problem, but going back through the history, 
 - **Broken share previews.** Until September 2026, the share image was a relative path to a WebP file, a format X and LinkedIn don't display.
 - **A meta description that asked a question.** From July to October 2026, the site showed the `searchIntent` field (the question the post answers) in search results instead of the summary.
 - **A temporary redirect on every page.** From April to September 2026, Cloudflare answered with a 307 redirect from `/a-propos` to `/a-propos/`, while the canonical tag declared the version without the trailing slash.
+
+::scene
+---
+draw: ["checklist", "301 redirects", "www redirected", "a real 404", "accurate sitemap"]
+steps:
+  - "51 old addresses redirect with a 301. That's the fix that matters most."
+  - "Since October 18, 2026, www redirects to the domain without www."
+  - "An address with no equivalent should answer 404."
+  - "The sitemap now lists each post only once."
+  - "And the tags, one by one. Nothing spectacular, but all of it was missing."
+---
+::
 
 ## How I got my SEO back
 
@@ -111,10 +183,33 @@ The sitemap now lists each post only once, with its real publication or update d
 
 A canonical tag on every page, the language declared correctly on the English pages, a single H1, a 120 to 160 character description for every post, 1200 × 630 pixel JPEG share images. Nothing spectacular, but all of it was missing.
 
+::scene
+---
+draw: ["folder", "WordPress", "out"]
+steps:
+  - "The posts from the WordPress days aren't on the new site."
+  - "So their addresses have nowhere to redirect to."
+  - "Three posts were also deleted along the way."
+  - "Their addresses answer 404, and that's the right answer."
+---
+::
+
 ## What I didn't get back
 
 - **The posts from the WordPress days.** They aren't on the new site, so their addresses have nowhere to redirect to. To recover them, I'd need the exact list of their addresses: a WordPress export, or the 404 pages in Search Console.
 - **Three posts deleted along the way**: "A scam to steal your password", "Trolls are clowns" and "How I built my site with Nuxt 3". Their addresses answer 404, and that's the right answer.
+
+::scene
+---
+draw: ["bars", ["SEO", 92], ["Accessibility", 100], ["Performance", 59]]
+steps:
+  - "I audited the live site on October 18, 2026."
+  - "The 344 addresses in the sitemap all answered 200."
+  - "Lighthouse gives 92/100 for SEO and 100/100 for accessibility."
+  - "But only 59/100 for performance on the home page."
+  - "The real rankings can only be read in Search Console."
+---
+::
 
 ## Where the site stands today
 
@@ -124,6 +219,18 @@ I audited the live site on October 18, 2026. The details are in the repository: 
 - **What's holding it back.** Lighthouse, in simulated mobile, gives 92/100 for SEO and 100/100 for accessibility, but only 59/100 for performance on the home page and 58/100 on an article. The largest visible element takes 5 to 7 seconds to show up. Part of the delay comes from third-party scripts: Google Tag Manager and the Infolinks ads block the browser for 230 to 330 milliseconds.
 - **What I need to keep an eye on.** Since October 13, the site automatically sends visitors whose browser isn't set to French to the English version. Google's bots aren't redirected, so indexing isn't affected. But Google [advises against this kind of redirect](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites){target="_blank" rel="noopener"}, and prefers a simple language switcher button.
 - **What I don't have yet.** The real rankings, query by query, can only be read in Search Console. Search engines block automated queries, and a tool searching from the United States says nothing about Google's results in France or Côte d'Ivoire. The next check-in will use the Search Console numbers: 404 pages, excluded pages, and how clicks evolve on the redirected posts.
+
+::scene
+---
+draw: ["flow", "old URL", "301", "right post"]
+steps:
+  - "With Nuxt Content, renaming a file means moving a page."
+  - "Before you reorganize, rename or delete, write the redirect."
+  - "If you forgot, Git history keeps a record of every old address."
+  - "I'll check in again in a few weeks, with the Search Console numbers."
+  - "If the curve doesn't climb back up, you'll hear about it."
+---
+::
 
 ## What I take away from it
 

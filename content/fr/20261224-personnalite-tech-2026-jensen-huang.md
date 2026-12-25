@@ -7,11 +7,36 @@ searchIntent: "Qui est la personnalité tech de l'année 2026, pourquoi Jensen H
 tags: ["opinion", "tech", "ia", "afrique"]
 ---
 
+::scene
+---
+draw: ["versus", "Amodei", "Huang"]
+steps:
+  - "Désolé M. Amodei, mais Jensen Huang est l'homme de l'année."
+  - "Le 10 décembre, Time a désigné Dario Amodei, le patron d'Anthropic."
+  - "Moi, ma personnalité tech de l'année, c'est le patron de Nvidia."
+  - "Et je l'ai choisi l'année où on a le plus parlé de lui."
+  - "Pour autre chose que ses puces."
+---
+::
+
 Désolé M. Amodei, mais Jensen Huang est l'homme de l'année.
 
 Bon, je sais, le 10 décembre, Time a désigné [Dario Amodei, le patron d'Anthropic, personnalité de l'année 2026](https://www.wsbtv.com/news/trending/time-person-year-who-is-anthropic-ceo-dario-amodei/ODYT3IOMOFDQRFL5RDNLDONSGE/){target="_blank" rel="noopener"}. Moi, ma personnalité tech de l'année, c'est le patron de Nvidia.
 
 Et je l'ai choisi l'année où on a le plus parlé de lui pour autre chose que ses puces.
+
+::scene
+---
+draw: ["jensen", "return"]
+tone: creme
+steps:
+  - "Le 12 novembre, Nvidia annonçait la démission de Jensen Huang."
+  - "Le 17, le conseil « n'a pas l'intention de réintégrer Jensen »."
+  - "Et le 23, il était de nouveau PDG. Onze jours."
+  - "On ne met pas dehors le patron d'un des sept géants de la tech."
+  - "Nvidia est tombée quatrième des capitalisations. Quatrième, quand même."
+---
+::
 
 ## L'année de Jensen Huang
 
@@ -23,17 +48,54 @@ Depuis, [un investisseur poursuit les administrateurs](https://finance.yahoo.com
 
 Ma lecture est plus simple. On ne met pas dehors le patron d'une entreprise des « Magnificent 7 », les sept géants de la tech qui portent la bourse américaine. Alors oui, je sais, le 7 décembre l'action était 45 % sous son record d'octobre, et Nvidia est tombée ce jour-là [à la quatrième place des capitalisations](https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/){target="_blank" rel="noopener"}, avec environ 3 160 milliards de dollars. Quatrième, quand même.
 
+::scene
+---
+draw: ["chip", "Nvidia"]
+steps:
+  - "Dario Amodei mérite sa couverture."
+  - "Mais Claude tourne en partie sur des puces Nvidia."
+  - "Sans ces puces, une bonne partie de mes outils d'IA n'existerait pas."
+  - "L'image de Jensen Huang en a pris un coup cette année."
+  - "Nous qui utilisons l'IA, on ne peut pas se passer de ce qu'il a construit."
+---
+::
+
 ## Pourquoi pas Dario Amodei
 
 Dario Amodei mérite sa couverture. Mais Claude tourne en partie sur des puces Nvidia, puisque Anthropic, Microsoft et Nvidia ont signé [un partenariat en novembre 2025](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships){target="_blank" rel="noopener"}. Sans les cartes graphiques de Jensen Huang, une bonne partie des outils d'IA que j'utilise chaque jour n'existerait pas, ou coûterait beaucoup plus cher.
 
 Son image en a pris un coup cette année, mais nous qui utilisons l'IA, on ne peut pas se passer de ce qu'il a construit.
 
+::scene
+---
+draw: ["jacket", "Omarchy"]
+steps:
+  - "En octobre, je boycottais Omarchy, la distribution Linux de DHH."
+  - "Deux jours plus tard, je l'installais, et j'ai retourné ma veste."
+  - "J'avais mélangé ce que vaut l'outil et ce que je pense de son auteur."
+  - "J'en retiens qu'il me faut moins de commérages et plus de création."
+  - "Ces gens ne savent pas que j'existe, et ce qu'ils ont créé me rend service."
+---
+::
+
 ## Ce qu'Omarchy m'a appris
 
 En octobre, j'ai annoncé que je [boycottais Omarchy](/fr/20261008-omarchy-dhh-homme-dotfiles), la distribution Linux de DHH, à cause de ce qu'il écrit sur l'immigration. Deux jours plus tard, je l'installais sur mon MacBook Pro 2017, et j'ai [retourné ma veste](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017) en reconnaissant que j'avais mélangé deux questions, ce que vaut l'outil et ce que je pense de son auteur.
 
 J'en retiens qu'il me faut moins de commérages et plus de création. Ces gens ne savent pas que j'existe. J'ai mes projets et mes problèmes de [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, ils ont les leurs, et ce qu'ils ont créé me rend service tous les jours.
+
+::scene
+---
+draw: ["jensen", "makers"]
+tone: cuivre
+steps:
+  - "Nous avons une multitude d'intellectuels, et très peu de gens qui créent."
+  - "Une minorité le fait quand même."
+  - "Un assistant d'IA, une formation à la tech, un magazine numérique."
+  - "Des drones pour les planteurs, une bibliothèque de campagnes marketing."
+  - "Une application de paiement, et des financements pour les startups."
+---
+::
 
 ## En Afrique, on parle beaucoup
 
@@ -49,9 +111,31 @@ Une minorité le fait quand même :
 - [Hassan Bourgi et Régis Bamba](https://techeconomy.ng/djamo-secures-17m/){target="_blank" rel="noopener"} ont cofondé Djamo en 2020, une application de paiement et d'épargne qui compte plus d'un million de clients. Ils ont levé 17 millions de dollars en 2025, un record pour une startup ivoirienne.
 - [Hafou Touré](https://digitalmag.ci/cote-divoire-djamo-hts-parnters-daba-finance-global-technology-partners-ces-start-ups-qui-ont-reussi/){target="_blank" rel="noopener"} a fondé HTS Partners, qui aide les startups et les PME à trouver des financements.
 
+::scene
+---
+draw: ["meeting", "IA"]
+steps:
+  - "Depuis le 1er décembre, Claude Pro est taxé à 18 % en Côte d'Ivoire."
+  - "Il y a aussi un impôt de 30 % sur les bénéfices des plateformes étrangères."
+  - "Et en septembre, on a organisé Impact IA 2026."
+  - "Trois jours de conférence pour retenir 77 cas d'usage prioritaires."
+---
+::
+
 ## Pendant ce temps
 
 Pendant que ceux-là créent, l'abonnement à Claude Pro est [taxé à 18 % en Côte d'Ivoire](https://www.sikafinance.com/premium/cote-divoire-labonnement-a-claude-ai-danthropic-taxe-a-18_66138){target="_blank" rel="noopener"} depuis le 1er décembre. La loi de finances 2026 a aussi créé [un impôt de 30 % sur les bénéfices des plateformes numériques étrangères](https://kpmg.com/us/en/taxnewsflash/news/2026/02/tnf-cote-d-ivoire-provisions-affecting-nonresident-digital-businesses-in-2026-budget.html){target="_blank" rel="noopener"}, plafonné à 10 % de ce qu'elles gagnent ici. Et en septembre, on a organisé [Impact IA 2026](https://fr.allafrica.com/stories/202609130169.html){target="_blank" rel="noopener"}, trois jours de conférence pour retenir 77 cas d'usage prioritaires.
+
+::scene
+---
+draw: ["jensen", "less"]
+tone: peche
+steps:
+  - "Donc voilà, en 2027, on prend les choses en main."
+  - "Avec moins de symposiums."
+  - "Et plus de projets qui sortent."
+---
+::
 
 ## Ce que je veux voir en 2027
 

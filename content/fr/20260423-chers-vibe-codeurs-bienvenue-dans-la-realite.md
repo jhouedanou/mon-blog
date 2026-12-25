@@ -7,7 +7,30 @@ searchIntent: "Le vibe coding permet-il vraiment de développer sans maîtriser 
 tags: ["développement", "IA", "Claude Code", "Anthropic", "vibe coding", "opinion"]
 ---
 
+::scene
+---
+draw: ["basket", "NBA"]
+steps:
+  - "Les limites du vibe coding tiennent en une scène de basket."
+  - "Sous Claude Code comme ailleurs."
+  - "L'accès au game, sans payer le prix du métier."
+  - "Et le feuilleton d'avril 2026 chez Anthropic, qui fabrique Claude Code."
+---
+::
+
 Les limites du vibe coding, sous Claude Code comme ailleurs, tiennent en une scène de basket.
+
+::scene
+---
+draw: ["versus", "Bronny", "Durant"]
+steps:
+  - "En octobre 2024, Bronny James, 20 ans, tente un dunk sur Kevin Durant."
+  - "KD le contre, violemment."
+  - "« Bienvenue en NBA, fiston », ce moment où tu réalises le niveau réel."
+  - "Bronny tourne à 2,9 points par match, des stats de bout de banc."
+  - "S'il est aux Lakers, c'est d'abord parce que son père est LeBron James."
+---
+::
 
 ## Le « Welcome to the NBA » moment
 
@@ -22,6 +45,18 @@ Et si le talent ne suit pas, si la progression stagne, si le seul argument reste
 
 Vous voyez où je veux en venir.
 
+::scene
+---
+draw: ["bulb"]
+steps:
+  - "Tu arrives dans le « game » avec un accès privilégié."
+  - "Grâce à Claude Code, GPT ou Copilot, tu génères du code et tu déploies."
+  - "Tu te présentes comme développeur."
+  - "Sauf que ton welcome to the NBA moment arrive tôt ou tard."
+  - "Le jour où le serveur tombe à 23h, ou que tu as épuisé tes crédits."
+---
+::
+
 ## Le vibe coder arrive avec un accès privilégié
 
 Avec le vibe coding, tu arrives dans le « game » avec un accès privilégié, grâce à Claude Code, GPT ou Copilot. Tu génères du code en tapant des prompts en langage naturel, tu obtiens un résultat qui a l'air fonctionnel et tu déploies. 
@@ -31,6 +66,18 @@ Tu te présentes comme développeur.
 Sauf que ton *welcome to the NBA moment* arrive tôt ou tard. Le jour où le serveur tombe à 23h. Le jour où un audit de sécurité révèle des failles béantes. Le jour où le client demande pourquoi sa base de données fait 40 Go pour 200 utilisateurs. Le jour où tu dois debugger sans IA parce que le problème est trop spécifique pour un prompt.
 
 Ou que tu as épuisé tous les crédits de ton plan.
+
+::scene
+---
+draw: ["flow", "J'écris", "L'IA relit"]
+steps:
+  - "J'ai appris le code avant le vibe coding."
+  - "Aujourd'hui, oui, j'utilise Claude Code tous les jours."
+  - "J'écris d'abord le code moi-même, puis Claude Code le corrige."
+  - "L'IA relit mon code, elle ne l'écrit pas à ma place."
+  - "Les vibe coders font l'inverse, sans savoir ce qu'ils ont déployé."
+---
+::
 
 ## Ce que je fais avec Claude Code (et ce que je ne fais pas)
 
@@ -53,6 +100,18 @@ Les vibe coders font l'inverse. Ils partent d'un prompt, récupèrent le résult
 
 Et le jour où ça ne marche plus, parce que ce jour arrive toujours, ils sont perdus.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Les vibe coders sont la plaie de cette profession."
+  - "Tout le monde devrait utiliser l'IA."
+  - "Ils confondent générer du code et savoir coder."
+  - "Ils n'ont jamais eu de bugs qui les ont fait pleurer."
+  - "Ils font tout avec des prompts, sans regarder le code."
+---
+::
+
 ## Les vibe coders sont la plaie de cette profession
 
 **Les vibe coders sont la plaie de cette profession.**
@@ -62,6 +121,18 @@ Tout le monde devrait utiliser l'IA. Ce que je leur reproche, c'est de confondre
 Ils font tout avec des prompts, sans regarder le code, sans vérifier sa qualité et sans comprendre les implications de ce qui a été généré.
 
 C'est comme si Bronny James marquait 30 points dans un match amical contre des collégiens et se proclamait meilleur que Kobe, alors que le contexte compte, et l'adversité et l'expérience de l'échec aussi.
+
+::scene
+---
+draw: ["folder", "Claude Code", "out"]
+steps:
+  - "Anthropic enchaîne les ratés."
+  - "Le 31 mars, tout le code source est publié par accident, 512 000 lignes."
+  - "Opus 4.7, sorti le 16 avril pour corriger le tir, a empiré les choses."
+  - "Le 21 avril, sans aucune annonce, Claude Code est retiré du plan à 20 $."
+  - "Pour « le labo IA responsable », c'est un sacré coup."
+---
+::
 
 ## Pendant ce temps, chez Anthropic...
 
@@ -78,7 +149,7 @@ Opus 4.6 a été silencieusement dégradé pendant des semaines, avec des répon
 
 **La suppression de Claude Code du plan Pro.**
 
-Le 21 avril, sans aucune annonce, Anthropic a retiré Claude Code du plan à 20 $/mois sur sa page de tarification. Un tiret à la place d’un point. 
+Le 21 avril, sans aucune annonce, Anthropic a retiré Claude Code du plan à 20 $/mois sur sa page de tarification. Une croix à la place d’une coche. 
 La documentation a été modifiée en douce. Quand la communauté a réagi, le Head of Growth a parlé d'un « [test sur 2 % des nouveaux inscrits](https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/){target="_blank" rel="noopener"} », sauf que les pages publiques avaient été changées pour tout le monde.
 
 Il va sans dire que chez la concurrence, OpenAI, la session de vannes a été ouverte.
@@ -86,6 +157,18 @@ Il va sans dire que chez la concurrence, OpenAI, la session de vannes a été ou
 **Et la suppression d'Opus 4.5.** Sur Reddit, les posts de fans d'Opus 4.5 se succèdent (*« sad »*, *« heartbroken »*). Beaucoup le considéraient comme le modèle le plus fiable, et il a été retiré sans cérémonie.
 
 Une fuite de code source vibecodé, des performances nerfées, une tarification opaque et une communication désastreuse, pour une entreprise qui se vend comme « le labo IA responsable », c'est un sacré coup.
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "Au fond de moi, je pense qu'une barrière à l'entrée est une bonne chose."
+  - "Je refuse un monde où n'importe qui peut prétendre être développeur."
+  - "La marge de progression existe, pour Bronny comme pour les vibe coders."
+  - "Ils peuvent apprendre les fondamentaux et devenir de vrais développeurs."
+  - "Sinon, ils finiront comme Smush Parker, direction la Chine et l'oubli."
+---
+::
 
 ## La barrière à l'entrée, c'est une bonne chose
 
@@ -98,11 +181,35 @@ La marge de progression existe, pour Bronny comme pour les vibe coders. Bronny p
 
 Mais s'ils se contentent d'être là grâce à un avantage qu'ils n'ont pas mérité (le nom de LeBron pour l'un, les prompts de Claude Code pour les autres), sans jamais investir le travail nécessaire pour comprendre le jeu, alors leur carrière finira comme celle de Smush Parker et personne ne retiendra leur nom.
 
+::scene
+---
+draw: ["curve", "up", "100 $"]
+steps:
+  - "Les développeurs expérimentés vont devenir plus précieux."
+  - "La valeur va à ceux qui distinguent le bon code du code qui a l'air bon."
+  - "Basé à Abidjan, je paie en dollars avec des revenus en FCFA."
+  - "Si Claude Code passe de 20 $ à 100 $, c'est 60 000 FCFA par mois."
+  - "Beaucoup de développeurs africains ne pourront pas justifier cette dépense."
+---
+::
+
 ## Et pour nous, les vieux de la vieille ?
 
 Les [développeurs expérimentés vont devenir plus précieux](/fr/20261016-pourquoi-lia-ne-me-remplacera-pas). Quand tout le monde peut générer du code, la valeur se déplace vers ceux qui savent **distinguer le bon code du code qui a l'air bon**, architecturer un système qui tient à l'échelle, debugger quand l'IA hallucine et prendre des décisions techniques qui ne sont pas dans le prompt.
 
 Et pour les développeurs comme moi, basés à Abidjan, qui paient en dollars avec des revenus en FCFA, si Anthropic passe Claude Code de 20 $ à 100 $, c'est passer de 12 000 à 60 000 FCFA par mois. Beaucoup de développeurs africains ne pourront pas justifier cette dépense.
+
+::scene
+---
+draw: ["megaphone", "Préparez-vous"]
+steps:
+  - "Aux vibe coders du dimanche, votre welcome to the NBA moment arrive."
+  - "Alors préparez-vous."
+  - "Et à Anthropic, ressaisissez-vous."
+  - "On vous a choisis, vous étiez censés être les adultes responsables."
+  - "Et vous modifiez vos pages de tarification en douce à 17h un mardi."
+---
+::
 
 ## Aux vibe coders et à Anthropic
 

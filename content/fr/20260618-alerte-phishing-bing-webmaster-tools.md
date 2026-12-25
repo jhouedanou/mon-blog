@@ -8,11 +8,35 @@ searchIntent: "Comment reconnaître une fausse page Bing Webmaster Tools avant d
 tags: [sécurité, seo, phishing, alerte]
 ---
 
+::scene
+---
+draw: ["search", "bing webmaster tools", "Lien sponsorisé"]
+steps:
+  - "D'habitude, sur ce blog, je plaisante, mais pas cette fois."
+  - "Ce matin, j'ai cherché « bing webmaster tools » sur Google."
+  - "Le premier résultat est un lien sponsorisé."
+  - "Il n'appartient pas à Microsoft."
+  - "C'est une page de phishing, et elle est bien faite."
+---
+::
+
 D'habitude, sur ce blog, je plaisante, mais pas cette fois, parce qu'un faux Bing Webmaster Tools s'affiche en tête de Google.
 
 Ce matin, j'ai cherché « bing webmaster tools » sur Google. C'est une requête que je fais souvent pour le travail de mes clients. Le premier résultat, un lien sponsorisé placé au-dessus de tous les résultats organiques, n'appartient pas à Microsoft.
 
 C'est une page de phishing, et elle est bien faite.
+
+::scene
+---
+draw: ["photo", "/images/hazars.jpg"]
+steps:
+  - "L'adresse, camp.recettee.com, n'a aucun rapport avec Microsoft."
+  - "Pourtant, la page copie fidèlement celle de Bing Webmaster Tools."
+  - "Le piège, ce sont deux boutons de connexion, Microsoft et Google."
+  - "Le vrai site accepte aussi Google, ces boutons ne prouvent rien."
+  - "Quel que soit le bouton, les identifiants vont à l'attaquant."
+---
+::
 
 ## Ce que révèle la fausse page Bing Webmaster Tools
 
@@ -29,6 +53,18 @@ Je vous aurais volontiers mis une vidéo, mais j'ai perdu le référencement de 
 
 ![Capture d'écran de la fausse page Bing Webmaster Tools](/images/hazars.jpg)
 
+::scene
+---
+draw: ["hook", "Un seul compte"]
+steps:
+  - "Ce phishing vise les professionnels du web."
+  - "Leur compte donne la main sur l'indexation et sur Google Ads."
+  - "Un seul compte compromis suffit à désindexer un site."
+  - "Avec plusieurs sites clients, tous sont exposés d'un coup."
+  - "Le plus inquiétant, l'attaquant a payé Google Ads pour passer en tête."
+---
+::
+
 ## Pourquoi cette attaque est particulièrement dangereuse
 
 Ce phishing vise les professionnels du web : webmasters, consultants SEO, agences qui gèrent des sites pour des clients.
@@ -44,11 +80,35 @@ La compromission d'un seul de ces comptes suffit à désindexer un site, détour
 
 Le plus inquiétant, c'est que l'attaquant a payé Google Ads pour passer devant le site officiel de Microsoft. C'est le principe du *malvertising* : acheter un mot-clé pour occuper la première position, en pariant que la plupart des internautes cliquent sur le premier lien sans vérifier l'URL.
 
+::scene
+---
+draw: ["browser", "bing.com/webmasters"]
+steps:
+  - "Vérifiez systématiquement l'URL."
+  - "L'adresse officielle est bing.com/webmasters."
+  - "Si le domaine n'est ni microsoft.com ni bing.com, fermez l'onglet."
+  - "Ne vous fiez pas aux boutons, seul le domaine fait foi."
+  - "Jamais de connexion via un résultat sponsorisé, passez par un favori."
+---
+::
+
 ## Comment repérer un faux Bing Webmaster Tools
 
 - **Vérifier systématiquement l'URL.** L'adresse officielle est `bing.com/webmasters`. Si le domaine n'est ni `microsoft.com` ni `bing.com`, fermez l'onglet. `camp.recettee.com` n'a jamais hébergé un service Microsoft.
 - **Ne pas se fier aux boutons de connexion.** Bing Webmaster Tools accepte réellement les comptes Microsoft, Google et Facebook, donc une page de phishing peut afficher exactement les mêmes options. Seul le domaine dans la barre d'adresse fait foi.
 - **Ne jamais s'authentifier via un résultat sponsorisé.** Pour tout service qui demande un mot de passe (Search Console, Bing, banque, hébergeur), saisissez l'adresse à la main ou passez par un favori que vous avez enregistré vous-même. Ignorez les annonces. Même réflexe pour les e-mails : j'ai décortiqué un [faux mail de renouvellement Zoho à 358,25 $](/fr/20260831-faux-mail-renouvellement-zoho-358-dollars) qui utilise les mêmes procédés.
+
+::scene
+---
+draw: ["checklist", "Mot de passe", "MFA", "Sessions actives", "Accès et dépenses"]
+steps:
+  - "Changez immédiatement le mot de passe Microsoft ou Google."
+  - "Activez l'authentification à deux facteurs (MFA)."
+  - "Révoquez les sessions actives, contrôlez les applications."
+  - "Vérifiez Search Console, Bing Webmaster Tools et Google Ads."
+  - "Signalez l'annonce à Google, et le site comme hameçonnage."
+---
+::
 
 ## Que faire après avoir saisi ses identifiants
 
@@ -60,6 +120,17 @@ Si les identifiants ont déjà été saisis, agissez sans attendre :
 - Vérifiez dans Search Console, Bing Webmaster Tools et Google Ads qu'il n'y a aucun accès, site ou dépense non reconnus ;
 - Si un site WordPress que vous gérez a changé dans votre dos, [cherchez dans les logs par où le pirate est entré](/fr/20261020-site-wordpress-pirate-trouver-par-ou-le-pirate-est-entre) ;
 - Signalez l'annonce à Google et reportez le site comme tentative d'hameçonnage.
+
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "Nous passons nos journées à durcir des serveurs."
+  - "Et un clic sur un résultat sponsorisé suffit à tout compromettre."
+  - "Vérifiez vos onglets, alertez vos collègues."
+  - "Prenez l'habitude de contrôler l'URL avant de cliquer."
+---
+::
 
 ## Avant de cliquer
 

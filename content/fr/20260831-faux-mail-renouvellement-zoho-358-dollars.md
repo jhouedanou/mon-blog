@@ -8,6 +8,18 @@ searchIntent: "Comment reconnaître un faux mail de renouvellement Zoho avec un 
 tags: [sécurité, phishing, alerte]
 ---
 
+::scene
+---
+draw: ["mail", "358,25 $"]
+steps:
+  - "Ce matin, un mail confirme un paiement de 358,25 dollars."
+  - "Renouvellement traité, merci d'avoir choisi Zoho Backstage."
+  - "Je n'ai jamais rien acheté chez Zoho, c'est donc un faux mail."
+  - "Le premier réflexe est de chercher le bouton pour annuler."
+  - "C'est exactement ce que les auteurs de ce mail attendent."
+---
+::
+
 Ce matin, en ouvrant ma boîte mail, je tombe sur une confirmation de paiement : 358,25 dollars, renouvellement traité avec succès, transaction finalisée, merci d'avoir choisi Zoho Backstage.
 
 Le problème, c'est que je n'ai jamais rien acheté chez Zoho Backstage, et que c'est donc un faux mail Zoho. Je n'ai pas de compte Zoho, je n'ai jamais organisé d'événement, et je n'ai jamais payé 358 dollars pour quoi que ce soit. Pourtant, le mail est là, avec un ton officiel et un logo qui a l'air authentique.
@@ -15,6 +27,18 @@ Le problème, c'est que je n'ai jamais rien acheté chez Zoho Backstage, et que 
 Le premier réflexe, celui que nous avons tous, est de chercher le bouton pour annuler. C'est exactement ce que les auteurs de ce mail attendent.
 
 Le second réflexe, heureusement, a été de me souvenir que je n'ai pas l'habitude de laisser traîner des montants pareils sur mes cartes prépayées. Ça aide à rester calme.
+
+::scene
+---
+draw: ["phone", "sans lien", "un numéro"]
+steps:
+  - "Ce mail n'a rien à cliquer, rien à télécharger."
+  - "Juste un numéro de téléphone, glissé au milieu du texte."
+  - "Les filtres anti-phishing analysent les liens et les domaines."
+  - "Un numéro ne déclenche aucune alarme."
+  - "C'est le refund scam, ou vishing. L'attaque se passe pendant l'appel."
+---
+::
 
 ## Ce qui rend ce faux mail Zoho différent
 
@@ -26,6 +50,18 @@ C'est un simple numéro de téléphone, et c'est justement pour cela que le mess
 
 Cette technique porte un nom, le refund scam, ou vishing (voice phishing). Le mail n'est qu'un prétexte pour vous faire décrocher votre téléphone, et l'attaque se passe pendant l'appel.
 
+::scene
+---
+draw: ["flow", "remboursement", "AnyDesk", "virement"]
+steps:
+  - "Quelqu'un de très aimable propose de vous rembourser."
+  - "Il faut d'abord installer un outil d'assistance à distance, AnyDesk."
+  - "Il « se trompe » de montant, 3 580 $ au lieu de 358 $."
+  - "Il panique et vous supplie de renvoyer la différence."
+  - "Rien n'a été viré. Vous, vous envoyez un vrai virement."
+---
+::
+
 ## Ce qui se passe si vous appelez
 
 Le scénario est rodé et il ne varie presque jamais.
@@ -36,6 +72,18 @@ Le scénario est rodé et il ne varie presque jamais.
 4. En réalité, rien n'a été viré. L'écran a été manipulé, ou l'argent provient d'un compte volé. Vous, en revanche, envoyez un vrai virement depuis un vrai compte, vers un compte qui aura disparu dans l'heure.
 
 Et pendant tout ce temps, cette personne a la main sur votre machine.
+
+::scene
+---
+draw: ["checklist", "numéro américain", "montant précis", "contenu incohérent", "jamais utilisé", "expéditeur réel", "rien sur le compte"]
+steps:
+  - "Un numéro américain à rappeler. Ce signal suffit à lui seul."
+  - "Un montant précis, avec des centimes, parce que ça fait vrai."
+  - "Deux messages mélangés, pour un service que vous n'avez jamais utilisé."
+  - "Le nom affiche « Zoho Backstage », mais l'adresse réelle est différente."
+  - "Ni numéro de facture ni nom du plan. Ils ne savent rien de vous."
+---
+::
 
 ## Les six signaux pour reconnaître un faux mail Zoho
 
@@ -51,6 +99,17 @@ Et pendant tout ce temps, cette personne a la main sur votre machine.
 
 6. L'absence de tout élément de compte. Un vrai mail de facturation contient un numéro de facture, les quatre derniers chiffres de la carte, le nom du plan et la date d'échéance. Ici, il n'y a rien de tout cela, parce qu'ils ne savent rien de vous.
 
+::scene
+---
+draw: ["feed", "Norton", "McAfee", "Geek Squad", "PayPal", "Zoho"]
+steps:
+  - "Les mêmes campagnes tournent depuis des années avec Norton ou PayPal."
+  - "Des services que vous avez peut-être souscrits sans vous en souvenir."
+  - "Elles exploitent l'envie, légitime, de récupérer son argent."
+  - "Zoho entre dans la rotation parce que les PME l'utilisent beaucoup."
+---
+::
+
 ## Pourquoi Zoho, justement ?
 
 Les mêmes campagnes tournent depuis des années avec Norton, McAfee, Geek Squad ou PayPal. Leur point commun, ce sont des services que vous avez peut-être souscrits sans vous en souvenir : un antivirus installé il y a trois ans, un compte créé pour un test, un abonnement d'équipe payé par un collègue.
@@ -59,6 +118,18 @@ Ces campagnes cherchent à vous convaincre que vous avez peut-être déjà payé
 
 Zoho entre dans la rotation parce que la suite est très utilisée par les PME, y compris chez nous. Beaucoup d'entre nous ont un compte Zoho quelque part. Backstage, nettement moins, mais personne ne prend le temps de vérifier la différence en voyant 358 dollars partir.
 
+::scene
+---
+draw: ["checklist", "ne pas appeler", "relevé bancaire", "taper zoho.com", "signaler", "prévenir l'équipe"]
+steps:
+  - "Ne pas appeler, jamais."
+  - "Vérifier son relevé depuis l'application ou le site de sa banque."
+  - "Si vous avez un compte Zoho, tapez vous-même zoho.com."
+  - "Signaler le message à Zoho, puis le supprimer."
+  - "Prévenir son équipe, ces mails arrivent aussi chez votre comptable."
+---
+::
+
 ## Que faire si vous recevez ce mail
 
 - Ne pas appeler, jamais.
@@ -66,6 +137,18 @@ Zoho entre dans la rotation parce que la suite est très utilisée par les PME, 
 - Si vous avez un vrai compte Zoho, tapez vous-même `zoho.com` dans la barre d'adresse et consultez vos factures depuis votre espace. Ne passez jamais par le mail.
 - Signaler le message à `abuse@zohocorp.com`, [l'adresse indiquée par Zoho](https://help.zoho.com/portal/en/community/topic/phishing-alert-a-must-read-for-all-zoho-sign-users) pour le phishing, puis le supprimer.
 - Prévenir son équipe, parce que ces mails arrivent aussi chez votre comptable, chez votre assistant, chez le collègue qui détient la carte bancaire de la boîte, et eux n'ont pas forcément le réflexe.
+
+::scene
+---
+draw: ["wifi", "cut"]
+steps:
+  - "Ça arrive, et ce n'est pas dramatique si on réagit vite."
+  - "Désinstallez le logiciel d'accès à distance, déconnectez la machine."
+  - "Appelez votre banque pour faire surveiller le compte."
+  - "Changez vos mots de passe depuis un autre appareil."
+  - "Si un virement est parti, signalez-le à la banque dans l'heure."
+---
+::
 
 ## Si quelqu'un a déjà appelé
 
@@ -76,6 +159,17 @@ Zoho entre dans la rotation parce que la suite est très utilisée par les PME, 
 - Appelez votre banque pour signaler la tentative et faire surveiller le compte.
 - Changez vos mots de passe depuis un autre appareil, jamais depuis celui qui a été partagé.
 - Si un virement est parti, signalez-le à la banque dans l'heure. C'est la seule fenêtre où il reste une chance de le récupérer.
+
+::scene
+---
+draw: ["hook", "un mail moche"]
+steps:
+  - "On sécurise des serveurs, on impose le MFA partout."
+  - "L'attaque qui passe reste un mail moche, avec un numéro dedans."
+  - "Tout tient à un montant bien choisi et à la panique."
+  - "Un mail ne prouve jamais un débit, seule votre banque le prouve."
+---
+::
 
 ## La règle à retenir
 

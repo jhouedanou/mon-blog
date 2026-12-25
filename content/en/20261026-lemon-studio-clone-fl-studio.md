@@ -8,9 +8,32 @@ searchIntent: "How good is Lemon Studio, the free open-source FL Studio clone bu
 tags: ["opinion", "music", "AI", "open-source", "vibe coding"]
 ---
 
+::scene
+---
+draw: ["wave", "Lemon Studio"]
+steps:
+  - "I wrote about ArtCraft, the Adobe suite rebuilt with Claude."
+  - "This time, the music app FL Studio has its free clone."
+  - "It's open source and it's called Lemon Studio."
+  - "I tested it, and my verdict is at the end of the post."
+---
+::
+
 In early October, I wrote about [ArtCraft, the Adobe suite rebuilt with Claude](/en/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). This time, FL Studio has its free, open-source clone, and it's called Lemon Studio.
 
 _Update, October 28, 2026: I tested it. My verdict is at the end of the post._
+
+::scene
+---
+draw: ["photo", "/images/articles/lemon-studio.webp"]
+steps:
+  - "Lemon Studio is a free, open-source music production app."
+  - "It's written in Rust and targets Windows, macOS and Linux."
+  - "Its interface copies FL Studio's."
+  - "Per its documentation, it opens FL Studio projects and loads VST3."
+  - "Many commits on GitHub are co-authored by Claude."
+---
+::
 
 ## What is Lemon Studio?
 
@@ -26,11 +49,34 @@ As with ArtCraft, many commits on GitHub are co-authored by Claude.
 
 The project has no ties to Image-Line, the company behind FL Studio, and its documentation says so.
 
+::scene
+---
+draw: ["basket", "pre-alpha"]
+steps:
+  - "From what I've seen, it works so-so."
+  - "The project says so itself: 'Lemon Studio is pre-alpha software.'"
+  - "There's no version to download, you have to build it from source."
+  - "If I were a little less buried in work, I'd give it a try."
+---
+::
+
 ## It works so-so
 
 From what I've seen, it works so-so, and the project says so itself: "Lemon Studio is pre-alpha software." Several features are incomplete, and there's no version to download, you have to build it from source.
 
 If I were a little less buried in work, I'd give it a try.
+
+::scene
+---
+draw: ["disk", "FL Studio", "Lemon"]
+steps:
+  - "I'm not sure I like the direction the industry is taking."
+  - "You take a well-known app and rebuild it with AI."
+  - "Lemon Studio's author asks that their code not be used in ArtCraft."
+  - "The person cloning FL Studio doesn't want their clone reused."
+  - "Everyone copies everyone, and nobody wants to be copied."
+---
+::
 
 ## But it doesn't excite me that much anymore
 
@@ -41,6 +87,18 @@ In late September it was the Adobe suite, and today it's FL Studio. The pattern 
 In its documentation, Lemon Studio's author asks that their code not be used in ArtCraft, and makes clear it's a request rather than a license condition. The person cloning FL Studio doesn't want their clone reused.
 
 I understand the request, but it shows that when copying gets easy, everyone copies everyone, and nobody wants to be copied.
+
+::scene
+---
+draw: ["lock", "open"]
+steps:
+  - "The barriers to software development may fall."
+  - "Alone with Claude, you can rebuild an app a company spent years on."
+  - "That's good news for people who can't afford it."
+  - "But if anyone can rebuild anything, rebuilding is no longer enough."
+  - "AI makes copying easy, but not quality or originality."
+---
+::
 
 ## The barriers to development are falling
 
@@ -55,12 +113,36 @@ But if anyone can rebuild anything, rebuilding is no longer enough. Two things w
 
 AI makes copying easy, but not quality or originality. That's my opinion.
 
+::scene
+---
+draw: ["versus", "Lemon", "FL Studio"]
+steps:
+  - "I finally found the time to try Lemon Studio."
+  - "It's very far from FL Studio."
+  - "VST3 plugins don't work on my setup."
+  - "My favorite plugin, the RX1200, crashes as soon as I edit a sample."
+---
+::
+
 ## I tested it (update, October 28)
 
 I finally found the time to try Lemon Studio, and it's very far from FL Studio.
 
 - **VST3 plugins don't work on my setup.** Yet the documentation lists them as usable.
 - **My favorite plugin crashes.** Inphonik's RX1200, an emulation of the SP-1200 sampler, crashes as soon as I edit a sample.
+
+::scene
+---
+draw: ["pads", "MorningDAW"]
+link: ["Download MorningDAW", "https://www.morningdaw.com/"]
+steps:
+  - "Take a look at MorningDAW instead, by Mattias and Nicklas Holmgren."
+  - "It's free, with no trial, on macOS, Windows and Linux."
+  - "It looks vibe coded too, granted."
+  - "But it's original and doesn't copy an existing app."
+  - "It has pie menus, a tracker and its own synths."
+---
+::
 
 ## MorningDAW, if you're looking for a free music app
 

@@ -7,11 +7,35 @@ searchIntent: "Comment installer macOS sur un disque SSD externe et démarrer de
 tags: ["tutoriel", "apple", "macos", "mac", "matériel", "ssd"]
 ---
 
+::scene
+---
+draw: ["speed", "disque interne", "SSD externe"]
+steps:
+  - "J'avais un iMac 2017 abandonné dans un coin, très long à démarrer."
+  - "La cause, presque toujours, c'est le disque interne."
+  - "Pas besoin d'ouvrir l'iMac, on installe macOS sur un SSD externe."
+  - "J'ai pris un Lexar SL500 de 1 To et j'y ai installé macOS Ventura."
+  - "Depuis, l'iMac démarre plus rapidement."
+---
+::
+
 J'avais un iMac 2017 abandonné dans un coin, le genre de machine qu'on n'allume plus parce qu'elle met très longtemps à démarrer et qu'ouvrir Safari devient pénible.
 
 La cause, presque toujours, c'est le disque interne, et pas besoin d'ouvrir l'iMac pour le changer, il suffit d'installer macOS sur un SSD externe et de démarrer dessus. Moi, j'ai pris un Lexar SL500 de 1 To, et j'y ai installé macOS Ventura. Depuis, l'iMac démarre plus rapidement. Voici comment faire, étape par étape.
 
 ![Un iMac 2017 démarre sur un SSD externe de 1 To branché en USB-C](/images/articles/imac-2017-macos-ssd-externe.webp)
+
+::scene
+---
+draw: ["clock", "5 400 tr/min"]
+steps:
+  - "Sauf SSD en option, l'iMac 2017 sortait de l'usine avec un disque dur."
+  - "Un disque dur à 5 400 tr/min est lent."
+  - "Seagate annonce « jusqu'à 140 Mo/s » pour les siens."
+  - "macOS lit et écrit en permanence des milliers de petits fichiers."
+  - "Un SSD n'a aucune pièce mobile, et c'est là qu'il fait la différence."
+---
+::
 
 ## Pourquoi l'iMac 2017 rame
 
@@ -21,6 +45,18 @@ Sauf si un SSD avait été choisi en option à l'achat, l'iMac 2017 sortait de l
 - un **Fusion Drive** (un petit SSD associé à un disque dur) sur le 21,5 pouces 4K à 3,4 GHz et sur tous les 27 pouces 5K.
 
 Un disque dur à 5 400 tr/min est lent. Seagate annonce « jusqu'à 140 Mo/s » pour les siens, et c'est un maximum ([fiche Seagate](https://www.seagate.com/www-content/datasheets/pdfs/barracuda-2-5-DS1907-2-1907US-en_US.pdf){target="_blank" rel="noopener"}). En pratique, on tourne plutôt autour de 100 Mo/s. Mais le problème vient surtout du fait que macOS lit et écrit en permanence des milliers de petits fichiers éparpillés. Pour ça, un disque dur est très lent, parce que sa tête de lecture doit se déplacer à chaque fois. Un SSD n'a aucune pièce mobile, et c'est sur ces petits fichiers qu'il fait la différence.
+
+::scene
+---
+draw: ["versus", "interne", "externe"]
+steps:
+  - "Changer le disque interne, c'est possible, mais l'écran est collé."
+  - "Il faut le décoller, le recoller, et on risque de le casser."
+  - "Avec un SSD externe, on n'ouvre rien, il suffit d'un câble."
+  - "C'est réversible, et le SSD n'est pas perdu si l'iMac lâche."
+  - "L'iMac 2017 n'a pas de puce T2. Aucun réglage de sécurité à changer."
+---
+::
 
 ## Pourquoi un SSD externe plutôt qu'un SSD interne
 
@@ -33,6 +69,18 @@ Le SSD externe a trois avantages :
 - **le SSD n'est pas perdu** : si l'iMac finit par lâcher, il vous restera comme disque de stockage.
 
 Autre bonne nouvelle, l'iMac 2017 n'a **pas de puce T2**. Il n'y a donc aucun réglage de sécurité à changer pour l'autoriser à démarrer sur un disque externe ([liste Apple des Mac avec puce T2](https://support.apple.com/fr-fr/HT208862){target="_blank" rel="noopener"}). Attention à ne pas le confondre avec l'iMac Pro de 2017, qui en a une.
+
+::scene
+---
+draw: ["bars", ["USB-A", 400, "Mo/s"], ["USB-C", 1000, "Mo/s"]]
+steps:
+  - "Il vous faut un SSD externe et un câble USB-C vers USB-C."
+  - "Prévoyez Internet pour télécharger macOS, et une heure devant vous."
+  - "Les ports USB-A de l'iMac donnent environ 400 Mo/s en pratique."
+  - "Les ports USB-C, environ 1 000 Mo/s. Branchez plutôt le SSD dessus."
+  - "Un SSD à 20 Gbit/s n'ira pas plus vite, un modèle à 10 Gbit/s suffit."
+---
+::
 
 ## Ce qu'il vous faut
 
@@ -61,6 +109,18 @@ Sur cet iMac, un SSD à 20 Gbit/s n'ira donc pas plus vite qu'un SSD à 10 Gbit/
 
 Les modèles à 2 000 Mo/s utilisent une norme (USB 3.2 Gen 2x2) que les Mac ne gèrent pas. Lexar prévient d'ailleurs que les performances peuvent être plus faibles sur Mac ([fiche du SL500](https://americas.lexar.com/product/lexar-sl500-portable-ssd/){target="_blank" rel="noopener"}). Sur l'iMac 2017, ils retombent à 10 Gbit/s : le test de TechRadar mesure le SL500 à environ 1 000 Mo/s sur macOS ([TechRadar](https://www.techradar.com/pro/lexar-sl500-portable-ssd-review){target="_blank" rel="noopener"}). C'est le cas de mon SL500, qui sur cet iMac ne peut pas aller plus vite qu'un ES3. Si vous achetez un SSD rien que pour cet iMac, un modèle à 10 Gbit/s suffit.
 
+::scene
+---
+draw: ["swap", "Sonoma", "Ventura"]
+steps:
+  - "Apple s'est arrêté à Ventura pour l'iMac 2017."
+  - "Sonoma ne le prend plus en charge."
+  - "Sequoia s'installe avec OpenCore Legacy Patcher, un outil non officiel."
+  - "Tahoe est expérimental. macOS 27 est réservé aux Mac Apple Silicon."
+  - "C'est Ventura que j'ai installé, avec la méthode officielle d'Apple."
+---
+::
+
 ## Quel macOS installer
 
 | Version | Comment | Pour qui |
@@ -73,6 +133,19 @@ Les modèles à 2 000 Mo/s utilisent une norme (USB 3.2 Gen 2x2) que les Mac ne 
 Apple s'est arrêté à **Ventura** pour l'iMac 2017 ([compatibilité Ventura](https://support.apple.com/fr-fr/102861){target="_blank" rel="noopener"}). Sonoma ne le prend plus en charge. La dernière version est **Ventura 13.7.8**, sortie le 20 août 2025 ([Apple](https://support.apple.com/fr-fr/124929){target="_blank" rel="noopener"}). Depuis, aucune mise à jour. Apple ne l'a pas annoncé officiellement, mais Ventura n'est probablement plus maintenu.
 
 C'est Ventura que j'ai installé, avec la méthode officielle d'Apple, que je détaille d'abord, et je parle de Sequoia plus bas.
+
+::scene
+---
+draw: ["checklist", "brancher le SSD", "formater en APFS", "télécharger macOS", "installer Ventura", "démarrer sur SSD"]
+link: ["Télécharger Ventura", "https://apps.apple.com/app/macos-ventura/id1638787999?mt=12"]
+steps:
+  - "Branchez le SSD sur un port USB-C à l'arrière de l'iMac."
+  - "Formatez-le en APFS, schéma GUID. Cette étape efface tout."
+  - "Téléchargez macOS Ventura depuis l'App Store."
+  - "Installez Ventura sur le SSD, et ne le débranchez surtout pas."
+  - "Choisissez enfin le SSD comme disque de démarrage."
+---
+::
 
 ## Installer macOS Ventura sur le SSD externe en cinq étapes
 
@@ -133,6 +206,18 @@ Pour que l'iMac démarre toujours sur le SSD :
 
 Pour choisir le disque au cas par cas, il y a le **gestionnaire de démarrage** : allumez l'iMac en maintenant la touche **Option (⌥, Alt)** enfoncée, puis choisissez le disque ([Apple](https://support.apple.com/fr-fr/102603){target="_blank" rel="noopener"}). Si ça ne marche pas après un redémarrage, éteignez complètement l'iMac et réessayez.
 
+::scene
+---
+draw: ["wifi", "Option + ⌘ + R"]
+steps:
+  - "Si l'iMac ne démarre plus du tout, passez par la récupération macOS."
+  - "Elle télécharge le système depuis Internet."
+  - "Au démarrage, maintenez Option + ⌘ + R pour installer Ventura."
+  - "Formatez d'abord le SSD, puis choisissez-le comme destination."
+  - "Un câble Ethernet branché sur la box, c'est l'idéal."
+---
+::
+
 ## Installer depuis la récupération macOS
 
 Si l'iMac ne démarre plus du tout sur son disque interne, passez par la **récupération macOS**, qui télécharge le système depuis Internet ([Apple](https://support.apple.com/fr-fr/102655){target="_blank" rel="noopener"}) :
@@ -144,6 +229,19 @@ Si l'iMac ne démarre plus du tout sur son disque interne, passez par la **récu
 Prenez **Option + ⌘ + R**. Dans la récupération, ouvrez d'abord **Utilitaire de disque** pour formater le SSD (étape 2), puis choisissez **Réinstaller macOS Ventura** et sélectionnez le SSD comme destination.
 
 Il faut une connexion Internet classique. Les réseaux Wi-Fi avec page de connexion (hôtel, gare) ne marchent pas. Un câble Ethernet branché sur la box, c'est l'idéal.
+
+::scene
+---
+draw: ["flow", "Ventura", "OpenCore", "Sequoia"]
+link: ["Voir OCLP", "https://github.com/dortania/OpenCore-Legacy-Patcher/releases"]
+steps:
+  - "Pour dépasser Ventura, il existe OpenCore Legacy Patcher (OCLP)."
+  - "Cet outil gratuit fait croire à macOS qu'il tourne sur un Mac compatible."
+  - "La version stable, OCLP 2.5.1, gère Sequoia."
+  - "Je ne l'ai pas testé moi-même, je suis resté sur Ventura."
+  - "Je vous conseille de commencer par Ventura. Tahoe, seulement pour jouer."
+---
+::
 
 ## Passer à Sequoia avec OpenCore Legacy Patcher
 
@@ -171,6 +269,18 @@ Trois choses à savoir :
 
 Je vous conseille de commencer par Ventura. Si l'iMac vous rend service et que vous voulez un système plus récent, passez à Sequoia avec OCLP 2.5.1. Tahoe, seulement pour jouer.
 
+::scene
+---
+draw: ["clean", "TRIM"]
+steps:
+  - "Le TRIM permet au SSD de garder ses performances dans le temps."
+  - "En USB, il ne marche pas toujours. Regardez dans Informations système."
+  - "S'il ne marche pas, pas de panique : le SSD fonctionne quand même."
+  - "Le disque interne, c'est votre plan B tant que vous ne l'effacez pas."
+  - "Plus tard, il peut servir de stockage ou de disque Time Machine."
+---
+::
+
 ## Après l'installation
 
 ### Vérifier le TRIM
@@ -185,6 +295,18 @@ Rien ne presse. Tant que vous ne l'effacez pas, c'est votre plan B : débranchez
 
 Une fois que tout marche bien, vous pouvez l'effacer dans Utilitaire de disque et vous en servir comme stockage pour les gros fichiers, ou comme disque **Time Machine** pour sauvegarder le SSD. Time Machine m'a déjà tiré d'affaire [quand iCloud a bloqué mes dépôts GitHub](/fr/20260925-retrouver-dossier-github-icloud-time-machine). Une sauvegarde sur le même ordinateur ne remplace pas une sauvegarde externe, mais c'est mieux que rien.
 
+::scene
+---
+draw: ["blackout", "macOS"]
+steps:
+  - "Le SSD doit rester branché."
+  - "Si vous le débranchez pendant que macOS tourne, le système plante."
+  - "L'installation est propre à ce Mac."
+  - "Ventura n'a eu aucune mise à jour depuis le 20 août 2025."
+  - "OpenCore demande de l'entretien, et rien n'est garanti."
+---
+::
+
 ## Les limites d'un macOS sur SSD externe
 
 - **Le SSD doit rester branché.** Si vous le débranchez pendant que macOS tourne, le système plante et vous risquez de perdre des données.
@@ -192,6 +314,17 @@ Une fois que tout marche bien, vous pouvez l'effacer dans Utilitaire de disque e
 - **Ventura n'a eu aucune mise à jour** depuis le 20 août 2025. Pour un usage de tous les jours sur Internet, c'est un point faible en matière de sécurité.
 - **Les ports USB-A sont plus lents.** Environ 400 Mo/s au lieu de 1 000 Mo/s sur les ports USB-C.
 - **OpenCore demande de l'entretien.** Il faut réappliquer les correctifs après chaque mise à jour, et rien n'est garanti.
+
+::scene
+---
+draw: ["screens", "Mac", "iMac"]
+steps:
+  - "Si l'écran est encore beau, il reste deux autres pistes."
+  - "Transformer le vieil iMac en écran secondaire avec Sharp."
+  - "Ou en faire l'écran d'un PC Linux avec OpenDisplay."
+  - "Pour un vieux Mac portable, j'ai tenté Omarchy sur mon MacBook Pro 2017."
+---
+::
 
 ## D'autres pistes pour un vieux Mac
 

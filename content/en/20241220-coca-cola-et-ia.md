@@ -10,9 +10,31 @@ tags: ["tech", "opinion"]
 summary: "Coca-Cola caused a stir with its first AI-generated Christmas ad. The images were flawed, but everyone talked about it, and the brand stayed tied to the holidays."
 ---
 
+::scene
+---
+draw: ["noel", "Coca-Cola"]
+steps:
+  - "Coca-Cola's holiday ads are a tradition."
+  - "Just like KFC on the 24th of December in Japan."
+  - "This year, the brand adds artificial intelligence to it."
+---
+::
+
 Just like KFC on the 24th of December in Japan or pistachio sauce on New Year's Day along the shores of the Ébrié Lagoon, Coca-Cola's magical ads during the holiday season are an unmissable tradition.
 This year, the brand decided to add artificial intelligence to its Christmas magic.
 :youtube{video="8m0Y-GisSeM" title="Coca-Cola Holidays Are Coming"}
+
+::scene
+---
+draw: ["megaphone", "Coca-Cola"]
+steps:
+  - "'Holidays Are Coming' is an AI-generated video ad."
+  - "The public didn't buy it, and social media caught fire."
+  - "But you're talking about Coca-Cola, whether you like it or not."
+  - "So the strategy worked."
+  - "As for me, I prefer the old spots."
+---
+::
 
 ## Why Coca-Cola's AI Christmas ad worked despite the criticism
 

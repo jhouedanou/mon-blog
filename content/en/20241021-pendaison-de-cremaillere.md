@@ -8,7 +8,29 @@ searchIntent: "What does a flat-file blog on Nuxt 3, written in Markdown with no
 tags: ["dev"]
 ---
 
+::scene
+---
+draw: ["house", "Blog"]
+steps:
+  - "My brand new blog is set up."
+  - "A flat-file blog on Nuxt 3, written in Markdown, no database."
+  - "And I have to say, it feels great."
+---
+::
+
 I've just finished setting up my brand new blog, [the one I left WordPress for](/en/20241005-on-fait-un-peu-le-menage): a flat-file blog on Nuxt 3, written in Markdown, with no database. And I have to say... it feels great! A big thank you to Matt Mullenweg, who unknowingly gave me the nudge I needed to get started.
+
+::scene
+---
+draw: ["swap", "WordPress", "Nuxt 3"]
+steps:
+  - "I dropped WordPress for Nuxt 3."
+  - "Nuxt generates the site quickly."
+  - "No database or plugins to manage any more."
+  - "Fixes are deployed via Git."
+  - "But above all, writing in Markdown is just great."
+---
+::
 
 ## What a flat-file blog changes
 

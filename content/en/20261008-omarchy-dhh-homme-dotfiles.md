@@ -8,6 +8,18 @@ searchIntent: "Why boycott Omarchy, DHH's Linux distribution, and why install it
 tags: ["opinion", "linux", "open-source", "society"]
 ---
 
+::scene
+---
+draw: ["jacket", "Omarchy"]
+steps:
+  - "I'm about to flip-flop."
+  - "On October 8, I was boycotting Omarchy, DHH's Linux distribution."
+  - "Three days later, Omarchy runs on my 2017 MacBook Pro."
+  - "An OS with Claude built in, and that looks good, I'm in."
+  - "But I take nothing back about DHH."
+---
+::
+
 I'm about to flip-flop.
 
 On October 8, I published a post here saying I was following Korben in his boycott of Omarchy, DHH's Linux distribution. I promised not to talk about it here and not to recommend it. Three days later, Omarchy runs on my 2017 MacBook Pro, and here I am, talking about it.
@@ -15,6 +27,18 @@ On October 8, I published a post here saying I was following Korben in his boyco
 The reason is that an OS with Claude built in, that spares me too much tinkering and that looks good, I'm in.
 
 I explain everything below, along with the changes I had to make to get the MacBook running again. But first, here's what I wrote on October 8, and I take nothing back about DHH.
+
+::scene
+---
+draw: ["swap", "Omarchy"]
+steps:
+  - "The French blogger Korben published 'Omarchy, no thanks'."
+  - "He will no longer use or promote Omarchy, and I agree with him."
+  - "DHH, the man behind Ruby on Rails, talks about immigration on his blog."
+  - "His 'low average IQ regions' are where I live. He's talking about me."
+  - "You can't separate the man from his ideas or his actions."
+---
+::
 
 ## What I wrote on October 8
 
@@ -83,6 +107,16 @@ Because the good news is that everything Omarchy offers exists without DHH. Arch
 
 Free software, at its core, is a humanist project. The idea that knowledge belongs to everyone, that anyone, anywhere, can read code, change it and share it. A kid from Abobo has exactly the same rights over the Linux kernel as an engineer in Copenhagen. That's even why many of us here fell into it. A distro that puts forward a man who wants to sort people by origin is a contradiction in terms.
 
+::scene
+---
+draw: ["chat", "Linux sexy", "Torn"]
+steps:
+  - "The first reaction says Omarchy manages to make Linux sexy."
+  - "The second loves Omarchy, 'but what he writes is hateful'."
+  - "That's where I am too."
+---
+::
+
 ## What you told me
 
 After the October 8 post, I got some reactions. Here are two (translated from French).
@@ -96,6 +130,19 @@ The second:
 > I'm on Omarchy and I love this distribution, I find it really perfect for me. But I read your post and now I'm torn: I love this distribution, but what he writes is hateful.
 
 That's where I am too.
+
+::scene
+---
+draw: ["tiles", "Claude", "Ready", "Pretty", "MIT"]
+link: ["See Omarchy", "https://github.com/basecamp/omarchy"]
+steps:
+  - "I'm contradicting myself, obviously, but here's what decided me."
+  - "Claude Code is built in, and Omarchy arrives ready."
+  - "It looks good, a theme restyles the whole system at once."
+  - "It doesn't pay him, it's free software under the MIT licence."
+  - "I don't pick my tools based on the private lives of their makers."
+---
+::
 
 ## Why I'm flip-flopping on the Omarchy boycott
 
@@ -114,6 +161,19 @@ Originally, I wanted to try [Ryoku](https://ryoku.dev){target="_blank" rel="noop
 **His life is his life.** I don't pick my tools based on the private lives of the people who make them. Tim Cook's or Sam Altman's private life is their own business, and that's how it should be.
 
 **Nobody's perfect.** Elon Musk, I'd rather not get into it. And I'm no role model either: I lost my hair along the way and gained a few kilos.
+
+::scene
+---
+draw: ["laptop", "Omarchy", "omarchy update"]
+link: ["See the audio driver", "https://github.com/davidjo/snd_hda_macbookpro"]
+steps:
+  - "Apple stopped updating the 2017 MacBook Pro after macOS Ventura."
+  - "Mine now runs Omarchy, with Linux kernel 7.2."
+  - "For Wi-Fi, I had to change some settings on my internet box."
+  - "Updates go through omarchy update rather than pacman -Syu."
+  - "For sound, you compile a driver, snd_hda_macbookpro."
+---
+::
 
 ## Omarchy got my old MacBook running again
 
@@ -160,6 +220,17 @@ speaker-test -c 2 -t wav -l 1
 ```
 
 You should hear « Front Left », then « Front Right ». The driver goes through DKMS, so it rebuilds itself on every kernel update done with `omarchy update`.
+
+::scene
+---
+draw: ["scale", "DHH", "Omarchy"]
+steps:
+  - "Apple had dropped this MacBook, and Omarchy got it running again."
+  - "On DHH, I haven't changed my mind."
+  - "On Omarchy, I have changed my mind, and it's not glorious."
+  - "But I'd rather tell you than hide it."
+---
+::
 
 ## Conclusion
 

@@ -140,10 +140,20 @@ pour l'emphase. Les photos gardent leurs couleurs.
 ## Layout
 
 - Largeur max : 1320 px (`--wrap`), gouttière `--gutter`.
-- En-tête : barre du haut « Abidjan, heure GMT · Disponible pour des missions
-  freelance » (l'heure est calculée dans le navigateur), puis logo et nom,
-  liens au centre, lien VR, bouton de thème rond, bouton
-  « Portfolio » en pilule. L'en-tête défile avec la page.
+- En-tête du mode animé (`GridHeader.vue`) : une bande de 96 px sur les quatre colonnes de
+  la mosaïque. Case marine : logo, nom et « Abidjan, heure GMT » (l'heure est calculée dans
+  le navigateur). Deux colonnes nuit : les liens, les langues, le bouton de mode et le
+  bouton de thème. Case cuivre : « Disponible pour des missions freelance » et « Portfolio ».
+  Sous 1280 px, la bande fait 64 px (marque, langues, bouton de menu cuivre) et les liens
+  passent dans un menu en tuiles, comme la mosaïque. Couleurs fixes : la bande ne change pas
+  avec le thème clair.
+- Pied de page du mode animé (`GridFooter.vue`) : une rangée de tuiles (crème sur deux
+  colonnes pour l'appel au contact, marine pour les liens du blog, pêche pour l'auteur et les
+  réseaux), puis une bande de 96 px avec la marque, le © et la case cuivre « Retour en haut ».
+- En-tête du mode classique (`SiteHeader.vue`) : barre du haut « Abidjan, heure GMT ·
+  Disponible pour des missions freelance », puis logo et nom, liens au centre, lien VR,
+  bouton de thème rond, bouton « Portfolio » en pilule. Pied de page classique : bandeau
+  portfolio puis colonnes de liens. Les deux en-têtes défilent avec la page.
 - Accueil : label « Le blog » et petit h1, recherche, thèmes ; puis le dernier
   billet en photo pleine largeur (3:1) avec son titre en grand ; deux cartes
   côte à côte, puis trois ; puis la liste « Plus anciens » en lignes date ·
@@ -195,26 +205,30 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   sa barre `.mode-bar`. Un clic sur une miniature ouvre `ArticleSheet`. Elle est en
   `noindex, follow` et hors sitemap : c'est une autre vue des mêmes articles. Elle a un lien
   texte dans l'en-tête.
-- **Mode animé et mode classique** : à l'accueil et dans les billets qui ont des scènes dans
-  leur texte. Le mode animé est celui par
-  défaut : `HomeGrid` montre les billets en mosaïque. `ViewModeToggle`, dans l'en-tête, passe
+- **Mode animé et mode classique** : sur tout le site. Le mode animé est celui par
+  défaut : en-tête et pied de page en grille, `HomeGrid` qui montre les billets en mosaïque,
+  `ViewModeToggle`, dans l'en-tête de chaque page, passe
   d'un mode à l'autre, et le choix est gardé dans `localStorage`. Le HTML généré contient
   toujours la version classique complète : c'est elle que lisent les visiteurs sans
   JavaScript. Le réglage « réduire les animations » ouvre le mode classique. Règles dans
   `utils/view-mode.js` ; classes `.when-anime` et `.when-classic` pour ce qui n'existe que
-  dans un mode.
-- **Billet avec scènes** (le modèle, skill `scenes-billet`) : les scènes sont écrites dans le
-  billet, en blocs `::scene` (`components/content/Scene.vue`). Une scène d'ouverture en tête du
-  texte, puis une scène avant chaque intertitre : sa carte de titre, 2 à 5 phrases courtes et
-  un dessin, puis le texte complet de la partie en dessous. Premier écran : le titre à gauche,
-  la miniature à droite. Chaque scène porte le sommaire (`SceneOutline` : la liste des parties
-  à gauche sur grand écran, une barre et un bouton sur téléphone) et la lecture automatique
-  (`useScenePlayer`), qui ne démarre qu'au clic. « Lire sans animations » passe en mode
-  classique. Le HTML généré ne contient que le texte et des emplacements vides.
-- **Billet sans scènes dans son texte** (l'ancien système, en attendant) : il s'ouvre sur son
-  texte. Le bouton « Voir en animé » de son en-tête fait venir les scènes entre l'ouverture et
-  le texte (`ArticleAnimatic`), avec un bouton « Lire le texte » toujours visible. Ne jamais
-  poser l'animation par-dessus le texte.
+  dans un mode. Un composant qui a deux versions rend la grille avec
+  `v-if="mode !== 'classique'"` et `.when-anime`, la classique avec `v-if="mode !== 'anime'"`
+  et `.when-classic`.
+- **Billet avec scènes** (le modèle, skill `scenes-billet`) : deux affichages séparés, le texte
+  ou l'animation, jamais mélangés. Le lecteur choisit avec `ReadingSwitch` (« Texte |
+  Animation »), sous le titre. Le texte est affiché par défaut, et le choix est gardé dans
+  `localStorage` pour les billets suivants (`useReadingView`, attribut `data-reading`). On
+  change aussi pendant la lecture, dans la barre du haut et dans chaque scène, en restant à la
+  même partie. Ce choix ne dépend pas du mode du site (grille ou classique).
+  Les scènes sont écrites dans le billet, en blocs `::scene` (`components/content/Scene.vue`) :
+  une en tête du texte, puis une avant chaque intertitre, avec sa carte de titre, 2 à 5 phrases
+  courtes et un dessin. En animation, elles se suivent sans texte entre elles. Chacune porte
+  le sommaire (`SceneOutline`) et la lecture automatique (`useScenePlayer`), qui ne démarre
+  qu'au clic. Un lien vers un intertitre ouvre toujours le texte. Le HTML généré ne contient
+  que le texte et des emplacements vides.
+- **Billet sans scènes** : le texte seul, sans choix d'affichage. La rétrospective 2026 garde ses
+  scènes au milieu de son texte (`WrappedScene`).
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
   téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
   rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile
@@ -222,12 +236,10 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   parmi les cinq fonds des scènes. Titre en Figtree 900, plus grand s'il est court. Pas de
   dessin animé ici : les scènes sont dans les billets. Une couverture faite de texte se lit
   mal en grande tuile : l'ajouter à `TEXT_COVERS`, elle reste en tuile carrée.
-- **Scènes des billets** : quatre billets sont dessinés à la main
-  (`components/animatics/`). La rétrospective a ses scènes dans son texte. Les autres sont
-  composés dans `data/animatics/plans.js` : pour chaque intertitre retenu, un dessin de
-  `components/animatics/drawings/`. Les phrases viennent du texte, choisies par
-  `utils/auto-scenes.js`, et ce qu'un dessin écrit doit se trouver dans le billet. Un
-  nouveau billet sans plan reçoit des scènes selon son contenu ; lui en écrire un.
+- **Scènes des billets** : le dessin de chaque scène vient de `components/animatics/drawings/`
+  (77 dessins, décrits dans `.claude/skills/scenes-billet/dessins.md`). Quatre billets ont aussi
+  des dessins faits pour eux, dans `components/animatics/` : mariage des IA, MPK Mini, Jensen
+  Huang et xkcd. Ce qu'un dessin écrit doit se trouver dans le billet (`check-scenes`).
   Cinq fonds, définis dans `SceneStage.vue` : marine `#192236`, nuit `#0b0e18`, crème
   `#f3eee5`, cuivre `#c27a5b`, pêche `#e0a083`. Texte en Figtree 900. La rétrospective
   utilise les mêmes. Avec les animations réduites, chaque scène montre son état final.

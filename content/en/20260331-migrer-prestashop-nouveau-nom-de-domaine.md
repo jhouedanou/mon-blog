@@ -8,7 +8,30 @@ searchIntent: "How to change the domain name of a PrestaShop store without losin
 tags: ["tutorial", "dev"]
 ---
 
+::scene
+---
+draw: ["browser", "nouveau-domaine.com"]
+steps:
+  - "Changing the domain name of a PrestaShop store is a delicate operation."
+  - "Database, cache, SSL, SEO redirects, there are quite a few traps."
+  - "Here's a step-by-step guide, tested in production."
+  - "It's for a PrestaShop domain change without losing SEO."
+---
+::
+
 Changing the domain name of a PrestaShop store is a delicate operation, including for experienced developers. Between the database, the cache, SSL and SEO redirects, there are quite a few traps. Here's a step-by-step guide to a PrestaShop domain change without losing SEO, tested in production.
+
+::scene
+---
+draw: ["checklist", "SSH access", "Backup", "Domain DNS", "SSL certificate"]
+steps:
+  - "SSH access to the server, or at minimum phpMyAdmin and FTP."
+  - "A complete backup, files and database."
+  - "The new domain already configured on the DNS side."
+  - "An SSL certificate ready to be deployed on the new domain."
+  - "Never do this during peak hours."
+---
+::
 
 ## Prerequisites before changing the domain name
 
@@ -20,6 +43,18 @@ Before touching anything:
 - An SSL certificate ready to be deployed on the new domain
 
 > **Golden rule**: never do this during peak hours. Pick a low-traffic window.
+
+::scene
+---
+draw: ["terminal", "UPDATE ps_shop_url", "UPDATE ps_configuration", "LIKE '%ancien-domaine.com%'"]
+steps:
+  - "This is the main step of the migration."
+  - "PrestaShop stores the domain name in several tables."
+  - "Set the new domain in ps_shop_url and ps_configuration."
+  - "Then check for traces of the old domain."
+  - "Update any other key, and the third-party module URLs."
+---
+::
 
 ## Step 1: Update the URLs in the database
 
@@ -59,6 +94,18 @@ Update:
 - any other key this query turns up;
 - third-party module URLs (payment, analytics, etc.).
 
+::scene
+---
+draw: ["swap", "config", ".htaccess"]
+steps:
+  - "Good news, the domain name isn't stored in the configuration files."
+  - "They hold the database credentials, but not the domain."
+  - "The domain is set in the database, or in the back office."
+  - "The file to check is the .htaccess at the root of the store."
+  - "Look for the old domain in it and replace it if it shows up."
+---
+::
+
 ## Step 2: Configuration files and `.htaccess`
 
 Good news, the domain name isn't stored in PrestaShop's configuration files. In 1.7 and 8.x, `app/config/parameters.php` holds the database credentials, the security keys and a few technical settings, but not the domain (see the [official parameters template](https://github.com/PrestaShop/PrestaShop/blob/8.2.x/app/config/parameters.yml.dist)). In 1.6, `config/settings.inc.php` plays the same role. You only need to touch these files if the database is also moving to a new server or new credentials.
@@ -70,6 +117,17 @@ The file to check is the `.htaccess` at the root of the store. Look for the old 
 ```bash
 grep -n "ancien-domaine.com" .htaccess
 ```
+
+::scene
+---
+draw: ["lock"]
+steps:
+  - "With Let's Encrypt, generate a new certificate for the domain."
+  - "On CyberPanel, it's even simpler, with Issue SSL."
+  - "Then enable SSL in the PrestaShop back office."
+  - "Also tick 'Enable SSL on all pages'."
+---
+::
 
 ## Step 3: SSL certificate
 
@@ -88,6 +146,18 @@ On CyberPanel ([why I moved from cPanel to CyberPanel](/en/20260327-cpanel-cyber
 Then enable SSL in the PrestaShop back office:
 **Shop Parameters > General > Enable SSL** and **Enable SSL on all pages**.
 
+::scene
+---
+draw: ["clean", "cache"]
+steps:
+  - "PrestaShop is very aggressive with caching."
+  - "If you don't clear it, you'll go round in circles."
+  - "Delete the application cache, in var/cache."
+  - "On LiteSpeed, don't count on lswsctrl to clear that cache."
+  - "Or go through the back office, Performance then Clear cache."
+---
+::
+
 ## Step 4: Purge the cache
 
 PrestaShop is very aggressive with caching. If you don't clear it, you'll go round in circles.
@@ -100,6 +170,18 @@ rm -rf var/cache/prod/* var/cache/dev/*
 On LiteSpeed or OpenLiteSpeed, don't count on `lswsctrl` to clear that cache, because it only starts, stops or reloads the server ([OpenLiteSpeed source code](https://github.com/litespeedtech/openlitespeed/blob/master/dist/bin/lswsctrl){target="_blank" rel="noopener"}). If the store uses the LiteSpeed Cache module, clear its cache from the PrestaShop back office ([LiteSpeed Cache for PrestaShop documentation](https://docs.litespeedtech.com/lscache/lscps/){target="_blank" rel="noopener"}).
 
 You can also go through the back office: **Advanced Parameters > Performance > Clear cache**.
+
+::scene
+---
+draw: ["flow", "old domain", "301", "new domain"]
+steps:
+  - "This is the most important step for SEO."
+  - "Without 301 redirects, you lose all the rankings you have built up."
+  - "This blog went through it."
+  - "On the old domain, an .htaccess sends everything to the new one."
+  - "Keep these redirects for at least a year, as Google advises."
+---
+::
 
 ## Step 5: 301 redirects so you don't lose your SEO
 
@@ -126,6 +208,18 @@ If you're on OpenLiteSpeed, add a rewrite rule in the vhost or through CyberPane
 
 > **Keep these redirects active for at least a year.** Google takes time to process a domain change, and advises keeping redirects "for as long as possible, generally at least 1 year" ([Google Search Central](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes){target="_blank" rel="noopener"}).
 
+::scene
+---
+draw: ["layers", "Search Console", "Analytics", "Payment", "Sitemap"]
+steps:
+  - "In Search Console, use the Change of Address tool."
+  - "In Google Analytics or Matomo, update the site URL."
+  - "Update the callback URLs of your payment modules."
+  - "Without this, payment confirmations will fail silently."
+  - "Regenerate the sitemap, then submit it in Search Console."
+---
+::
+
 ## Step 6: Update third-party services
 
 Go through:
@@ -136,6 +230,18 @@ Go through:
 - **Payment modules**: update the callback/webhook URLs (PayPal, Stripe, CinetPay, etc.). Without this, payment confirmations will fail silently
 - **Sitemap**: regenerate it from the back office or your SEO module, then submit it in Search Console
 - **Social networks and directories**: update your links everywhere the old domain appears
+
+::scene
+---
+draw: ["checklist", "Home page in HTTPS", "Back office", "Order process", "Emails"]
+steps:
+  - "The home page loads correctly over HTTPS."
+  - "The back office is reachable on the new domain."
+  - "The order process works end to end, from cart to confirmation."
+  - "Transactional emails show the right domain."
+  - "Also check the 301 redirects, the sitemap.xml and product images."
+---
+::
 
 ## Step 7: Post-migration checks
 
@@ -149,9 +255,31 @@ Before considering the migration done, check that:
 - ✅ The sitemap.xml is reachable and contains the right URLs
 - ✅ Product images display correctly (no hardcoded URLs to the old domain in CMS content)
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "On a multistore, check Advanced Parameters, then Multistore."
+  - "The old domain must not still be listed as an active shop."
+  - "It's a classic trap that causes redirect loops."
+---
+::
+
 ## Bonus step: Multistore
 
 If your PrestaShop is set up as a multistore, check **Advanced Parameters > Multistore** to make sure the old domain isn't still listed as an active shop. It's a classic trap that causes redirect loops.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Far more people than you'd think."
+  - "In French-speaking Africa, it runs on hosting at 35,000 CFA francs a year."
+  - "PrestaShop is your server, your database, your files."
+  - "Nobody can cut off access to your own store."
+  - "PrestaShop is quiet, but it's still in use."
+---
+::
 
 ## "But who still uses PrestaShop in 2026?"
 

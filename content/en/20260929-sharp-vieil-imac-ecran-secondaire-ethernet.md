@@ -8,11 +8,34 @@ searchIntent: "How can I use an old iMac as a second display for a MacBook or an
 tags: ["tutorial", "apple", "macos", "mac", "open-source", "hardware", "productivity"]
 ---
 
+::scene
+---
+draw: ["screens", "iMac", "Mac"]
+steps:
+  - "Many of us have an old iMac sitting in a corner."
+  - "The screen still looks great, but the computer has become slow."
+  - "The idea is to use it as a second monitor for a newer Mac."
+  - "Sharp, a free app, does the job with an Ethernet cable."
+---
+::
+
 Many of us have an old iMac sitting in a corner. The screen still looks great, but the computer behind it has become slow, and macOS no longer updates it.
 
 The idea is to use the old iMac as a second monitor for a newer Mac, including an Apple Silicon Mac. In practice, it was complicated until **Sharp**, a free, open source app spotted on [Reddit (r/iMac)](https://www.reddit.com/r/iMac/comments/1wsm7f8/use_your_imac_as_a_highresolution_display_over/), which does the job with an Ethernet cable.
 
 ![A MacBook and an iMac showing the same picture with Sharp, in mirror mode](/images/articles/sharp-imac-ecran-secondaire.webp)
+
+::scene
+---
+draw: ["calendar", 2009, 2014]
+steps:
+  - "Apple's Target Display Mode let you use an iMac as a screen."
+  - "But it only works with some iMacs from 2009 to 2014."
+  - "Not with Apple Silicon Macs, and never with 5K Retina iMacs."
+  - "AirPlay to Mac needs an iMac from 2019 or later."
+  - "That left dedicated hardware, paid software or long workarounds."
+---
+::
 
 ## Why Target Display Mode is not enough
 
@@ -26,6 +49,19 @@ The other option is **AirPlay to Mac**, but the iMac must be from 2019 or later,
 
 That left solutions with dedicated hardware (like the Luna Display dongle), paid software, or workarounds that take a long time to set up.
 
+::scene
+---
+draw: ["laptop", "Sharp", "Ethernet"]
+link: ["See Sharp on GitHub", "https://github.com/amineross/sharp"]
+steps:
+  - "Sharp was built by developer Amine Rostane."
+  - "The first beta came out on 24 September 2026."
+  - "Two Macs linked by an Ethernet cable, or Thunderbolt since beta 2."
+  - "Two modes, Mirror for the same desktop, Extend for an extra screen."
+  - "It's free and open source, for Intel and Apple Silicon Macs."
+---
+::
+
 ## What Sharp does
 
 Sharp was built by developer Amine Rostane. The first version, Sharp 1.0 Beta 1, came out on 24 September 2026, and the app is still in beta. Here's what it offers:
@@ -36,6 +72,18 @@ Sharp was built by developer Amine Rostane. The first version, Sharp 1.0 Beta 1,
 - **sound** can play through the iMac's speakers;
 - **free and open source** (GPLv3 licence), with the [code on GitHub](https://github.com/amineross/sharp);
 - a single installer for **Intel and Apple Silicon** Macs.
+
+::scene
+---
+draw: ["shrink", "sharp"]
+steps:
+  - "Ethernet is too slow for the raw picture, so it has to be compressed."
+  - "Video compression makes letters blurry and edges smudgy."
+  - "When the picture moves, Sharp sends smooth compressed video."
+  - "When it stops, it sends small 64 × 64 pixel squares with no loss."
+  - "The text turns sharp again, pixel for pixel."
+---
+::
 
 ## Why text stays sharp
 
@@ -54,6 +102,18 @@ So when you scroll a page it's smooth, and when you stop to read, the text turns
 
 Each square carries a version number, which Sharp checks against the displayed picture before placing it, so an old square can't cover a newer picture.
 
+::scene
+---
+draw: ["checklist", "Mac: macOS 12.3", "iMac: macOS 10.15", "Ethernet cable", "Gigabit adapter"]
+steps:
+  - "The Mac sending the picture needs macOS 12.3 or later."
+  - "The iMac used as the display needs macOS 10.15, so Late 2012 or newer."
+  - "An ordinary Ethernet cable will do, or a Thunderbolt cable."
+  - "With no Ethernet port, get a USB-C to gigabit Ethernet adapter."
+  - "100 Mbit/s models, often the cheapest, are too slow."
+---
+::
+
 ## What you need
 
 | Item | Requirement |
@@ -69,6 +129,19 @@ Two notes:
 
 - **Get a gigabit adapter** (1 Gbit/s). 100 Mbit/s models, often the cheapest, are too slow.
 - **An Ethernet cable costs almost nothing.** You may already have one that came with your internet box. In total, count the price of a cable and, if needed, an adapter. That's much cheaper than the Thunderbolt cables and Apple adapters Target Display Mode required.
+
+::scene
+---
+draw: ["browser", "aminerostane.com/sharp"]
+link: ["Download Sharp", "https://aminerostane.com/sharp"]
+steps:
+  - "Open aminerostane.com/sharp on each Mac and download Sharp."
+  - "Drag it into Applications, and allow it to open if macOS blocks it."
+  - "On the newer Mac, choose Send this Mac."
+  - "On the iMac, choose Use as a display."
+  - "Plug in the cable. If Sharp shows Connected, the picture is streaming."
+---
+::
 
 ## Set up the iMac as a second monitor in five steps
 
@@ -111,11 +184,34 @@ Connect the two Macs with the Ethernet (or Thunderbolt) cable. Sharp finds the o
 
 Open Sharp in the menu bar. If you see **Connected** above the other Mac's name, you're set, the picture is streaming.
 
+::scene
+---
+draw: ["sides", "Mirror", "Extend"]
+steps:
+  - "Sharp starts in Mirror mode, the same desktop on both screens."
+  - "For more room, choose Extend."
+  - "In System Settings, arrange the screens to match your desk."
+  - "All that's left is to drag a window over to the iMac."
+---
+::
+
 ## Mirror or extended display
 
 Sharp starts in **Mirror** mode, with the same desktop on both screens.
 
 For more room, choose **Extend**. Then, in **System Settings → Displays**, arrange the screens to match your desk. All that's left is to drag a window over to the iMac.
+
+::scene
+---
+draw: ["gears", "Settings"]
+steps:
+  - "From the menu bar, set the size and colour of the pointer."
+  - "The speaker icon chooses where sound plays, Mac or iMac."
+  - "Pause Sharp pauses the stream, and you resume from the same place."
+  - "By default, the resolution stays equivalent to 2560 × 1440."
+  - "So a 5K iMac does not start in 5K."
+---
+::
 
 ## Useful settings
 
@@ -132,6 +228,18 @@ In the settings window (the gear icon):
 - **Advanced**: keeps separate settings for each paired Mac, and lets you pick the Ethernet port if you have several.
 - **Reports → Create report**: creates a report to attach to an issue on GitHub if something goes wrong.
 
+::scene
+---
+draw: ["wifi", "cut"]
+steps:
+  - "Sharp is promising, but keep this in mind."
+  - "No Wi-Fi, an Ethernet or Thunderbolt cable is required."
+  - "Mac to Mac only, no Windows PC, no iPad."
+  - "Extend mode is fragile, a macOS update could break it."
+  - "It's still a beta, from a single developer."
+---
+::
+
 ## The limits
 
 Sharp is promising, but keep this in mind:
@@ -143,6 +251,17 @@ Sharp is promising, but keep this in mind:
 - **5K is not guaranteed.** The author has not yet validated performance at that resolution.
 - **The iMac is still a computer that stays on.** It uses more power than a plain screen. If either Mac goes to sleep, the stream stops, and it resumes on wake.
 - **It's still a beta** (1.0 Beta 2.2 as of 8 October 2026), from a single developer. Expect a few bugs.
+
+::scene
+---
+draw: ["tag", "cable"]
+steps:
+  - "You have a 2012 to 2020 iMac you no longer use, and a newer Mac."
+  - "Sharp gives you a second screen for the price of an Ethernet cable."
+  - "To bring the computer itself back, install macOS on an external SSD."
+  - "On the go, read my review of the portable dual monitor."
+---
+::
 
 ## Who Sharp is for
 

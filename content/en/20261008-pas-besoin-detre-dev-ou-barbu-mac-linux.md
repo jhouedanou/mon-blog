@@ -7,11 +7,35 @@ searchIntent: "Do you need to be a developer to use a Mac or Linux every day, an
 tags: ["opinion", "apple", "macos", "linux", "open-source"]
 ---
 
+::scene
+---
+draw: ["penguin", "beard"]
+steps:
+  - "A cliché refuses to die: Mac or Linux is for specialists."
+  - "Linux is supposedly for bearded guys in hoodies."
+  - "I'm a developer, true, and I also have a beard."
+  - "But I love these two systems because they let me work."
+  - "Here's what works, and what hurts."
+---
+::
+
 There's a cliché that refuses to die, the idea that Mac or Linux is for specialists. The Mac is supposedly for designers and developers, and Linux for bearded guys in hoodies typing green lines on a black screen.
 
 I'm a developer, true, and I also have a beard. But if I love these two systems, it's for a much simpler reason, they let me work.
 
 Here's what works, and what hurts.
+
+::scene
+---
+draw: ["laptop", "Mac", "Apple Silicon"]
+steps:
+  - "On an Apple Silicon Mac, you lift the lid and you work."
+  - "For updates, you decide."
+  - "macOS already ships with its own protection, and it asks you for nothing."
+  - "But never paste a command because a web page tells you to."
+  - "To install an app, you drag it into the Applications folder."
+---
+::
 
 ## On a Mac, it starts and you work
 
@@ -45,6 +69,19 @@ From the App Store, it takes one click. Outside of it, you open the downloaded f
 
 On the other hand, the Trash doesn't clean everything, because some apps leave files behind. For that, there are free tools like [PureMac](/en/20260718-puremac-nettoyeur-mac-gratuit-open-source) or [MacSai and Mole](/en/20260901-macsai-mole-alternatives-gratuites-cleanmymac).
 
+::scene
+---
+draw: ["checklist", "free", "looks like Windows", "Windows software", "2 GB of memory"]
+link: ["See Zorin OS", "https://zorin.com/os/"]
+steps:
+  - "To start, I recommend Zorin OS, a Linux that's free in its Core edition."
+  - "Its interface looks like Windows right after install."
+  - "Most Windows software installs with a double-click."
+  - "2 GB of memory is enough to install it."
+  - "And if one day you want to code, Linux is made for that."
+---
+::
+
 ## Linux, without being a specialist
 
 ### Zorin OS, the Linux that looks like what you know
@@ -70,6 +107,18 @@ On this point, Linux is unbeatable. Everything can be changed: the look, the des
 … then Linux is made for that. Linux runs 62.7% of websites whose operating system is known ([W3Techs](https://w3techs.com/technologies/details/os-linux){target="_blank" rel="noopener"}) and every single one of the world's 500 most powerful supercomputers since 2017 ([TOP500](https://www.top500.org/statistics/details/osfam/1/){target="_blank" rel="noopener"}). Even Microsoft ended up building a real Linux into Windows, with WSL, and open-sourced it in 2025 ([Microsoft](https://blogs.windows.com/windowsdeveloper/2025/05/19/the-windows-subsystem-for-linux-is-now-open-source/){target="_blank" rel="noopener"}), and when yesterday's enemy joins in, the tool must be good.
 
 Learning Linux on your everyday computer means learning the environment a good chunk of the internet runs on. And if you want to take customization further, there's [Omarchy, which I had been boycotting](/en/20261008-omarchy-dhh-homme-dotfiles) and ended up installing on my old MacBook.
+
+::scene
+---
+draw: ["tag", "$599"]
+steps:
+  - "The Mac is expensive, and the complaint is deserved."
+  - "The cheapest one, the MacBook Neo, came out at $599."
+  - "A Mac lasts longer than Apple is willing to support it."
+  - "Since macOS 27, I get the feeling my M1 MacBook is slower."
+  - "On Linux, the Wi-Fi of many MacBooks isn't enabled out of the box."
+---
+::
 
 ## What hurts
 
@@ -104,6 +153,18 @@ I installed Zorin OS on a MacBook. Everything went fine… until it was time to 
 There is a fix, you plug in an Ethernet cable, or share your phone's connection over USB, then open the **Additional Drivers** tool. The Zorin forum is full of MacBooks in this situation ([Zorin forum](https://forum.zorin.com/t/wi-fi-not-working-on-macbook-no-wi-fi-adapter-found/60470){target="_blank" rel="noopener"}). But when you're starting out, that's exactly the kind of blocker that makes people give up.
 
 Wi-Fi isn't the only trap. NVIDIA graphics cards often need a separate driver ([Ubuntu](https://ubuntu.com/server/docs/how-to/graphics/install-nvidia-drivers/){target="_blank" rel="noopener"}), and many fingerprint readers aren't recognized ([fprint](https://fprint.freedesktop.org/supported-devices.html){target="_blank" rel="noopener"}). Before installing Linux on a machine, a quick search for "computer name + Linux" will save you some surprises.
+
+::scene
+---
+draw: ["sides", "Mac", "Linux"]
+steps:
+  - "If you can afford it, get a Mac. It asks you for nothing."
+  - "For a free system on an old machine, try Linux."
+  - "You have to be OK tinkering a bit at first."
+  - "Start with Zorin OS, from a USB stick, without erasing anything."
+  - "The beard was never mandatory."
+---
+::
 
 ## So, Mac or Linux?
 

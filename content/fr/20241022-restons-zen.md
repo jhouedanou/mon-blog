@@ -9,6 +9,18 @@ tags: ["opinion", "société"]
 summary: "Face aux donneurs d'avis qui commentent tout sur Internet, ma théorie du verre d'eau pour garder son calme avant de répondre."
 ---
 
+::scene
+---
+draw: ["wave", "Never Leave You"]
+steps:
+  - "Sandrine aime chanter au karaoké."
+  - "Sa passion est inversement proportionnelle à son talent."
+  - "Un micro professionnel ne fera pas d'elle une meilleure chanteuse."
+  - "On a offert des micros à ceux qui auraient dû rester dans le public."
+  - "D'où ma stratégie : la théorie du verre d'eau."
+---
+::
+
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/ru6yG_WxWVU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 Pour rester zen sur les réseaux sociaux face aux donneurs d'avis, j'ai une théorie. Mais d'abord, permettez-moi de vous présenter Sandrine.
@@ -23,6 +35,17 @@ Internet, c'est exactement cela : on a offert des microphones professionnels à 
 
 D'où l'importance d'avoir une stratégie : la théorie du verre d'eau.
 
+::scene
+---
+draw: ["glass"]
+steps:
+  - "Certains s'époumonent dans leur microphone dernier cri."
+  - "Vous, vous savourez paisiblement votre verre d'eau."
+  - "L'eau est transparente, comme votre indifférence."
+  - "Et essentielle, comme votre santé mentale en ligne."
+---
+::
+
 ## Le principe du verre d'eau
 
 Le concept est d'une simplicité déconcertante : pendant que certains s'époumonent dans leur microphone dernier cri, vous savourez paisiblement votre verre d'eau.
@@ -32,6 +55,18 @@ Pourquoi de l'eau ? Car elle est :
 - Transparente (comme votre indifférence à leurs provocations)
 - Rafraîchissante (comme votre attitude sereine)
 - Essentielle (comme la préservation de votre santé mentale en ligne)
+
+::scene
+---
+draw: ["megaphone", "PHP est mort !"]
+steps:
+  - "L'expert auto-proclamé crie ses deux décennies d'expérience."
+  - "Répondez : « Madame, Monsieur. Je ne vous ai rien demandé. »"
+  - "Le prophète numérique annonce que PHP est mort."
+  - "Savourez votre boisson en consultant vos opportunités."
+  - "Ces oracles prédisaient la fin d'Internet en 2000."
+---
+::
 
 ## Les virtuoses du micro non sollicité (et comment les apaiser avec votre verre)
 
@@ -63,6 +98,17 @@ Lorsqu'ils ajoutent « [L'intelligence artificielle va tout bouleverser](/fr/202
 
 Ces mêmes oracles prédisaient la fin d'Internet en 2000... avant de créer leur profil Facebook.
 
+::scene
+---
+draw: ["sides", "micro", "verre"]
+steps:
+  - "Pendant qu'ils font porter leur voix, vous restez serein."
+  - "Vous gardez votre énergie pour des activités constructives."
+  - "Vous évitez ce qu'on nomme à Abidjan « la vie »."
+  - "Entendez : les controverses stériles."
+---
+::
+
 ## Pourquoi le verre d'eau aide à rester zen
 
 Pendant qu'ils s'évertuent à faire porter leur voix, vous :
@@ -73,11 +119,33 @@ Pendant qu'ils s'évertuent à faire porter leur voix, vous :
 
 Plus leur volume sonore augmente, plus votre sérénité s'hydrate. C'est scientifiquement prouvé.
 
+::scene
+---
+draw: ["feed", "commentaire"]
+steps:
+  - "Le verre d'eau vous occupe les mains."
+  - "Tenté de répondre à un commentaire peu constructif, buvez une gorgée."
+  - "Au minimum, vous serez parfaitement hydraté."
+  - "Au mieux, vous évitez des débats dont les algorithmes se nourrissent."
+---
+::
+
 ## La sagesse du verre d'eau
 
 La force du verre d'eau, c'est qu'il vous occupe les mains. Lorsque la tentation de répondre à un commentaire peu constructif se fait sentir, une gorgée d'eau s'impose. Au minimum, vous serez parfaitement hydraté.
 
 Au mieux, vous aurez évité nombre de débats improductifs, ceux dont [les algorithmes des réseaux sociaux se nourrissent](/fr/20260822-oui-a-lexcision-non-diversion-rhetorique).
+
+::scene
+---
+draw: ["word", "zen", "x"]
+steps:
+  - "Nul n'est tenu d'assister à chaque représentation."
+  - "Parfois, il faut se retirer élégamment, verre d'eau à la main."
+  - "Un microphone ne confère pas la pertinence du propos."
+  - "Sandrine en est la preuve."
+---
+::
 
 ## Se retirer, verre d'eau à la main
 

@@ -7,11 +7,36 @@ searchIntent: "Qu'est-ce qu'ArtCraft (PhotoCraft, LightCraft, FilmCraft), ces cl
 tags: ["opinion", "tech", "IA", "open-source", "logiciel gratuit", "vibe coding", "linux"]
 ---
 
+::scene
+---
+draw: ["pen", "ArtCraft"]
+steps:
+  - "En avril, j'ai écrit que le vibe coding était le Bronny James du code."
+  - "Six mois plus tard, quelqu'un a vibe codé la suite Adobe."
+  - "C'est open source, et ça s'appelle ArtCraft."
+  - "Les sept logiciels y sont, de Photoshop à Acrobat."
+  - "Ce week-end, j'essaie ArtCraft."
+---
+::
+
 En avril, j'ai écrit que le vibe coding, c'était le Bronny James du code. Six mois plus tard, quelqu'un a vibe codé la suite Adobe, en open source, et ça s'appelle ArtCraft.
 
 Et ce n'est pas un clone de Paint ou une énième to-do list, mais Photoshop, Lightroom, Premiere, Illustrator, After Effects, InDesign et Acrobat, les sept.
 
 Je suis tombé dessus dans une vidéo de FUTC, un vidéaste photo qui est aussi développeur. Le titre ne fait pas dans la nuance : [« Somebody Vibe Coded EVERY SINGLE ADOBE App »](https://www.youtube.com/watch?v=eFB79TYI-Vw){target="_blank" rel="noopener"}. Et ce week-end, j'essaie ArtCraft.
+
+::scene
+---
+draw: ["number", 25, "heures"]
+link: ["Voir ArtCraft", "https://getartcraft.com/apps"]
+steps:
+  - "Des alternatives gratuites et open source aux logiciels d'Adobe."
+  - "Un développeur d'Atlanta les a créées avec Claude, le modèle d'Anthropic."
+  - "LightCraft, l'équivalent de Lightroom, donne le chiffre."
+  - "Des agents IA ont bouclé quatorze jalons en environ 25 heures."
+  - "Et ce ne serait que 20 à 35 % d'un Lightroom complet."
+---
+::
 
 ## ArtCraft, c'est quoi ?
 
@@ -35,6 +60,18 @@ La feuille de route de LightCraft donne le chiffre : quatre à six agents IA en 
 
 Et ça ne s'arrête pas à Adobe. Le 7 octobre, [la même équipe](https://github.com/storytold){target="_blank" rel="noopener"} a ouvert des dépôts pour Word (WordCraft), Excel (GridCraft), PowerPoint (DeckCraft), Pro Tools (SoundCraft) et un logiciel de dessin technique façon AutoCAD (CADCraft).
 
+::scene
+---
+draw: ["scale", "vibe", "métier"]
+steps:
+  - "Brandon Thomas, le créateur d'ArtCraft, n'est pas Bronny James."
+  - "Il se présente comme un vétéran avec quinze ans de métier."
+  - "L'IA multiplie le métier de celui qui l'a déjà."
+  - "Je dirais plutôt un développeur expérimenté avec plusieurs agents IA."
+  - "Et pour Adobe, c'est bien plus inquiétant."
+---
+::
+
 ## Est-ce vraiment du vibe coding ?
 
 Je dois être honnête, puisque j'ai passé un billet entier à [taper sur les vibe codeurs](/fr/20260423-chers-vibe-codeurs-bienvenue-dans-la-realite).
@@ -45,6 +82,18 @@ C'est ce que je disais en avril, l'IA multiplie le métier de celui qui l'a déj
 
 Le titre de la vidéo dit « vibe coded », mais je dirais plutôt que c'est un développeur expérimenté avec plusieurs agents IA, et pour Adobe, c'est bien plus inquiétant.
 
+::scene
+---
+draw: ["tiles", "PhotoCraft", "LightCraft", "FilmCraft", "alpha"]
+steps:
+  - "FUTC, vidéaste photo et développeur, teste trois applications."
+  - "PhotoCraft, l'équivalent de Photoshop : ça fonctionne."
+  - "LightCraft importe les fichiers RAW et les presets Lightroom."
+  - "FilmCraft, l'équivalent de Premiere, saccade parfois."
+  - "C'est une alpha, rudimentaire, mais étonnamment capable."
+---
+::
+
 ## Ce que montre la vidéo de FUTC
 
 FUTC explique s'intéresser à ces alternatives à cause des prix d'Adobe, de ses conditions d'utilisation et de sa politique sur l'IA. La vidéo teste trois applications :
@@ -54,6 +103,19 @@ FUTC explique s'intéresser à ces alternatives à cause des prix d'Adobe, de se
 - **FilmCraft**, l'équivalent de Premiere : des rushes 5K en 10 bits et des fichiers H.265. Ça saccade parfois, et il manquait lors du tournage des fonctions comme le ripple delete, mais l'encodage accéléré par le matériel fonctionne.
 
 Bref, c'est une alpha, encore rudimentaire, mais étonnamment capable pour un projet monté en quelques jours. VectorCraft, DesignCraft et EffectCraft restent à tester.
+
+::scene
+---
+draw: ["layers", "macOS", "Windows", "Linux"]
+link: ["Voir PhotoCraft", "https://github.com/storytold/photocraft"]
+steps:
+  - "ArtCraft fonctionne sur les trois systèmes, et ça me fait plaisir."
+  - "PhotoCraft s'installe sur macOS, sur Windows et sur Linux."
+  - "Adobe n'a jamais sorti Photoshop ni Lightroom sur Linux."
+  - "Affinity, que j'adore, n'a toujours pas de version Linux officielle."
+  - "Le graphiste d'Abidjan sous Ubuntu aura peut-être bientôt ses outils."
+---
+::
 
 ## Disponible sur Windows, Mac et Linux
 
@@ -66,6 +128,19 @@ Adobe n'a jamais sorti Photoshop ni Lightroom sur Linux. Et Affinity, que j'ador
 Je [passe de Mac à Linux](/fr/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux) sans me poser de questions, et je squatte ces temps-ci l'ordinateur de ma nièce sous ChromeOS. C'est la première fois qu'une suite qui imite Adobe, de Photoshop à Lightroom, peut me suivre partout. Sur ChromeOS, je passerai par l'environnement Linux et le paquet .deb, puisque la version web est une archive à héberger soi-même.
 
 Le graphiste d'Abidjan qui a récupéré un vieux PC et y a installé Ubuntu parce que Windows ramait avait déjà GIMP, Krita ou Darktable. Il aura peut-être bientôt les outils et les raccourcis qu'il a appris sur Photoshop, en natif, sans abonnement facturé en devises et sans version crackée. Brandon Thomas le dit d'ailleurs sur Hacker News : il en a assez que GIMP, Krita et Inkscape soient le meilleur de ce que le libre propose sous Linux.
+
+::scene
+---
+draw: ["folder", "LightCraft"]
+link: ["Voir LightCraft", "https://github.com/storytold/lightcraft"]
+steps:
+  - "Je n'ai jamais trouvé d'équivalent à Lightroom pour ma Ricoh Theta."
+  - "Mes vieux presets pour ses photos à 360 degrés restent inutilisés."
+  - "Bonne nouvelle, LightCraft sait les importer."
+  - "Un bémol : le fichier RAW de la Theta contient deux images à assembler."
+  - "Ce week-end, j'importe mes presets et je compare avec Lightroom."
+---
+::
 
 ## LightCraft et mes vieux presets de Ricoh Theta
 
@@ -91,6 +166,18 @@ Mon plan pour ce week-end :
 
 Autre surprise, côté Affinity, PhotoCraft ouvre les fichiers Affinity (.afphoto, .afdesign, .afpub), en lecture seule. Les effets et réglages qu'il ne sait pas encore rendre sont listés dans un avertissement. Je testerai aussi, sur des copies.
 
+::scene
+---
+draw: ["versus", "ArtCraft", "Photoshop"]
+steps:
+  - "ArtCraft ne remplace pas encore Photoshop, de l'aveu même du projet."
+  - "Il manque l'IA générative, une vingtaine d'outils et les plug-ins."
+  - "Brandon Thomas vise la quasi-parité « en mois, pas en années »."
+  - "Reste à voir ce qu'en pensera le service juridique d'Adobe."
+  - "Donc on teste sur des copies de fichiers."
+---
+::
+
 ## ArtCraft peut-il remplacer Photoshop ?
 
 ArtCraft ne remplace pas encore Photoshop, de l'aveu même du projet, et je ne vais pas vous [vendre du rêve](/fr/20260908-philippe-simo-vendeur-de-reves).
@@ -103,6 +190,18 @@ ArtCraft ne remplace pas encore Photoshop, de l'aveu même du projet, et je ne v
 
 Donc on teste sur des copies de fichiers et on garde à l'abri le seul exemplaire du shooting d'un client.
 
+::scene
+---
+draw: ["curve", "down", "SaaS"]
+steps:
+  - "En février, des plug-ins d'Anthropic ont fait paniquer les marchés."
+  - "Les actions des éditeurs de logiciels ont été vendues en masse."
+  - "Les traders ont surnommé ça le « SaaSpocalypse »."
+  - "En juin, le fonds Thoma Bravo le disait terminé. Je ne suis pas d'accord."
+  - "ArtCraft montre que l'IA peut refaire le logiciel lui-même."
+---
+::
+
 ## Le SaaSpocalypse est réel
 
 Début février 2026, les plug-ins métiers qu'Anthropic venait de sortir pour Claude Cowork, son outil pour les tâches de bureau, ont fait paniquer les marchés. Les investisseurs ont vendu en masse les actions des éditeurs de logiciels. [Fortune](https://fortune.com/2026/02/06/anthropic-claude-opus-4-6-stock-selloff-new-upgrade/){target="_blank" rel="noopener"} a évoqué une chute à mille milliards de dollars, et [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-04/what-s-behind-the-saaspocalypse-plunge-in-software-stocks){target="_blank" rel="noopener"} a repris le surnom qui circulait chez les traders : « SaaSpocalypse ».
@@ -114,6 +213,18 @@ En février, les marchés avaient peur que l'IA fasse le travail des salariés, 
 Adobe garde des atouts, évidemment : les formats, les habitudes, les plug-ins, Firefly, les studios qui ont bâti toute leur chaîne de production dessus. Mais quand une alpha gratuite ouvre vos PSD sur Linux, l'abonnement mensuel devient plus dur à justifier, surtout quand Adobe a accepté en mars [un accord de 150 millions de dollars](https://www.justice.gov/opa/pr/adobe-agrees-150-million-settlement-and-injunction-resolve-alleged-violations-restore-online){target="_blank" rel="noopener"} pour clore la plainte du ministère américain de la Justice. On lui reprochait de cacher ses frais de résiliation et de compliquer l'annulation des abonnements. [Je parlais déjà de cette plainte en 2024](/fr/20241212-cher-gens-dadobe).
 
 Le Wu-Tang disait [C.R.E.A.M.](/fr/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything), *Cash Rules Everything Around Me*. Chez Adobe, ça s'est longtemps lu *Cloud Rules Everything Around Me*, et je ne sais pas pour combien de temps encore.
+
+::scene
+---
+draw: ["robot", "ArtCraft"]
+steps:
+  - "Ce week-end, j'installe PhotoCraft et LightCraft."
+  - "Début février, des plug-ins pour Claude ont fait plonger les éditeurs."
+  - "Début octobre, c'est Claude qui a écrit ArtCraft."
+  - "Anthropic n'a pas besoin de concurrencer Adobe."
+  - "Il lui suffit de vendre l'outil à ceux qui le font."
+---
+::
 
 ## Rendez-vous après le week-end
 

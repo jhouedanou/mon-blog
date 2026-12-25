@@ -8,9 +8,33 @@ searchIntent: "Comment tester si un site web est responsive sur l'iPhone Duo, qu
 tags: ["développement", "responsive", "outils", "apple", "sécurité"]
 ---
 
+::scene
+---
+draw: ["fold", "iPhone", "Duo"]
+steps:
+  - "Apple a présenté cette semaine son premier iPhone pliable, l'iPhone Duo."
+  - "Je n'ai pas l'intention d'en acheter un."
+  - "Mais à quoi ressemble mon site là-dessus ?"
+  - "Un développeur a publié un petit outil pour le tester."
+  - "Sur houedanou.com, le résultat n'est pas celui que j'attendais."
+---
+::
+
 Apple a présenté cette semaine son premier iPhone pliable, l'iPhone Duo. Je n'ai pas l'intention d'en acheter un ([mon iPad mini](/fr/20250615-ipados26) fonctionne toujours), mais comme tous ceux qui font des sites web, la question m'est venue assez vite : à quoi ressemble mon site là-dessus ?
 
 Un développeur a justement publié un petit outil pour tester si un site est responsive sur l'iPhone Duo. Je l'ai essayé sur houedanou.com, et le résultat n'est pas celui que j'attendais.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-imadclicks-19022728.webp"]
+steps:
+  - "Plié, il a le format d'un passeport, avec un écran de 5,4 pouces."
+  - "Déplié, c'est une petite tablette en paysage, de 7,6 pouces."
+  - "Deux tailles d'écran à gérer sur un seul appareil."
+  - "Le visiteur peut passer de l'une à l'autre en pleine lecture."
+  - "En pixels CSS, j'estime environ 466 × 678 et 890 × 626."
+---
+::
 
 ## Tailles d'écran de l'iPhone Duo, plié et déplié
 
@@ -27,6 +51,19 @@ Pour ceux qui font des sites web, cela veut dire deux tailles d'écran à gérer
 
 ![Un smartphone pliable tenu à la main, écran déplié](/images/articles/pexels-imadclicks-19022728.webp)
 
+::scene
+---
+draw: ["browser", "duo-responsive.vercel.app"]
+link: ["Essayer l'outil", "https://duo-responsive.vercel.app/"]
+steps:
+  - "L'outil s'appelle Iphone Duo Preview, de Caleb Kalejaiye, alias Rapto."
+  - "Vous collez l'adresse de votre site."
+  - "Il s'affiche dans un cadre d'iPhone Duo."
+  - "Deux modes, Single pour l'écran externe et Extended pour l'interne."
+  - "C'est gratuit, sans inscription, et tout se passe dans votre navigateur."
+---
+::
+
 ## Tester son site avec l'outil Iphone Duo Preview
 
 Il s'appelle Iphone Duo Preview et il a été développé par Caleb Kalejaiye, alias [Rapto](https://x.com/heyrapto) sur X. Vous collez l'adresse de votre site, et il s'affiche dans un cadre d'iPhone Duo. Deux modes sont proposés, *Single* pour l'écran externe et *Extended* pour l'écran interne. On peut ensuite naviguer dans le site comme sur un vrai téléphone.
@@ -34,6 +71,18 @@ Il s'appelle Iphone Duo Preview et il a été développé par Caleb Kalejaiye, a
 C'est gratuit, sans inscription, et tout se passe dans votre navigateur.
 
 Vous pouvez l'essayer ici : [duo-responsive.vercel.app](https://duo-responsive.vercel.app/)
+
+::scene
+---
+draw: ["photo", "/images/articles/iphone-duo-preview-refus-embed.webp"]
+steps:
+  - "J'ai collé l'adresse de ce blog."
+  - "Le message dit que le site refuse d'être affiché dans une page tierce."
+  - "Sur le moment, je n'étais pas mécontent, ça protège du clickjacking."
+  - "Cette technique fait cliquer sur des boutons qu'on ne voit pas."
+  - "Sauf que je ne me souvenais pas d'avoir mis cette protection en place."
+---
+::
 
 ## houedanou.com est-il responsive sur l'iPhone Duo ?
 
@@ -48,6 +97,18 @@ This website doesn't allow embedded previews.
 Le message dit que le site refuse d'être affiché dans une page tierce. Sur le moment, je n'étais pas mécontent. Un site qui ne se laisse pas embarquer dans une iframe est un site qui se protège contre le clickjacking, cette technique qui consiste à charger votre site dans une page invisible pour faire cliquer le visiteur sur des boutons qu'il ne voit pas. C'est le genre de protection qu'on met en place une fois et qu'on oublie.
 
 Sauf que je ne me souvenais pas de l'avoir mise en place.
+
+::scene
+---
+draw: ["terminal", "curl -sI https://houedanou.com/", "frame-ancestors 'self';"]
+steps:
+  - "J'ai regardé les en-têtes renvoyés par le serveur."
+  - "Rien. L'outil se trompe, mon site n'avait aucune protection."
+  - "J'ai donc ajouté l'en-tête qui manquait."
+  - "Seul houedanou.com peut afficher ses pages dans une iframe."
+  - "Au prochain déploiement, le message de l'outil sera vrai."
+---
+::
 
 ## Vérifier les en-têtes X-Frame-Options et CSP
 
@@ -72,6 +133,18 @@ Content-Security-Policy: frame-ancestors 'self';
 Cette directive indique au navigateur que seul houedanou.com a le droit d'afficher les pages de houedanou.com dans une iframe. Elle n'a aucun effet sur les scripts, les polices ou les iframes que le site charge lui-même, donc les commentaires Disqus continuent de fonctionner.
 
 Ce qui m'amuse, c'est qu'au prochain déploiement, l'outil de Rapto affichera exactement le même message sur mon site, sauf que cette fois, ce sera vrai 🙂
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-picjumbo-com-196644.webp"]
+steps:
+  - "L'outil ne voulait pas me répondre, j'ai fait le test dans Chrome."
+  - "J'ai simulé les deux écrans, avec un ratio de 3."
+  - "Dans les deux cas, la mise en page tient."
+  - "L'écran déplié est large mais court, surveillez plutôt la hauteur."
+  - "Si l'outil dit que votre site refuse les aperçus, vérifiez vos en-têtes."
+---
+::
 
 ## Le test responsive dans Chrome DevTools
 

@@ -7,11 +7,35 @@ searchIntent: "What does the $0.99-a-month iCloud+ plan include in Côte d'Ivoir
 tags: ["apple", "icloud", "africa", "tech", "series"]
 ---
 
+::scene
+---
+draw: ["cloud", "iCloud+"]
+steps:
+  - "I won't lie, I took iCloud+ for the price."
+  - "700 CFA francs a month for 50GB of storage."
+  - "Since mid-September, in Côte d'Ivoire, it includes Apple TV and Arcade."
+  - "Apple TV is where I watch my favourite shows, Murderbot and Pluribus."
+  - "Apple TV is good."
+---
+::
+
 I won't lie, I took iCloud+ for the price. 700 CFA francs a month for 50GB of storage, as I explained in [my article about iCloud and GitHub](/en/20260925-retrouver-dossier-github-icloud-time-machine) (the one where iCloud locked up my repositories, but that's another story).
 
 What I didn't see coming is that since mid-September, in Côte d'Ivoire, the $0.99 iCloud+ plan also includes Apple TV and Apple Arcade, [at no extra cost](https://www.apple.com/ci/newsroom/2026/09/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/). And Apple TV is now where I watch my two favourite shows, *Murderbot* and *Pluribus*.
 
 Apple TV is good.
+
+::scene
+---
+draw: ["layers", "50GB", "Apple TV", "Apple Arcade", "Music Select", "Family Sharing"]
+steps:
+  - "For $0.99 a month, you get 50GB of iCloud storage."
+  - "Apple TV, with the series and films produced by Apple."
+  - "Apple Arcade, Apple Music Select radio stations and Family Sharing."
+  - "In the United States, Apple TV alone cost $12.99 a month in late 2025."
+  - "For once, West Africa isn't last in line."
+---
+::
 
 ## What the $0.99 iCloud+ plan includes
 
@@ -33,6 +57,18 @@ What you should know before you jump in, from [Apple's announcement](https://www
 - The offer is reaching more than 100 countries, including Senegal, Mali, Morocco and Nigeria, [according to Appleosophy](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/). With it, Apple TV becomes available in 170 countries.
 
 And the funny part is that the United States and the European Union countries [are not included](https://appleosophy.com/2026/09/15/icloud-plans-will-soon-include-apple-tv-and-apple-arcade-in-several-countries/). Over there, Apple TV on its own cost [$12.99 a month](https://www.macrumors.com/2025/10/13/apple-tv-plus-rebrand/) at the end of 2025. Here, we get Apple TV, Apple Arcade and 50GB of storage for $0.99. For once, West Africa isn't last in line.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-gustavo-fring-7155738.webp"]
+steps:
+  - "In Murderbot, a security android has hacked its own control module."
+  - "It could become a killer, but it would rather watch TV shows."
+  - "I felt a little called out."
+  - "Pluribus is by Vince Gilligan, the creator of Breaking Bad."
+  - "A virus turns humanity into a single collective mind, except Carol."
+---
+::
 
 ## My two favourite shows on Apple TV
 
@@ -56,6 +92,18 @@ Speaking of *Severance*, everyone keeps telling me about it and I haven't seen i
 
 ![A man watches TV on his sofa, a cup in his hand](/images/articles/pexels-gustavo-fring-7155738.webp)
 
+::scene
+---
+draw: ["cinema", "Apple TV"]
+steps:
+  - "No filler, every series was produced for Apple."
+  - "In 2025, Apple TV was losing more than a billion dollars a year."
+  - "Apple can afford it, Apple TV is there to keep you with Apple."
+  - "Apple gives creators time, two seasons ordered at once for Pluribus."
+  - "Science fiction is the house speciality."
+---
+::
+
 ## Why Apple TV is good
 
 **No filler.** Apple doesn't pad its catalogue with films bought from other studios. When it launched in 2019, Apple described its service as ["the first all-original video subscription service"](https://www.apple.com/newsroom/2019/09/apple-tv-launches-november-1-featuring-originals-from-the-worlds-greatest-storytellers/). The catalogue is smaller than Netflix's, but every series was produced for Apple.
@@ -65,6 +113,16 @@ Speaking of *Severance*, everyone keeps telling me about it and I haven't seen i
 **Apple gives creators time.** For *Pluribus*, two seasons were ordered at once, and Vince Gilligan could write and shoot without fearing a cancellation after season 1. When you see how many shows get cut after a single season on other platforms, that matters.
 
 **Science fiction is the house speciality.** *Murderbot* and *Pluribus* each start from a simple idea: a security robot that prefers TV shows to humans, a happy humanity minus one woman. Apple TV also has *Silo*, *Foundation* and *For All Mankind*. I haven't seen them yet, so I won't say more.
+
+::scene
+---
+draw: ["versus", "Storage", "Shows"]
+steps:
+  - "I came for the storage at $0.99 a month."
+  - "I'm staying for Murderbot and Pluribus."
+  - "Next on the list is Severance."
+---
+::
 
 ## Anyway
 

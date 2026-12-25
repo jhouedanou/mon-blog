@@ -8,9 +8,32 @@ searchIntent: "How do you deal with a client's IT person who complicates a produ
 tags: ["opinion", "project management", "development", "method"]
 ---
 
+::scene
+---
+draw: ["mail", "facts"]
+steps:
+  - "Sometimes you have to put a client's IT person in their place."
+  - "You do it by email, everyone in copy, with facts, without shouting."
+  - "Acceptance testing is signed off, the client is happy."
+  - "Only the go-live remains, and the last obstacle, the client's IT person."
+---
+::
+
 Sometimes you have to put a client's IT person in their place, and you do it by email, with everyone in copy and with facts, without shouting.
 
 We have a project to deploy for a client and everything goes well, acceptance testing is signed off, the client is happy and only the go-live remains. That is when the last obstacle shows up, the client's IT person.
+
+::scene
+---
+draw: ["swap", "database", "their own"]
+steps:
+  - "The more junior they are, the less they know, the more of a pain they are."
+  - "An experienced one asks two questions, reads the README and deploys."
+  - "I send the go-live email, everything is prepared."
+  - "They reply that they created their own database on their side."
+  - "Nobody asked for a second database, and then they ask if they should have."
+---
+::
 
 ## The client's junior IT person
 
@@ -26,6 +49,18 @@ The reply has two points. First, one variable is empty, and second, they created
 
 Read the sentence again. The application ships with its database, already secured, and nobody asked for a second database, but they created one, plugged it in, and then asked whether they should have.
 
+::scene
+---
+draw: ["layers", "The variable", "The database", "The configuration", "The accounts"]
+steps:
+  - "The empty variable was normal, it is generated after the deployment."
+  - "Back to the planned database, and the application restarts in a loop."
+  - "A test value was left in place."
+  - "The administrator accounts no longer work, theirs included."
+  - "More than ten messages, when in my opinion four would have been enough."
+---
+::
+
 ## What that database cost
 
 Here is what followed, in order.
@@ -36,6 +71,18 @@ Here is what followed, in order.
 - **The accounts.** Once the site was live, the administrator accounts no longer worked, theirs included. That was normal too, since those accounts had been created in the database they had invented.
 
 It took more than ten messages in total, while in my opinion, without the surprise database, four would have been enough.
+
+::scene
+---
+draw: ["checklist", "No WhatsApp", "Everyone in copy", "Facts"]
+steps:
+  - "I don't get angry, I apply three rules."
+  - "I don't answer on WhatsApp, the answer leaves by email."
+  - "I put everyone in copy, so they all read the same version."
+  - "I point to facts: the proof, then the actions, one per line."
+  - "And it works, they asked two good questions and the site went live."
+---
+::
 
 ## My three rules
 
@@ -66,6 +113,18 @@ I use the same method to check a deliverable announced as done, because nobody a
 In the middle of the thread, they read the documentation and then asked two good, precise questions about the state of the database. I answered point by point, and the site was live shortly after.
 
 The goal is to bring them onto the facts, because on the facts they work well.
+
+::scene
+---
+draw: ["wave", "4, 3, 2, 1"]
+steps:
+  - "In 1997, LL Cool J invites a new rapper, Canibus, onto '4, 3, 2, 1'."
+  - "Canibus asks to borrow his mic, and LL takes it as a challenge."
+  - "The junior does the same: their own database on someone else's project."
+  - "LL answered on the record, like my email with everyone in copy."
+  - "On someone else's track, you lay down your verse and hand the mic back."
+---
+::
 
 ## Canibus, LL Cool J and the mic
 

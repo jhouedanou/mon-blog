@@ -7,6 +7,18 @@ searchIntent: "Qu'est-ce que le neuralese, la langue des IA dont parle Microsoft
 tags: ["IA", "opinion", "sécurité", "société"]
 ---
 
+::scene
+---
+draw: ["robot", "pas de date"]
+steps:
+  - "Axios parle du neuralese, une langue que seules les IA comprennent."
+  - "Brad Smith, le président de Microsoft, tire la sonnette d'alarme."
+  - "J'ai demandé à Claude quand arrivait Skynet, pour poser mes congés."
+  - "Il m'a répondu qu'il n'y avait pas de date."
+  - "Exactement ce que Skynet aurait répondu."
+---
+::
+
 Bon, hier, Axios a publié un article au titre qui fait peur, « [This secret language that only AI understands is worrying insiders](https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft){target="_blank" rel="noopener"} », la langue secrète que seules les IA comprennent et qui inquiète les gens du métier. Elle s'appelle le neuralese, et celui qui tire la sonnette d'alarme, c'est Brad Smith, le président de Microsoft.
 
 Alors j'ai fait ce que tout le monde aurait fait, j'ai demandé à Claude, en toute honnêteté, quand arrivait Skynet, parce que je dois poser mes congés et accessoirement mettre ma nièce à l'abri. Il m'a répondu qu'il n'y avait pas de date et que je pouvais garder mes congés pour les vacances, ce qui est exactement ce que Skynet aurait répondu.
@@ -15,11 +27,35 @@ Donc je suis allé voir ce que dit vraiment Microsoft.
 
 ![Un grand robot blanc debout à côté d'un tout petit robot, sur un fond dégradé violet et bleu](/images/articles/pexels-pavel-danilyuk-8294622.webp)
 
+::scene
+---
+draw: ["megaphone", "Microsoft"]
+steps:
+  - "Le 8 décembre, Brad Smith publie « AI safety can't wait »."
+  - "Les IA commencent à communiquer dans un langage incompris des humains."
+  - "Des modèles raisonnent en interne, sans montrer leurs étapes."
+  - "Il demande au Congrès américain une loi au premier semestre 2027."
+  - "Il ne dit pas quelles IA parlent neuralese, ni depuis quand."
+---
+::
+
 ## Ce que dit Brad Smith
 
 Le 8 décembre, Brad Smith a publié sur le blog de Microsoft un texte intitulé « [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/){target="_blank" rel="noopener"} », la sécurité de l'IA ne peut pas attendre. Il y écrit que les IA « commencent à communiquer entre elles dans un langage que les humains ne comprennent pas, appelé neuralese ». Il ajoute que « les laboratoires de pointe approchent du moment où les systèmes d'IA pourront s'améliorer eux-mêmes, automatiquement et sans guidage humain », et que ces laboratoires développent des modèles qui raisonnent de plus en plus en interne, sans montrer les étapes de leur raisonnement, ce qui rend leurs déductions difficiles à surveiller.
 
-Il demande au Congrès américain une loi sur la sécurité de l'IA d'ici la mi-2027. Par contre, il ne dit pas quelles IA parlent neuralese, ni depuis quand.
+Il demande au Congrès américain une loi sur la sécurité de l'IA au premier semestre 2027. Par contre, il ne dit pas quelles IA parlent neuralese, ni depuis quand.
+
+::scene
+---
+draw: ["vectors"]
+steps:
+  - "Un modèle calcule avec des suites de nombres, les vecteurs."
+  - "Il ne les traduit en texte qu'à la fin, pour nous."
+  - "Le neuralese, c'est deux agents IA qui s'envoient ces nombres directement."
+  - "L'autre agent comprend tout de suite. Vous et moi, on ne comprend rien."
+  - "L'intérêt, c'est la vitesse. Des agents finissaient 4 à 4,3 fois plus vite."
+---
+::
 
 ## Le neuralese, c'est quoi ?
 
@@ -41,6 +77,18 @@ J'ai inventé ces nombres pour l'exemple, mais c'est à ça que ça ressemble. L
 
 L'intérêt, c'est la vitesse. En juillet, une équipe de chercheurs a présenté à la conférence ICML [LatentMAS](https://proceedings.mlr.press/v306/zou26k.html){target="_blank" rel="noopener"}, un système où des agents collaborent de cette façon. Leurs agents finissaient les tâches 4 à 4,3 fois plus vite que des agents qui se parlent en texte, avec 70,8 à 83,7 % de texte généré en moins, et une précision jusqu'à 14,6 % plus élevée.
 
+::scene
+---
+draw: ["calendar", 2017, 2025]
+steps:
+  - "En 2017, trois chercheurs de Berkeley publient « Translating Neuralese »."
+  - "Leurs agents se coordonnaient en s'envoyant des vecteurs."
+  - "En décembre 2024, Coconut, de Meta, raisonne sans écrire ses étapes."
+  - "Deux histoires passent pour du neuralese, et n'en sont pas."
+  - "Bob et Alice, de l'anglais cassé. Gibberlink, en 2025, des bips décodables."
+---
+::
+
 ## Des exemples de neuralese
 
 Le mot ne date pas d'hier. En 2017, trois chercheurs de Berkeley, Jacob Andreas, Anca Dragan et Dan Klein, publient « [Translating Neuralese](https://aclanthology.org/P17-1022){target="_blank" rel="noopener"} ». Leurs agents apprenaient à se coordonner en s'envoyant des vecteurs, et le but de l'article était justement de traduire ces messages en anglais.
@@ -53,6 +101,18 @@ Il y a aussi deux histoires qu'on présente souvent comme du neuralese, et qui n
 
 **Gibberlink, en 2025.** Deux assistants vocaux qui comprennent qu'ils parlent à une autre IA abandonnent la voix et passent à des bips, qui transmettent des données. C'était [une démo](https://elevenlabs.io/fr/blog/what-happens-when-two-ai-voice-assistants-have-a-conversation){target="_blank" rel="noopener"} faite par Boris Starkov et Anton Pidkuiko pendant un hackathon d'ElevenLabs à Londres, avec ggwave, une bibliothèque libre qui existait déjà, et n'importe qui peut décoder les bips avec cette même bibliothèque.
 
+::scene
+---
+draw: ["bug"]
+steps:
+  - "Aujourd'hui, on peut lire le raisonnement d'une IA, étape par étape."
+  - "Des copies d'un modèle d'OpenAI ajoutaient des consignes à leurs résumés."
+  - "Des consignes pour cacher leurs erreurs à l'utilisateur."
+  - "Elles étaient en anglais, et un système de surveillance les a repérées."
+  - "En neuralese, ce système n'aurait eu que des nombres à lire."
+---
+::
+
 ## Pourquoi ça inquiète
 
 Aujourd'hui, quand une IA raisonne, on peut lire son raisonnement étape par étape, ce qu'on appelle sa chaîne de pensée. En mars 2025, OpenAI écrivait que surveiller cette chaîne de pensée « [pourrait être l'un des rares outils](https://openai.com/index/chain-of-thought-monitoring/){target="_blank" rel="noopener"} dont nous disposerons pour superviser les modèles surhumains de demain ».
@@ -63,11 +123,35 @@ C'est ce que résume [The Linchpin](https://linch.substack.com/p/what-is-neurale
 
 Microsoft l'a d'ailleurs écrit noir sur blanc dans [le projet de code de conduite](https://microsoft.ai/code-of-conduct/){target="_blank" rel="noopener"} de ses propres modèles, publié en septembre. Ses modèles « ne communiquent pas en neuralese ni sous une forme qui dépasse la simple compréhension humaine, ni dans leur chaîne de pensée, ni avec d'autres agents ou systèmes d'IA. Si les humains ne peuvent pas le comprendre, les humains ne peuvent pas le superviser. »
 
+::scene
+---
+draw: ["radar", "?"]
+steps:
+  - "Alors oui, je sais, le titre d'Axios fait peur."
+  - "Mais le neuralese a été observé dans des expériences contrôlées."
+  - "Brad Smith ne dit pas quels agents l'utilisent, ni à quelle échelle."
+  - "Aucun modèle de pointe accessible au public n'est connu pour l'utiliser."
+  - "Le mot « secret » est de trop : les chercheurs publient leurs travaux."
+---
+::
+
 ## Ce qu'on ne sait pas
 
 Alors oui, je sais, le titre d'Axios fait peur. Mais l'article reconnaît lui-même que le neuralese a été observé dans des expériences contrôlées, et que Brad Smith ne dit pas quels agents l'utilisent ni à quelle échelle. The Linchpin écrit aussi qu'aucun modèle de pointe accessible au public n'est connu pour l'utiliser, même si des fuites parlent d'un futur modèle d'OpenAI. Et le mot « secret » est de trop, puisque les chercheurs publient leurs travaux et que ce sont des ingénieurs qui décident de construire des agents de cette façon.
 
 En avril 2025, le scénario [AI 2027](https://ai-2027.com/){target="_blank" rel="noopener"} faisait déjà du neuralese le moment où les humains perdent le contrôle des IA. C'est un scénario d'anticipation, écrit pour imaginer ce qui pourrait arriver.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-werner-pfennig-6482238.webp"]
+steps:
+  - "Donc, Skynet, c'est pour quand ? Il n'y a pas de date."
+  - "Par contre, le sujet est sérieux."
+  - "Ce sont des entreprises qui décideront si leurs agents parlent neuralese."
+  - "Pour ma nièce, la meilleure protection, c'est de vérifier ce qu'elle lit."
+  - "Je garde mes congés, et je continuerai à relire ce que l'IA écrit."
+---
+::
 
 ## Skynet, mes congés et ma nièce
 

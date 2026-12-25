@@ -9,6 +9,17 @@ tags: ["society", "africa", "opinion"]
 summary: "In a bank branch, a security guard offers to let me skip the queue for a fee. I say no. Those who paid end up served last: corruption makes everyone late."
 ---
 
+::scene
+---
+draw: ["clock", "7am"]
+steps:
+  - "Petty corruption is deeply rooted in Africa."
+  - "I hate hospitals and banks, because of the endless queues."
+  - "In November, I have to renew my card at Ecobank in Aghien."
+  - "When I arrive at 7am, a long queue."
+---
+::
+
 Petty corruption might seem trivial, but it is deeply rooted in Africa, often ignored or simply accepted. 
 
 There are places I hate going to. 
@@ -27,6 +38,17 @@ When I arrived at 7am, the scene was set: **a long queue**.
 
 No choice: I settled in for the wait.  
 
+::scene
+---
+draw: ["chat", "Boss...", "Good morning.", "We sort it?"]
+steps:
+  - "After 30 minutes, the head of security comes up to me."
+  - "'When you come, you see me, and we sort it out quickly.'"
+  - "I answer in a dry tone: 'I understand.'"
+  - "He turns on his heels with a contemptuous look."
+---
+::
+
 ## A well-oiled petty corruption "service"  
 
 After 30 minutes of waiting, I was approached by **👮🏿‍♂️ "the head of security"**, who came up to me and said in a conspiratorial tone:  
@@ -42,6 +64,17 @@ After 30 minutes of waiting, I was approached by **👮🏿‍♂️ "the head o
 
 Surprised by my answer, he turned on his heels with a contemptuous look.  
 
+::scene
+---
+draw: ["coins", "bosses"]
+steps:
+  - "The bank finally opens."
+  - "The 'bosses' go in first."
+  - "Meaning those who slipped a banknote to the chief."
+  - "Thirty minutes later, it's finally my turn."
+---
+::
+
 ## "Bosses" first  
 
 Another 30 minutes go by.  
@@ -53,6 +86,17 @@ Thirty minutes later, it was finally my turn.
 But not without feeling the heavy stare of the head of security.  
 
 Whatever... I cheerfully headed up to the first floor, **guided by extremely courteous staff** (it has to be said).  
+
+::scene
+---
+draw: ["number", 15, "minutes"]
+steps:
+  - "Upstairs, two employees talk about the people the chief sent up."
+  - "'Wait, those ones are going last.'"
+  - "Then: 'Come in, sir.'"
+  - "In 15 minutes, my card was replaced."
+---
+::
 
 ## A nice bit of karma  
 
@@ -69,6 +113,15 @@ And, surprise:
 
 **In 15 minutes, my card was replaced.**  
 Under the furious stares of the "bosses".
+
+::scene
+---
+draw: ["word", "late", "x"]
+steps:
+  - "Corruption doesn't save you time."
+  - "On the contrary, it makes all of you late."
+---
+::
 
 ## Moral of the story?  
 

@@ -127,12 +127,34 @@ export const PATTERN_REDIRECTS = {
   // Ancien tunnel des articles, remplacé par la mosaïque de l'accueil.
   '/blogvision': '/',
   '/en/blogvision': '/en',
-  '/zh-cn/blogvision': '/zh-cn',
-  '/zh-tw/blogvision': '/zh-tw',
-  '/zh-hk/blogvision': '/zh-hk',
   // Le français est servi à la racine (/) : /fr n'a pas de page d'accueil.
   '/fr': '/',
   '/fr/': '/',
+}
+
+// Versions chinoises (/zh-cn, /zh-tw, /zh-hk), retirées le 25 décembre 2026.
+// Chaque page renvoie vers sa page française ; les billets gardent leur slug.
+// `:splat` est lu par Cloudflare dans dist/_redirects, pas par Nitro : ces
+// redirections de billets ne marchent qu'en production, pas avec `nuxt dev`.
+const THEME_SLUGS = ['tutoriels', 'apple', 'developpement', 'afrique-numerique', 'opinions']
+for (const code of ['zh-cn', 'zh-tw', 'zh-hk']) {
+  Object.assign(PATTERN_REDIRECTS, {
+    [`/${code}`]: '/',
+    [`/${code}/`]: '/',
+    [`/${code}/blogvision`]: '/',
+    [`/${code}/tags`]: '/tags',
+    // Les étiquettes chinoises n'avaient pas les mêmes slugs que les françaises.
+    [`/${code}/tags/**`]: '/tags',
+    [`/${code}/themes`]: '/themes',
+    ...Object.fromEntries(THEME_SLUGS.map((slug) => [`/${code}/themes/${slug}`, `/themes/${slug}`])),
+    [`/${code}/a-propos`]: '/a-propos',
+    [`/${code}/cv`]: '/cv',
+    [`/${code}/confidentialite`]: '/confidentialite',
+    [`/${code}/vr`]: '/vr',
+    // Un billet commence par sa date (20…). Pas de `/**` ici : sur Cloudflare,
+    // il passait devant les règles précises des pages et des étiquettes.
+    [`/${code}/20*`]: '/fr/20:splat',
+  })
 }
 
 // Cloudflare plafonne `_redirects` à 2000 lignes statiques et 100 lignes avec

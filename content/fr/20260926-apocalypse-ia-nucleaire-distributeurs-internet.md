@@ -7,6 +7,18 @@ searchIntent: "À quoi ressemblerait concrètement une apocalypse liée à l'int
 tags: ["tech", "opinion", "IA", "société", "sécurité", "afrique"]
 ---
 
+::scene
+---
+draw: ["swap", "Terminator"]
+steps:
+  - "Quand on parle d'apocalypse IA, on pense tout de suite à Terminator."
+  - "Je ne crois pas que ça se passera comme ça."
+  - "Une catastrophe passerait par le nucléaire, l'argent et les réseaux."
+  - "C'est déjà arrivé, en plus petit et sans IA."
+  - "Plus de 100 entreprises préviennent du danger, je le prends au sérieux."
+---
+::
+
 Quand on parle d'apocalypse IA, on pense tout de suite à Terminator, avec une intelligence artificielle qui devient consciente, lance les missiles, puis envoie des robots finir le travail.
 
 Je ne crois pas que ça se passera comme ça. Si l'IA provoque une catastrophe, elle le fera à travers des systèmes dont on dépend déjà tous les jours : l'arme nucléaire, l'argent et les réseaux. Et on sait à quoi ça ressemble, parce que c'est déjà arrivé, en plus petit et sans IA.
@@ -14,6 +26,18 @@ Je ne crois pas que ça se passera comme ça. Si l'IA provoque une catastrophe, 
 Les entreprises de la tech elles-mêmes préviennent du danger. Fin août, la même semaine que [le mémo de Bill Gates](/fr/20260907-bill-gates-ia-hypocrisie-meta-cash-rules-everything), plus de 100 entreprises ont signé [une lettre ouverte lancée par OpenAI](https://www.lemondeinformatique.fr/actualites/lire-openai-et-plus-de-100-entreprises-appellent-a-une-action-collective-en-matiere-de-cyberdefense-100759.html). On y trouve Anthropic, Google, Microsoft, Amazon, Cloudflare, CrowdStrike, mais aussi Visa et Mastercard. Elles y écrivent : « Dans les mois qui viennent, les cyberattaques menées avec l'IA vont devenir beaucoup plus répandues et sophistiquées. »
 
 Quand les entreprises qui fabriquent l'IA, celles qui font tourner internet et celles qui font passer vos paiements par carte signent le même texte, je le prends au sérieux.
+
+::scene
+---
+draw: ["radar"]
+steps:
+  - "Le 26 septembre 1983, l'alerte soviétique signale cinq missiles."
+  - "L'officier de garde, Stanislav Petrov, ne croit pas l'ordinateur."
+  - "Pour lui, une vraie attaque américaine en compterait des centaines."
+  - "Il signale une fausse alerte, et il avait raison."
+  - "Face à l'alerte claire d'une IA, douter sera beaucoup plus difficile."
+---
+::
 
 ## 1. Le nucléaire et les fausses alertes
 
@@ -32,6 +56,18 @@ Mais l'IA n'a pas besoin de prendre la décision finale pour poser problème. El
 Petrov a douté parce que l'alerte n'avait pas de sens pour lui. Face à une IA qui affiche une alerte claire, avec des chiffres et un niveau de confiance élevé, dire « je ne te crois pas » sera beaucoup plus difficile.
 
 Le contexte n'aide pas. Le traité New START, qui limitait les armes nucléaires stratégiques des États-Unis et de la Russie, [a expiré le 5 février 2026](https://theconversation.com/expiration-du-traite-new-start-vers-une-reprise-de-la-course-aux-armements-nucleaires-274877). Depuis, aucun traité ne les encadre plus. La Russie dit respecter les anciens plafonds tant que les États-Unis font de même, mais ce n'est qu'une promesse. En janvier, le Bulletin des scientifiques atomistes a réglé son Horloge de l'apocalypse à [85 secondes de minuit](https://www.franceinfo.fr/monde/il-est-minuit-moins-85-secondes-l-horloge-de-l-apocalypse-n-a-jamais-ete-aussi-proche-de-la-fin-du-monde_7769813.html), le plus près depuis sa création en 1947. Parmi les raisons citées, il y a l'usage de l'IA sans contrôle suffisant, notamment dans les programmes militaires.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-eduschadesoares-5497952.webp"]
+steps:
+  - "Une panne de logiciel, et vous ne pouvez plus toucher à votre argent."
+  - "En 2024, une mise à jour défectueuse a planté 8,5 millions d'ordinateurs."
+  - "En 2025, sans courant, l'Espagne et le Portugal ont payé en espèces."
+  - "Des pirates ont utilisé Claude Code, qui a fait 80 à 90 % du travail."
+  - "Avec l'IA, la panne pourrait être provoquée exprès, et recommencer."
+---
+::
 
 ## 2. Les distributeurs et l'argent bloqué
 
@@ -53,6 +89,18 @@ Il n'y a pas que les pirates, il y a aussi l'IA à qui on donne trop d'accès. E
 
 Mettez ensemble des attaques plus faciles à lancer et des systèmes où l'IA agit sans surveillance, et vous obtenez ce qu'on a vu en juillet 2024 et en avril 2025, avec des distributeurs « hors service », des paiements refusés et des gens qui cherchent des billets. Sauf que la panne pourrait cette fois être provoquée exprès, et recommencer.
 
+::scene
+---
+draw: ["photo", "/images/articles/pexels-brett-sayles-2881229.webp"]
+steps:
+  - "Le 14 mars 2024, quatre câbles sous-marins sont endommagés."
+  - "La Côte d'Ivoire connaît une coupure d'internet presque totale."
+  - "Seuls les clients de Moov ont encore internet, grâce à un autre câble."
+  - "En novembre 2025, Cloudflare tombe, et des milliers de sites avec lui."
+  - "Sans réseau, plus de mobile money, de paiement par carte ni de WhatsApp."
+---
+::
+
 ## 3. Les réseaux et les coupures d'internet
 
 À Abidjan, on a déjà vécu une version de ce scénario. Le 14 mars 2024, quatre câbles sous-marins (WACS, ACE, MainOne et SAT-3) ont été endommagés au large de la Côte d'Ivoire, [probablement par un glissement de terrain sous-marin](https://www.internetsociety.org/resources/doc/2024/2024-west-africa-submarine-cable-outage-report/). Le pays a connu une coupure d'internet presque totale. Orange annonçait que ses « services Internet fixe et mobile [étaient] actuellement indisponibles », et MTN était touché aussi. [Seuls les clients de Moov avaient encore internet](https://news.abidjan.net/articles/729579/cote-divoire-la-rupture-de-4-cables-sous-marins-a-lorigine-de-linterruption-de-services-internet), grâce à un autre câble, celui de Maroc Telecom. Plus d'une dizaine de pays d'Afrique de l'Ouest et du Centre ont été touchés, et la réparation des câbles a pris des semaines.
@@ -64,6 +112,18 @@ Et ce n'est pas qu'une question de câbles. Le 18 novembre 2025, [Cloudflare est
 Internet repose sur quelques câbles et quelques grandes entreprises. Une erreur chez l'une d'elles suffit à priver des millions de personnes d'internet. La lettre du mois d'août explique que l'IA va rendre les attaques plus rapides et moins chères, y compris pour des pirates peu expérimentés. Elle cite les hôpitaux, les réseaux d'eau et les infrastructures d'internet.
 
 Et sans réseau, le reste s'arrête aussi : plus de mobile money, plus de paiement par carte, plus de WhatsApp pour le travail ou la famille. Les distributeurs, et même les systèmes d'alerte, dépendent des réseaux.
+
+::scene
+---
+draw: ["shield"]
+steps:
+  - "Aucun de ces scénarios n'a besoin d'une IA consciente ou méchante."
+  - "La leçon de Petrov tient toujours, garder des humains dans la boucle."
+  - "Pour nous, un peu d'argent liquide et deux puces de deux opérateurs."
+  - "Les numéros importants sur papier, et des sauvegardes hors ligne."
+  - "Rien de survivaliste, ces gestes servent déjà quand le réseau saute."
+---
+::
 
 ## Comment se préparer à une apocalypse IA
 

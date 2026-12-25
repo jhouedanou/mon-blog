@@ -7,6 +7,18 @@ searchIntent: "Comment récupérer sur Mac un dossier GitHub bloqué par la sync
 tags: ["tutoriel", "apple", "macos", "icloud", "git", "dev"]
 ---
 
+::scene
+---
+draw: ["cloud", "iCloud"]
+steps:
+  - "J'ai pris l'offre payante d'iCloud, 700 FCFA par mois pour 50 Go."
+  - "J'ai activé l'option « Dossiers Bureau et Documents » d'iCloud Drive."
+  - "Puis j'ai voulu rapatrier du code depuis un repo GitHub."
+  - "La roue tourne, indéfiniment, sans mise à jour."
+  - "Voici comment j'ai récupéré mes dossiers de code avec Time Machine."
+---
+::
+
 > **En préambule.** Pour répondre aux questions sur ma nouvelle productivité : oui, j'utilise bel et bien l'IA. Depuis plusieurs mois, elle **corrige** mes articles, et surtout, elle récupère les images d'illustration sur Pexels, comme celles de ce billet. Le problème, c'est la mauvaise utilisation de l'IA. Dans mon cas, elle m'évite des coquilles et elle améliore le frontmatter, le bloc d'informations placé en tête de chaque article (titre, date, image, description, mots-clés), puisque [ce blog tourne entièrement sur des fichiers Markdown](/fr/20241021-pendaison-de-cremaillere). Sans compter qu'elle me permet de développer plus facilement de nouvelles fonctionnalités, comme les carrousels et les lecteurs audio de [l'article sur Koala Sampler](/fr/20260822-koala-sampler-gratuit-mac-boom-bap).
 
 Bon, je doute qu'un développeur compétent se retrouve avec un dossier GitHub bloqué par iCloud, mais c'est une erreur qui peut arriver même aux plus expérimenté(e)s.
@@ -18,6 +30,18 @@ Ensuite, j'ai activé l'option « Dossiers Bureau et Documents » d'iCloud Drive
 Le problème est qu'un dossier synchronisé par iCloud Drive n'est pas compatible avec Git.
 
 Voici comment j'ai récupéré mes dossiers de code avec Time Machine.
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-duncanoluwaseun-226232.webp"]
+steps:
+  - "GitHub Desktop range vos dépôts dans Documents/GitHub."
+  - "Avec l'option, tout part dans iCloud, .git et node_modules compris."
+  - "Git n'est pas fait pour un dossier qu'un autre programme modifie."
+  - "Tout ralentit, et le dépôt peut se corrompre."
+  - "Votre code a déjà une copie en ligne, celle que vous poussez sur GitHub."
+---
+::
 
 ## Pourquoi iCloud Drive bloque Git
 
@@ -33,6 +57,17 @@ Votre code a déjà une copie en ligne, celle que vous poussez sur GitHub, et il
 
 ![Un MacBook Air affiche du code dans un éditeur](/images/articles/pexels-duncanoluwaseun-226232.webp)
 
+::scene
+---
+draw: ["checklist", "Sauvegarde d'avant", "Disque branché", "Travail non poussé"]
+steps:
+  - "Il faut une sauvegarde Time Machine faite avant d'activer l'option."
+  - "Le disque de sauvegarde doit être branché au Mac."
+  - "Ayez une idée de ce qui n'a pas été poussé sur GitHub."
+  - "Sans sauvegarde, ce que vous avez poussé sur GitHub y est toujours."
+---
+::
+
 ## Avant de commencer
 
 - **Une sauvegarde Time Machine faite avant l'activation de « Dossiers Bureau et Documents ».** C'est elle qui contient votre dossier GitHub dans son état d'avant iCloud.
@@ -40,6 +75,18 @@ Votre code a déjà une copie en ligne, celle que vous poussez sur GitHub, et il
 - **Une idée de ce qui n'a pas été poussé.** Ce que vous avez poussé sur GitHub après la date de la sauvegarde se récupère avec `git pull` (étape 5). Les commits et les modifications jamais poussés n'existent que dans la copie restée sur iCloud : on les récupère avec Git à l'étape 6.
 
 Si vous n'avez pas de sauvegarde Time Machine, tout ce que vous avez poussé sur GitHub y est toujours. Désactivez « Dossiers Bureau et Documents » (étape 1), puis clonez à nouveau vos dépôts dans un dossier hors d'iCloud (voir « Pour ne pas recommencer », plus bas).
+
+::scene
+---
+draw: ["photo", "/images/articles/pexels-arina-krasnikova-5951748.webp"]
+steps:
+  - "Désactivez « Dossiers Bureau et Documents », Documents redevient local."
+  - "Branchez le disque et ouvrez Time Machine sur le dossier Documents."
+  - "Remontez à une sauvegarde d'avant iCloud, restaurez le dossier GitHub."
+  - "Un git pull récupère ce qui a été poussé après la sauvegarde."
+  - "Récupérez le travail non poussé, puis supprimez la copie iCloud."
+---
+::
 
 ## Les 6 étapes pour récupérer le dossier GitHub avec Time Machine
 
@@ -103,6 +150,18 @@ La première ligne copie les commits de la copie iCloud dans une nouvelle branch
 **Pour les modifications jamais commitées**, copiez les fichiers concernés dans un dossier à part, hors du dépôt, et comparez-les avec ceux du dépôt restauré avant de reporter vos changements. Faites de même si Git n'arrive pas à lire la copie iCloud.
 
 Une fois que tout fonctionne, supprimez la copie iCloud. Elle ne sert plus à rien et elle occupe une partie de vos 50 Go. En cas d'erreur, iCloud la garde encore 30 jours dans **Supprimés récemment**, sur iCloud.com.
+
+::scene
+---
+draw: ["folder", "~/Developer"]
+steps:
+  - "Rangez votre code hors du Bureau et de Documents."
+  - "Un dossier dédié, par exemple ~/Developer, reste en dehors d'iCloud."
+  - "Changez aussi le dossier de clonage de GitHub Desktop."
+  - "Gardez Time Machine, c'est grâce à lui que j'ai récupéré mes dépôts."
+  - "Et poussez souvent, un commit poussé ne dépend plus de votre Mac."
+---
+::
 
 ## Pour ne pas recommencer
 
