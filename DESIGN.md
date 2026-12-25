@@ -195,16 +195,26 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   sa barre `.mode-bar`. Un clic sur une miniature ouvre `ArticleSheet`. Elle est en
   `noindex, follow` et hors sitemap : c'est une autre vue des mêmes articles. Elle a un lien
   texte dans l'en-tête.
-- **Mode animé et mode classique** : seulement à l'accueil. Le mode animé est celui par
+- **Mode animé et mode classique** : à l'accueil et dans les billets qui ont des scènes dans
+  leur texte. Le mode animé est celui par
   défaut : `HomeGrid` montre les billets en mosaïque. `ViewModeToggle`, dans l'en-tête, passe
   d'un mode à l'autre, et le choix est gardé dans `localStorage`. Le HTML généré contient
   toujours la version classique complète : c'est elle que lisent les visiteurs sans
   JavaScript. Le réglage « réduire les animations » ouvre le mode classique. Règles dans
   `utils/view-mode.js` ; classes `.when-anime` et `.when-classic` pour ce qui n'existe que
   dans un mode.
-- **Billet en animé** : un billet s'ouvre toujours sur son texte. Le bouton « Voir en animé »
-  de son en-tête fait venir les scènes entre l'ouverture et le texte (`ArticleAnimatic`), avec
-  un bouton « Lire le texte » toujours visible. Ne jamais poser l'animation par-dessus le texte.
+- **Billet avec scènes** (le modèle, skill `scenes-billet`) : les scènes sont écrites dans le
+  billet, en blocs `::scene` (`components/content/Scene.vue`). Une scène d'ouverture en tête du
+  texte, puis une scène avant chaque intertitre : sa carte de titre, 2 à 5 phrases courtes et
+  un dessin, puis le texte complet de la partie en dessous. Premier écran : le titre à gauche,
+  la miniature à droite. Chaque scène porte le sommaire (`SceneOutline` : la liste des parties
+  à gauche sur grand écran, une barre et un bouton sur téléphone) et la lecture automatique
+  (`useScenePlayer`), qui ne démarre qu'au clic. « Lire sans animations » passe en mode
+  classique. Le HTML généré ne contient que le texte et des emplacements vides.
+- **Billet sans scènes dans son texte** (l'ancien système, en attendant) : il s'ouvre sur son
+  texte. Le bouton « Voir en animé » de son en-tête fait venir les scènes entre l'ouverture et
+  le texte (`ArticleAnimatic`), avec un bouton « Lire le texte » toujours visible. Ne jamais
+  poser l'animation par-dessus le texte.
 - **Mosaïque de l'accueil** : tuiles collées, sans cadre ni arrondi, sur 4 colonnes (2 sur
   téléphone), chacune avec la miniature et le titre du billet. `utils/home-grid.js` règle le
   rythme : grandes, larges, carrées avec le titre en bas ou en haut. Le fond de chaque tuile

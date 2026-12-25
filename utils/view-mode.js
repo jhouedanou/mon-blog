@@ -1,7 +1,7 @@
-// Mode de l'accueil : « anime » (mosaïque de miniatures, par défaut) ou « classique »
-// (à la une, cartes et liste). Le HTML généré contient toujours la version
-// classique : sans JavaScript, c'est elle qu'on lit. Un billet s'ouvre toujours
-// sur son texte, quel que soit le mode.
+// Mode du site : « anime » (par défaut) ou « classique ». À l'accueil, la mosaïque
+// de miniatures ou la liste. Dans un billet qui a des scènes dans son texte
+// (blocs ::scene), les scènes ou le texte seul. Le HTML généré contient toujours
+// la version classique : sans JavaScript, c'est elle qu'on lit.
 export const VIEW_MODE_KEY = 'view-mode'
 
 export function readViewMode(key) {

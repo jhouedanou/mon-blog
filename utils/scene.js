@@ -6,5 +6,8 @@ export const segment = (p, from, to) => clamp01((p - from) / (to - from))
 
 export const lerp = (a, b, t) => a + (b - a) * t
 
+/** Hauteur de la piste d'une scène (en vh), selon son nombre de phrases. */
+export const sceneLength = (steps) => 180 + steps * 45
+
 /** Départ et arrivée en douceur. */
 export const ease = (t) => t * t * (3 - 2 * t)
