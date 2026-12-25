@@ -47,6 +47,7 @@ export default {
   vrAll: "All",
   imageViewer: "Enlarged image",
   menuLabel: "Navigation menu",
+  youAreHere: "You are here",
   mainNav: "Main navigation",
   secondaryLinks: "Secondary links",
   rssFeed: "RSS feed",

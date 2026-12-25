@@ -4,9 +4,13 @@
             <slot />
         </div>
 
+        <!-- Mode animé : le pied de page en tuiles. Le classique suit, caché par `data-mode`
+             avant le premier rendu (voir utils/view-mode.js). -->
+        <GridFooter v-if="!immersive && mode !== 'classique'" class="when-anime" :links="SOCIAL_LINKS" />
+
         <!-- Pendant de l'encadré « Carnet de bord » du portfolio, qui renvoie
              vers ce blog : ici, le blog renvoie vers le portfolio. -->
-        <aside v-if="!immersive" class="portfolio-band" :aria-label="$t('cv')">
+        <aside v-if="!immersive && mode !== 'anime'" class="portfolio-band when-classic" :aria-label="$t('cv')">
             <div class="portfolio-band__inner">
                 <div class="portfolio-band__copy">
                     <p class="portfolio-band__title">{{ $t('footerTitle') }}<br><em>{{ $t('footerTitleEm') }}</em></p>
@@ -18,7 +22,7 @@
             </div>
         </aside>
 
-        <footer v-if="!immersive" class="footer">
+        <footer v-if="!immersive && mode !== 'anime'" class="footer when-classic">
             <div class="footer-content">
                 <div class="footer-brand">
                     <NuxtLink :to="localePath('/')" class="footer-brand__link">
@@ -38,9 +42,9 @@
 
                 <nav class="footer-col" :aria-label="$t('footerAuthor')">
                     <p class="footer-col__title label">{{ $t('footerAuthor') }}</p>
-                    <NuxtLink :to="servicePath('/a-propos', $i18n.locale)">{{ $t('about') }}</NuxtLink>
+                    <NuxtLink to="/a-propos">{{ $t('about') }}</NuxtLink>
                     <a :href="CV_URL" target="_blank" rel="noopener">{{ $t('cv') }}</a>
-                    <NuxtLink :to="servicePath('/confidentialite', $i18n.locale)">{{ $t('privacy') }}</NuxtLink>
+                    <NuxtLink to="/confidentialite">{{ $t('privacy') }}</NuxtLink>
                 </nav>
 
                 <nav class="footer-col" :aria-label="$t('footerElsewhere')">
@@ -63,9 +67,11 @@ import { useImageText } from '~/composables/useImageText.js'
 const imgText = useImageText()
 import { useLocalePath } from '#i18n'
 import { CV_URL } from '~/utils/site.js'
-import { servicePath } from '~/utils/i18n.js'
+import { useViewMode } from '~/composables/useViewMode.js'
+import GridFooter from '~/components/GridFooter.vue'
 
 const localePath = useLocalePath()
+const { mode } = useViewMode()
 // Le mode immersif (/vr) occupe tout l'écran, sans pied de page.
 const route = useRoute()
 const immersive = computed(() => Boolean(route.meta.immersive))

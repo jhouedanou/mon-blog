@@ -10,7 +10,7 @@
         <h1 class="article-header__title">{{ frenchSpacing(article.title, locale) }}</h1>
         <p class="article-header__meta">
           <!-- Signature visible : confirme en HTML l'auteur déclaré en JSON-LD. -->
-          <NuxtLink :to="servicePath('/a-propos', locale)" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
+          <NuxtLink to="/a-propos" rel="author" class="article-header__author">{{ $t('byAuthor') }} Jean-Luc Houédanou</NuxtLink>
           <span aria-hidden="true">·</span>
           <time :datetime="article.createdAt">{{ formatDate(article.createdAt) }}</time>
           <template v-if="readingTime">
@@ -105,7 +105,7 @@ import { useRoute } from "vue-router";
 import { useI18n } from "vue-i18n";
 import { useLocalePath } from "#i18n";
 import { onMounted, watch, computed, nextTick, provide, ref } from "vue";
-import { dateLocale, translatedArticlePath, servicePath, isTranslatedToChinese, LOCALE_CODES, CHINESE_LOCALES, HREFLANG } from "~/utils/i18n.js";
+import { dateLocale, translatedArticlePath, LOCALE_CODES } from "~/utils/i18n.js";
 import ArticleAnimatic from "~/components/ArticleAnimatic.vue";
 import DisqusComments from "~/components/DisqusComments.vue";
 import ArticleNavigation from "~/components/ArticleNavigation.vue";
@@ -150,11 +150,6 @@ async function showScenes() {
   toScenes();
   window.gtag?.("event", "animatic_open", { article: route.path.split("/").pop() });
 }
-const { untranslatedSlugs } = useAppConfig();
-// Langues où ce billet existe : le chinois seulement s'il est traduit.
-const articleLocales = isTranslatedToChinese(route.path, untranslatedSlugs)
-  ? [...LOCALE_CODES, ...CHINESE_LOCALES]
-  : LOCALE_CODES;
 
 // Pas de `watch` sur `route.path` : avec la transition `out-in`, il relançait la
 // requête sur la page suivante et affichait « Article introuvable ». La clé de
@@ -195,7 +190,6 @@ const chapters = computed(() => {
   return titles.map((title) => ({ title, number: title ? String(++n).padStart(2, "0") : "", total }));
 });
 const hasScenes = computed(() => chapters.value.length > 0);
-useState("article-scenes", () => false).value = hasScenes.value;
 const player = useScenePlayer();
 const { playing } = player;
 watch(mode, () => player.stop());
@@ -289,9 +283,9 @@ const metaDescription = computed(() =>
 // à Google avec des <link rel="alternate" hreflang>, en plus de la canonique.
 useHead(() => ({
   link: [
-    ...articleLocales.map((code) => ({
+    ...LOCALE_CODES.map((code) => ({
       rel: "alternate",
-      hreflang: HREFLANG[code] || code,
+      hreflang: code,
       href: canonicalUrl(translatedArticlePath(route.path, code) || route.path),
     })),
     {
