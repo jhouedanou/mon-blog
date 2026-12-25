@@ -86,8 +86,6 @@ And I have the [MistGlide](https://ci.oraimo.com/product/oraimo-mistglide-multi-
 
 I also have the [Oraimo MagniSonic](https://oraimo.com/en/product/sonic-power-ultimate-ease-magnisonic){target="_blank" rel="noopener"} electric toothbrush, which works very well. And even clothes: the NanoShield T-shirts, which resist stains, and the [CrestFrom](https://ci.oraimo.com/product/oraimo-crestfrom-ergonomic-anti-skid-slipper-ohds-003){target="_blank" rel="noopener"} slides, heavily inspired by the Yeezy Foam Runner and very comfortable. The T-shirts cost 7,000 CFA francs. They're comfortable, and I've had no sizing problems.
 
-<!-- TO ADD: photo of the NanoShield T-shirt and the EcoLuxe polo. -->
-
 ![Slim black Oraimo MagniSonic electric toothbrush, with a white and green brush head](/images/articles/oraimo-magnisonic.webp)
 
 ![Black Oraimo CrestFrom slides, with a wave-sculpted sole](/images/articles/oraimo-crestfrom.webp)
