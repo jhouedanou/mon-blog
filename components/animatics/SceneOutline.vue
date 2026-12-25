@@ -13,7 +13,7 @@
         <b v-if="here.number">{{ here.number }} / {{ here.total }}</b>
         <span>{{ open ? $t('sceneOutline') : here.title || $t('sceneIntro') }}</span>
       </button>
-      <button type="button" tabindex="-1" class="so__play so__text" @click="choose('texte')">
+      <button type="button" tabindex="-1" class="so__play so__text" @click="choose('texte', current)">
         <i class="material-icons">article</i>
         <span>{{ $t('readText') }}</span>
       </button>
