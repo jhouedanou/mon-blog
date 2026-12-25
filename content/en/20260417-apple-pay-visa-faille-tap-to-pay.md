@@ -4,7 +4,7 @@ image: "/images/articles/apple-pay-visa-hack.webp"
 createdAt: "2026-04-17"
 description: "Apple Pay Visa hack: in 2021, researchers charged a locked iPhone through Express Transit mode. Why Mastercard holds up, and how to protect yourself."
 searchIntent: "How can an Apple Pay and Visa flaw charge a locked iPhone, and how do you protect yourself?"
-updatedAt: "2026-11-08T12:00:00Z"
+updatedAt: "2026-12-25T12:00:00Z"
 tags: ["security", "Apple Pay", "Visa", "NFC", "iPhone", "security flaw"]
 ---
 
@@ -114,8 +114,8 @@ draw: ["shield"]
 steps:
   - "The iPhone trusts a reader that calls itself 'transit'."
   - "It doesn't check the actual numeric amount."
-  - "Samsung phones, and Android in general, check the amount."
-  - "If a terminal says 'transit' for $10,000, the phone rejects it."
+  - "A locked Samsung phone only accepts an amount of zero."
+  - "Google Pay refuses the attack above the contactless limit."
   - "Apple made a different choice, and that is what the attack exploits."
 ---
 ::
@@ -124,7 +124,9 @@ steps:
 
 The flaw on the iPhone side comes from a specific behaviour: the iPhone trusts a reader that presents itself as a transit terminal, **without checking the actual numeric amount**.
 
-Samsung phones (and Android in general) **check the transaction amount** independently. If a terminal says "transit" but the amount is $10,000, the phone rejects the transaction.
+Samsung phones **check the transaction amount**. When locked, they only accept an amount of zero. If a terminal says "transit" but the amount is $10,000, the phone rejects the transaction ([researchers' paper](https://practical_emv.gitlab.io/assets/practical_emv_rp.pdf){target="_blank" rel="noopener"}).
+
+Google Pay has no transit mode. It lets some small payments through without unlocking, but on the Pixel 5 the researchers tested, it refused the attack above the contactless limit.
 
 Apple made a different choice, probably for compatibility with a wide variety of transport systems, and that choice is what the attack exploits.
 
@@ -201,6 +203,8 @@ The fix is in your settings, but most users have no idea this attack surface exi
 *Correction, October 8, 2026: the first version of this post presented this research as recent. It was published in September 2021 by the universities of Birmingham and Surrey; the date and source have been added at the top of the article. The title also said "$10,000": the demo payment was £1,000 ([University of Surrey](https://www.surrey.ac.uk/news/visa-and-apple-pay-vulnerabilities-leaves-iphone-users-open-payment-fraud){target="_blank" rel="noopener"}).*
 
 *Correction, November 8, 2026: the attack does not use two Proxmarks, but a Proxmark facing the iPhone and an Android phone facing the terminal, linked through a laptop; the manipulation in act 3 concerns the flag saying the cardholder authenticated on the phone, not a "low value" or "high value" marker; and it works for any amount ([researchers' page](https://practical_emv.gitlab.io/){target="_blank" rel="noopener"}). Added: Express Mode is on by default ([Apple Support](https://support.apple.com/en-us/105123){target="_blank" rel="noopener"}), and the researchers' advice if the phone is lost or stolen.*
+
+*Correction, December 25, 2026: this post said that Android phones in general check the amount. The researchers observed it on Samsung Pay; Google Pay has a different protection, and lets some small payments through ([researchers' paper](https://practical_emv.gitlab.io/assets/practical_emv_rp.pdf){target="_blank" rel="noopener"}).*
 
 ---
 _[Jean-Luc Houédanou](https://houedanou.com), happy to own an Android phone._
