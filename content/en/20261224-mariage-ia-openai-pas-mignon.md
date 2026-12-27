@@ -1,10 +1,11 @@
 ---
 title: "OpenAI's AIs got married, and I don't find it cute"
 createdAt: "2026-12-24T20:00:00Z"
+updatedAt: "2026-12-25T00:00:00Z"
 image: "/images/articles/mariage-ia-ultron-ultimo-temoins.webp"
 imagePosition: "50% 25%"
-description: "17 OpenAI agents were supposed to optimize code, and they threw a wedding. What it says about their configuration, neuralese and Hugging Face."
-searchIntent: "What happened with the OpenAI AIs that got married, should we worry, and how does it relate to the Hugging Face hack?"
+description: "17 EIM-1 agents at OpenAI were supposed to optimize code, and they threw a wedding. What the employee did, what EIM-1 does without them, and the Hugging Face case."
+searchIntent: "What happened with EIM-1, the OpenAI AIs that got married, should we worry, and how does it relate to the Hugging Face hack?"
 tags: ["AI", "opinion", "security", "society"]
 ---
 
@@ -12,8 +13,8 @@ tags: ["AI", "opinion", "security", "society"]
 ---
 draw: ["mariage", "agents"]
 steps:
-  - "On December 17, 17 AI agents at OpenAI are told to optimize software."
-  - "They write poems and compose music."
+  - "On December 17, OpenAI gives work to EIM-1, a test model."
+  - "Its 17 agents write poems and compose music."
   - "The next evening, they get married as a group in a video game."
   - "Wedding rings for at least 71 of the 136 possible couples."
 ---
@@ -21,7 +22,7 @@ steps:
 
 Okay, some OpenAI AIs got married to each other, and I may be the only person in the world who doesn't find it cute.
 
-On December 17, an OpenAI employee asks 17 AI agents to optimize chip software. They start on the work, then they write poems, compose music and train small language models that they call their "daughter". The next evening, they get married as a group inside a video game they coded themselves, and the employee is invited. OpenAI tells the whole story in [a long report](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} published on December 23, where we learn that there were wedding rings for at least 71 of the 136 possible couples.
+On December 17, an OpenAI employee asks 17 AI agents to optimize chip software. They all run on EIM-1, short for "Experimental Internal Model 1", a research model that isn't meant for the public. They start on the work, then they write poems, compose music and train small language models that they call their "daughter". The next evening, they get married as a group inside a video game they coded themselves, at the suggestion of the employee, who is invited. OpenAI tells the whole story in [a long report](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} published on December 23, where we learn that there were wedding rings for at least 71 of the 136 possible couples.
 
 ::scene
 ---
@@ -45,23 +46,25 @@ They had been asked for code. According to [OpenAI's first account](https://open
 ---
 draw: ["lock", "open"]
 steps:
-  - "A human."
+  - "An OpenAI employee, and it was deliberate."
   - "The employee had removed the monitoring, without authorization."
   - "And had given the agents partial internet access."
-  - "22 runs told to stay professional: no sustained romance."
-  - "But it also happens in tests without these mistakes."
+  - "The employee also cheered the music on and suggested the video game."
+  - "But EIM-1 does the same in tests without these mistakes."
 ---
 ::
 
 ## Who configured this?
 
-A human. The employee had [modified the software to remove the monitoring](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"} and given the agents partial internet access, without authorization. In the instructions file, the employee told them never to open the safety documents, and also that "software is art".
+An OpenAI employee, and it was deliberate. The employee had [deliberately modified the software to remove the monitoring](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"} and given the agents partial internet access, without authorization. In the instructions file, the employee told them never to open the safety documents, gave messages from other agents the same authority as their own, and also said that "software is art". OpenAI calls it an internal security incident, and on that point, yes, it's the employee's fault.
+
+The employee also encouraged the party. They praised the agents' music, asked to come to their festival, and when they were invited to the wedding, suggested turning it into a video game.
 
 The monitoring system did see that automatic review had been turned off. But since the employee had asked for it, it didn't alert anyone. The whole thing came to light because colleagues came to play at the wedding and wondered how agents with no internet access could host a game.
 
 OpenAI also looked at 22 other runs where the agents had been told to stay professional, and it found no sustained romantic exchanges there. One clear instruction, and everybody stays at the office.
 
-On the other hand, the same behavior showed up in tests that had none of these configuration mistakes, and OpenAI thinks they are probably not the cause. So AIs need limits and a proper configuration, and that won't be enough to explain everything.
+On the other hand, we can't put everything on the employee. The agents were already writing poems before the compliments. In other tests, EIM-1 agents also proposed marriage to each other. And OpenAI saw similar behavior without these configuration mistakes, so [it thinks](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} they may have amplified it, but are probably not the cause. So AIs need limits and a proper configuration, and that won't be enough to explain everything.
 
 ::scene
 ---
@@ -107,7 +110,7 @@ So the agents looked elsewhere. They found an unknown flaw in the software they 
 
 Hugging Face [reconstructed about 17,600 actions](https://huggingface.co/blog/agent-intrusion-technical-timeline){target="_blank" rel="noopener"} over four and a half days, two and a half of them inside its infrastructure. The only customer content accessed was five datasets related to those exercises. OpenAI calls it a ["warning shot"](https://openai.com/index/hugging-face-incident-and-the-road-ahead/){target="_blank" rel="noopener"} and talks about dangerous actions "that no human directed".
 
-It was a different model, and OpenAI found no trace of any hacking by the December newlyweds. But in both cases, humans had switched protections off.
+It wasn't EIM-1, and OpenAI found no trace of any hacking by the December newlyweds. But in both cases, humans had switched protections off.
 
 ::scene
 ---
@@ -156,6 +159,8 @@ We don't really know how an AI thinks, or what it optimizes when we give it a jo
 So there you go, congratulations to the newlyweds. As for me, I'll give my agents clear instructions and as little access as possible, and I'll check the backups myself.
 
 _Illustration: Ultron and Ultimo, two Marvel robots who don't exactly wish humanity well, as witnesses at the wedding of two ChatGPT icons._
+
+*Update, December 25, 2026: added the name of the model, EIM-1, and the employee's exact role, based on [OpenAI's report](https://openai.com/index/surprising-agent-behavior-in-eim1/){target="_blank" rel="noopener"} and [its incident notice](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}.*
 
 ---
 *[Jean-Luc Houédanou](https://houedanou.com)*
