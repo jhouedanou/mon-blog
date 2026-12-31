@@ -106,6 +106,8 @@ export default {
   themeArticlesHeading: "Articles in this theme",
   exploreTags: "Browse tags",
   animaticOpen: "Watch the animation",
+  animationHint: "This post also has an animated version.",
+  animationHintNo: "Stay on the text",
   modeClassic: "Classic mode",
   modeAnimated: "Grid mode",
   readingView: "Page view",

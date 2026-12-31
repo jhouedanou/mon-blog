@@ -106,6 +106,8 @@ export default {
   themeArticlesHeading: "Les articles du thème",
   exploreTags: "Explorer les étiquettes",
   animaticOpen: "Voir l'animation",
+  animationHint: "Ce billet existe aussi en animation.",
+  animationHintNo: "Rester sur le texte",
   modeClassic: "Mode classique",
   modeAnimated: "Mode grille",
   readingView: "Affichage de la page",
