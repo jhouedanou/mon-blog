@@ -30,7 +30,8 @@ const props = defineProps({
   listed: { type: Boolean, default: false },
 })
 
-const { view, choose } = useReadingView()
+const { view, choose, openOnText } = useReadingView()
+openOnText()
 const player = useScenePlayer()
 const { playing } = player
 watch(view, () => player.stop())

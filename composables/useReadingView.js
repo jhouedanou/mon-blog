@@ -1,6 +1,6 @@
-import { nextTick } from 'vue'
+import { nextTick, onMounted } from 'vue'
 import { useState } from '#app'
-import { READING_VIEW_KEY } from '~/utils/view-mode.js'
+import { READING_VIEW_KEY, readReadingView } from '~/utils/view-mode.js'
 
 /** Dernier élément dont le haut est passé au-dessus du milieu de l'écran. */
 const lastPassed = (els) => els.findLastIndex((el) => el && el.getBoundingClientRect().top <= window.innerHeight / 2)
@@ -30,7 +30,10 @@ export function useReadingView() {
     const texts = marked.length ? marked : slots.map((slot) => slot.nextElementSibling)
     // En haut de la page, on y reste.
     const part = at ?? (window.scrollY < 120 ? -1 : lastPassed(view.value === 'animation' ? slots : texts))
-    try { localStorage.setItem(READING_VIEW_KEY, value) } catch {}
+    try {
+      if (value === 'animation') sessionStorage.setItem(READING_VIEW_KEY, window.location.pathname)
+      else sessionStorage.removeItem(READING_VIEW_KEY)
+    } catch {}
     apply(value)
     window.gtag?.('event', 'reading_view', { view: value })
     if (part < 0) return
@@ -54,5 +57,11 @@ export function useReadingView() {
 
   const swap = () => choose(view.value === 'animation' ? 'texte' : 'animation')
 
-  return { view, apply, choose, swap }
+  /** À appeler dans une page qui a des scènes : en arrivant d'une autre page, elle s'ouvre sur
+      son texte. À la première page, `view` est nul et plugins/view-mode.client.js s'en charge. */
+  function openOnText() {
+    onMounted(() => { if (view.value) apply(readReadingView(READING_VIEW_KEY)) })
+  }
+
+  return { view, apply, choose, swap, openOnText }
 }
