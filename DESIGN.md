@@ -218,8 +218,9 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   et `.when-classic`.
 - **Billet avec scènes** (le modèle, skill `scenes-billet`) : deux affichages séparés, le texte
   ou l'animation, jamais mélangés. Le lecteur choisit avec `ReadingSwitch` (« Texte |
-  Animation »), sous le titre. Le texte est affiché par défaut, et le choix est gardé dans
-  `localStorage` pour les billets suivants (`useReadingView`, attribut `data-reading`). On
+  Animation »), sous le titre. Chaque page s'ouvre sur son texte : l'animation est proposée,
+  jamais imposée. Le choix « Animation » ne vaut que pour la page en cours, gardée dans
+  `sessionStorage` pour un rechargement (`useReadingView`, attribut `data-reading`). On
   change aussi pendant la lecture, dans la barre du haut et dans chaque scène, en restant à la
   même partie. Ce choix ne dépend pas du mode du site (grille ou classique).
   Les scènes sont écrites dans le billet, en blocs `::scene` (`components/content/Scene.vue`) :
@@ -228,6 +229,11 @@ lignes de liste et les sections. Pas de quadrillage de fond.
   le sommaire (`SceneOutline`) et la lecture automatique (`useScenePlayer`), qui ne démarre
   qu'au clic. Un lien vers un intertitre ouvre toujours le texte. Le HTML généré ne contient
   que le texte et des emplacements vides.
+- **Bandeau de proposition** (`AnimationHint.vue`) : dans un billet avec scènes, 1,2 s après
+  l'ouverture du texte, un bandeau en bas de l'écran (une feuille sur téléphone) propose
+  « Voir l'animation » ou « Rester sur le texte ». Il ne bloque pas la page. Un refus, ou un écran
+  de lecture, le fait partir pour de bon (`localStorage`, clé `animation-hint`). Il ne se montre pas avec
+  le réglage « réduire les animations ».
 - **Pages avec scènes** : À propos, CV, Confidentialité, Thématiques et Étiquettes ont la même
   animation que les billets, avec le même choix « Texte | Animation » (`PageScenes.vue`). Leurs
   phrases et leurs dessins sont dans `data/page-scenes.js`, vérifiés par `check-scenes`. Celles des
