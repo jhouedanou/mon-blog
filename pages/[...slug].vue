@@ -91,6 +91,7 @@
       <ClientOnly>
         <TableOfContents v-if="tocLinks.length >= 2" :links="tocLinks" />
         <ScrollCue v-if="hasScenes" :playing="playing" />
+        <AnimationHint v-if="hasScenes" />
       </ClientOnly>
     </div>
   </div>
@@ -107,6 +108,7 @@ import ArticleNavigation from "~/components/ArticleNavigation.vue";
 import SuggestedArticles from "~/components/SuggestedArticles.vue";
 import TableOfContents from "~/components/TableOfContents.vue";
 import ScrollCue from "~/components/ScrollCue.vue";
+import AnimationHint from "~/components/AnimationHint.vue";
 import { getArticleTags, slugifyTag } from "~/utils/tags.js";
 import { getReadingStats } from "~/utils/reading.js";
 import { canonicalUrl, absoluteUrl } from "~/utils/site.js";
@@ -164,7 +166,8 @@ const { data: allArticles } = await useAsyncData(`all-articles-${locale.value}`,
 
 // Nouveau modèle : le billet porte ses scènes dans son texte (blocs `::scene`,
 // components/content/Scene.vue). Le lecteur choisit entre le texte et l'animation.
-const { view, choose } = useReadingView();
+const { view, choose, openOnText } = useReadingView();
+openOnText();
 const nodeText = (node) => (node.type === "text" ? node.value : (node.children || []).map(nodeText).join(""));
 // Une scène annonce la partie qui la suit : son titre est l'intertitre placé juste
 // après le bloc. La scène d'ouverture, en tête du billet, n'en a pas.
