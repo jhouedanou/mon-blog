@@ -11,12 +11,15 @@ tags: ["opinion", "linux", "omarchy", "windows", "open-source"]
 ---
 draw: ["penguin"]
 steps:
+  - "I write from Abidjan, where few can pay 870,000 FCFA for a MacBook."
   - "Every year, we're told it's the year of Linux."
   - "And every year, Windows stays ahead."
   - "This time, there is a date: October 12, 2027."
   - "That day, Windows 10 loses its security fixes."
 ---
 ::
+
+Before I start, I should say that I write from Abidjan and that I'm looking at this from Africa, where most people can't afford a Framework Laptop or a MacBook at 870,000 FCFA. In Côte d'Ivoire, that's more than eleven months of [the minimum wage, which is 75,000 FCFA a month](https://africapaierh.com/blog/smig-cote-divoire-2026/){target="_blank" rel="noopener"}. So I'm talking about the computers we already own.
 
 Okay, every year we're told it's the year of Linux on the desktop, and every year Windows stays ahead. For 2027, the joke is already back. But this time I'm tempted to believe it, at least for old PCs, because there is a date. On October 12, 2027, Microsoft stops security updates for Windows 10 for home users.
 
@@ -49,7 +52,7 @@ steps:
 
 ## Linux is at 8.68% in Côte d'Ivoire
 
-So yes, I know, Windows is still far ahead, with 80.18% in Côte d'Ivoire, where I live. But Linux is at [8.68% here in November](https://gs.statcounter.com/os-market-share/desktop/cote-d'ivoire){target="_blank" rel="noopener"}, against [6.12% worldwide](https://gs.statcounter.com/os-market-share/desktop/worldwide){target="_blank" rel="noopener"}. In September, when I was comparing [Mac and Linux](/en/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux), the worldwide figure was 4.54%.
+So yes, I know, Windows is still far ahead, with 80.18% in Côte d'Ivoire. But Linux is at [8.68% there in November](https://gs.statcounter.com/os-market-share/desktop/cote-d'ivoire){target="_blank" rel="noopener"}, against [6.12% worldwide](https://gs.statcounter.com/os-market-share/desktop/worldwide){target="_blank" rel="noopener"}. In September, when I was comparing [Mac and Linux](/en/20261008-pas-besoin-detre-dev-ou-barbu-mac-linux), the worldwide figure was 4.54%.
 
 StatCounter counts visits to websites, so I'm careful with these numbers, and two months don't make a trend.
 
@@ -82,15 +85,34 @@ steps:
   - "Epic tested it on five distributions, including Omarchy."
   - "It needs TPM 2.0 and Secure Boot, and tournaments are closed."
   - "On an old Dell XPS 13, it crashed after a minute or two."
-  - "For Photoshop, keep Windows or a Mac."
+  - "On an old PC, don't count on it too much."
 ---
 ::
 
-## Games are moving, Photoshop is still stuck
+## Fortnite runs on Linux
 
 Fortnite was blocked on Linux by its anti-cheat. Since December 2, [it's there, in beta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, and Epic tested it on five distributions, including Omarchy. But it needs a TPM 2.0 chip and Secure Boot, and tournaments are still closed to Linux players. The site Starry Hope tried it with a pre-release of Omarchy 4.6 on [an old Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, and the game usually crashed after a minute or two. So on an old PC, don't count on it too much.
 
-For Photoshop, there is [AdobeWine](https://github.com/switch87/AdobeWine){target="_blank" rel="noopener"}, a project with no ties to Adobe, which gets it running on Linux. Its author says it's early and that it has only been tested on one machine. If Photoshop pays your bills, keep Windows or a Mac.
+::scene
+---
+draw: ["photo", "/images/articles/artcraft-photocraft.webp"]
+link: ["See PhotoCraft", "https://getartcraft.com/apps/photocraft"]
+steps:
+  - "Adobe has never released Photoshop on Linux."
+  - "PhotoCraft, from ArtCraft, is a very interesting alternative."
+  - "It's free, and it opens PSD files with their layers."
+  - "There is a package for Arch Linux, which Omarchy is based on."
+  - "It's still an alpha: try it on copies."
+---
+::
+
+## PhotoCraft instead of Photoshop
+
+Adobe has never released Photoshop on Linux, but there is now a very interesting alternative, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, which is part of ArtCraft, [the open source suite I wrote about in October](/en/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). It's free, it copies the Photoshop interface, and it opens and saves PSD files with their layers. [Version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} came out on December 28, with a .deb for Ubuntu and Zorin OS, and a package for Arch Linux, which Omarchy is based on.
+
+![PhotoCraft with Hokusai's The Great Wave off Kanagawa open: the tools on the left, the layers on the right](/images/articles/artcraft-photocraft.webp)
+
+It's still an alpha, though, and [its developers write](https://github.com/storytold/photocraft){target="_blank" rel="noopener"} that it doesn't replace Photoshop for daily professional work. What's missing most is generative AI, plug-ins and typography settings. I couldn't find minimum requirements either, so try it on your old PC with copies of your files before you cancel Adobe.
 
 ::scene
 ---
@@ -130,15 +152,17 @@ steps:
 
 So there you go, 2027 can be the year of Linux on old PCs. If yours is too old for Windows 11, don't throw it away, and try Linux on a USB stick before October, while Windows 10 still gets its fixes. My MacBook turns ten in 2027, and it runs every day.
 
-_Cover: the boot screen of my [omarchy-matrix-plymouth](https://github.com/jhouedanou/omarchy-matrix-plymouth){target="_blank" rel="noopener"} theme, recomposed from the images in the repository (MIT license)._
+_Cover: the boot screen of my [omarchy-matrix-plymouth](https://github.com/jhouedanou/omarchy-matrix-plymouth){target="_blank" rel="noopener"} theme, recomposed from the images in the repository (MIT license). Screenshot: PhotoCraft (MIT or Apache-2.0 license), with Hokusai's [The Great Wave off Kanagawa](https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg){target="_blank" rel="noopener"}, in the public domain._
 
 **Sources:**
 
 - [Windows 10 Extended Security Updates](https://www.microsoft.com/windows/extended-security-updates){target="_blank" rel="noopener"}, Microsoft
+- [The minimum wage in Côte d'Ivoire in 2026 (in French)](https://africapaierh.com/blog/smig-cote-divoire-2026/){target="_blank" rel="noopener"}, Africa Paie RH
 - [Desktop operating system market share in Côte d'Ivoire](https://gs.statcounter.com/os-market-share/desktop/cote-d'ivoire){target="_blank" rel="noopener"}, StatCounter, November 2026
 - [Omarchy 4.6.3](https://github.com/omacom/omarchy/releases/tag/v4.6.3){target="_blank" rel="noopener"}, December 24, 2026, and [the Omarchy manual](https://omarchy.org/manual/getting-started/){target="_blank" rel="noopener"}
 - [Fortnite Is Finally Playable on Linux Thanks to Easy Anti-Cheat v2](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, Linuxiac, December 2, 2026
 - [What's Coming in Omarchy 4.6](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, Starry Hope, December 4, 2026
+- [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, ArtCraft, and [its releases](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} on GitHub
 - [Linux Mint 27 Brings Back Hibernation and Trusts Wayland](https://hwbusters.com/news/linux-mint-27-brings-back-hibernation-and-trusts-wayland-just-not-enough-to-make-it-the-default/){target="_blank" rel="noopener"}, Hardware Busters, December 18, 2026
 - [Two security flaws in sudo (in French)](https://www.justgeek.fr/linux-failles-securite-sudo-163517/){target="_blank" rel="noopener"}, JustGeek, December 30, 2026
 

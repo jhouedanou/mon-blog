@@ -11,12 +11,15 @@ tags: ["opinion", "linux", "omarchy", "windows", "open-source"]
 ---
 draw: ["penguin"]
 steps:
+  - "J'écris d'Abidjan, où peu de gens ont 870 000 FCFA pour un MacBook."
   - "On nous annonce l'année de Linux tous les ans."
   - "Et tous les ans, Windows reste devant."
   - "Cette fois, il y a une date : le 12 octobre 2027."
   - "Ce jour-là, Windows 10 perd ses correctifs de sécurité."
 ---
 ::
+
+Avant de commencer, je précise que j'écris d'Abidjan et que mon analyse part de l'Afrique, où la majorité des gens n'ont pas les moyens de s'acheter un Framework Laptop ou un MacBook à 870 000 FCFA. En Côte d'Ivoire, ça fait plus de onze mois de [SMIG, qui est à 75 000 FCFA](https://africapaierh.com/blog/smig-cote-divoire-2026/){target="_blank" rel="noopener"}. Je parle donc des ordinateurs qu'on a déjà.
 
 Bon, on nous annonce l'année de Linux sur le bureau tous les ans, et tous les ans, Windows reste devant. Pour 2027, la blague est déjà repartie. Mais cette fois, je suis tenté d'y croire, au moins pour les vieux PC, parce qu'il y a une date. Le 12 octobre 2027, Microsoft arrête les mises à jour de sécurité de Windows 10 pour les particuliers.
 
@@ -82,15 +85,34 @@ steps:
   - "Epic l'a testé sur cinq distributions, dont Omarchy."
   - "Il demande TPM 2.0 et Secure Boot, et les tournois sont fermés."
   - "Sur un vieux Dell XPS 13, il plantait après une minute ou deux."
-  - "Pour Photoshop, gardez Windows ou un Mac."
+  - "Sur un vieux PC, n'y comptez pas trop."
 ---
 ::
 
-## Les jeux avancent, Photoshop coince encore
+## Fortnite tourne sous Linux
 
 Fortnite était bloqué sous Linux par son anti-triche. Depuis le 2 décembre, [il y est, en bêta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, et Epic l'a testé sur cinq distributions, dont Omarchy. Mais il demande une puce TPM 2.0 et Secure Boot, et les tournois restent fermés aux joueurs sous Linux. Le site Starry Hope l'a essayé avec une préversion d'Omarchy 4.6 sur [un vieux Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, et le jeu plantait le plus souvent après une minute ou deux. Donc sur un vieux PC, n'y comptez pas trop.
 
-Pour Photoshop, il y a [AdobeWine](https://github.com/switch87/AdobeWine){target="_blank" rel="noopener"}, un projet sans lien avec Adobe, qui le fait tourner sous Linux. Son auteur écrit lui-même que c'est un début et qu'il ne l'a testé que sur une seule machine. Si Photoshop vous fait vivre, gardez Windows ou un Mac.
+::scene
+---
+draw: ["photo", "/images/articles/artcraft-photocraft.webp"]
+link: ["Voir PhotoCraft", "https://getartcraft.com/apps/photocraft"]
+steps:
+  - "Adobe n'a jamais sorti Photoshop sur Linux."
+  - "PhotoCraft, d'ArtCraft, est une alternative très intéressante."
+  - "C'est gratuit, et ça ouvre les fichiers PSD avec leurs calques."
+  - "Il y a un paquet pour Arch Linux, la base d'Omarchy."
+  - "C'est encore une alpha : essayez-la sur des copies."
+---
+::
+
+## PhotoCraft à la place de Photoshop
+
+Adobe n'a jamais sorti Photoshop sur Linux, mais il y a maintenant une alternative très intéressante, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, qui fait partie d'ArtCraft, [la suite libre dont je vous parlais en octobre](/fr/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). C'est gratuit, ça reprend l'interface de Photoshop, et ça ouvre et enregistre les fichiers PSD avec leurs calques. [La version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} est sortie le 28 décembre, avec un .deb pour Ubuntu et Zorin OS, et un paquet pour Arch Linux, la base d'Omarchy.
+
+![PhotoCraft avec La Grande Vague de Kanagawa d'Hokusai ouverte : les outils à gauche, les calques à droite](/images/articles/artcraft-photocraft.webp)
+
+Par contre, c'est encore une alpha, et [ses développeurs écrivent](https://github.com/storytold/photocraft){target="_blank" rel="noopener"} qu'elle ne remplace pas Photoshop pour un travail professionnel de tous les jours. Il manque surtout l'IA générative, les plug-ins et des réglages de typographie. Je n'ai pas trouvé de configuration minimale non plus, donc essayez-la sur votre vieux PC avec des copies de vos fichiers avant de résilier Adobe.
 
 ::scene
 ---
@@ -130,15 +152,17 @@ steps:
 
 Donc voilà, 2027 peut être l'année de Linux sur les vieux PC. Si le vôtre est trop ancien pour Windows 11, ne le jetez pas, et essayez Linux sur une clé USB avant octobre, pendant que Windows 10 reçoit encore ses correctifs. Mon MacBook aura dix ans en 2027, et il tourne tous les jours.
 
-_Couverture : l'écran de démarrage de mon thème [omarchy-matrix-plymouth](https://github.com/jhouedanou/omarchy-matrix-plymouth){target="_blank" rel="noopener"}, recomposé à partir des images du dépôt (licence MIT)._
+_Couverture : l'écran de démarrage de mon thème [omarchy-matrix-plymouth](https://github.com/jhouedanou/omarchy-matrix-plymouth){target="_blank" rel="noopener"}, recomposé à partir des images du dépôt (licence MIT). Capture : PhotoCraft (licence MIT ou Apache-2.0), avec [La Grande Vague de Kanagawa](https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg){target="_blank" rel="noopener"} d'Hokusai, dans le domaine public._
 
 **Sources :**
 
 - [Windows 10 Extended Security Updates](https://www.microsoft.com/windows/extended-security-updates){target="_blank" rel="noopener"}, Microsoft
+- [SMIG en Côte d'Ivoire en 2026](https://africapaierh.com/blog/smig-cote-divoire-2026/){target="_blank" rel="noopener"}, Africa Paie RH
 - [Parts de marché des systèmes en Côte d'Ivoire](https://gs.statcounter.com/os-market-share/desktop/cote-d'ivoire){target="_blank" rel="noopener"}, StatCounter, novembre 2026
 - [Omarchy 4.6.3](https://github.com/omacom/omarchy/releases/tag/v4.6.3){target="_blank" rel="noopener"}, 24 décembre 2026, et [le manuel d'Omarchy](https://omarchy.org/manual/getting-started/){target="_blank" rel="noopener"}
 - [Fortnite Is Finally Playable on Linux Thanks to Easy Anti-Cheat v2](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, Linuxiac, 2 décembre 2026
 - [What's Coming in Omarchy 4.6](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, Starry Hope, 4 décembre 2026
+- [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, ArtCraft, et [les versions publiées](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} sur GitHub
 - [Linux Mint 27 Brings Back Hibernation and Trusts Wayland](https://hwbusters.com/news/linux-mint-27-brings-back-hibernation-and-trusts-wayland-just-not-enough-to-make-it-the-default/){target="_blank" rel="noopener"}, Hardware Busters, 18 décembre 2026
 - [Linux : deux failles de sécurité dans sudo](https://www.justgeek.fr/linux-failles-securite-sudo-163517/){target="_blank" rel="noopener"}, JustGeek, 30 décembre 2026
 
