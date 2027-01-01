@@ -8,20 +8,6 @@
              avant le premier rendu (voir utils/view-mode.js). -->
         <GridFooter v-if="!immersive && mode !== 'classique'" class="when-anime" :links="SOCIAL_LINKS" />
 
-        <!-- Pendant de l'encadré « Carnet de bord » du portfolio, qui renvoie
-             vers ce blog : ici, le blog renvoie vers le portfolio. -->
-        <aside v-if="!immersive && mode !== 'anime'" class="portfolio-band when-classic" :aria-label="$t('cv')">
-            <div class="portfolio-band__inner">
-                <div class="portfolio-band__copy">
-                    <p class="portfolio-band__title">{{ $t('footerTitle') }}<br><em>{{ $t('footerTitleEm') }}</em></p>
-                    <p class="portfolio-band__text">{{ $t('footerPanelText') }}</p>
-                </div>
-                <a :href="CV_URL" class="btn btn--primary" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
-                    {{ $t('footerPanelCta') }} <i class="material-icons" aria-hidden="true">north_east</i>
-                </a>
-            </div>
-        </aside>
-
         <footer v-if="!immersive && mode !== 'anime'" class="footer when-classic">
             <div class="footer-content">
                 <div class="footer-brand">
@@ -43,7 +29,6 @@
                 <nav class="footer-col" :aria-label="$t('footerAuthor')">
                     <p class="footer-col__title label">{{ $t('footerAuthor') }}</p>
                     <NuxtLink to="/a-propos">{{ $t('about') }}</NuxtLink>
-                    <a :href="CV_URL" target="_blank" rel="noopener">{{ $t('cv') }}</a>
                     <NuxtLink to="/confidentialite">{{ $t('privacy') }}</NuxtLink>
                 </nav>
 
@@ -66,7 +51,6 @@ import { useImageText } from '~/composables/useImageText.js'
 
 const imgText = useImageText()
 import { useLocalePath } from '#i18n'
-import { CV_URL } from '~/utils/site.js'
 import { useViewMode } from '~/composables/useViewMode.js'
 import GridFooter from '~/components/GridFooter.vue'
 
@@ -102,53 +86,6 @@ const SOCIAL_LINKS = [
     flex-grow: 1;
     padding: 0;
     background: transparent;
-}
-
-/* ==========================================
-   Encadré portfolio — panneau cuivre du CV
-   ========================================== */
-.portfolio-band {
-    max-width: var(--wrap);
-    width: 100%;
-    margin: 5rem auto 0;
-    padding: 0 var(--gutter);
-}
-
-.portfolio-band__inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 2rem;
-    padding: clamp(2.5rem, 6vw, 4.5rem) 0;
-    border-top: 1px solid var(--border-color);
-}
-
-.portfolio-band__title {
-    margin: 0 0 0.5rem;
-    font-family: var(--font-display);
-    font-size: clamp(2.2rem, 5vw, 3.6rem);
-    font-weight: var(--weight-title);
-    line-height: 1.05;
-    letter-spacing: -0.025em;
-    color: var(--text-primary);
-    text-wrap: balance;
-}
-
-.portfolio-band__title em {
-    font-style: italic;
-    color: var(--accent);
-}
-
-.portfolio-band__text {
-    margin: 0;
-    max-width: 52ch;
-    color: var(--text-muted);
-    font-size: 1rem;
-    line-height: 1.6;
-}
-
-.portfolio-band .btn .material-icons {
-    font-size: 1.05rem;
 }
 
 /* ==========================================
@@ -261,16 +198,6 @@ const SOCIAL_LINKS = [
 }
 
 @media screen and (max-width: 640px) {
-    .portfolio-band {
-        margin-top: 3.5rem;
-    }
-
-    .portfolio-band__inner {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1.5rem;
-    }
-
     .footer-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 2rem 1.5rem;

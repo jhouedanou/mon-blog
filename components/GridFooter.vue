@@ -3,16 +3,6 @@
        l'en-tête (GridHeader.vue). Le mode classique garde celui de layouts/default.vue. -->
   <footer class="grid-footer">
     <div class="grid-footer__tiles">
-      <aside class="grid-footer__portfolio" :aria-label="$t('cv')">
-        <div>
-          <p class="grid-footer__title">{{ $t('footerTitle') }} {{ $t('footerTitleEm') }}</p>
-          <p class="grid-footer__text">{{ $t('footerPanelText') }}</p>
-        </div>
-        <a :href="CV_URL" class="grid-footer__cta" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
-          {{ $t('footerPanelCta') }} <i class="material-icons" aria-hidden="true">north_east</i>
-        </a>
-      </aside>
-
       <nav class="grid-footer__col grid-footer__col--blog" :aria-label="$t('footerBlog')">
         <p class="grid-footer__label">{{ $t('footerBlog') }}</p>
         <NuxtLink :to="localePath('/')">{{ $t('home') }}</NuxtLink>
@@ -26,7 +16,6 @@
         <nav class="grid-footer__col" :aria-label="$t('footerAuthor')">
           <p class="grid-footer__label">{{ $t('footerAuthor') }}</p>
           <NuxtLink to="/a-propos">{{ $t('about') }}</NuxtLink>
-          <a :href="CV_URL" target="_blank" rel="noopener">{{ $t('cv') }}</a>
           <NuxtLink to="/confidentialite">{{ $t('privacy') }}</NuxtLink>
         </nav>
         <nav class="grid-footer__col" :aria-label="$t('footerElsewhere')">
@@ -58,7 +47,6 @@
 <script setup>
 import { useLocalePath } from '#i18n'
 import { useImageText } from '~/composables/useImageText.js'
-import { CV_URL } from '~/utils/site.js'
 
 defineProps({
   /** Les profils relayés, les mêmes que dans le pied de page classique. */
@@ -104,55 +92,9 @@ function toTop() {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-/* Une rangée de tuiles carrées, comme celles de la mosaïque. */
-.grid-footer__tiles { min-height: min(25vw, 420px); }
-
-.grid-footer__portfolio {
-  grid-column: span 2;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1.5rem;
-  padding: clamp(1.5rem, 2.4vw, 2rem) var(--pad);
-  background: var(--creme);
-  color: var(--nuit);
-}
-
-.grid-footer__title {
-  font-size: clamp(2.25rem, 3.9vw, 3.5rem);
-  font-weight: 900;
-  letter-spacing: -0.03em;
-  line-height: 1.02;
-  text-wrap: balance;
-}
-
-.grid-footer__text {
-  max-width: 52ch;
-  margin-top: 0.875rem !important;
-  color: #3f3b36;
-  font-size: 1.0625rem;
-  line-height: 1.5;
-}
-
-.grid-footer__cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-height: 56px;
-  padding: 0 1.375rem;
-  background: var(--nuit);
-  color: var(--creme);
-  font-size: 1.0625rem;
-  font-weight: 800;
-
-  &:hover { background: var(--marine); }
-
-  .material-icons {
-    font-size: 1.2rem;
-    font-weight: 700;
-  }
-}
+/* Deux tuiles, larges chacune de deux colonnes. */
+.grid-footer__col--blog,
+.grid-footer__pair { grid-column: span 2; }
 
 .grid-footer__col {
   display: flex;
@@ -270,12 +212,8 @@ function toTop() {
   }
 }
 
-/* Tablette : l'appel au portfolio sur toute la largeur, puis deux tuiles. */
+/* Tablette : deux colonnes. */
 @media screen and (max-width: 1279px) {
-  .grid-footer__tiles { min-height: 0; }
-  .grid-footer__portfolio { grid-column: 1 / -1; }
-  .grid-footer__col--blog,
-  .grid-footer__pair,
   .grid-footer__brand,
   .grid-footer__top { grid-column: span 2; }
   .grid-footer__legal { grid-column: 1 / -1; order: 1; }
@@ -288,14 +226,6 @@ function toTop() {
 @media screen and (max-width: 760px) {
   .grid-footer__tiles,
   .grid-footer__bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
-  .grid-footer__portfolio { padding: 1.875rem 1.25rem; }
-  .grid-footer__cta {
-    align-self: stretch;
-    justify-content: space-between;
-    padding: 0 1rem;
-    font-size: 0.9375rem;
-  }
 
   .grid-footer__col--blog { grid-column: span 1; padding: 1.5rem 1.125rem; }
   .grid-footer__col--blog a { font-size: 1.125rem; }

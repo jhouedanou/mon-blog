@@ -16,7 +16,7 @@ steps:
 ---
 ::
 
-Okay, I'm a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, and if you want to start out here, there are four realities to plan for.
+Okay, I'm a freelance web developer in Abidjan, and if you want to start out here, there are four realities to plan for.
 
 ![A tower in Abidjan under a cloudy sky, behind palm trees and the roof of a low building](/images/articles/pexels-abidjan-tour-16940721.webp)
 
@@ -113,7 +113,7 @@ npx skills add hardikpandya/stop-slop --skill stop-slop -a claude-code -y
 - [web-design-guidelines](https://github.com/vercel-labs/agent-skills){target="_blank" rel="noopener"}, by Vercel, checks your interface code against more than 100 rules on accessibility, performance and usability.
 - [anti-slop-writing](https://github.com/adewale/anti-slop-writing){target="_blank" rel="noopener"}, [humanizer](https://github.com/blader/humanizer){target="_blank" rel="noopener"} and [stop-slop](https://github.com/hardikpandya/stop-slop){target="_blank" rel="noopener"} deal with the text, so it doesn't read like an AI answer.
 
-So there you go, if you're looking for a freelance web developer in Abidjan who has already been through all this, [my portfolio is here](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}.
+So there you go, if you're looking for a freelance web developer in Abidjan who has already been through all this, [I introduce myself here](/a-propos).
 
 _Cover photo: [Pexels](https://www.pexels.com/photo/16940721/){target="_blank" rel="noopener"}._
 

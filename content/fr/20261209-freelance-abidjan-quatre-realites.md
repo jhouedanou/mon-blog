@@ -16,7 +16,7 @@ steps:
 ---
 ::
 
-Bon, je suis [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, et si vous voulez vous lancer ici, il y a quatre réalités à prévoir.
+Bon, je suis développeur web freelance à Abidjan, et si vous voulez vous lancer ici, il y a quatre réalités à prévoir.
 
 ![Une tour d'Abidjan sous un ciel nuageux, derrière des palmiers et le toit d'un bâtiment bas](/images/articles/pexels-abidjan-tour-16940721.webp)
 
@@ -113,7 +113,7 @@ npx skills add hardikpandya/stop-slop --skill stop-slop -a claude-code -y
 - [web-design-guidelines](https://github.com/vercel-labs/agent-skills){target="_blank" rel="noopener"}, de Vercel, vérifie votre code d'interface sur plus de 100 règles d'accessibilité, de performance et d'ergonomie.
 - [anti-slop-writing](https://github.com/adewale/anti-slop-writing){target="_blank" rel="noopener"}, [humanizer](https://github.com/blader/humanizer){target="_blank" rel="noopener"} et [stop-slop](https://github.com/hardikpandya/stop-slop){target="_blank" rel="noopener"} s'occupent du texte, pour qu'il ne se lise pas comme une réponse d'IA.
 
-Donc voilà, si vous cherchez un développeur web freelance à Abidjan qui a déjà vécu tout ça, [mon portfolio est ici](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}.
+Donc voilà, si vous cherchez un développeur web freelance à Abidjan qui a déjà vécu tout ça, [je me présente ici](/a-propos).
 
 _Photo de couverture : [Pexels](https://www.pexels.com/photo/16940721/){target="_blank" rel="noopener"}._
 

@@ -3,7 +3,7 @@
        rendu, puis celui qui ne sert pas quitte la page (voir utils/view-mode.js). -->
   <GridHeader v-if="mode !== 'classique'" class="when-anime" :clock="clock" :is-dark="isDark" :is-home="isHome" @toggle-theme="toggleDarkMode" />
   <header v-if="mode !== 'anime'" class="site-header when-classic" @keydown.esc="closeMenu">
-    <!-- Barre du haut, comme sur le portfolio : heure d'Abidjan, disponibilité, langue. -->
+    <!-- Barre du haut : heure d'Abidjan, disponibilité, langue. -->
     <div class="site-header__top">
       <div class="site-header__top-inner">
         <p class="site-header__status">
@@ -30,7 +30,6 @@
         <a href="/feed.xml" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('rssFeed') }}</a>
         <NuxtLink :to="localePath('/vr')" class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu">{{ $t('vrMode') }}</NuxtLink>
         <ViewModeToggle class="site-header__nav-link site-header__nav-link--mobile" @click="closeMenu" />
-        <a :href="CV_URL" class="site-header__nav-link site-header__nav-link--mobile site-header__nav-link--external" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="closeMenu">{{ $t('cv') }}</a>
       </nav>
 
       <div class="site-header__actions">
@@ -45,13 +44,6 @@
         >
           <i class="material-icons" aria-hidden="true">{{ isDark ? 'light_mode' : 'dark_mode' }}</i>
         </button>
-        <a
-          :href="CV_URL"
-          class="btn btn--secondary site-header__cta"
-          target="_blank"
-          rel="noopener"
-          :aria-label="$t('cvLabel')"
-        >{{ $t('cv') }} <i class="material-icons" aria-hidden="true">north_east</i></a>
         <button
           type="button"
           class="site-header__burger"
@@ -80,7 +72,6 @@ import { useLocalePath } from '#i18n'
 import GridHeader from '~/components/GridHeader.vue'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
 import ViewModeToggle from '~/components/ViewModeToggle.vue'
-import { CV_URL } from '~/utils/site.js'
 import { THEME_OVERRIDE_KEY } from '~/utils/theme.js'
 import { useViewMode } from '~/composables/useViewMode.js'
 
@@ -296,10 +287,6 @@ onUnmounted(() => clearInterval(clockTimer))
   }
 }
 
-.site-header__cta .material-icons {
-  font-size: 1.05rem;
-}
-
 /* Menu mobile */
 .site-header__burger {
   display: none;
@@ -344,7 +331,6 @@ onUnmounted(() => clearInterval(clockTimer))
 }
 
 @media screen and (max-width: 1160px) {
-  .site-header__cta,
   .site-header__mode {
     display: none;
   }
@@ -400,10 +386,6 @@ onUnmounted(() => clearInterval(clockTimer))
       font-size: 1rem;
       color: var(--accent);
     }
-  }
-
-  .site-header__nav-link--external::after {
-    content: '↗';
   }
 }
 

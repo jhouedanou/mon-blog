@@ -74,7 +74,7 @@ steps:
 
 Hier, par exemple, j'ai dû aller à la cathédrale Saint-Paul, puis à Saint-Albert-le-Grand, et enfin à Saint-Jacques avant de trouver un prêtre. Pendant tout ce temps, il a fallu fouiller beaucoup pour trouver l'information, alors que j'ai une application chrétienne dans ma poche.
 
-Ça gagnerait à être centralisé dans Catho+, avec pour chaque paroisse les jours et les heures de confession, et une carte pour trouver la plus proche. L'annuaire des paroisses est déjà dans l'appli. En tant que [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, je sais qu'y ajouter des horaires et une position est à la portée de l'équipe.
+Ça gagnerait à être centralisé dans Catho+, avec pour chaque paroisse les jours et les heures de confession, et une carte pour trouver la plus proche. L'annuaire des paroisses est déjà dans l'appli. En tant que développeur web freelance à Abidjan, je sais qu'y ajouter des horaires et une position est à la portée de l'équipe.
 
 ::scene
 ---

@@ -21,7 +21,6 @@ export default {
   tableOfContents: "Table of contents",
   home: "Home",
   about: "About",
-  cv: "Portfolio",
   tags: "Tags",
   themes: "Themes",
   privacy: "Privacy",
@@ -51,10 +50,6 @@ export default {
   mainNav: "Main navigation",
   secondaryLinks: "Secondary links",
   rssFeed: "RSS feed",
-  cvLabel: "Freelance web developer in Abidjan: see my portfolio (new tab)",
-  footerPanelTitle: "I also code, between two posts.",
-  footerPanelText: "The web projects I design and build from Abidjan are gathered on my online portfolio.",
-  footerPanelCta: "Freelance web developer in Abidjan",
   footerBlog: "The blog",
   footerAuthor: "The author",
   footerElsewhere: "Elsewhere",
@@ -84,8 +79,6 @@ export default {
   available: "Available",
   availableLong: " for freelance work",
   abidjanTime: "Time in Abidjan",
-  footerTitle: "Shall we build something",
-  footerTitleEm: "together?",
 
   // Article
   summary: "Summary",

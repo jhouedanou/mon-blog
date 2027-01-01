@@ -82,7 +82,7 @@ steps:
 
 En octobre, j'ai annoncé que je [boycottais Omarchy](/fr/20261008-omarchy-dhh-homme-dotfiles), la distribution Linux de DHH, à cause de ce qu'il écrit sur l'immigration. Deux jours plus tard, je l'installais sur mon MacBook Pro 2017, et j'ai [retourné ma veste](/fr/20261013-retournement-de-veste-omarchy-macbook-pro-2017) en reconnaissant que j'avais mélangé deux questions, ce que vaut l'outil et ce que je pense de son auteur.
 
-J'en retiens qu'il me faut moins de commérages et plus de création. Ces gens ne savent pas que j'existe. J'ai mes projets et mes problèmes de [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, ils ont les leurs, et ce qu'ils ont créé me rend service tous les jours.
+J'en retiens qu'il me faut moins de commérages et plus de création. Ces gens ne savent pas que j'existe. J'ai mes projets et mes problèmes de développeur web freelance à Abidjan, ils ont les leurs, et ce qu'ils ont créé me rend service tous les jours.
 
 ::scene
 ---

@@ -54,7 +54,7 @@ steps:
 
 Je sais qu'une application ne peut pas réparer la bonne éducation, donc contre les coups de pied et la voisine collée, je n'ai rien. Là, il faut changer de place, si c'est possible. Par contre, le spoiler ne reste pas dans la salle. Vous le retrouvez sur Internet, dans un titre de vidéo ou dans un commentaire, et là, je peux faire quelque chose pour ceux qui le souhaitent.
 
-Donc, en tant que [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, j'ai fait une extension Chrome, et je l'ai appelée Zenitude.
+Donc, en tant que développeur web freelance à Abidjan, j'ai fait une extension Chrome, et je l'ai appelée Zenitude.
 
 ::scene
 ---

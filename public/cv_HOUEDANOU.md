@@ -20,8 +20,7 @@ table td:last-child {
 <img src="1764523183346.jpg" alt="Jean Luc Houédanou" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover;">
 <div>
 <strong>Email:</strong> jeanluc@houedanou.com<br>
-<strong>Téléphone:</strong> +225 07 48 34 82 21<br>
-<strong>Portfolio:</strong> <a href="https://portfolio.houedanou.com/">https://portfolio.houedanou.com/</a>
+<strong>Téléphone:</strong> +225 07 48 34 82 21
 </div>
 </div>
 ---
@@ -287,7 +286,6 @@ Template WordPress personnalisé avec éditeur avancé
 
 **GitHub:** https://github.com/jhouedanou  
 **Blog dédié aux technologies de l'information:** https://houedanou.com  
-**Portfolio en ligne:** https://portfolio.houedanou.com/  
 **Instagram:** @jlhouedanou  
 **Twitter:** @afrowebdesigner
 

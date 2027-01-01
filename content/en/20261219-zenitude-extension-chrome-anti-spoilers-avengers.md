@@ -54,7 +54,7 @@ steps:
 
 I know an app can't fix good manners, so against the kicks and the girl glued to my seat, I have nothing. For those, you have to change seats, if you can. However, the spoiler doesn't stay in the cinema. You run into it again online, in a video title or in a comment, and there, I can do something for those who want it.
 
-So, as a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, I made a Chrome extension, and I called it Zenitude.
+So, as a freelance web developer in Abidjan, I made a Chrome extension, and I called it Zenitude.
 
 ::scene
 ---

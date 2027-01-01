@@ -81,7 +81,7 @@ steps:
 
 La [troisième version](https://www.bigfive.solutions/){target="_blank" rel="noopener"}, celle qui est en ligne aujourd'hui sur bigfive.solutions, tourne sur Nuxt 4 avec [Nuxt Content](https://content.nuxt.com/){target="_blank" rel="noopener"}. Il n'y a pas de base de données. Les textes sont dans des fichiers Markdown et YAML rangés dans le dépôt Git, et on les modifie depuis [Nuxt Studio](https://nuxt.studio/){target="_blank" rel="noopener"}, qui enregistre chaque changement comme un commit sur GitHub, puis Vercel redéploie le site tout seul. Pour celle-là, j'ai aussi fait un peu de vibe code.
 
-Les trois versions sont maintenant dans [mon portfolio](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}.
+Les trois versions sont maintenant dans mon portfolio.
 
 ::scene
 ---

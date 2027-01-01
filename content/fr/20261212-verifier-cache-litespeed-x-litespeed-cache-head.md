@@ -19,7 +19,7 @@ steps:
 ---
 ::
 
-Bon, je suis [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, et mes sites WordPress tournent sur un VPS sous [CyberPanel et OpenLiteSpeed](/fr/20260327-cpanel-cyberpanel-migration), avec le plugin LiteSpeed Cache. Pour vérifier que le cache marchait, j'ai lancé `curl -I` sur une page, et la réponse disait `miss`. J'ai cru que le cache ne servait à rien, alors qu'en GET, la même page sortait bien du cache.
+Bon, je suis développeur web freelance à Abidjan, et mes sites WordPress tournent sur un VPS sous [CyberPanel et OpenLiteSpeed](/fr/20260327-cpanel-cyberpanel-migration), avec le plugin LiteSpeed Cache. Pour vérifier que le cache marchait, j'ai lancé `curl -I` sur une page, et la réponse disait `miss`. J'ai cru que le cache ne servait à rien, alors qu'en GET, la même page sortait bien du cache.
 
 Pour vérifier le cache LiteSpeed, il faut lire l'en-tête `x-litespeed-cache` d'une vraie requête GET, deux fois de suite, sans être connecté au site.
 
