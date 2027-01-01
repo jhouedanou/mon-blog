@@ -14,3 +14,11 @@ Pour toute création ou relecture d'un billet (`content/fr` et `content/en`) :
    (`.claude/skills/scenes-billet/SKILL.md`) : une scène d'ouverture, puis une scène avant chaque
    intertitre, en phrases courtes, en français et en anglais. Donner à l'auteur la liste des
    phrases écrites à sa place.
+
+## Commits
+
+L'auteur ne veut pas voir Claude parmi les auteurs du dépôt sur GitHub. Pour chaque commit :
+
+- auteur et committer : `Jean-Luc Houédanou <jhouedanou@users.noreply.github.com>` (à régler avec
+  `git config user.name` et `git config user.email` dans le dépôt, avant le premier commit) ;
+- aucune ligne `Co-Authored-By` ni `Claude-Session` dans le message.
