@@ -21,7 +21,6 @@ export default {
   tableOfContents: "Table des matières",
   home: "Accueil",
   about: "À propos",
-  cv: "Portfolio",
   tags: "Tags",
   themes: "Thématiques",
   privacy: "Confidentialité",
@@ -51,10 +50,6 @@ export default {
   mainNav: "Navigation principale",
   secondaryLinks: "Liens secondaires",
   rssFeed: "Flux RSS",
-  cvLabel: "Développeur web freelance à Abidjan : voir mon portfolio (nouvel onglet)",
-  footerPanelTitle: "Je code aussi, entre deux billets.",
-  footerPanelText: "Les projets web que je conçois et développe depuis Abidjan sont réunis sur mon portfolio en ligne.",
-  footerPanelCta: "Développeur web freelance à Abidjan",
   footerBlog: "Le blog",
   footerAuthor: "L'auteur",
   footerElsewhere: "Ailleurs",
@@ -84,8 +79,6 @@ export default {
   available: "Disponible",
   availableLong: " pour des missions freelance",
   abidjanTime: "Heure d'Abidjan",
-  footerTitle: "On construit quelque chose",
-  footerTitleEm: "ensemble\u202f?",
 
   // Article
   summary: "Résumé",

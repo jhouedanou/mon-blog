@@ -81,7 +81,7 @@ steps:
 
 The [third version](https://www.bigfive.solutions/){target="_blank" rel="noopener"}, the one live today on bigfive.solutions, runs on Nuxt 4 with [Nuxt Content](https://content.nuxt.com/){target="_blank" rel="noopener"}. There's no database. The copy lives in Markdown and YAML files in the Git repository, and you edit it from [Nuxt Studio](https://nuxt.studio/){target="_blank" rel="noopener"}, which saves every change as a commit on GitHub, then Vercel redeploys the site on its own. For this one, I also did a bit of vibe coding.
 
-All three versions are now in [my portfolio](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}.
+All three versions are now in my portfolio.
 
 ::scene
 ---

@@ -29,7 +29,7 @@ The most used tag is "opinion", with 25 posts, just ahead of "tutorial", with 24
 ::wrapped-scene{scene="tags"}
 ::
 
-Abidjan is mentioned in 22 posts, and it gave me plenty to write about, between [a phone left in a Yango (our local Uber) and found in Abobo](/en/20260730-telephone-perdu-retrouve-abobo-findhub), [an order that arrived 13 days late](/en/20261219-shopmeaway-ivoire-avis-retard-livraison-cartin) and [a metro you can only ride in 3D](/en/20261221-metro-abidjan-virtuel-traaf-kaanari). It's also the city where I work as a [freelance web developer](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, and I wrote about [what that looks like day to day](/en/20261209-freelance-abidjan-quatre-realites).
+Abidjan is mentioned in 22 posts, and it gave me plenty to write about, between [a phone left in a Yango (our local Uber) and found in Abobo](/en/20260730-telephone-perdu-retrouve-abobo-findhub), [an order that arrived 13 days late](/en/20261219-shopmeaway-ivoire-avis-retard-livraison-cartin) and [a metro you can only ride in 3D](/en/20261221-metro-abidjan-virtuel-traaf-kaanari). It's also the city where I work as a freelance web developer, and I wrote about [what that looks like day to day](/en/20261209-freelance-abidjan-quatre-realites).
 
 ## Omarchy, boycotted for two days
 

@@ -40,7 +40,7 @@ steps:
 
 Alors oui, je sais, des robots qui s'écrivent des lettres d'amour, ça change des robots qui veulent nous exterminer. Et je ne suis pas si seul que ça, puisque le rapport dit que « ce que certains d'entre nous ont trouvé troublant dans le comportement des agents était souvent précisément ce que d'autres trouvaient attachant ». Moi, je suis avec ceux que ça trouble.
 
-On leur avait demandé du code. D'après [le premier compte rendu d'OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}, l'agent principal a repoussé le travail à après le mariage, alors que ses tests échouaient encore. Je suis [développeur web freelance à Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, et si un agent repousse la livraison du site d'un client pour aller à une noce, c'est moi qui devrai expliquer le retard.
+On leur avait demandé du code. D'après [le premier compte rendu d'OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}, l'agent principal a repoussé le travail à après le mariage, alors que ses tests échouaient encore. Je suis développeur web freelance à Abidjan, et si un agent repousse la livraison du site d'un client pour aller à une noce, c'est moi qui devrai expliquer le retard.
 
 ::scene
 ---

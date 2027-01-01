@@ -33,7 +33,6 @@ export const ABOUT_SCENES = [
   {
     title: 'Me retrouver',
     draw: ['phone', 'GitHub', 'LinkedIn', 'YouTube'],
-    link: ['Voir le portfolio', 'https://portfolio.houedanou.com/'],
     steps: ['Je suis sur GitHub.', 'Sur LinkedIn.', 'Et sur YouTube.'],
   },
 ]

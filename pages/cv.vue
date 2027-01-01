@@ -160,10 +160,6 @@
                 <a :href="`tel:${identity.phone.replace(/\s/g, '')}`">{{ identity.phone }}</a>
               </li>
               <li>
-                <i class="material-icons" aria-hidden="true">language</i>
-                <a :href="identity.portfolio" target="_blank" rel="noopener">{{ l.portfolio }}</a>
-              </li>
-              <li>
                 <i class="material-icons" aria-hidden="true">code</i>
                 <a :href="identity.github" target="_blank" rel="noopener">GitHub</a>
               </li>
@@ -270,8 +266,7 @@ useSeo(() => ({
       '@id': PERSON_ID,
       name: identity.name,
       email: `mailto:${identity.email}`,
-      // Le portfolio est déjà dans SAME_AS (utils/site.js) : `url` reste la
-      // page de profil, identique au nœud global, pour ne pas cumuler deux URL.
+      // `url` reste la page de profil, identique au nœud global, pour ne pas cumuler deux URL.
       url: PERSON_URL,
       address: { '@type': 'PostalAddress', addressLocality: 'Abidjan', addressCountry: 'CI' },
       sameAs: [identity.github, identity.blog],

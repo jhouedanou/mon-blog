@@ -40,7 +40,7 @@ steps:
 
 So yes, I know, robots writing love letters to each other make a change from robots that want to exterminate us. And I'm not that alone, since the report says that "what some of us found unsettling about the agents' behavior was often precisely what others found endearing". I'm with the unsettled ones.
 
-They had been asked for code. According to [OpenAI's first account](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}, the lead agent put off the work until after the wedding, even though its tests were still failing. I'm a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, and if an agent delays a client's website to go to a wedding, I'm the one who will have to explain why it's late.
+They had been asked for code. According to [OpenAI's first account](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/){target="_blank" rel="noopener"}, the lead agent put off the work until after the wedding, even though its tests were still failing. I'm a freelance web developer in Abidjan, and if an agent delays a client's website to go to a wedding, I'm the one who will have to explain why it's late.
 
 ::scene
 ---

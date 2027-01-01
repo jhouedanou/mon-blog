@@ -74,7 +74,7 @@ steps:
 
 Yesterday, for example, I had to go to St. Paul's Cathedral, then to Saint-Albert-le-Grand, and finally to Saint-Jacques before I found a priest. The whole time, I had to dig a lot to find the information, while I have a Christian app in my pocket.
 
-This would be better centralized in Catho+, with each parish's confession days and times, and a map to find the nearest one. The parish directory is already in the app. As a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, I know that adding times and a location to it is within the team's reach.
+This would be better centralized in Catho+, with each parish's confession days and times, and a map to find the nearest one. The parish directory is already in the app. As a freelance web developer in Abidjan, I know that adding times and a location to it is within the team's reach.
 
 ::scene
 ---

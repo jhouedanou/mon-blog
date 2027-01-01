@@ -13,19 +13,12 @@
 
       <div class="grid-header__middle">
         <!-- Sur ordinateur, une ligne de liens. En dessous, le menu : les mêmes liens en tuiles,
-             suivis du portfolio et des réglages. -->
+             suivis des réglages. -->
         <nav id="grid-menu" class="grid-header__nav" :class="{ 'is-open': open }" :aria-label="$t('mainNav')" data-lenis-prevent>
           <NuxtLink :to="localePath('/')" class="grid-header__link" :class="{ 'is-current': isHome }" @click="open = false"><span class="grid-header__here">{{ $t('youAreHere') }}</span>{{ $t('home') }}</NuxtLink>
           <NuxtLink :to="localePath('/tags')" class="grid-header__link" @click="open = false"><span class="grid-header__here">{{ $t('youAreHere') }}</span>{{ $t('tags') }}</NuxtLink>
           <NuxtLink :to="localePath('/themes')" class="grid-header__link" @click="open = false"><span class="grid-header__here">{{ $t('youAreHere') }}</span>{{ $t('themes') }}</NuxtLink>
           <NuxtLink to="/a-propos" class="grid-header__link" @click="open = false"><span class="grid-header__here">{{ $t('youAreHere') }}</span>{{ $t('about') }}</NuxtLink>
-          <a :href="CV_URL" class="grid-header__cv grid-header__more" target="_blank" rel="noopener" :aria-label="$t('cvLabel')" @click="open = false">
-            <span class="grid-header__cv-text">
-              <span class="grid-header__available">{{ $t('available') }}{{ $t('availableLong') }}</span>
-              <span class="grid-header__cv-title">{{ $t('cv') }}</span>
-            </span>
-            <i class="material-icons" aria-hidden="true">north_east</i>
-          </a>
           <ViewModeToggle class="grid-header__setting grid-header__more" @click="open = false" />
           <button type="button" class="grid-header__setting grid-header__more" @click="$emit('toggle-theme')">
             {{ isDark ? $t('lightMode') : $t('darkMode') }} <i class="material-icons" aria-hidden="true">{{ isDark ? 'light_mode' : 'dark_mode' }}</i>
@@ -47,10 +40,7 @@
         </div>
       </div>
 
-      <a :href="CV_URL" class="grid-header__cv grid-header__cv--bar" target="_blank" rel="noopener" :aria-label="$t('cvLabel')">
-        <span class="grid-header__available">{{ $t('available') }}{{ $t('availableLong') }}</span>
-        <span class="grid-header__cv-title">{{ $t('cv') }} <i class="material-icons" aria-hidden="true">north_east</i></span>
-      </a>
+      <p class="grid-header__available">{{ $t('available') }}{{ $t('availableLong') }}</p>
 
       <button
         type="button"
@@ -70,7 +60,6 @@ import { ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useLocalePath } from '#i18n'
 import { useImageText } from '~/composables/useImageText.js'
-import { CV_URL } from '~/utils/site.js'
 import LanguageSwitcher from '~/components/LanguageSwitcher.vue'
 import ViewModeToggle from '~/components/ViewModeToggle.vue'
 
@@ -252,38 +241,19 @@ watch(() => route.path, () => { open.value = false })
   padding: 0;
 }
 
-.grid-header__cv {
+.grid-header__available {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 2px;
+  align-items: center;
   min-width: 0;
+  margin: 0;
   padding: 0 var(--pad);
   background: var(--cuivre);
   color: var(--encre);
-  text-decoration: none;
-
-  &:hover { background: var(--peche); }
-}
-
-.grid-header__available {
-  font-size: 0.8125rem;
-  font-weight: 600;
-}
-
-.grid-header__cv-title {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 1.625rem;
-  font-weight: 900;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-
-  .material-icons {
-    font-size: 1.5rem;
-    font-weight: 700;
-  }
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-wrap: balance;
 }
 
 .grid-header__burger { display: none; }
@@ -301,7 +271,7 @@ watch(() => route.path, () => { open.value = false })
   }
 
   .grid-header__tool--icon { padding: 0; }
-  .grid-header__cv-title { font-size: 1.375rem; }
+  .grid-header__available { font-size: 1.0625rem; }
 }
 
 /* Sous 1280 px, les liens n'ont plus la place : ils passent dans le menu, en tuiles. */
@@ -335,7 +305,7 @@ watch(() => route.path, () => { open.value = false })
     .grid-header__tool { display: none; }
   }
 
-  .grid-header__cv--bar { display: none; }
+  .grid-header__available { display: none; }
 
   .grid-header__burger {
     flex: none;
@@ -432,32 +402,6 @@ watch(() => route.path, () => { open.value = false })
   .grid-header__nav .router-link-active > .grid-header__here,
   .grid-header__nav .is-current > .grid-header__here { display: block; }
 
-  .grid-header__cv.grid-header__more {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1rem;
-    min-height: 120px;
-    padding: 1rem;
-
-    .grid-header__cv-text {
-      display: flex;
-      flex-direction: column;
-      gap: 0.25rem;
-    }
-
-    .grid-header__cv-title {
-      font-size: 2.5rem;
-      line-height: 1;
-    }
-
-    .material-icons {
-      font-size: 2.5rem;
-      font-weight: 700;
-    }
-  }
-
   .grid-header__setting {
     align-items: center;
     justify-content: space-between;
@@ -474,9 +418,9 @@ watch(() => route.path, () => { open.value = false })
     text-decoration: none;
     cursor: pointer;
 
-    /* En damier, sur deux colonnes : cases 6 et 9 en marine, 7 et 8 en nuit. */
-    &:nth-child(7),
-    &:nth-child(8) { background: var(--nuit); }
+    /* En damier, sur deux colonnes : cases 5 et 8 en marine, 6 et 7 en nuit. */
+    &:nth-child(6),
+    &:nth-child(7) { background: var(--nuit); }
 
     &:hover { color: var(--peche); }
 
@@ -498,9 +442,8 @@ watch(() => route.path, () => { open.value = false })
   }
 
   .grid-header__setting {
-    &:nth-child(7) { background: var(--nuit); }
-    &:nth-child(8) { background: var(--marine); }
-    &:nth-child(9) { background: var(--nuit); }
+    &:nth-child(7) { background: var(--marine); }
+    &:nth-child(8) { background: var(--nuit); }
   }
 }
 

@@ -18,7 +18,7 @@
         <section class="about-section" data-part>
           <h2>Qui suis-je ?</h2>
           <p>
-            Jean-Luc Houédanou est <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener">développeur web freelance à Abidjan</a>, en Côte d'Ivoire, et administrateur systèmes. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
+            Jean-Luc Houédanou est développeur web freelance à Abidjan, en Côte d'Ivoire, et administrateur systèmes. Titulaire d'un Master en gestion du commerce électronique et d'un certificat en gestion de l'information et des systèmes (Université de Sherbrooke, Canada), il cumule plus de 15 ans d'expérience dans le développement web, l'intégration front-end et l'administration serveur.
           </p>
           <p>
             Blogueur tech sur houedanou.com, il y partage ses chroniques sur l'innovation numérique, la transformation digitale en Afrique et ses pérégrinations technologiques. Il y raconte aussi <NuxtLink to="/fr/20261209-freelance-abidjan-quatre-realites">le métier de freelance à Abidjan</NuxtLink>.
@@ -60,11 +60,6 @@
             <a href="https://houedanou.com" target="_blank" rel="noopener noreferrer" class="about-contact__link">
               <i class="material-icons">language</i>
               houedanou.com
-            </a>
-            <!-- Le portfolio, avec le texte de la recherche qu'il vise. -->
-            <a href="https://portfolio.houedanou.com/" target="_blank" rel="noopener" class="about-contact__link">
-              <i class="material-icons">north_east</i>
-              Développeur web freelance à Abidjan
             </a>
             <a href="/feed.xml" target="_blank" class="about-contact__link">
               <i class="material-icons">rss_feed</i>

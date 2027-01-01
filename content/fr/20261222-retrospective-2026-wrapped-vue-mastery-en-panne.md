@@ -29,7 +29,7 @@ Le tag le plus utilisé est « opinion », avec 25 billets, juste devant « t
 ::wrapped-scene{scene="tags"}
 ::
 
-Abidjan est citée dans 22 billets, et elle m'a donné de quoi écrire, entre [un téléphone oublié dans un Yango et retrouvé à Abobo](/fr/20260730-telephone-perdu-retrouve-abobo-findhub), [une commande arrivée avec 13 jours de retard](/fr/20261219-shopmeaway-ivoire-avis-retard-livraison-cartin) et [un métro qu'on ne peut prendre qu'en 3D](/fr/20261221-metro-abidjan-virtuel-traaf-kaanari). C'est aussi la ville où je travaille comme [développeur web freelance](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, et j'ai raconté [ce que ça donne au quotidien](/fr/20261209-freelance-abidjan-quatre-realites).
+Abidjan est citée dans 22 billets, et elle m'a donné de quoi écrire, entre [un téléphone oublié dans un Yango et retrouvé à Abobo](/fr/20260730-telephone-perdu-retrouve-abobo-findhub), [une commande arrivée avec 13 jours de retard](/fr/20261219-shopmeaway-ivoire-avis-retard-livraison-cartin) et [un métro qu'on ne peut prendre qu'en 3D](/fr/20261221-metro-abidjan-virtuel-traaf-kaanari). C'est aussi la ville où je travaille comme développeur web freelance, et j'ai raconté [ce que ça donne au quotidien](/fr/20261209-freelance-abidjan-quatre-realites).
 
 ## Omarchy, boycotté pendant deux jours
 

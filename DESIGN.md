@@ -72,11 +72,9 @@ components:
 
 ## Overview
 
-Le blog est un magazine photo dans l'identité du portfolio,
-[portfolio.houedanou.com](https://portfolio.houedanou.com/) : grandes photos,
+Le blog est un magazine photo dans l'identité du portfolio de l'auteur : grandes photos,
 grands titres en serif fin, mise en page irrégulière. Les deux sites se
-ressemblent et se renvoient l'un à l'autre (bouton « Portfolio » de l'en-tête,
-bandeau « On construit quelque chose ensemble ? » en bas de page).
+ressemblent, mais le blog ne fait aucun lien vers le portfolio (demande de l'auteur).
 
 - Sombre par défaut. Le bouton rond de l'en-tête passe en clair (crème) pour
   la visite (sessionStorage, clé `theme-override` = `light`).
@@ -144,17 +142,15 @@ pour l'emphase. Les photos gardent leurs couleurs.
 - En-tête du mode animé (`GridHeader.vue`) : une bande de 96 px sur les quatre colonnes de
   la mosaïque. Case marine : logo, nom et « Abidjan, heure GMT » (l'heure est calculée dans
   le navigateur). Deux colonnes nuit : les liens, les langues, le bouton de mode et le
-  bouton de thème. Case cuivre : « Disponible pour des missions freelance » et « Portfolio ».
+  bouton de thème. Case cuivre : « Disponible pour des missions freelance », sans lien.
   Sous 1280 px, la bande fait 64 px (marque, langues, bouton de menu cuivre) et les liens
   passent dans un menu en tuiles, comme la mosaïque. Couleurs fixes : la bande ne change pas
   avec le thème clair.
-- Pied de page du mode animé (`GridFooter.vue`) : une rangée de tuiles (crème sur deux
-  colonnes pour l'appel au contact, marine pour les liens du blog, pêche pour l'auteur et les
-  réseaux), puis une bande de 96 px avec la marque, le © et la case cuivre « Retour en haut ».
+- Pied de page du mode animé (`GridFooter.vue`) : deux tuiles (marine pour les
+  liens du blog, pêche pour l'auteur et les réseaux), puis une bande de 96 px avec la marque, le © et la case cuivre « Retour en haut ».
 - En-tête du mode classique (`SiteHeader.vue`) : barre du haut « Abidjan, heure GMT ·
   Disponible pour des missions freelance », puis logo et nom, liens au centre, lien VR,
-  bouton de thème rond, bouton « Portfolio » en pilule. Pied de page classique : bandeau
-  portfolio puis colonnes de liens. Les deux en-têtes défilent avec la page.
+  bouton de thème rond. Pied de page classique : colonnes de liens. Les deux en-têtes défilent avec la page.
 - Accueil : label « Le blog » et petit h1, recherche, thèmes ; puis le dernier
   billet en photo pleine largeur (3:1) avec son titre en grand ; deux cartes
   côte à côte, puis trois ; puis la liste « Plus anciens » en lignes date ·

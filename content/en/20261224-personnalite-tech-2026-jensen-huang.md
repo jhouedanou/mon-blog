@@ -82,7 +82,7 @@ steps:
 
 In October, I announced that I was [boycotting Omarchy](/en/20261008-omarchy-dhh-homme-dotfiles), DHH's Linux distribution, because of what he writes about immigration. Two days later, I was installing it on my 2017 MacBook Pro, and I [changed sides](/en/20261013-retournement-de-veste-omarchy-macbook-pro-2017), admitting that I had mixed up two questions, what the tool is worth and what I think of its author.
 
-What I take from it is that I need less gossip and more creating. These people don't know I exist. I have my own projects and problems as a [freelance web developer in Abidjan](https://portfolio.houedanou.com/){target="_blank" rel="noopener"}, they have theirs, and what they created helps me every day.
+What I take from it is that I need less gossip and more creating. These people don't know I exist. I have my own projects and problems as a freelance web developer in Abidjan, they have theirs, and what they created helps me every day.
 
 ::scene
 ---
