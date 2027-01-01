@@ -79,26 +79,28 @@ Par contre, sur un Mac Intel, l'installation [efface tout le disque](https://oma
 
 ::scene
 ---
-draw: ["checklist", "Fortnite", "TPM 2.0", "Secure Boot"]
+draw: ["checklist", "Jeu", "Graphisme", "Fortnite", "TPM 2.0"]
 steps:
+  - "Pour moi, deux choses freinent Linux : le jeu et le graphisme."
+  - "Côté jeu, je parle de Fortnite et compagnie, pas des gros jeux AAA."
   - "Depuis le 2 décembre, Fortnite tourne sous Linux, en bêta."
-  - "Epic l'a testé sur cinq distributions, dont Omarchy."
   - "Il demande TPM 2.0 et Secure Boot, et les tournois sont fermés."
-  - "Sur un vieux Dell XPS 13, il plantait après une minute ou deux."
   - "Sur un vieux PC, n'y comptez pas trop."
 ---
 ::
 
-## Fortnite tourne sous Linux
+## Le premier frein, c'est le jeu
 
-Fortnite était bloqué sous Linux par son anti-triche. Depuis le 2 décembre, [il y est, en bêta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, et Epic l'a testé sur cinq distributions, dont Omarchy. Mais il demande une puce TPM 2.0 et Secure Boot, et les tournois restent fermés aux joueurs sous Linux. Le site Starry Hope l'a essayé avec une préversion d'Omarchy 4.6 sur [un vieux Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, et le jeu plantait le plus souvent après une minute ou deux. Donc sur un vieux PC, n'y comptez pas trop.
+Tout ça est bien beau, mais en ce qui me concerne, deux choses freinent encore le passage à Linux, le jeu et la création graphique. Et pour le jeu, je ne pense pas aux gros titres AAA, je pense plutôt à Fortnite et compagnie.
+
+Fortnite, justement, était bloqué sous Linux par son anti-triche. Depuis le 2 décembre, [il y est, en bêta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, et Epic l'a testé sur cinq distributions, dont Omarchy. Mais il demande une puce TPM 2.0 et Secure Boot, et les tournois restent fermés aux joueurs sous Linux. Le site Starry Hope l'a essayé avec une préversion d'Omarchy 4.6 sur [un vieux Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, et le jeu plantait le plus souvent après une minute ou deux. Donc sur un vieux PC, n'y comptez pas trop.
 
 ::scene
 ---
 draw: ["photo", "/images/articles/artcraft-photocraft.webp"]
 link: ["Voir PhotoCraft", "https://getartcraft.com/apps/photocraft"]
 steps:
-  - "Adobe n'a jamais sorti Photoshop sur Linux."
+  - "L'autre frein : Adobe n'a jamais sorti Photoshop sur Linux."
   - "PhotoCraft, d'ArtCraft, est une alternative très intéressante."
   - "C'est gratuit, et ça ouvre les fichiers PSD avec leurs calques."
   - "Il y a un paquet pour Arch Linux, la base d'Omarchy."
@@ -106,9 +108,9 @@ steps:
 ---
 ::
 
-## PhotoCraft à la place de Photoshop
+## Le deuxième frein, c'est la création graphique
 
-Adobe n'a jamais sorti Photoshop sur Linux, mais il y a maintenant une alternative très intéressante, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, qui fait partie d'ArtCraft, [la suite libre dont je vous parlais en octobre](/fr/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). C'est gratuit, ça reprend l'interface de Photoshop, et ça ouvre et enregistre les fichiers PSD avec leurs calques. [La version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} est sortie le 28 décembre, avec un .deb pour Ubuntu et Zorin OS, et un paquet pour Arch Linux, la base d'Omarchy.
+Pour la création graphique, le problème s'appelle Photoshop, qu'Adobe n'a jamais sorti sur Linux. Mais il y a maintenant une alternative très intéressante, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, qui fait partie d'ArtCraft, [la suite libre dont je vous parlais en octobre](/fr/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). C'est gratuit, ça reprend l'interface de Photoshop, et ça ouvre et enregistre les fichiers PSD avec leurs calques. [La version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} est sortie le 28 décembre, avec un .deb pour Ubuntu et Zorin OS, et un paquet pour Arch Linux, la base d'Omarchy.
 
 ![PhotoCraft avec La Grande Vague de Kanagawa d'Hokusai ouverte : les outils à gauche, les calques à droite](/images/articles/artcraft-photocraft.webp)
 
