@@ -79,26 +79,28 @@ On an Intel Mac, though, the install [wipes the whole disk](https://omarchy.org/
 
 ::scene
 ---
-draw: ["checklist", "Fortnite", "TPM 2.0", "Secure Boot"]
+draw: ["checklist", "Gaming", "Design", "Fortnite", "TPM 2.0"]
 steps:
+  - "For me, two things hold Linux back: gaming and graphic design."
+  - "By gaming, I mean Fortnite and the like, not the big AAA games."
   - "Since December 2, Fortnite runs on Linux, in beta."
-  - "Epic tested it on five distributions, including Omarchy."
   - "It needs TPM 2.0 and Secure Boot, and tournaments are closed."
-  - "On an old Dell XPS 13, it crashed after a minute or two."
   - "On an old PC, don't count on it too much."
 ---
 ::
 
-## Fortnite runs on Linux
+## The first thing holding it back is gaming
 
-Fortnite was blocked on Linux by its anti-cheat. Since December 2, [it's there, in beta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, and Epic tested it on five distributions, including Omarchy. But it needs a TPM 2.0 chip and Secure Boot, and tournaments are still closed to Linux players. The site Starry Hope tried it with a pre-release of Omarchy 4.6 on [an old Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, and the game usually crashed after a minute or two. So on an old PC, don't count on it too much.
+That's all very nice, but as far as I'm concerned, two things still get in the way of moving to Linux, gaming and graphic design. And for gaming, I'm not thinking of the big AAA titles, I'm thinking more of Fortnite and the like.
+
+Fortnite, as it happens, was blocked on Linux by its anti-cheat. Since December 2, [it's there, in beta](https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/){target="_blank" rel="noopener"}, and Epic tested it on five distributions, including Omarchy. But it needs a TPM 2.0 chip and Secure Boot, and tournaments are still closed to Linux players. The site Starry Hope tried it with a pre-release of Omarchy 4.6 on [an old Dell XPS 13](https://www.starryhope.com/linux/omarchy-4-6-whats-new/){target="_blank" rel="noopener"}, and the game usually crashed after a minute or two. So on an old PC, don't count on it too much.
 
 ::scene
 ---
 draw: ["photo", "/images/articles/artcraft-photocraft.webp"]
 link: ["See PhotoCraft", "https://getartcraft.com/apps/photocraft"]
 steps:
-  - "Adobe has never released Photoshop on Linux."
+  - "The other one: Adobe has never released Photoshop on Linux."
   - "PhotoCraft, from ArtCraft, is a very interesting alternative."
   - "It's free, and it opens PSD files with their layers."
   - "There is a package for Arch Linux, which Omarchy is based on."
@@ -106,9 +108,9 @@ steps:
 ---
 ::
 
-## PhotoCraft instead of Photoshop
+## The second one is graphic design
 
-Adobe has never released Photoshop on Linux, but there is now a very interesting alternative, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, which is part of ArtCraft, [the open source suite I wrote about in October](/en/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). It's free, it copies the Photoshop interface, and it opens and saves PSD files with their layers. [Version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} came out on December 28, with a .deb for Ubuntu and Zorin OS, and a package for Arch Linux, which Omarchy is based on.
+For graphic design, the problem is called Photoshop, which Adobe has never released on Linux. But there is now a very interesting alternative, [PhotoCraft](https://getartcraft.com/apps/photocraft){target="_blank" rel="noopener"}, which is part of ArtCraft, [the open source suite I wrote about in October](/en/20261009-artcraft-vibe-code-suite-adobe-saaspocalypse). It's free, it copies the Photoshop interface, and it opens and saves PSD files with their layers. [Version 0.25.0](https://github.com/storytold/photocraft/releases){target="_blank" rel="noopener"} came out on December 28, with a .deb for Ubuntu and Zorin OS, and a package for Arch Linux, which Omarchy is based on.
 
 ![PhotoCraft with Hokusai's The Great Wave off Kanagawa open: the tools on the left, the layers on the right](/images/articles/artcraft-photocraft.webp)
 
