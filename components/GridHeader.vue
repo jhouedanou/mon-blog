@@ -40,8 +40,6 @@
         </div>
       </div>
 
-      <p class="grid-header__available">{{ $t('available') }}{{ $t('availableLong') }}</p>
-
       <button
         type="button"
         class="grid-header__burger"
@@ -156,7 +154,7 @@ watch(() => route.path, () => { open.value = false })
 }
 
 .grid-header__middle {
-  grid-column: span 2;
+  grid-column: span 3;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -241,21 +239,6 @@ watch(() => route.path, () => { open.value = false })
   padding: 0;
 }
 
-.grid-header__available {
-  display: flex;
-  align-items: center;
-  min-width: 0;
-  margin: 0;
-  padding: 0 var(--pad);
-  background: var(--cuivre);
-  color: var(--encre);
-  font-size: 1.25rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 1.15;
-  text-wrap: balance;
-}
-
 .grid-header__burger { display: none; }
 
 /* De 1280 à 1439 px, les cases sont plus étroites : on serre les liens et les boutons. */
@@ -271,7 +254,6 @@ watch(() => route.path, () => { open.value = false })
   }
 
   .grid-header__tool--icon { padding: 0; }
-  .grid-header__available { font-size: 1.0625rem; }
 }
 
 /* Sous 1280 px, les liens n'ont plus la place : ils passent dans le menu, en tuiles. */
@@ -304,8 +286,6 @@ watch(() => route.path, () => { open.value = false })
 
     .grid-header__tool { display: none; }
   }
-
-  .grid-header__available { display: none; }
 
   .grid-header__burger {
     flex: none;

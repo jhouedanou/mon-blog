@@ -3,12 +3,11 @@
        rendu, puis celui qui ne sert pas quitte la page (voir utils/view-mode.js). -->
   <GridHeader v-if="mode !== 'classique'" class="when-anime" :clock="clock" :is-dark="isDark" :is-home="isHome" @toggle-theme="toggleDarkMode" />
   <header v-if="mode !== 'anime'" class="site-header when-classic" @keydown.esc="closeMenu">
-    <!-- Barre du haut : heure d'Abidjan, disponibilité, langue. -->
+    <!-- Barre du haut : heure d'Abidjan, langue. -->
     <div class="site-header__top">
       <div class="site-header__top-inner">
         <p class="site-header__status">
           <span :title="$t('abidjanTime')">Abidjan <strong v-if="clock">{{ clock }}</strong> GMT</span>
-          <span class="label site-header__available">{{ $t('available') }}<span class="site-header__available-long">{{ $t('availableLong') }}</span></span>
         </p>
         <LanguageSwitcher />
       </div>
@@ -162,9 +161,6 @@ onUnmounted(() => clearInterval(clockTimer))
 }
 
 .site-header__status {
-  display: flex;
-  align-items: center;
-  gap: 1.75rem;
   margin: 0;
 
   strong {
@@ -389,21 +385,4 @@ onUnmounted(() => clearInterval(clockTimer))
   }
 }
 
-/* Le .label espace ses enfants de 0.6rem : la suite du texte s'accole
-   au mot « Disponible », l'espace vient de la traduction. */
-.site-header__available-long {
-  margin-left: -0.6rem;
-  white-space: pre;
-}
-
-@media screen and (max-width: 640px) {
-  .site-header__available-long {
-    display: none;
-  }
-
-  .site-header__status {
-    gap: 1rem;
-    white-space: nowrap;
-  }
-}
 </style>

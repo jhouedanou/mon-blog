@@ -76,8 +76,6 @@ export default {
   latestTitle: "Les derniers billets,",
   latestTitleEm: "depuis Abidjan.",
   olderArticles: "Plus anciens",
-  available: "Disponible",
-  availableLong: " pour des missions freelance",
   abidjanTime: "Heure d'Abidjan",
 
   // Article

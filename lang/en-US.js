@@ -76,8 +76,6 @@ export default {
   latestTitle: "Latest posts,",
   latestTitleEm: "from Abidjan.",
   olderArticles: "Older posts",
-  available: "Available",
-  availableLong: " for freelance work",
   abidjanTime: "Time in Abidjan",
 
   // Article
