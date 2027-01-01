@@ -141,15 +141,14 @@ pour l'emphase. Les photos gardent leurs couleurs.
 - Largeur max : 1320 px (`--wrap`), gouttière `--gutter`.
 - En-tête du mode animé (`GridHeader.vue`) : une bande de 96 px sur les quatre colonnes de
   la mosaïque. Case marine : logo, nom et « Abidjan, heure GMT » (l'heure est calculée dans
-  le navigateur). Deux colonnes nuit : les liens, les langues, le bouton de mode et le
-  bouton de thème. Case cuivre : « Disponible pour des missions freelance », sans lien.
+  le navigateur). Trois colonnes nuit : les liens, les langues, le bouton de mode et le
+  bouton de thème.
   Sous 1280 px, la bande fait 64 px (marque, langues, bouton de menu cuivre) et les liens
   passent dans un menu en tuiles, comme la mosaïque. Couleurs fixes : la bande ne change pas
   avec le thème clair.
 - Pied de page du mode animé (`GridFooter.vue`) : deux tuiles (marine pour les
   liens du blog, pêche pour l'auteur et les réseaux), puis une bande de 96 px avec la marque, le © et la case cuivre « Retour en haut ».
-- En-tête du mode classique (`SiteHeader.vue`) : barre du haut « Abidjan, heure GMT ·
-  Disponible pour des missions freelance », puis logo et nom, liens au centre, lien VR,
+- En-tête du mode classique (`SiteHeader.vue`) : barre du haut « Abidjan, heure GMT », puis logo et nom, liens au centre, lien VR,
   bouton de thème rond. Pied de page classique : colonnes de liens. Les deux en-têtes défilent avec la page.
 - Accueil : label « Le blog » et petit h1, recherche, thèmes ; puis le dernier
   billet en photo pleine largeur (3:1) avec son titre en grand ; deux cartes
